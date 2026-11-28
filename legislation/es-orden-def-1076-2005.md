@@ -23,9 +23,9 @@ confidence: high
 coverage: medium
 verification: primary-source
 
-start_date: 2005-04-19
+start_date: 2005-04-27
 end_date: null
-last_verified: "2026-09-06"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -44,6 +44,8 @@ sources:
 ---
 
 # Orden DEF/1076/2005 (CIFAS's structuring order)
+
+> **Corrected 2026-11-28** (roadmap #775): `start_date` is the date of entry into force, **27 April 2005**, as the BOE's own page for BOE-A-2005-6655 states ("Publicado en: «BOE» núm. 99, de 26/04/2005", "Entrada en vigor: 27/04/2005"), read directly; it was 2005-04-19, the date of the instrument or of its publication.
 
 > **Created 2026-09-06**, closing part of a gap [[ES-CNI]]'s own entity
 > flagged: "CIFAS, the armed forces' intelligence centre... none was
