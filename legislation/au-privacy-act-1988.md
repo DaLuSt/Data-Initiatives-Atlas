@@ -60,6 +60,11 @@ sources:
 # Privacy Act 1988 (Australia)
 
 > **Created 2026-10-16** (roadmap #479, Australia). Read on the Federal Register of Legislation (the page's metadata and table of contents) and its API title record; the Act's sections were not read. `start_date` is the register's making date, 14 December 1988; the Act's commencement sections (s. 2) were not read, so entry into force may differ.
+>
+> **Section 2 read 2026-11-28** (roadmap #775), in the Act as made on the register
+> (`/C2004A03712/asmade/1988-12-14/text/original/pdf`): "[Assented to 14 December 1988]" and "2. This Act commences on
+> a day to be fixed by Proclamation." The Proclamation's date was not read, so `start_date` stays the assent date and
+> is not yet the date of entry into force.
 
 ## What is sourced
 

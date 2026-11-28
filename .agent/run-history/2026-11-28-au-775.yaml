@@ -1,0 +1,11 @@
+date: "2026-11-28"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  Roadmap #775, continuing the sweep. AU-DATA-ACT-2022 moves from assent (31 March 2022) to 2022-04-01: the Act as
+  made, read on the Federal Register of Legislation, commences the whole Act the day after Royal Assent (section 2
+  table). AU-PRIVACY-ACT-1988: section 2 commences it on a day fixed by Proclamation; the Proclamation's date was not
+  read (the compiled PDF path did not answer), so start_date stays the assent date with a note. IQ-ESIGN-LAW-78-2012
+  is confirmed: Article 29 brings it into force on publication, Official Gazette issue 4256 of 5 November 2012.
+  Records #872 as merged.
+prs: []
+outcome: in-progress

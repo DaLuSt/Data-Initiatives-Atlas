@@ -20,9 +20,9 @@ status: active
 confidence: high
 coverage: low
 verification: primary-source
-start_date: 2022-03-31
+start_date: 2022-04-01
 end_date: null
-last_verified: "2026-10-16"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -39,7 +39,7 @@ relationships:
     source: fact
     evidence: "Scope anchor under metadata/relationship-types.md §2.3. The Federal Register of Legislation (read 2026-10-16) lists the Data Availability and Transparency Act 2022, No. 11, 2022, as 'In force', administered by the Department of Finance."
     confidence: high
-    valid_from: 2022-03-31
+    valid_from: 2022-04-01
     valid_until: null
   - type: references
     target: AU-PRIVACY-ACT-1988
@@ -60,11 +60,20 @@ sources:
     publisher: "Federal Register of Legislation (Australian Government)"
     accessed: "2026-10-16"
     note: "Making date 2022-03-31; status history lists a future status 'Ceased' on 2027-04-01 with the reason 'Self Ceasing'."
+  - title: "Data Availability and Transparency Act 2022 (No. 11, 2022), as made (PDF)"
+    url: "https://www.legislation.gov.au/C2022A00011/asmade/2022-03-31/text/original/pdf"
+    publisher: "Federal Register of Legislation (Australian Government)"
+    accessed: "2026-11-28"
+    note: "Read directly: '[Assented to 31 March 2022]' and section 2, whose commencement table gives 'The whole of this Act — The day after this Act receives the Royal Assent — 1 April 2022'."
 ---
 
 # Data Availability and Transparency Act 2022 (Australia)
 
 > **Created 2026-10-16** (roadmap #479, Australia). Read on the Federal Register of Legislation and its API; the Act's sections were not read. `start_date` is the register's making date, 31 March 2022.
+>
+> **Date corrected 2026-11-28** (roadmap #775). The Act as made was read on the register: it was assented to on
+> 31 March 2022, and section 2's commencement table gives the whole Act "The day after this Act receives the Royal
+> Assent", 1 April 2022. `start_date` is now **1 April 2022**.
 
 ## The scheduled cessation
 
