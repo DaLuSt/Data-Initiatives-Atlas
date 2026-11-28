@@ -20,7 +20,7 @@ coverage: low
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-10-09"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -39,10 +39,10 @@ relationships:
     confidence: medium
     valid_from: null
     valid_until: null
-  - type: related-to
+  - type: governed-by
     target: NL-WET-SUWI
     source: fact
-    evidence: "Established and given its tasks by the Wet SUWI ([[NL-WET-SUWI]]), article 3, read directly (2026-10-09)."
+    evidence: "Established and given its tasks by the Wet SUWI ([[NL-WET-SUWI]]), article 3, read directly (2026-10-09). Typed governed-by on 2026-11-28 (roadmap #774), as for other bodies an act creates or empowers; it was related-to."
     confidence: high
     valid_from: null
     valid_until: null

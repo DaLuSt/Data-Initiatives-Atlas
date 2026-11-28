@@ -21,7 +21,7 @@ coverage: low
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-10-09"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -39,10 +39,10 @@ relationships:
     confidence: high
     valid_from: null
     valid_until: null
-  - type: related-to
+  - type: governed-by
     target: PH-DPA
     source: fact
-    evidence: "Created by the Act ([[PH-DPA]]), read directly (2026-10-09): 'there is hereby created an independent body to be known as the National Privacy Commission'."
+    evidence: "Created by the Act ([[PH-DPA]]), read directly (2026-10-09): 'there is hereby created an independent body to be known as the National Privacy Commission'. Typed governed-by on 2026-11-28 (roadmap #774), as for other bodies an act creates or empowers; it was related-to."
     confidence: high
     valid_from: null
     valid_until: null

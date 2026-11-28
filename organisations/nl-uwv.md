@@ -21,7 +21,7 @@ coverage: low
 verification: primary-source
 start_date: 2002-01-01
 end_date: null
-last_verified: "2026-11-22"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -40,10 +40,10 @@ relationships:
     confidence: medium
     valid_from: null
     valid_until: null
-  - type: related-to
+  - type: governed-by
     target: NL-WET-SUWI
     source: fact
-    evidence: "Established and given its tasks by the Wet SUWI ([[NL-WET-SUWI]]), article 2, read directly (2026-10-09). `valid_from` is 1 January 2002, the date wetten.overheid.nl's information page for the Act (BWBR0013060), read directly 2026-11-22, gives for the whole Act (Stb. 2001, 624; in force by Stb. 2001, 682)."
+    evidence: "Established and given its tasks by the Wet SUWI ([[NL-WET-SUWI]]), article 2, read directly (2026-10-09). `valid_from` is 1 January 2002, the date wetten.overheid.nl's information page for the Act (BWBR0013060), read directly 2026-11-22, gives for the whole Act (Stb. 2001, 624; in force by Stb. 2001, 682). Typed governed-by on 2026-11-28 (roadmap #774), as for other bodies an act creates or empowers; it was related-to."
     confidence: high
     valid_from: 2002-01-01
     valid_until: null
