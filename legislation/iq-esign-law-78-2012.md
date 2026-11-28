@@ -67,3 +67,9 @@ This is not a data-protection law, and the Atlas records no Iraqi data-protectio
 ## Relationships
 
 Applies in [[IQ]] (anchor edge).
+
+**Which body (roadmap #770):** the law gives its supervisory tasks to "the Company", which Article 1 defines as "the
+general company of international information network services in the ministry of communication" (Article 6:
+granting certificates with the Minister's approval, setting technical standards, supervising certification
+authorities and examining complaints). Neither the Company nor the Ministry of Communication is an Atlas entity, so
+no organisation is linked.

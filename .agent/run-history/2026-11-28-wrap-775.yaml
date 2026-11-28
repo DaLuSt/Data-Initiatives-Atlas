@@ -1,0 +1,12 @@
+date: "2026-11-28"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  Close of the 1.5-hour pickup (PRs #868-#874). IQ-ESIGN-LAW-78-2012 gains a "Which body (roadmap #770)" line: Article 6
+  gives supervision to the Ministry of Communication's general company of international information network services,
+  not an Atlas entity. New discovery/unresolved.md row #292 for the Privacy Act 1988's Proclamation date
+  (AU-PRIVACY-ACT-1988). Re-checked blocks: ejustice.just.fgov.be answers with a bot-challenge page (TSPD), so the
+  Belgian acts stay unchecked; etaamb.be answers but is an unofficial mirror and was not used; legifrance.gouv.fr and
+  lex.bg answer 403, normattiva.it does not answer. Next for #775: the EU adequacy decisions wait on the owner's
+  answer about whether they follow the entry-into-force rule. Records #873 as merged.
+prs: []
+outcome: in-progress
