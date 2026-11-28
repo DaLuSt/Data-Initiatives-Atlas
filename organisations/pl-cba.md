@@ -23,9 +23,9 @@ confidence: medium
 coverage: medium
 verification: primary-source
 
-start_date: 2006-06-09
+start_date: 2006-07-24
 end_date: null
-last_verified: "2026-09-06"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -45,14 +45,14 @@ relationships:
     source: fact
     evidence: "CLOSES A PREVIOUSLY-FLAGGED GAP (PL-ABW's and PL-KSS's own 'Not modelled' sections). Confirmed by reading cba.gov.pl's own 'O nas' page directly (2026-09-06): 'CBA operates under the ustawa z dnia 9 czerwca 2006 r. o Centralnym Biurze Antykorupcyjnym.' The Act's own consolidated text, read directly via its own hosted PDF, confirms this in Article 1."
     confidence: high
-    valid_from: 2006-06-09
+    valid_from: 2006-07-24
     valid_until: null
   - type: part-of
     target: PL
     source: fact
     evidence: "Scope anchor under metadata/relationship-types.md §2.3. Confirmed by reading cba.gov.pl's own 'O nas' page directly (2026-09-06): 'Szef CBA jest centralnym organem administracji rządowej, nadzorowanym przez Prezesa Rady Ministrów' (the Head of CBA is a central government administration body, supervised by the Prime Minister)."
     confidence: high
-    valid_from: 2006-06-09
+    valid_from: 2006-07-24
     valid_until: null
 
 sources:
@@ -71,6 +71,8 @@ sources:
 ---
 
 # Centralne Biuro Antykorupcyjne (CBA)
+
+> **Corrected 2026-11-28** (roadmap #775): `start_date` and the edge dates move from 2006-06-09, the signing date of [[PL-USTAWA-CBA-2006]], to 2006-07-24, the date it entered into force (the Sejm's ELI record; see that entity).
 
 > **Created 2026-09-06**, closing a gap flagged on both [[PL-ABW]] and
 > [[PL-KSS]]: CBA was repeatedly named as one of Poland's five special

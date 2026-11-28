@@ -22,9 +22,9 @@ confidence: medium
 coverage: medium
 verification: primary-source
 
-start_date: 2002-05-24
+start_date: 2002-06-29
 end_date: null
-last_verified: "2026-09-06"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -51,7 +51,7 @@ relationships:
     source: fact
     evidence: "Confirmed by reading bip.abw.gov.pl's own pages directly (2026-08-26): its list of governing legislation names the Act of 24 May 2002 as ABW's principal legal act, and its College for Special Services page separately confirms ABW's head sits on that College alongside AW, CBA, SKW and SWW. aw.gov.pl's own 'Ramy prawne' page, also read directly, confirms the same Act as AW's basis. `isap.sejm.gov.pl`, which would carry the Act's own text, is genuinely CAPTCHA-blocked, confirmed on multiple attempts this pass."
     confidence: medium
-    valid_from: 2002-05-24
+    valid_from: 2002-06-29
     valid_until: null
 
 sources:
@@ -69,6 +69,8 @@ sources:
 ---
 
 # Agencja Bezpieczeństwa Wewnętrznego (ABW)
+
+> **Corrected 2026-11-28** (roadmap #775): `start_date` and the edge dates move from 2002-05-24, the signing date of [[PL-UABWAW-2002]], to 2002-06-29, the date it entered into force (the Sejm's ELI record; see that entity).
 
 > **Verified 2026-08-26.** Two of three cited pages were read directly.
 > `isap.sejm.gov.pl` remains genuinely CAPTCHA-blocked, confirmed on

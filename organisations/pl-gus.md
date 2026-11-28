@@ -31,7 +31,7 @@ organisation_role: executive
 
 start_date: null
 end_date: null
-last_verified: "2026-09-04"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -49,7 +49,7 @@ relationships:
     source: fact
     evidence: "A research-queue pickup (2026-09-04) created the entity this file's own description had named and dated but not linked. Reading bip.stat.gov.pl's own legal-acts page directly confirms the Ustawa z dnia 29 czerwca 1995 r. o statystyce publicznej (Dz.U. 1995 Nr 88 poz. 439) determines the principles and foundations for statistical research and defines GUS's competencies, tasks and organisation. Same pattern as NL-CBS's edge to NL-WET-CBS, DE-BSI's edge to DE-BSIG, and BE-STATBEL's edge to BE-STATISTIEKWET-1962."
     confidence: medium
-    valid_from: 1995-06-29
+    valid_from: 1995-11-01
     valid_until: null
   - type: part-of
     target: PL
@@ -85,6 +85,8 @@ sources:
 ---
 
 # GUS — Główny Urząd Statystyczny
+
+> **Corrected 2026-11-28** (roadmap #775): The edge dates move from 1995-06-29, the signing date of [[PL-USTAWA-STATYSTYCE-1995]], to 1995-11-01, the date it entered into force (the Sejm's ELI record; see that entity).
 
 > **Verified 2026-08-26.** Three of four cited pages were read directly.
 

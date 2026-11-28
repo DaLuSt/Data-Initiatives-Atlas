@@ -22,9 +22,9 @@ confidence: medium
 coverage: medium
 verification: primary-source
 
-start_date: 2002-05-24
+start_date: 2002-06-29
 end_date: null
-last_verified: "2026-08-26"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -46,6 +46,11 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "Dz.U. 2002 nr 74 poz. 676 — Sejm ELI record and published text"
+    url: "https://api.sejm.gov.pl/eli/acts/DU/2002/676"
+    publisher: "Kancelaria Sejmu (ELI service)"
+    accessed: "2026-11-28"
+    note: "Read directly: entryIntoForce 2002-06-29; the published text at /text.pdf, Art. 235, 'Ustawa wchodzi w życie po upływie 14 dni' from its announcement."
   - title: "Ustawa z dnia 24 maja 2002 r. o Agencji Bezpieczeństwa Wewnętrznego oraz Agencji Wywiadu (currently CAPTCHA-blocked)"
     url: "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=wdu20020740676"
     publisher: "Internetowy System Aktów Prawnych (ISAP), Sejm RP"
@@ -60,6 +65,8 @@ sources:
 ---
 
 # Ustawa z dnia 24 maja 2002 r. o ABW oraz AW
+
+> **Corrected 2026-11-28** (roadmap #775): `start_date` is the date of entry into force, **29 June 2002**, not the signing date (2002-05-24). The Sejm's ELI service (api.sejm.gov.pl/eli/acts/DU/2002/676), read directly 2026-11-28, gives the act (Dz.U. 2002 nr 74 poz. 676) an entryIntoForce of 2002-06-29, after its promulgation 14 June 2002; the act's own text there (Art. 235, "Ustawa wchodzi w życie po upływie 14 dni" from its announcement) agrees.
 
 > **Re-verified 2026-08-26.** Two of three cited pages were read directly:
 > AW's own legal-framework page and ABW's own list of its legal acts. The

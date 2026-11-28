@@ -22,9 +22,9 @@ confidence: medium
 coverage: medium
 verification: primary-source
 
-start_date: 2006-06-09
+start_date: 2006-10-01
 end_date: null
-last_verified: "2026-11-22"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -46,6 +46,11 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "Dz.U. 2006 nr 104 poz. 709 — Sejm ELI record and published text"
+    url: "https://api.sejm.gov.pl/eli/acts/DU/2006/709"
+    publisher: "Kancelaria Sejmu (ELI service)"
+    accessed: "2026-11-28"
+    note: "Read directly: entryIntoForce 2006-10-01; the published text at /text.pdf, Art. 56, 'Ustawa wchodzi w życie w terminie określonym w ustawie z dnia 9 czerwca 2006 r. — Przepisy wprowadzające' (the introductory act, not read); the date is the Sejm's own metadata."
   - title: "Ustawa o Służbie Kontrwywiadu Wojskowego oraz Służbie Wywiadu Wojskowego, consolidated text (Dz.U. 2026 poz. 157)"
     url: "https://api.sejm.gov.pl/eli/acts/DU/2026/157/text.pdf"
     publisher: "Sejm Rzeczypospolitej Polskiej (ELI service)"
@@ -76,6 +81,8 @@ sources:
 ---
 
 # Ustawa z dnia 9 czerwca 2006 r. o SKW oraz SWW
+
+> **Corrected 2026-11-28** (roadmap #775): `start_date` is the date of entry into force, **1 October 2006**, not the signing date (2006-06-09). The Sejm's ELI service (api.sejm.gov.pl/eli/acts/DU/2006/709), read directly 2026-11-28, gives the act (Dz.U. 2006 nr 104 poz. 709) an entryIntoForce of 2006-10-01, after its promulgation 23 June 2006; the act's own text there (Art. 56, "Ustawa wchodzi w życie w terminie określonym w ustawie z dnia 9 czerwca 2006 r. — Przepisy wprowadzające" (the introductory act, not read); the date is the Sejm's own metadata) agrees.
 
 > **Re-verified 2026-08-26.** Two of three cited pages were read
 > directly. Both name SKW and SWW as College for Special Services members

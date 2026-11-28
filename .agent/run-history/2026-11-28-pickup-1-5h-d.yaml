@@ -1,0 +1,13 @@
+date: "2026-11-28"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  Fourth slice of the 1.5-hour pickup (#775). Four Polish acts carried their signing dates as start_date; the Sejm's
+  ELI service (api.sejm.gov.pl/eli/acts/DU/...) gives each one's entryIntoForce, and each published text's final
+  article agrees: PL-UABWAW-2002 to 2002-06-29 (Art. 235, 14 days after the 14 June 2002 gazette), PL-USTAWA-CBA-2006
+  to 2006-07-24 (Art. 216, 30 days after 23 June 2006), PL-USKWSWW-2006 to 2006-10-01 (Art. 56 defers to the
+  introductory act, not read; the date is the Sejm's metadata), PL-USTAWA-STATYSTYCE-1995 to 1995-11-01 (Art. 68,
+  three months after 31 July 1995). The bodies they created follow: PL-ABW, PL-AW, PL-CBA, PL-SKW and PL-SWW
+  start_date, and the governed-by edges of those five and PL-GUS, now carry the in-force dates. PL-OTWARTE-DANE
+  (2021-12-08) already matched. Records #857 as merged.
+prs: []
+outcome: in-progress

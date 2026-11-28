@@ -21,9 +21,9 @@ confidence: medium
 coverage: medium
 verification: primary-source
 
-start_date: 2002-05-24
+start_date: 2002-06-29
 end_date: null
-last_verified: "2026-08-26"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -41,7 +41,7 @@ relationships:
     source: fact
     evidence: "Confirmed by reading aw.gov.pl's own 'Ramy prawne' page directly (2026-08-26): it names the Act of 24 May 2002 as AW's legal basis, quotes the Act's own Article 24 on requesting assistance from state institutions, and gives the agency's motto ('pozyskujemy informacje — służymy państwu — chronimy naród'). bip.abw.gov.pl's own page on the College for Special Services, also read directly, separately names AW's head among the College's members alongside ABW. `isap.sejm.gov.pl`, which would carry the Act's own text, is genuinely CAPTCHA-blocked."
     confidence: medium
-    valid_from: 2002-05-24
+    valid_from: 2002-06-29
     valid_until: null
 
 sources:
@@ -59,6 +59,8 @@ sources:
 ---
 
 # Agencja Wywiadu (AW)
+
+> **Corrected 2026-11-28** (roadmap #775): `start_date` and the edge dates move from 2002-05-24, the signing date of [[PL-UABWAW-2002]], to 2002-06-29, the date it entered into force (the Sejm's ELI record; see that entity).
 
 > **Verified 2026-08-26.** Two of three cited pages were read directly.
 > AW's own "Ramy prawne" page gives a founding-era statutory detail
