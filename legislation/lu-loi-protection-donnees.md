@@ -22,9 +22,9 @@ confidence: high
 coverage: medium
 verification: primary-source
 
-start_date: 2018-08-01
+start_date: 2018-08-20
 end_date: null
-last_verified: "2026-09-30"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -41,14 +41,14 @@ relationships:
     source: fact
     evidence: "Confirmed by reading cnpd.public.lu's own 'Droit luxembourgeois' legislation page directly (2026-09-05), which lists two distinct laws both dated 1 August 2018: this one, cited there as 'Loi du 1er août 2018 portant organisation de la Commission nationale pour la protection des données et du régime général sur la protection des données' (Mémorial A reference a686), and a second, separate law on data protection in criminal and national-security matters (a689, implementing the Law Enforcement Directive 2016/680 — not this entity). **Confirmed directly 2026-09-30**: `data.legilux.public.lu`'s filestore subdomain (the workaround documented in discovery/unresolved.md's known-blocks table, already used for LU-LOI-DONNEES-PENAL-2018) serves the Mémorial A No. 686 PDF in full. Article 1(1) states the law and règlement (UE) 2016/679 together govern personal-data processing in Luxembourg; Article 72 expressly repeals 'la loi modifiée du 2 août 2002 relative à la protection des personnes à l'égard du traitement des données à caractère personnel', and Article 73 confirms the CNPD continues that 2002-created body's legal personality."
     confidence: high
-    valid_from: 2018-08-01
+    valid_from: 2018-08-20
     valid_until: null
   - type: applies-to
     target: LU-CNPD
     source: fact
     evidence: "The act's own title, confirmed by reading cnpd.public.lu's 'Droit luxembourgeois' page directly (2026-09-05), states it is 'portant organisation de la Commission nationale pour la protection des données' (organising the National Commission for Data Protection). **Confirmed directly 2026-09-30** via the Mémorial A No. 686 PDF itself (data.legilux.public.lu filestore): Article 3 states 'La Commission nationale pour la protection des données, désignée ci-après par le terme «CNPD», est un établissement public indépendant doté de la personnalité juridique' (an independent public institution with legal personality)."
     confidence: high
-    valid_from: 2018-08-01
+    valid_from: 2018-08-20
     valid_until: null
 
 sources:
@@ -64,6 +64,16 @@ sources:
     url: "https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2018/08/01/a686/jo/fr/pdfa/eli-etat-leg-loi-2018-08-01-a686-jo-fr-pdfa.pdf"
     publisher: "Journal Officiel du Grand-Duché de Luxembourg (Legilux)"
     accessed: "2026-09-30"
+  - title: "Legilux SPARQL endpoint — record of a686"
+    url: "https://data.legilux.public.lu/sparqlendpoint"
+    publisher: "Journal Officiel du Grand-Duché de Luxembourg (Legilux)"
+    accessed: "2026-11-28"
+    note: "Queried directly for the act <http://data.legilux.public.lu/eli/etat/leg/loi/2018/08/01/a686/jo>: jolux:dateDocument 2018-08-01, jolux:publicationDate 2018-08-16, jolux:dateEntryInForce 2018-08-20."
+  - title: "Loi du 23 décembre 2016 concernant le Journal officiel du Grand-Duché de Luxembourg"
+    url: "https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2016/12/23/n25/jo/fr/html/eli-etat-leg-loi-2016-12-23-n25-jo-fr-html.html"
+    publisher: "Journal Officiel du Grand-Duché de Luxembourg (Legilux)"
+    accessed: "2026-11-28"
+    note: "Read directly: Article 4, acts published in the Journal officiel are binding 'le quatrième jour qui suit le jour de leur publication au Journal officiel, à moins qu'un autre délai n'ait été fixé dans l'acte'."
 ---
 
 # Loi du 1er août 2018 (Luxembourg GDPR implementation)
@@ -85,6 +95,12 @@ sources:
 > its scope (Article 1), the CNPD's legal form (Article 3) and the 2002
 > predecessor's repeal (Article 72) — rather than only its title via
 > CNPD's own page.
+
+> **Date corrected 2026-11-28** (roadmap #775). `start_date` was the date of the law (1 August 2018); it is now the
+> date of entry into force, **20 August 2018**, which Legilux's own metadata records (`jolux:dateEntryInForce`,
+> queried on its SPARQL endpoint). The act has no article on entry into force; it was published in the Mémorial A of
+> 16 August 2018, and the Journal officiel law of 23 December 2016 (Article 4, read directly) makes acts binding on
+> the fourth day after publication unless the act sets another period.
 
 ## Description
 
