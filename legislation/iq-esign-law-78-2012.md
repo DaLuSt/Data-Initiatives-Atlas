@@ -21,7 +21,7 @@ coverage: low
 verification: primary-source
 start_date: 2012-11-05
 end_date: null
-last_verified: "2026-10-11"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -49,6 +49,10 @@ sources:
 # Law of Electronic Signatures and Transactions No. 78 of 2012 (Iraq)
 
 > **Created 2026-10-11** (roadmap #471, Iraq). The full English translation published by the Ministry of Justice's Gazette Office (2019) was read; the translation is not the authentic Arabic text.
+
+> **Checked 2026-11-28** (roadmap #775), in the same translation, read directly: Article 29, "This law shall be
+> interring into force once it is published in the gazette", and every page's header, "Official Gazette of Iraq.
+> Issue No. (4256) … Date: 05/11/2012". `start_date` (5 November 2012) is therefore the date of entry into force.
 
 ## What it does
 
