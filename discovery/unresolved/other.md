@@ -47,6 +47,8 @@ Alternate subdomains/sources exist and closed most entities to a majority (see K
 
 **Downgraded, NL Batch 2, 2026-08-27** — no source read (nen.nl, NORA wiki, Dutch Wikipedia) states this; recorded in prose as unconfirmed rather than repeated or deleted.  **Re-read 2026-10-10 on a runner**: nen.nl/over-nen again names the memberships ("NEN is lid van de Europese en internationale normalisatienetwerken CEN en ISO ... en via NEC lid van het Europese CENELEC en het internationale IEC") and the founding year 1916 ("sinds 2016 het predicaat Koninklijk"), and says nothing of 1947; iso.org answers 403 to a runner, so ISO's own history could not be read. Still unconfirmed.
 
+**Re-checked 2026-11-28** (roadmap #501): nen.nl's own "Over NEN", "About NEN" and "Organisatie" pages, read directly, do not mention 1947 or ISO's founding; the history page answered 406. ISO's own member list (committee.iso.org) names NEN as the Netherlands' member body but gives no founding dates. Still unconfirmed.
+
 <a id="row-230"></a>
 ## Row 230 — Nordic Council and Benelux
 

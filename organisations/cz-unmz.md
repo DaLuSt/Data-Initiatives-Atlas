@@ -25,7 +25,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-25"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -35,29 +35,21 @@ organisations: []
 related_entities:
   - EU-CEN
   - EU-CENELEC
-  - INTL-ISO
   - INTL-IEC
   - CZ-CAS
 relationships:
   - type: participates-in
     target: EU-CEN
     source: fact
-    evidence: "Confirmed by reading cencenelec.eu's own centenary article directly (2026-08-26), which names 'the Czech Office for Standards, Metrology and Testing (ÚNMZ) and the Czech Standardization Agency (ČAS)' as distinct bodies, with ÚNMZ's president (Viktor Pokorný) and ČAS's director general (Zdeněk Veselý) attending separately. agenturacas.gov.cz's own 'Standards development' page, read independently, confirms ČAS's operational role is grounded in Act No. 22/1997 Coll. on technical requirements for products — a specific legal citation this entity did not previously carry."
-    confidence: medium
+    evidence: "Confirmed by reading cencenelec.eu's own centenary article directly (2026-08-26), which names 'the Czech Office for Standards, Metrology and Testing (ÚNMZ) and the Czech Standardization Agency (ČAS)' as distinct bodies, with ÚNMZ's president (Viktor Pokorný) and ČAS's director general (Zdeněk Veselý) attending separately. agenturacas.gov.cz's own 'Standards development' page, read independently, confirms ČAS's operational role is grounded in Act No. 22/1997 Coll. on technical requirements for products — a specific legal citation this entity did not previously carry. Re-checked 2026-11-28 on CEN's own member list (https://standards.cencenelec.eu/dyn/www/f?p=CEN:5), read directly: 'UNMZ | Czechia | Czech Office for Standards, Metrology and Testing'."
+    confidence: high
     valid_from: null
     valid_until: null
   - type: participates-in
     target: EU-CENELEC
     source: fact
-    evidence: "Same sourcing as the EU-CEN edge above — cencenelec.eu and agenturacas.gov.cz, both read directly (2026-08-26)."
-    confidence: medium
-    valid_from: null
-    valid_until: null
-  - type: participates-in
-    target: INTL-ISO
-    source: fact
-    evidence: "Same sourcing as the EU-CEN edge above — cencenelec.eu and agenturacas.gov.cz, both read directly (2026-08-26)."
-    confidence: medium
+    evidence: "Same sourcing as the EU-CEN edge above — cencenelec.eu and agenturacas.gov.cz, both read directly (2026-08-26). Re-checked 2026-11-28 on CENELEC's own member list (https://standards.cencenelec.eu/dyn/www/f?p=CENELEC:5), read directly: 'UNMZ | Czechia | Czech Office for Standards, Metrology and Testing'."
+    confidence: high
     valid_from: null
     valid_until: null
   - type: participates-in
@@ -69,6 +61,14 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "CENELEC Community — list of national members"
+    url: "https://standards.cencenelec.eu/dyn/www/f?p=CENELEC:5"
+    publisher: "CEN-CENELEC"
+    accessed: "2026-11-28"
+  - title: "CEN Community — list of national members"
+    url: "https://standards.cencenelec.eu/dyn/www/f?p=CEN:5"
+    publisher: "CEN-CENELEC"
+    accessed: "2026-11-28"
   - title: "UNMZ/ČAS and UNMS SR celebrated the 100th anniversary of Czechoslovak standardization"
     url: "https://www.cencenelec.eu/news-events/news/2023/newsletter/on-the-spot-40-unmz-cas-and-unms-sr/"
     publisher: "CEN-CENELEC"
@@ -112,24 +112,30 @@ sources:
 This is the reason Czechia's standards entry needed care rather than a
 template.
 
-- **ÚNMZ holds the formal membership** at [[INTL-ISO]], [[INTL-IEC]],
-  [[EU-CEN]] and [[EU-CENELEC]], and the legal responsibility on behalf of
-  the state.
+- **ÚNMZ holds the formal membership** at [[EU-CEN]] and [[EU-CENELEC]]
+  (both bodies' own member lists, read 2026-11-28) and at [[INTL-IEC]] (not
+  re-checked: iec.ch answers 403), and the legal responsibility on behalf of
+  the state. **At ISO the member body is ČAS**: ISO's own member list on
+  committee.iso.org, read 2026-11-28, gives "Czech Republic | CAS | Member
+  body". The ISO edge this entity carried is moved to [[CZ-CAS]] (roadmap
+  #501).
 - **ČAS** — Česká agentura pro standardizaci — performs the **operational
   work**: technical committees, standard drafting, publication.
 
 No other country in the Atlas splits it this way. Every other national
 standards body is both the member and the drafter.
 
-The `participates-in` edges are therefore asserted on **ÚNMZ and not ČAS**,
-because membership is what those edges mean. **Closed 2026-09-06**: ČAS is
+The CEN, CENELEC and IEC `participates-in` edges are therefore asserted on
+**ÚNMZ and not ČAS**, because membership is what those edges mean; the ISO
+edge is on ČAS, which ISO's own list names (corrected 2026-11-28). **Closed 2026-09-06**: ČAS is
 now [[CZ-CAS]], `part-of` this entity, sourced from agenturacas.gov.cz's
 own page — founded under Law No. 265/2017 Coll., operational from 1
 January 2018.
 
 Getting this wrong would have been easy — ČAS is the more visible body and
 publishes the English-language standards pages — and the resulting entity
-would have claimed a membership ČAS does not hold.
+would have claimed memberships ČAS does not hold. (ISO is the exception:
+there the member body is ČAS, as ISO's own list shows.)
 
 ## A loose end: ETSI, resolved as a structural non-issue
 
@@ -157,8 +163,8 @@ standards body) applies to.
 
 ## Relationships
 
-- `participates-in` [[EU-CEN]], [[EU-CENELEC]], [[INTL-ISO]] and
-  [[INTL-IEC]].
+- `participates-in` [[EU-CEN]], [[EU-CENELEC]] and [[INTL-IEC]]. The ISO
+  membership is [[CZ-CAS]]'s (corrected 2026-11-28).
 
 ## Sources
 

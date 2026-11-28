@@ -24,7 +24,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-08-26"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -38,19 +38,38 @@ relationships:
   - type: participates-in
     target: EU-CEN
     source: fact
-    evidence: "Confirmed by reading standards.cencenelec.eu's own current member list directly (2026-08-26): 'UNE | Spain | Asociación Española de Normalización | www.une.org', naming UNE directly as Spain's CEN national member. cencenelec.eu's own 'European Standards' page, also read directly, describes National Members as operating the technical groups that draw up standards, coordinated by the Brussels Management Centre. `une.org` itself is genuinely bot-walled (403) even with an honest User-Agent."
-    confidence: medium
+    evidence: "Confirmed by reading standards.cencenelec.eu's own current member list directly (2026-08-26): 'UNE | Spain | Asociación Española de Normalización | www.une.org', naming UNE directly as Spain's CEN national member. cencenelec.eu's own 'European Standards' page, also read directly, describes National Members as operating the technical groups that draw up standards, coordinated by the Brussels Management Centre. `une.org` itself is genuinely bot-walled (403) even with an honest User-Agent. Re-checked 2026-11-28 on CEN's own member list (https://standards.cencenelec.eu/dyn/www/f?p=CEN:5), read directly: 'UNE | Spain | Asociación Española de Normalización'."
+    confidence: high
     valid_from: null
     valid_until: null
   - type: participates-in
     target: EU-CENELEC
     source: fact
-    evidence: "CEN and CENELEC share the same national-member structure (cencenelec.eu's own 'European Standards' page, read directly, describes both bodies' National Members as the same set of countries' bodies); standards.cencenelec.eu's member list, also read directly, names UNE for Spain's CEN membership. No page read lists CENELEC's members separately from CEN's, so this edge is carried at the same evidentiary basis as the CEN edge."
-    confidence: medium
+    evidence: "CEN and CENELEC share the same national-member structure (cencenelec.eu's own 'European Standards' page, read directly, describes both bodies' National Members as the same set of countries' bodies); standards.cencenelec.eu's member list, also read directly, names UNE for Spain's CEN membership. No page read lists CENELEC's members separately from CEN's, so this edge is carried at the same evidentiary basis as the CEN edge. Re-checked 2026-11-28 on CENELEC's own member list (https://standards.cencenelec.eu/dyn/www/f?p=CENELEC:5), read directly: 'UNE | Spain | Asociación Española de Normalización'."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: participates-in
+    target: INTL-ISO
+    source: fact
+    evidence: "ISO's own member list on committee.iso.org (iso_members.htm), read directly 2026-11-28: 'Spain | UNE | Member body' (roadmap #501)."
+    confidence: high
     valid_from: null
     valid_until: null
 
 sources:
+  - title: "ISO members (committee.iso.org)"
+    url: "https://committee.iso.org/iso/home/about/iso_members.htm"
+    publisher: "International Organization for Standardization (ISO)"
+    accessed: "2026-11-28"
+  - title: "CENELEC Community — list of national members"
+    url: "https://standards.cencenelec.eu/dyn/www/f?p=CENELEC:5"
+    publisher: "CEN-CENELEC"
+    accessed: "2026-11-28"
+  - title: "CEN Community — list of national members"
+    url: "https://standards.cencenelec.eu/dyn/www/f?p=CEN:5"
+    publisher: "CEN-CENELEC"
+    accessed: "2026-11-28"
   - title: "European Standards"
     url: "https://www.cencenelec.eu/european-standardization/european-standards/"
     publisher: "CEN-CENELEC"
@@ -92,7 +111,7 @@ logged in `discovery/unresolved.md`.
 `UNE` is also the prefix of Spanish standards, which is why the acronym
 appears in standard numbers as well as in the body's name.
 
-**No [[INTL-ISO]] edge is asserted**, for the reason given on [[BE-NBN]].
+**An [[INTL-ISO]] edge is now asserted (2026-11-28, roadmap #501):** ISO's own member list on committee.iso.org, read directly, names UNE as Spain's member body. Until then no edge was asserted because no source read had said so.
 
 ## Not modelled
 

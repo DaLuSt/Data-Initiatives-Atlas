@@ -23,7 +23,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-08-26"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -37,19 +37,38 @@ relationships:
   - type: participates-in
     target: EU-CEN
     source: fact
-    evidence: "Confirmed by reading standards.cencenelec.eu's own CEN Community member list directly (2026-08-26): it lists 'AFNOR France Association Française de Normalisation www.afnor.org' among the national standardization bodies. cencenelec.eu's own 'European Standards' page, also read, describes the national-body/CEN-CENELEC Management Centre structure but does not name France or AFNOR specifically."
-    confidence: medium
+    evidence: "Confirmed by reading standards.cencenelec.eu's own CEN Community member list directly (2026-08-26): it lists 'AFNOR France Association Française de Normalisation www.afnor.org' among the national standardization bodies. cencenelec.eu's own 'European Standards' page, also read, describes the national-body/CEN-CENELEC Management Centre structure but does not name France or AFNOR specifically. Re-checked 2026-11-28 on CEN's own member list (https://standards.cencenelec.eu/dyn/www/f?p=CEN:5), read directly: 'AFNOR | France | Association Française de Normalisation'."
+    confidence: high
     valid_from: null
     valid_until: null
   - type: participates-in
     target: EU-CENELEC
     source: fact
-    evidence: "The same standards.cencenelec.eu member list, read directly (2026-08-26), names AFNOR as France's national body under the shared CEN/CENELEC membership structure; the list fetched this pass is presented as CEN's own ('p=CEN:5' in the URL), so CENELEC membership specifically still rests on the general pattern that CEN national members are also CENELEC national committees, not on a CENELEC-specific list read this pass."
-    confidence: medium
+    evidence: "The same standards.cencenelec.eu member list, read directly (2026-08-26), names AFNOR as France's national body under the shared CEN/CENELEC membership structure; the list fetched this pass is presented as CEN's own ('p=CEN:5' in the URL), so CENELEC membership specifically still rests on the general pattern that CEN national members are also CENELEC national committees, not on a CENELEC-specific list read this pass. Re-checked 2026-11-28 on CENELEC's own member list (https://standards.cencenelec.eu/dyn/www/f?p=CENELEC:5), read directly: 'AFNOR-CEF | France | AFNOR-Comité Electronique Français'."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: participates-in
+    target: INTL-ISO
+    source: fact
+    evidence: "ISO's own member list on committee.iso.org (iso_members.htm), read directly 2026-11-28: 'France | AFNOR | Member body' (roadmap #501)."
+    confidence: high
     valid_from: null
     valid_until: null
 
 sources:
+  - title: "ISO members (committee.iso.org)"
+    url: "https://committee.iso.org/iso/home/about/iso_members.htm"
+    publisher: "International Organization for Standardization (ISO)"
+    accessed: "2026-11-28"
+  - title: "CENELEC Community — list of national members"
+    url: "https://standards.cencenelec.eu/dyn/www/f?p=CENELEC:5"
+    publisher: "CEN-CENELEC"
+    accessed: "2026-11-28"
+  - title: "CEN Community — list of national members"
+    url: "https://standards.cencenelec.eu/dyn/www/f?p=CEN:5"
+    publisher: "CEN-CENELEC"
+    accessed: "2026-11-28"
   - title: "CEN Community — List of members"
     url: "https://standards.cencenelec.eu/ords/f?p=CEN:5"
     publisher: "CEN-CENELEC"
@@ -86,7 +105,7 @@ It joins [[FR-INSEE]], created in the same batch, in filling out the French
 institutional layer: France now has a statistical office and a standards
 body, both of which every other large Atlas country already had.
 
-**No [[INTL-ISO]] edge is asserted**, for the reason given on [[BE-NBN]].
+**An [[INTL-ISO]] edge is now asserted (2026-11-28, roadmap #501):** ISO's own member list on committee.iso.org, read directly, names AFNOR as France's member body. Until then no edge was asserted because no source read had said so.
 
 ## Not modelled
 

@@ -8,5 +8,5 @@ summary: >
   confidence unchanged, with a note. No rationale for related-to was found in the 2026-10-09 batch records. Tried for
   #767 and still blocked: XRechnung's XÖV edge (xoev.de 403; xrepository.de's API has no readable record). Records
   #865 as merged.
-prs: []
-outcome: in-progress
+prs: [866]
+outcome: merged

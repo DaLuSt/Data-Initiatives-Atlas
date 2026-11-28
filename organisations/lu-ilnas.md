@@ -24,7 +24,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-27"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -42,15 +42,15 @@ relationships:
   - type: participates-in
     target: EU-CEN
     source: fact
-    evidence: "Confirmed verbatim by reading portail-qualite.public.lu's own 'Découvrir la normalisation' page directly (2026-08-25): 'L'ILNAS représente le Luxembourg au sein des trois organisations Européennes de normalisation suivantes' (ILNAS represents Luxembourg within the following three European standardisation organisations), naming 'Le Comité Européen de Normalisation (CEN)' first."
-    confidence: medium
+    evidence: "Confirmed verbatim by reading portail-qualite.public.lu's own 'Découvrir la normalisation' page directly (2026-08-25): 'L'ILNAS représente le Luxembourg au sein des trois organisations Européennes de normalisation suivantes' (ILNAS represents Luxembourg within the following three European standardisation organisations), naming 'Le Comité Européen de Normalisation (CEN)' first. Re-checked 2026-11-28 on CEN's own member list (https://standards.cencenelec.eu/dyn/www/f?p=CEN:5), read directly: 'ILNAS | Luxembourg | Organisme Luxembourgeois de Normalisation'."
+    confidence: high
     valid_from: null
     valid_until: null
   - type: participates-in
     target: EU-CENELEC
     source: fact
-    evidence: "Confirmed verbatim by reading portail-qualite.public.lu's own 'Découvrir la normalisation' page directly (2026-08-25), same passage as the CEN edge above: '...complété dans son action par le Comité Européen de Normalisation Electrotechnique (CENELEC)' (CEN is complemented in its action by CENELEC), named as the second of ILNAS's three European memberships."
-    confidence: medium
+    evidence: "Confirmed verbatim by reading portail-qualite.public.lu's own 'Découvrir la normalisation' page directly (2026-08-25), same passage as the CEN edge above: '...complété dans son action par le Comité Européen de Normalisation Electrotechnique (CENELEC)' (CEN is complemented in its action by CENELEC), named as the second of ILNAS's three European memberships. Re-checked 2026-11-28 on CENELEC's own member list (https://standards.cencenelec.eu/dyn/www/f?p=CENELEC:5), read directly: 'ILNAS | Luxembourg | Organisme Luxembourgeois de Normalisation'."
+    confidence: high
     valid_from: null
     valid_until: null
   - type: participates-in
@@ -63,7 +63,7 @@ relationships:
   - type: participates-in
     target: INTL-ISO
     source: fact
-    evidence: "Confirmed verbatim by reading portail-qualite.public.lu's own 'Découvrir la normalisation' page directly (2026-08-25): 'L'ILNAS représente le Luxembourg au sein des trois organisations internationales de normalisation suivantes' (ILNAS represents Luxembourg within the following three international standardisation organisations), naming 'L'Organisation Internationale de Normalisation (ISO)' first. Corroborated from ISO's own side 2026-09-27: `iso.org/member/1776.html` itself remains genuinely bot-walled, but committee.iso.org/iso/home/about/iso_members.htm — a different, reachable iso.org subdomain (the workaround documented in discovery/unresolved.md row #220) — lists 'Luxembourg ILNAS Member body' with 176 TC and 3 PDC participations, confirming full voting membership directly from ISO's own listing."
+    evidence: "Confirmed verbatim by reading portail-qualite.public.lu's own 'Découvrir la normalisation' page directly (2026-08-25): 'L'ILNAS représente le Luxembourg au sein des trois organisations internationales de normalisation suivantes' (ILNAS represents Luxembourg within the following three international standardisation organisations), naming 'L'Organisation Internationale de Normalisation (ISO)' first. Corroborated from ISO's own side 2026-09-27: `iso.org/member/1776.html` itself remains genuinely bot-walled, but committee.iso.org/iso/home/about/iso_members.htm — a different, reachable iso.org subdomain (the workaround documented in discovery/unresolved.md row #220) — lists 'Luxembourg ILNAS Member body' with 176 TC and 3 PDC participations, confirming full voting membership directly from ISO's own listing. Re-checked 2026-11-28 on ISO's own member list (https://committee.iso.org/iso/home/about/iso_members.htm), read directly: 'Luxembourg | ILNAS | Member body'."
     confidence: high
     valid_from: null
     valid_until: null
@@ -83,6 +83,14 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "CENELEC Community — list of national members"
+    url: "https://standards.cencenelec.eu/dyn/www/f?p=CENELEC:5"
+    publisher: "CEN-CENELEC"
+    accessed: "2026-11-28"
+  - title: "CEN Community — list of national members"
+    url: "https://standards.cencenelec.eu/dyn/www/f?p=CEN:5"
+    publisher: "CEN-CENELEC"
+    accessed: "2026-11-28"
   - title: "Découvrir la normalisation — Portail de la Qualité"
     url: "https://portail-qualite.public.lu/fr/normes-normalisation/decouvrir-normalisation.html"
     publisher: "Le gouvernement du Grand-Duché de Luxembourg (ILNAS)"

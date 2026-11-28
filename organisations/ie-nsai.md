@@ -20,7 +20,7 @@ coverage: low
 verification: primary-source
 start_date: 1997-04-14
 end_date: null
-last_verified: "2026-11-23"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -43,26 +43,34 @@ relationships:
   - type: participates-in
     target: EU-CEN
     source: fact
-    evidence: "Confirmed by reading standards.cencenelec.eu directly (2026-08-22): 'CEN's National Members are the National Standardization Bodies (NSBs) of the 27 European Union countries, United Kingdom, the Republic of North Macedonia, Serbia and Türkyie plus three countries of the European Free Trade Association (Iceland, Norway and Switzerland). There is one member per country.' Ireland is an EU member state and NSAI is its national standards body, confirmed on nsai.ie, so membership follows from the sourced composition rule. This relationship was described in this entity's own body text but missing from its structured data — added to close that gap."
-    confidence: medium
+    evidence: "Confirmed by reading standards.cencenelec.eu directly (2026-08-22): 'CEN's National Members are the National Standardization Bodies (NSBs) of the 27 European Union countries, United Kingdom, the Republic of North Macedonia, Serbia and Türkyie plus three countries of the European Free Trade Association (Iceland, Norway and Switzerland). There is one member per country.' Ireland is an EU member state and NSAI is its national standards body, confirmed on nsai.ie, so membership follows from the sourced composition rule. This relationship was described in this entity's own body text but missing from its structured data — added to close that gap. Re-checked 2026-11-28 on CEN's own member list (https://standards.cencenelec.eu/dyn/www/f?p=CEN:5), read directly: 'NSAI | Ireland | National Standards Authority of Ireland'."
+    confidence: high
     valid_from: null
     valid_until: null
   - type: participates-in
     target: EU-CENELEC
     source: fact
-    evidence: "Confirmed by reading standards.cencenelec.eu directly (2026-08-22): 'CEN's National Members are the National Standardization Bodies (NSBs) of the 27 European Union countries, United Kingdom, the Republic of North Macedonia, Serbia and Türkyie plus three countries of the European Free Trade Association (Iceland, Norway and Switzerland).' CENELEC's National Members are the National Committees of the same set. Ireland is an EU member state and NSAI is its national standards body, so membership follows from the sourced composition rule. This relationship was described in this entity's own body text but missing from its structured data — added to close that gap."
-    confidence: medium
+    evidence: "Confirmed by reading standards.cencenelec.eu directly (2026-08-22): 'CEN's National Members are the National Standardization Bodies (NSBs) of the 27 European Union countries, United Kingdom, the Republic of North Macedonia, Serbia and Türkyie plus three countries of the European Free Trade Association (Iceland, Norway and Switzerland).' CENELEC's National Members are the National Committees of the same set. Ireland is an EU member state and NSAI is its national standards body, so membership follows from the sourced composition rule. This relationship was described in this entity's own body text but missing from its structured data — added to close that gap. Re-checked 2026-11-28 on CENELEC's own member list (https://standards.cencenelec.eu/dyn/www/f?p=CENELEC:5), read directly: 'NSAI | Ireland | National Standards Authority of Ireland'."
+    confidence: high
     valid_from: null
     valid_until: null
   - type: participates-in
     target: INTL-ISO
     source: fact
-    evidence: "ISO's own member list on committee.iso.org (iso_members.htm), read directly 2026-09-27 and again 2026-11-22, lists 'Ireland NSAI Member body' (381 technical committee participations on 2026-11-22). iso.org itself is blocked to this environment; committee.iso.org is the reachable ISO subdomain recorded in discovery/unresolved.md row #220."
+    evidence: "ISO's own member list on committee.iso.org (iso_members.htm), read directly 2026-09-27 and again 2026-11-22, lists 'Ireland NSAI Member body' (381 technical committee participations on 2026-11-22). iso.org itself is blocked to this environment; committee.iso.org is the reachable ISO subdomain recorded in discovery/unresolved.md row #220. Re-checked 2026-11-28 on ISO's own member list (https://committee.iso.org/iso/home/about/iso_members.htm), read directly: 'Ireland | NSAI | Member body'."
     confidence: high
     valid_from: null
     valid_until: null
 
 sources:
+  - title: "CENELEC Community — list of national members"
+    url: "https://standards.cencenelec.eu/dyn/www/f?p=CENELEC:5"
+    publisher: "CEN-CENELEC"
+    accessed: "2026-11-28"
+  - title: "CEN Community — list of national members"
+    url: "https://standards.cencenelec.eu/dyn/www/f?p=CEN:5"
+    publisher: "CEN-CENELEC"
+    accessed: "2026-11-28"
   - title: "S.I. No. 176/1997 — National Standards Authority of Ireland Act, 1996 (Commencement and Establishment Day) Order, 1997"
     url: "https://www.irishstatutebook.ie/1997/en/si/0176.html"
     publisher: "Office of the Attorney General (irishstatutebook.ie)"

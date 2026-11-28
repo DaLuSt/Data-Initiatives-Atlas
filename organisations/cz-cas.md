@@ -25,7 +25,7 @@ verification: primary-source
 
 start_date: 2018-01-01
 end_date: null
-last_verified: "2026-09-06"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -42,8 +42,19 @@ relationships:
     confidence: high
     valid_from: 2018-01-01
     valid_until: null
+  - type: participates-in
+    target: INTL-ISO
+    source: fact
+    evidence: "ISO's own member list on committee.iso.org (iso_members.htm), read directly 2026-11-28: 'Czech Republic | CAS | Member body' (roadmap #501)."
+    confidence: high
+    valid_from: null
+    valid_until: null
 
 sources:
+  - title: "ISO members (committee.iso.org)"
+    url: "https://committee.iso.org/iso/home/about/iso_members.htm"
+    publisher: "International Organization for Standardization (ISO)"
+    accessed: "2026-11-28"
   - title: "Agentura"
     url: "https://agenturacas.gov.cz/o-nas/agentura/"
     publisher: "Česká agentura pro standardizaci (ČAS)"
@@ -87,6 +98,7 @@ open.
 
 - `part-of` [[CZ-UNMZ]] — founding relationship; ČAS was created by ÚNMZ
   as a state contributory organisation.
+- `participates-in` [[INTL-ISO]] — ISO's own member list names ČAS ("CAS") as the Czech Republic's member body (read 2026-11-28, roadmap #501); [[CZ-UNMZ]] keeps the CEN, CENELEC and IEC memberships.
 
 ## Sources
 

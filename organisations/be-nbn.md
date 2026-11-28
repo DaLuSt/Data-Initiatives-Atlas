@@ -10,7 +10,8 @@ alternative_names:
   - Belgian standards body
 description: >
   The national standardization body of Belgium, and therefore its national
-  member of CEN and its national committee in CENELEC. The national bodies
+  member of CEN and its ISO member body. Belgium's CENELEC member is a
+  different body, the Comité Electrotechnique Belge (CEB-BEC). The national bodies
   operate the technical groups that draw up European Standards, coordinated
   by the CEN-CENELEC Management Centre in Brussels.
 
@@ -25,7 +26,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-08-26"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -34,24 +35,31 @@ domains:
 organisations: []
 related_entities:
   - EU-CEN
-  - EU-CENELEC
 relationships:
   - type: participates-in
     target: EU-CEN
     source: fact
-    evidence: "Confirmed by reading standards.cencenelec.eu's member list directly (2026-08-26): NBN (Bureau de Normalisation/Bureau voor Normalisatie), website www.nbn.be, is explicitly listed as one of CEN's National Members. cencenelec.eu's general page, also read, confirms National Members are the National Standardization Bodies of the EU, UK, North Macedonia, Serbia and Türkiye, plus Iceland, Norway and Switzerland, operating the technical groups that draw up European Standards."
+    evidence: "Confirmed by reading standards.cencenelec.eu's member list directly (2026-08-26): NBN (Bureau de Normalisation/Bureau voor Normalisatie), website www.nbn.be, is explicitly listed as one of CEN's National Members. cencenelec.eu's general page, also read, confirms National Members are the National Standardization Bodies of the EU, UK, North Macedonia, Serbia and Türkiye, plus Iceland, Norway and Switzerland, operating the technical groups that draw up European Standards. Re-checked 2026-11-28 on CEN's own member list (https://standards.cencenelec.eu/dyn/www/f?p=CEN:5), read directly: 'NBN | Belgium | Bureau de Normalisation/Bureau voor Normalisatie'."
     confidence: high
     valid_from: null
     valid_until: null
   - type: participates-in
-    target: EU-CENELEC
+    target: INTL-ISO
     source: fact
-    evidence: "Confirmed only at the general level this pass: cencenelec.eu's page, read directly, states CENELEC's National Members are the National Committees of the same country set as CEN. The specific member list fetched (standards.cencenelec.eu) confirmed NBN by name for CEN but did not return the corresponding CENELEC list, so NBN's own CENELEC membership rests on the general statement rather than a name-checked list."
-    confidence: medium
+    evidence: "ISO's own member list on committee.iso.org (iso_members.htm), read directly 2026-11-28: 'Belgium | NBN | Member body' (roadmap #501)."
+    confidence: high
     valid_from: null
     valid_until: null
 
 sources:
+  - title: "ISO members (committee.iso.org)"
+    url: "https://committee.iso.org/iso/home/about/iso_members.htm"
+    publisher: "International Organization for Standardization (ISO)"
+    accessed: "2026-11-28"
+  - title: "CEN Community — list of national members"
+    url: "https://standards.cencenelec.eu/dyn/www/f?p=CEN:5"
+    publisher: "CEN-CENELEC"
+    accessed: "2026-11-28"
   - title: "European Standards"
     url: "https://www.cencenelec.eu/european-standardization/european-standards/"
     publisher: "CEN-CENELEC"
@@ -71,7 +79,7 @@ sources:
 > `nbn.be` itself could not be verified as safe to fetch by the tooling
 > used this pass. The CEN member list names NBN explicitly; CENELEC
 > membership rests on the general cross-membership statement rather than a
-> name-checked list. `verification: primary-source`. ⚠ `coverage: low`.
+> name-checked list (corrected 2026-11-28, see below). `verification: primary-source`. ⚠ `coverage: low`.
 
 ## Description
 
@@ -80,13 +88,18 @@ CEN's own current member list.
 
 ## Belgium's standards body, and what it is not
 
-NBN is Belgium's national standardization body and therefore its CEN member
-and CENELEC national committee.
+NBN is Belgium's national standardization body, its CEN member and its ISO
+member body.
 
-**No `participates-in` [[INTL-ISO]] edge is asserted.** The CEN-CENELEC
-sources establish European membership and say nothing about ISO. [[DE-DIN]]
-and [[GB-BSI]] carry ISO edges because their own sources state it; NBN's do
-not, and the two memberships are not the same fact.
+**Corrected 2026-11-28** (roadmap #501, `discovery/unresolved.md` row #187):
+CENELEC's own member list (standards.cencenelec.eu, `p=CENELEC:5`), read
+directly, names **CEB-BEC**, the Comité Electrotechnique Belge/Belgisch
+Elektrotechnisch Comité, as Belgium's CENELEC member, not NBN. The
+`participates-in` [[EU-CENELEC]] edge this entity carried rested only on the
+general statement that CEN and CENELEC share a country set, and is removed.
+CEB-BEC is not an Atlas entity. ISO's own member list on committee.iso.org,
+read the same day, names NBN as Belgium's member body, so a
+`participates-in` [[INTL-ISO]] edge is now asserted.
 
 ## Not modelled
 
@@ -100,8 +113,8 @@ not, and the two memberships are not the same fact.
 ## Relationships
 
 - `participates-in` [[EU-CEN]] — confirmed by name in CEN's member list.
-- `participates-in` [[EU-CENELEC]] — confirmed only at the general
-  cross-membership level, not by a name-checked CENELEC list.
+- `participates-in` [[INTL-ISO]] — ISO's own member list (2026-11-28).
+- No CENELEC edge: Belgium's CENELEC member is CEB-BEC (see above).
 
 ## Sources
 

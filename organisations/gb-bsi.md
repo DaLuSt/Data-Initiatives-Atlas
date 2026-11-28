@@ -26,7 +26,7 @@ coverage: medium
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-08-22"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -45,8 +45,8 @@ relationships:
   - type: participates-in
     target: INTL-ISO
     source: fact
-    evidence: "Confirmed by reading bsigroup.com's own 'The UK's National Standards Body' page (2026-08-22): 'As the UK's NSB, BSI is the UK member of the international and European standards development organizations: ISO, IEC, CEN, CENELEC, and ETSI ... with permanent seats on the ISO and IEC Boards.'"
-    confidence: medium
+    evidence: "Confirmed by reading bsigroup.com's own 'The UK's National Standards Body' page (2026-08-22): 'As the UK's NSB, BSI is the UK member of the international and European standards development organizations: ISO, IEC, CEN, CENELEC, and ETSI ... with permanent seats on the ISO and IEC Boards.' Re-checked 2026-11-28 on ISO's own member list (https://committee.iso.org/iso/home/about/iso_members.htm), read directly: 'United Kingdom | BSI | Member body'."
+    confidence: high
     valid_from: null
     valid_until: null
   - type: participates-in
@@ -59,15 +59,15 @@ relationships:
   - type: participates-in
     target: EU-CEN
     source: fact
-    evidence: "Confirmed by reading bsigroup.com's own page (2026-08-22): BSI is the UK member of CEN alongside ISO, IEC, CENELEC and ETSI, and 'facilitate[s] expert participation in the technical work of these organizations, the outcomes of which form 95% of the UK's national catalogue of standards.' The specific figure of 13,000 UK experts was not found on this page and is not independently re-confirmed."
-    confidence: medium
+    evidence: "Confirmed by reading bsigroup.com's own page (2026-08-22): BSI is the UK member of CEN alongside ISO, IEC, CENELEC and ETSI, and 'facilitate[s] expert participation in the technical work of these organizations, the outcomes of which form 95% of the UK's national catalogue of standards.' The specific figure of 13,000 UK experts was not found on this page and is not independently re-confirmed. Re-checked 2026-11-28 on CEN's own member list (https://standards.cencenelec.eu/dyn/www/f?p=CEN:5), read directly: 'BSI | United Kingdom | British Standards Institution'."
+    confidence: high
     valid_from: null
     valid_until: null
   - type: participates-in
     target: EU-CENELEC
     source: fact
-    evidence: "Confirmed by reading bsigroup.com's own page (2026-08-22): BSI is the UK member of CENELEC alongside CEN, ISO, IEC and ETSI."
-    confidence: medium
+    evidence: "Confirmed by reading bsigroup.com's own page (2026-08-22): BSI is the UK member of CENELEC alongside CEN, ISO, IEC and ETSI. Re-checked 2026-11-28 on CENELEC's own member list (https://standards.cencenelec.eu/dyn/www/f?p=CENELEC:5), read directly: 'BSI | United Kingdom | British Standards Institution'."
+    confidence: high
     valid_from: null
     valid_until: null
   - type: participates-in
@@ -79,6 +79,18 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "ISO members (committee.iso.org)"
+    url: "https://committee.iso.org/iso/home/about/iso_members.htm"
+    publisher: "International Organization for Standardization (ISO)"
+    accessed: "2026-11-28"
+  - title: "CENELEC Community — list of national members"
+    url: "https://standards.cencenelec.eu/dyn/www/f?p=CENELEC:5"
+    publisher: "CEN-CENELEC"
+    accessed: "2026-11-28"
+  - title: "CEN Community — list of national members"
+    url: "https://standards.cencenelec.eu/dyn/www/f?p=CEN:5"
+    publisher: "CEN-CENELEC"
+    accessed: "2026-11-28"
   - title: "The UK's National Standards Body"
     url: "https://www.bsigroup.com/en-US/about-bsi/national-standards-body/"
     publisher: "British Standards Institution (BSI)"
