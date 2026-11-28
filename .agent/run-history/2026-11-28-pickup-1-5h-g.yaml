@@ -1,0 +1,12 @@
+date: "2026-11-28"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  Last slice of the 1.5-hour pickup: discovery/unresolved.md row #290 now records the BWB technical-record route
+  (repository.officiele-overheidspublicaties.nl/bwb/<BWBR>/<BWBR>.WTI and the BWB SRU service), used in #859, since
+  wetten.overheid.nl answers with a JavaScript bot check. Belgium's ejustice.just.fgov.be rejected every request
+  ('Request Rejected'), so the Belgian acts that probably carry their law's date (BE-WIV-1998, BE-TOEZICHTSWET-1991,
+  BE-BRU-ORDONNANCE-2016, BE-KSZ-WET, BE-STATISTIEKWET-1962, BE-WET-BIM-2010, BE-WET-DREIGINGSANALYSE-2006) are
+  listed on #775 for another route. The pattern found across the afternoon (country batches recorded the date in an
+  act's title as start_date) is described on #775. Records #860 as merged.
+prs: []
+outcome: in-progress

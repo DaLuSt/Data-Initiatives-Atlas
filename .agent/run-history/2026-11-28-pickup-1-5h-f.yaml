@@ -9,5 +9,5 @@ summary: >
   ES-CIFAS (2005-04-27), ES-CLAVE's governed-by edge (2014-10-10). Matched already: Ley 27/2006, Ley 39/2015,
   Ley 40/2015, LOPDGDD, RDL 19/2018. EU-OPEN-DATA-DIRECTIVE's applies-in ES edge (2021-11-02) was left alone. Records
   #859 as merged.
-prs: []
-outcome: in-progress
+prs: [860]
+outcome: merged
