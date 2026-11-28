@@ -20,9 +20,9 @@ organisation_role: regulatory
 confidence: high
 coverage: low
 verification: primary-source
-start_date: null
+start_date: 2023-06-12
 end_date: null
-last_verified: "2026-10-16"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -44,7 +44,7 @@ relationships:
   - type: governed-by
     target: NG-NDPA-2023
     source: fact
-    evidence: "The same page (read 2026-10-16): the Commission's mandate is 'to oversee the implementation of the Nigeria Data Protection Act'; its home page says it is 'established under the Nigeria Data Protection Act 2023'."
+    evidence: "The same page (read 2026-10-16): the Commission's mandate is 'to oversee the implementation of the Nigeria Data Protection Act'; its home page says it is 'established under the Nigeria Data Protection Act 2023'. The Act's own text (PDF on ndpc.gov.ng, read 2026-11-28), section 4(1): 'There is established the Nigeria Data Protection Commission'; in force from 12 June 2023 (commencement note)."
     confidence: high
     valid_from: null
     valid_until: null
@@ -58,6 +58,11 @@ sources:
     url: "https://ndpc.gov.ng/"
     publisher: "Nigeria Data Protection Commission"
     accessed: "2026-10-16"
+  - title: "Nigeria Data Protection Act, 2023 (Act No. 37)"
+    url: "https://ndpc.gov.ng/wp-content/uploads/2024/03/Nigeria_Data_Protection_Act_2023.pdf"
+    publisher: "Nigeria Data Protection Commission"
+    accessed: "2026-11-28"
+    note: "Read directly: section 4(1), 'There is established the Nigeria Data Protection Commission', and the commencement note '[12th Day of June, 2023]'."
 ---
 
 # Nigeria Data Protection Commission
@@ -67,6 +72,10 @@ sources:
 ## What the site says
 
 Mandate: to oversee implementation of [[NG-NDPA-2023]] and complement other statutory institutions in safeguarding natural persons' privacy; collaborate with stakeholders to safeguard data-privacy rights, promote secure processing and strengthen the legal foundations of the digital economy. The home page's services: data controller/processor registration, DPCO registration and a list of licensed DPCOs, privacy-breach reporting. The head of the Commission signs the 2025 directive as "National Commissioner/CEO" ([[NG-NDPA-GAID-2025]]).
+
+`start_date` (set 2026-11-28) is the Act's commencement, 12 June 2023: section 4(1) of the Act establishes the
+Commission, and section 64 reads references to the earlier Nigeria Data Protection Bureau as references to it. The
+Bureau is not an Atlas entity.
 
 ## Relationships
 
