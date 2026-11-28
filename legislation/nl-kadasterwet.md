@@ -19,9 +19,9 @@ rank: ordinary
 confidence: medium
 coverage: medium
 verification: primary-source
-start_date: 1989-05-03
+start_date: 1992-01-01
 end_date: null
-last_verified: "2026-08-21"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -40,6 +40,10 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "Wetstechnische informatie, Kadasterwet (BWBR0004541)"
+    url: "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0004541/BWBR0004541.WTI"
+    publisher: "Basiswettenbestand (officiele-overheidspublicaties.nl)"
+    accessed: "2026-11-28"
   - title: "Kadasterwet — BWBR0004541"
     url: "https://wetten.overheid.nl/BWBR0004541"
     publisher: "Overheid.nl (wetten.nl)"
@@ -55,6 +59,8 @@ sources:
 ---
 
 # Kadasterwet
+
+> **Corrected 2026-11-28** (roadmap #775): `start_date` is the date of entry into force, **1 January 1992**, not the date the act was signed (1989-05-03). Source: the BWB's technical record for the act (BWBR0004541, wetstechnische informatie, read directly), whose first entry for the new regulation is dated 1992-01-01, from a commencement decree signed 20 February 1990 (not itself read).
 
 > **Verified 2026-08-21.** Every cited source was read and confirmed to
 > support what this entity says. `verification: primary-source`.

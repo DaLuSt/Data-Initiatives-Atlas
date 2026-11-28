@@ -22,7 +22,7 @@ verification: primary-source
 
 start_date: 1832-10-01
 end_date: null
-last_verified: "2026-11-22"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -41,7 +41,7 @@ relationships:
     source: fact
     evidence: "CLOSES A PREVIOUSLY-FLAGGED GAP. Confirmed by reading wetten.overheid.nl's own text of the Organisatiewet Kadaster directly (2026-09-06), Article 2(1): 'Er is een Dienst voor het kadaster en de openbare registers... Hij bezit rechtspersoonlijkheid en is gevestigd te Apeldoorn' — this Act constitutes the Kadaster as a body with legal personality, distinct from NL-KADASTERWET which governs the registers it maintains."
     confidence: high
-    valid_from: 1994-02-14
+    valid_from: 1994-05-01
     valid_until: null
   - type: participates-in
     target: NL-BASISREGISTRATIES

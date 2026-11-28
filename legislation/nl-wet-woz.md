@@ -20,9 +20,9 @@ rank: ordinary
 confidence: medium
 coverage: low
 verification: primary-source
-start_date: 1994-12-15
+start_date: 1995-01-01
 end_date: null
-last_verified: "2026-08-21"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -41,6 +41,10 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "Wetstechnische informatie, Wet waardering onroerende zaken (BWBR0007119)"
+    url: "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0007119/BWBR0007119.WTI"
+    publisher: "Basiswettenbestand (officiele-overheidspublicaties.nl)"
+    accessed: "2026-11-28"
   - title: "Wet waardering onroerende zaken — BWBR0007119"
     url: "https://wetten.overheid.nl/BWBR0007119"
     publisher: "Overheid.nl (wetten.nl)"
@@ -57,6 +61,8 @@ sources:
 
 # Wet waardering onroerende zaken
 
+> **Corrected 2026-11-28** (roadmap #775): `start_date` is the date of entry into force, **1 January 1995**, not the date the act was signed (1994-12-15). Source: the BWB's technical record for the act (BWBR0007119, wetstechnische informatie, read directly), whose entry for the new regulation is dated 1995-01-01, with the act itself (Stb. 1994, 874) as the commencement source.
+
 > **Verified 2026-08-21.** Every cited source was read and confirmed to
 > support what this entity says. `verification: primary-source`.
 
@@ -64,8 +70,8 @@ sources:
 
 The statutory basis of [[NL-WOZ]], adopted in **1994**. The statute text
 opens: *"Wet van 15 december 1994, houdende algemene regels inzake de
-waardering van onroerende zaken"* — enacted 15 December 1994, now recorded
-as `start_date`. BWBR0007119 and the official abbreviations `WOZ` / `Wet
+waardering van onroerende zaken"* — enacted 15 December 1994 (recorded
+as `start_date` until 2026-11-28; see the correction above). BWBR0007119 and the official abbreviations `WOZ` / `Wet
 WOZ` are both confirmed on the `wetten.overheid.nl` metadata page.
 
 ## The one register statute that is not about a register

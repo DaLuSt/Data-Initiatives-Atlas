@@ -9,5 +9,5 @@ summary: >
   three months after 31 July 1995). The bodies they created follow: PL-ABW, PL-AW, PL-CBA, PL-SKW and PL-SWW
   start_date, and the governed-by edges of those five and PL-GUS, now carry the in-force dates. PL-OTWARTE-DANE
   (2021-12-08) already matched. Records #857 as merged.
-prs: []
-outcome: in-progress
+prs: [858]
+outcome: merged

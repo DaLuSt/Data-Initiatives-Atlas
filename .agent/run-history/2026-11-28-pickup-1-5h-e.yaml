@@ -1,0 +1,16 @@
+date: "2026-11-28"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  Fifth slice of the 1.5-hour pickup (#775), Dutch acts. wetten.overheid.nl now answers with a bot check, so the
+  dates come from the BWB's wetstechnische informatie (repository.officiele-overheidspublicaties.nl/bwb/<BWBR>/
+  <BWBR>.WTI, the regulation-level 'nieuwe-regeling' entries) and, where the WTI names one, the commencement decree
+  on zoek.officielebekendmakingen.nl. Corrected from signing to entry-into-force dates: NL-HANDELSREGISTERWET
+  2008-07-01 (Stb. 2008, 242), NL-WET-BAG 2009-07-01 (Stb. 2009, 257), NL-KADASTERWET 1992-01-01, NL-ORGANISATIEWET-
+  KADASTER 1994-05-01 (and NL-KADASTER's edge), NL-WEGENVERKEERSWET-1994 1995-01-01 (first of three stages),
+  NL-WET-WOZ 1995-01-01 (the last four from the WTI only). NL-WET-CBS corrected from 1 to 3 January 2004 (Stb. 2003,
+  551: 'treden in werking met ingang van 3 januari 2004'), with NL-CBS's prose and edges. Matched already: Archiefwet
+  1995, Wet SUWI, Wet BGT, Wet BRO, Wet BRP, TNO-wet, TWCO. Left: NL-AWR (1959; the WTI's earliest entry is 1961,
+  which needs a closer read), NL-WIV-2017 and NL-WDO (their main dates were chosen deliberately). Records #858 as
+  merged.
+prs: []
+outcome: in-progress

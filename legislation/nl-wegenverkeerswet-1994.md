@@ -18,9 +18,9 @@ rank: ordinary
 confidence: medium
 coverage: low
 verification: primary-source
-start_date: 1994-04-21
+start_date: 1995-01-01
 end_date: null
-last_verified: "2026-08-21"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -40,6 +40,10 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "Wetstechnische informatie, Wegenverkeerswet 1994 (BWBR0006622)"
+    url: "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0006622/BWBR0006622.WTI"
+    publisher: "Basiswettenbestand (officiele-overheidspublicaties.nl)"
+    accessed: "2026-11-28"
   - title: "Wegenverkeerswet 1994 — BWBR0006622"
     url: "https://wetten.overheid.nl/BWBR0006622"
     publisher: "Overheid.nl (wetten.nl)"
@@ -52,6 +56,8 @@ sources:
 
 # Wegenverkeerswet 1994
 
+> **Corrected 2026-11-28** (roadmap #775): `start_date` is the date of entry into force, **1 January 1995**, not the date the act was signed (1994-04-21). Source: the BWB's technical record for the act (BWBR0006622, wetstechnische informatie, read directly): the act came into force in stages, the first on 1995-01-01 (by a decree signed 15 December 1994), then 1995-05-01 and 1996-06-01 (Stb. 1996, 279); the first stage is the start_date.
+
 > **Verified 2026-08-21.** Every cited source was read and confirmed to
 > support what this entity says. `verification: primary-source`.
 
@@ -59,8 +65,8 @@ sources:
 
 The statutory basis of [[NL-BRV]], the base registration of vehicles. The
 statute text opens: *"Wet van 21 april 1994, houdende vervanging van de
-Wegenverkeerswet"* — enacted 21 April 1994, which is now recorded as
-`start_date`. BWBR0006622 and the official abbreviations `WVW` / `WVW 1994`
+Wegenverkeerswet"* — enacted 21 April 1994 (recorded as `start_date`
+until 2026-11-28; see the correction above). BWBR0006622 and the official abbreviations `WVW` / `WVW 1994`
 are both confirmed on the `wetten.overheid.nl` metadata page.
 
 ## A general act that happens to contain a base registration

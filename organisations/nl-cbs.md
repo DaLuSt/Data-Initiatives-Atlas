@@ -8,7 +8,7 @@ alternative_names:
   - Statistics Netherlands
 description: >
   The Dutch national statistical office. An independent administrative body
-  (zelfstandig bestuursorgaan) since 1 January 2004, with its legal basis in
+  (zelfstandig bestuursorgaan) since 3 January 2004, with its legal basis in
   the Wet op het Centraal bureau voor de statistiek (2003). Its task is to
   conduct statistical research for practice, policy and science and to
   publish the resulting statistics.
@@ -25,7 +25,7 @@ organisation_role: executive
 
 start_date: null
 end_date: null
-last_verified: "2026-09-30"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -43,9 +43,9 @@ relationships:
   - type: governed-by
     target: NL-CCS
     source: fact
-    evidence: "CLOSES A STALE CROSS-REFERENCE: this entity's own prose (added 2026-09-05) said 'The CCS is still not yet an entity,' but [[NL-CCS]] was created 2026-09-04 — the day before — and this file's own last_verified date (2026-09-13) postdated that creation by over a week without the cross-reference being fixed. Per NL-CCS's own file, read directly (Kamerstuk 34248, nr. 3, the 2015 abolition proposal, and eerstekamer.nl's bill page for the Wet op het CBS, both read directly 2026-08-27/2026-09-04): the Centrale Commissie voor de Statistiek independently approved the CBS's multi-year and annual work programmes, took part in setting its budget and annual accounts, and supervised its operations from the CBS's own 1 January 2004 ZBO start date until the CCS's abolition took effect 1 January 2017 — a governance relationship, not a lesser one."
+    evidence: "CLOSES A STALE CROSS-REFERENCE: this entity's own prose (added 2026-09-05) said 'The CCS is still not yet an entity,' but [[NL-CCS]] was created 2026-09-04 — the day before — and this file's own last_verified date (2026-09-13) postdated that creation by over a week without the cross-reference being fixed. Per NL-CCS's own file, read directly (Kamerstuk 34248, nr. 3, the 2015 abolition proposal, and eerstekamer.nl's bill page for the Wet op het CBS, both read directly 2026-08-27/2026-09-04): the Centrale Commissie voor de Statistiek independently approved the CBS's multi-year and annual work programmes, took part in setting its budget and annual accounts, and supervised its operations from the CBS's own 3 January 2004 ZBO start date until the CCS's abolition took effect 1 January 2017 — a governance relationship, not a lesser one."
     confidence: high
-    valid_from: 2004-01-01
+    valid_from: 2004-01-03
     valid_until: 2017-01-01
   - type: part-of
     target: EU-ESS
@@ -59,10 +59,15 @@ relationships:
     source: fact
     evidence: "Confirmed by reading eerstekamer.nl's own bill page directly (2026-08-27): the bill 'regelt de verzelfstandiging van het Centraal bureau voor de Statistiek (CBS) tot zelfstandig bestuursorgaan (zbo)' (arranges the CBS's externalisation into an independent administrative body). kst-28277-3.html, also read directly, confirms the CBS becomes independent with its own legal personality, ending its status as part of the Ministry of Economic Affairs, governed by a Director-General (professional/statistical matters) and the independent Centrale Commissie voor de Statistiek (work programme approval and oversight)."
     confidence: high
-    valid_from: 2004-01-01
+    valid_from: 2004-01-03
     valid_until: null
 
 sources:
+  - title: "Besluit van 10 december 2003 houdende vaststelling van het tijdstip van inwerkingtreding van de Wet op het Centraal bureau voor de statistiek (Stb. 2003, 551)"
+    url: "https://zoek.officielebekendmakingen.nl/stb-2003-551.html"
+    publisher: "Staatsblad van het Koninkrijk der Nederlanden (officielebekendmakingen.nl)"
+    accessed: "2026-11-28"
+    note: "Read directly: 'Enig artikel De artikelen van de Wet op het Centraal bureau voor de statistiek treden in werking met ingang van 3 januari 2004.'"
   - title: "Wet op het Centraal bureau voor de statistiek (28.277)"
     url: "https://www.eerstekamer.nl/wetsvoorstel/28277_wet_op_het_centraal_bureau"
     publisher: "Eerste Kamer der Staten-Generaal"
@@ -77,6 +82,12 @@ sources:
 ---
 
 # Centraal Bureau voor de Statistiek (CBS)
+
+> **Corrected 2026-11-28** (roadmap #775): the Wet op het CBS entered into force on **3 January 2004**, not
+> 1 January. The commencement decree itself (Stb. 2003, 551, read directly on zoek.officielebekendmakingen.nl):
+> "De artikelen van de Wet op het Centraal bureau voor de statistiek treden in werking met ingang van 3 januari 2004."
+> The BWB's technical record for the act (BWBR0015926) gives the same date. Dates below that said 1 January 2004
+> are changed to 3 January.
 
 > **Verified 2026-08-27.** Two of three cited pages were read directly.
 > The third — rijksbegroting.nl's archived Staatsblad text — returned a
@@ -103,7 +114,7 @@ Its legal basis is the *Wet op het Centraal bureau voor de statistiek*,
 dated **20 November 2003** (Staatsblad 2003, 516 — confirmed by the act's
 own title and corroborated by search of official sources; the archived
 Staatsblad text itself could not be fetched this pass). Under that act the
-CBS became a zelfstandig bestuursorgaan on **1 January 2004**, ending its
+CBS became a zelfstandig bestuursorgaan on **3 January 2004**, ending its
 status as part of the Ministry of Economic Affairs. Confirmed directly: the
 act sets rules on the acquisition, use and provision of data for statistical
 information services, expands the supervisory powers of the Centrale
@@ -142,9 +153,10 @@ eerstekamer.nl's bill page, both read directly).
 ## Relationships
 
 - Governed by [[NL-WET-CBS]], under which it became a ZBO on
-  1 January 2004 — confirmed this pass by reading both eerstekamer.nl and
-  the bill's own explanatory memorandum directly.
-- Governed by [[NL-CCS]] from 1 January 2004 until its abolition on
+  3 January 2004, the date set by the commencement decree (Stb. 2003, 551).
+  eerstekamer.nl and the bill's explanatory memorandum, read earlier, had
+  given 1 January 2004.
+- Governed by [[NL-CCS]] from 3 January 2004 until its abolition on
   1 January 2017 — the independent supervisory body the Wet op het CBS
   created alongside the Director-General of Statistics, which approved
   CBS's work programme and budget and supervised its operations.

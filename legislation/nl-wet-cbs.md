@@ -8,7 +8,7 @@ alternative_names:
 description: >
   Dutch act of 20 November 2003 establishing the legal basis of the Centraal
   Bureau voor de Statistiek. It made the CBS an independent administrative
-  body from 1 January 2004, set rules on the acquisition, use and provision
+  body from 3 January 2004, set rules on the acquisition, use and provision
   of data for statistical purposes, and guarantees the CBS's independent
   position.
 
@@ -22,9 +22,9 @@ confidence: medium
 coverage: medium
 verification: primary-source
 
-start_date: 2004-01-01
+start_date: 2004-01-03
 end_date: null
-last_verified: "2026-09-05"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -40,10 +40,15 @@ relationships:
     source: fact
     evidence: "Confirmed by reading eerstekamer.nl's own bill page directly (2026-08-27): the bill 'regelt de verzelfstandiging van het Centraal bureau voor de Statistiek (CBS) tot zelfstandig bestuursorgaan (zbo)'. kst-28277-3.html, the bill's own explanatory memorandum, also read directly, confirms the CBS becomes an independent legal entity, ending its status as part of the Ministry of Economic Affairs, governed by a Director-General for professional/statistical matters and the independent Centrale Commissie voor de Statistiek for the work programme. The archived Staatsblad text (rijksbegroting.nl) returned HTTP 503 on both fetch attempts this pass — genuinely unreachable, not silently dropped; its date (Staatsblad 2003, 516) was corroborated by a targeted search of official sources rather than a direct read."
     confidence: high
-    valid_from: 2004-01-01
+    valid_from: 2004-01-03
     valid_until: null
 
 sources:
+  - title: "Besluit van 10 december 2003 houdende vaststelling van het tijdstip van inwerkingtreding van de Wet op het Centraal bureau voor de statistiek (Stb. 2003, 551)"
+    url: "https://zoek.officielebekendmakingen.nl/stb-2003-551.html"
+    publisher: "Staatsblad van het Koninkrijk der Nederlanden (officielebekendmakingen.nl)"
+    accessed: "2026-11-28"
+    note: "Read directly: 'Enig artikel De artikelen van de Wet op het Centraal bureau voor de statistiek treden in werking met ingang van 3 januari 2004.'"
   - title: "Wet op het Centraal bureau voor de statistiek (28.277)"
     url: "https://www.eerstekamer.nl/wetsvoorstel/28277_wet_op_het_centraal_bureau"
     publisher: "Eerste Kamer der Staten-Generaal"
@@ -63,6 +68,12 @@ sources:
 
 # Wet op het Centraal bureau voor de statistiek
 
+> **Corrected 2026-11-28** (roadmap #775): the Wet op het CBS entered into force on **3 January 2004**, not
+> 1 January. The commencement decree itself (Stb. 2003, 551, read directly on zoek.officielebekendmakingen.nl):
+> "De artikelen van de Wet op het Centraal bureau voor de statistiek treden in werking met ingang van 3 januari 2004."
+> The BWB's technical record for the act (BWBR0015926) gives the same date. Dates below that said 1 January 2004
+> are changed to 3 January.
+
 > **Verified 2026-08-27.** Two of three cited pages were read directly; the
 > archived Staatsblad text returned HTTP 503 on both attempts this pass —
 > genuinely unreachable, not silently dropped. `verification` moves from
@@ -76,7 +87,8 @@ fetched this pass), this act lays down the legal basis of [[NL-CBS]].
 Confirmed by reading eerstekamer.nl and the bill's own explanatory
 memorandum (kst-28277-3.html) directly: it effected the CBS's
 externalisation into a zelfstandig bestuursorgaan, which it became on
-1 January 2004, ending the CBS's status as part of the Ministry of Economic
+3 January 2004 (the commencement decree's date; these two sources had given
+1 January), ending the CBS's status as part of the Ministry of Economic
 Affairs and replacing it with governance split between a Director-General
 (professional/statistical independence) and the Centrale Commissie voor de
 Statistiek (work-programme approval and oversight).
@@ -92,7 +104,7 @@ the CBS's independent position relative to government and other public
 institutions, and as charging the CBS with executing EU statistical
 obligations and participating in European statistical governance.
 
-`start_date` records 1 January 2004, when the CBS became a ZBO under the
+`start_date` records 3 January 2004, when the CBS became a ZBO under the
 act, rather than the act's own date of enactment (20 November 2003) or
 commencement — the act's commencement clause allows different provisions to
 take effect on different royal-decree-set dates, per eerstekamer.nl, so the
