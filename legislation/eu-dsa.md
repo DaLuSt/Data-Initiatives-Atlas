@@ -60,15 +60,11 @@ relationships:
     valid_until: null
 
 sources:
-  - title: "CELEX 32022R2065 — Publications Office metadata (CELLAR), date of entry into force"
-    url: "https://publications.europa.eu/resource/celex/32022R2065"
-    publisher: "Publications Office of the European Union"
-    accessed: "2026-11-28"
-    note: "Read directly: the Official Journal text ('shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union'; published 27.10.2022) and CELLAR's cdm:resource_legal_date_entry-into-force, 2022-11-16."
   - title: "Regulation (EU) 2022/2065 (Digital Services Act), Official Journal text"
     url: "https://publications.europa.eu/resource/celex/32022R2065"
     publisher: "Publications Office of the European Union"
-    accessed: "2026-11-13"
+    accessed: "2026-11-28"
+    note: "Re-read 2026-11-28 for the date of entry into force, directly: the Official Journal text ('shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union'; published 27.10.2022) and CELLAR's cdm:resource_legal_date_entry-into-force, 2022-11-16."
 ---
 
 # Digital Services Act (Regulation (EU) 2022/2065)

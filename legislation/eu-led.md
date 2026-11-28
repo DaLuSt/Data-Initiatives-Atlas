@@ -52,15 +52,11 @@ relationships:
     valid_until: null
 
 sources:
-  - title: "CELEX 32016L0680 — Publications Office metadata (CELLAR), date of document and date of entry into force"
-    url: "https://publications.europa.eu/resource/celex/32016L0680"
-    publisher: "Publications Office of the European Union"
-    accessed: "2026-11-28"
-    note: "Read directly through the Publications Office's SPARQL endpoint (publications.europa.eu/webapi/rdf/sparql): cdm:work_date_document 2016-04-27, cdm:resource_legal_date_entry-into-force 2016-05-05."
   - title: "Directive (EU) 2016/680, Article 9, Official Journal text"
     url: "https://publications.europa.eu/resource/celex/32016L0680"
     publisher: "Publications Office of the European Union"
-    accessed: "2026-11-18"
+    accessed: "2026-11-28"
+    note: "Re-read 2026-11-28 for the date of entry into force: Read directly through the Publications Office's SPARQL endpoint (publications.europa.eu/webapi/rdf/sparql): cdm:work_date_document 2016-04-27, cdm:resource_legal_date_entry-into-force 2016-05-05."
   - title: "Directive (EU) 2016/680 of the European Parliament and of the Council of 27 April 2016"
     url: "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016L0680"
     publisher: "EUR-Lex"

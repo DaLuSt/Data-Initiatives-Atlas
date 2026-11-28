@@ -229,11 +229,6 @@ relationships:
     valid_until: null
 
 sources:
-  - title: "CELEX 32024R0903 — Publications Office metadata (CELLAR), date of entry into force"
-    url: "https://publications.europa.eu/resource/celex/32024R0903"
-    publisher: "Publications Office of the European Union"
-    accessed: "2026-11-28"
-    note: "Read directly: the Official Journal text ('shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union'; published 22.3.2024) and CELLAR's cdm:resource_legal_date_entry-into-force, 2024-04-11."
   - title: "Regulation (EU) 2024/903 — Official Journal"
     url: "https://eur-lex.europa.eu/eli/reg/2024/903/oj"
     publisher: "EUR-Lex (Publications Office of the European Union)"
@@ -243,7 +238,8 @@ sources:
   - title: "Official Journal text (CELEX 32024R0903)"
     url: "https://publications.europa.eu/resource/celex/32024R0903"
     publisher: "Publications Office of the European Union"
-    accessed: "2026-11-14"
+    accessed: "2026-11-28"
+    note: "Re-read 2026-11-28 for the date of entry into force, directly: the Official Journal text ('shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union'; published 22.3.2024) and CELLAR's cdm:resource_legal_date_entry-into-force, 2024-04-11."
   - title: "EU countries"
     url: "https://european-union.europa.eu/principles-countries-history/eu-countries_en"
     publisher: "European Union"
