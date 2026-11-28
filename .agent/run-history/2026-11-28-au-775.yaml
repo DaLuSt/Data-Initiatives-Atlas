@@ -7,5 +7,5 @@ summary: >
   read (the compiled PDF path did not answer), so start_date stays the assent date with a note. IQ-ESIGN-LAW-78-2012
   is confirmed: Article 29 brings it into force on publication, Official Gazette issue 4256 of 5 November 2012.
   Records #872 as merged.
-prs: []
-outcome: in-progress
+prs: [873]
+outcome: merged
