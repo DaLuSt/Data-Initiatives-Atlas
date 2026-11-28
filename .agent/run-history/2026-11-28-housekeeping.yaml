@@ -1,0 +1,15 @@
+date: "2026-11-28"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  Housekeeping at the end of the 2026-11-28 session. Fixed warnings this session's own work had introduced: fourteen
+  EU entities cited the same Publications Office URL twice (the entry added for the entry-into-force check is merged
+  into the existing one, its note kept); rows #284 and #290 in discovery/unresolved.md had grown past the cell-length
+  limit and their long text moves to discovery/unresolved/known-source-block.md, with an excerpt and link in the
+  table. Regenerated discovery/reverification-allowlist.md. Closed the run-history entry for #863. Checked: no open
+  pull requests; merged branches were deleted on merge; the two stale remote branches noted on 2026-11-24
+  (claude/atlas-adequacy-67, claude/atlas-pickup-23) are still there for the owner; .agent/current-task.yaml is idle;
+  discovery/candidates.md C10's figure (25 UN members without an anchor) matches countries/. Left as they are: four
+  'superseded without successor' warnings (none replaced in the Atlas) and nine plain-http citations whose hosts do
+  not answer over https from this container.
+prs: []
+outcome: in-progress

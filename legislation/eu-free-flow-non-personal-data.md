@@ -54,15 +54,11 @@ relationships:
     valid_until: null
 
 sources:
-  - title: "CELEX 32018R1807 — Publications Office metadata (CELLAR), date of entry into force"
-    url: "https://publications.europa.eu/resource/celex/32018R1807"
-    publisher: "Publications Office of the European Union"
-    accessed: "2026-11-28"
-    note: "Read directly: the Official Journal text ('shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union'; published 28.11.2018) and CELLAR's cdm:resource_legal_date_entry-into-force, 2018-12-18."
   - title: "Regulation (EU) 2018/1807, Article 2, Official Journal text"
     url: "https://publications.europa.eu/resource/celex/32018R1807"
     publisher: "Publications Office of the European Union"
-    accessed: "2026-11-18"
+    accessed: "2026-11-28"
+    note: "Re-read 2026-11-28 for the date of entry into force, directly: the Official Journal text ('shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union'; published 28.11.2018) and CELLAR's cdm:resource_legal_date_entry-into-force, 2018-12-18."
   - title: "Regulation (EU) 2018/1807 of the European Parliament and of the Council of 14 November 2018 on a framework for the free flow of non-personal data in the European Union"
     url: "https://www.legislation.gov.uk/eur/2018/1807/2020-01-31"
     publisher: "legislation.gov.uk (UK retained-EU-law mirror)"

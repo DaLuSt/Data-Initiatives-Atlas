@@ -127,11 +127,6 @@ relationships:
     valid_until: null
 
 sources:
-  - title: "CELEX 32003L0004 — Publications Office metadata (CELLAR), date of document and date of entry into force"
-    url: "https://publications.europa.eu/resource/celex/32003L0004"
-    publisher: "Publications Office of the European Union"
-    accessed: "2026-11-28"
-    note: "Read directly through the Publications Office's SPARQL endpoint (publications.europa.eu/webapi/rdf/sparql): cdm:work_date_document 2003-01-28, cdm:resource_legal_date_entry-into-force 2003-02-14."
   - title: "The Aarhus Convention and the EU"
     url: "https://environment.ec.europa.eu/law-and-governance/aarhus_en"
     publisher: "European Commission — Environment"
@@ -156,7 +151,8 @@ sources:
   - title: "Official Journal text (CELEX 32003L0004)"
     url: "https://publications.europa.eu/resource/celex/32003L0004"
     publisher: "Publications Office of the European Union"
-    accessed: "2026-11-17"
+    accessed: "2026-11-28"
+    note: "Re-read 2026-11-28 for the date of entry into force: Read directly through the Publications Office's SPARQL endpoint (publications.europa.eu/webapi/rdf/sparql): cdm:work_date_document 2003-01-28, cdm:resource_legal_date_entry-into-force 2003-02-14."
   - title: "EU countries"
     url: "https://european-union.europa.eu/principles-countries-history/eu-countries_en"
     publisher: "European Union"

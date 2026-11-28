@@ -238,11 +238,6 @@ relationships:
     valid_until: null
 
 sources:
-  - title: "CELEX 32022R0868 — Publications Office metadata (CELLAR), date of entry into force"
-    url: "https://publications.europa.eu/resource/celex/32022R0868"
-    publisher: "Publications Office of the European Union"
-    accessed: "2026-11-28"
-    note: "Read directly: the Official Journal text ('shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union'; published 3.6.2022) and CELLAR's cdm:resource_legal_date_entry-into-force, 2022-06-23."
   - title: "Data Governance Act"
     url: "https://digital-strategy.ec.europa.eu/en/policies/data-governance-act"
     publisher: "European Commission — Shaping Europe's digital future"
@@ -260,7 +255,8 @@ sources:
   - title: "Official Journal text (CELEX 32022R0868)"
     url: "https://publications.europa.eu/resource/celex/32022R0868"
     publisher: "Publications Office of the European Union"
-    accessed: "2026-11-14"
+    accessed: "2026-11-28"
+    note: "Re-read 2026-11-28 for the date of entry into force, directly: the Official Journal text ('shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union'; published 3.6.2022) and CELLAR's cdm:resource_legal_date_entry-into-force, 2022-06-23."
   - title: "EU countries"
     url: "https://european-union.europa.eu/principles-countries-history/eu-countries_en"
     publisher: "European Union"

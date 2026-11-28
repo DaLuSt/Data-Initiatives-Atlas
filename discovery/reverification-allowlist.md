@@ -7,11 +7,11 @@ Generated: 2026-11-28
 
 ## Why this exists
 
-**0 of the Atlas's 1303 entities have never had a cited source read.** Their `sources:` URLs were confirmed to exist by a search index and nothing more, which is what `verification: search-only` records.
+**0 of the Atlas's 1306 entities have never had a cited source read.** Their `sources:` URLs were confirmed to exist by a search index and nothing more, which is what `verification: search-only` records.
 
 Closing that debt — the re-verification pass — needs outbound HTTPS to the hosts those URLs point at. In an environment with a restricted egress policy, this is the allowlist to request. A denial shows up as `403 to CONNECT` from the proxy, which is an environment-level network policy and cannot be changed from inside a session. See `discovery/unresolved.md` for the standing record of the sourcing debt.
 
-The Atlas currently cites **3718 source URLs** across **1009 hosts**, collapsing to **730 registrable domains**.
+The Atlas currently cites **3768 source URLs** across **1013 hosts**, collapsing to **733 registrable domains**.
 
 ## Highest value first
 
@@ -21,9 +21,9 @@ A domain here is an **allowlist pattern**, not a URL. Most of them also happen t
 
 | Domain | URLs | Entities | Example host | Opened | Content confirmed |
 |---|---|---|---|---|---|
-| `europa.eu` | 474 | 242 | `certification.enisa.europa.eu` | ✅ opens | ✅ 2026-08-21 |
+| `europa.eu` | 493 | 242 | `certification.enisa.europa.eu` | ✅ opens | ✅ 2026-08-21 |
 | `wikipedia.org` | 212 | 184 | `ca.wikipedia.org` | ✅ opens |  |
-| `gov.pl` | 76 | 29 | `api.dane.gov.pl` | ✅ opens |  |
+| `gov.pl` | 80 | 29 | `api.dane.gov.pl` | ✅ opens |  |
 | `coe.int` | 75 | 43 | `edoc.coe.int` | ✅ opens | ✅ 2026-08-21 |
 | `gouv.fr` | 71 | 27 | `aide.monespacenis2.cyber.gouv.fr` | ✅ opens |  |
 | `iso.org` | 71 | 62 | `committee.iso.org` | ✅ opens | ✅ 2026-08-21 |
@@ -35,8 +35,8 @@ A domain here is an **allowlist pattern**, not a URL. Most of them also happen t
 | `un.org` | 42 | 24 | `digitallibrary.un.org` | ✅ opens |  |
 | `gob.es` | 41 | 21 | `administracion.gob.es` | ⚠ namespace only — no site at the apex |  |
 | `government.nl` | 40 | 40 | `www.government.nl` | ✅ opens |  |
-| `boe.es` | 37 | 30 | `www.boe.es` | ✅ opens |  |
-| `gesetze-im-internet.de` | 25 | 17 | `www.gesetze-im-internet.de` |  |  |
+| `boe.es` | 39 | 31 | `www.boe.es` | ✅ opens |  |
+| `gesetze-im-internet.de` | 28 | 20 | `www.gesetze-im-internet.de` |  |  |
 | `rijksoverheid.nl` | 24 | 20 | `www.rijksoverheid.nl` | ✅ opens |  |
 | `bundestag.de` | 23 | 15 | `dserver.bundestag.de` | ✅ opens |  |
 | `noraonline.nl` | 23 | 21 | `www.noraonline.nl` |  |  |
@@ -207,6 +207,7 @@ un.org
 ustr.gov
 verwaltungsvorschriften-im-internet.de
 w3.org
+whitehouse.gov
 who.int
 wipo.int
 wired-gov.net
@@ -631,6 +632,8 @@ nwo.nl
 odissei-data.nl
 odoserwis.pl
 oecd.org
+offenegesetze.de
+officiele-overheidspublicaties.nl
 officielebekendmakingen.nl
 oic-oci.org
 oiger.de

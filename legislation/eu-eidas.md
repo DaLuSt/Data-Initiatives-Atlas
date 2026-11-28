@@ -260,11 +260,6 @@ relationships:
     valid_until: null
 
 sources:
-  - title: "CELEX 32014R0910 — Publications Office metadata (CELLAR), date of document and date of entry into force"
-    url: "https://publications.europa.eu/resource/celex/32014R0910"
-    publisher: "Publications Office of the European Union"
-    accessed: "2026-11-28"
-    note: "Read directly through the Publications Office's SPARQL endpoint (publications.europa.eu/webapi/rdf/sparql): cdm:work_date_document 2014-07-23, cdm:resource_legal_date_entry-into-force 2014-09-17. CELLAR also records 1 July 2016, from which most of its provisions apply."
   - title: "Regulation (EU) 2024/1183 — Official Journal (amending Regulation (EU) No 910/2014)"
     url: "https://eur-lex.europa.eu/eli/reg/2024/1183/oj/eng"
     publisher: "EUR-Lex (Publications Office of the European Union)"
@@ -279,7 +274,8 @@ sources:
   - title: "Regulation (EU) No 910/2014 of 23 July 2014 on electronic identification and trust services (Official Journal L 257/73, 28.8.2014)"
     url: "https://publications.europa.eu/resource/celex/32014R0910"
     publisher: "Publications Office of the European Union (EUR-Lex / CELLAR)"
-    accessed: "2026-10-10"
+    accessed: "2026-11-28"
+    note: "Re-read 2026-11-28 for the date of entry into force: Read directly through the Publications Office's SPARQL endpoint (publications.europa.eu/webapi/rdf/sparql): cdm:work_date_document 2014-07-23, cdm:resource_legal_date_entry-into-force 2014-09-17. CELLAR also records 1 July 2016, from which most of its provisions apply."
   - title: "EU countries"
     url: "https://european-union.europa.eu/principles-countries-history/eu-countries_en"
     publisher: "European Union"
