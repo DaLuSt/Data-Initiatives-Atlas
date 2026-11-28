@@ -23,14 +23,15 @@ coverage: low
 verification: primary-source
 start_date: 2022-04-28
 end_date: null
-last_verified: "2026-10-09"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
 domains:
   - DOMAIN-GOVERNMENT
   - DOMAIN-BUILT-ENVIRONMENT
-organisations: []
+organisations:
+  - GB-BSR
 related_entities:
   - GB
 relationships:
@@ -64,6 +65,12 @@ sources:
 ## Description
 
 Contents, as listed: Part 1 Introduction; Part 2 The regulator and its functions (the regulator's objectives, duty to keep the safety and standard of buildings under review, competence, fees); Part 3 Building Act 1984 (building control authorities and building regulations, dutyholders and industry competence); Part 4 Higher-risk buildings (the meaning of building safety risk and of higher-risk building).
+
+## Which body (roadmap #770), read 2026-11-28
+
+Section 2(1) now reads "In this Part 'the regulator' means the Building Safety Regulator", as substituted on
+27 January 2026 by S.I. 2026/20, which established that body and made it replace the Health and Safety Executive
+as the building safety regulator. It is [[GB-BSR]].
 
 ## Relationships
 

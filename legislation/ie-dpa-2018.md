@@ -24,7 +24,7 @@ coverage: medium
 verification: primary-source
 start_date: 2018-05-24
 end_date: null
-last_verified: "2026-09-12"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -52,6 +52,11 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "S.I. No. 174/2018 — Data Protection Act 2018 (Commencement) Order 2018"
+    url: "https://www.irishstatutebook.ie/eli/2018/si/174/made/en/print"
+    publisher: "Office of the Attorney General (Irish Statute Book)"
+    accessed: "2026-11-28"
+    note: "Read directly: article 2 appoints 24 May 2018 for sections 1 and 9; article 3 appoints 25 May 2018 for the rest of the Act, with four exceptions."
   - title: "Data Protection Act 2018 (No. 7 of 2018)"
     url: "https://www.irishstatutebook.ie/eli/2018/act/7/enacted/en/html"
     publisher: "Irish Statute Book / Office of the Attorney General"
@@ -67,6 +72,8 @@ sources:
 ---
 
 # Data Protection Act 2018 (Ireland)
+
+> **Checked 2026-11-28** (roadmap #775): `start_date` 24 May 2018 is the first stage of commencement, sections 1 and 9 (S.I. No. 174/2018, article 2); the rest of the Act came into operation on 25 May 2018 (article 3), except sections 25 and 30 and two partial provisions.
 
 > **Verified 2026-08-22.** All three cited pages were read directly and
 > confirmed the claims below, verbatim in places.

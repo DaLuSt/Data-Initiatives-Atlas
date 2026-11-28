@@ -19,9 +19,9 @@ rank: ordinary
 confidence: medium
 coverage: medium
 verification: primary-source
-start_date: "1994-05-26"
+start_date: 1994-12-15
 end_date: null
-last_verified: "2026-08-22"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -38,6 +38,11 @@ related_entities:
 relationships: []
 
 sources:
+  - title: "The Intelligence Services Act 1994 (Commencement) Order 1994 (S.I. 1994/2734)"
+    url: "https://www.legislation.gov.uk/uksi/1994/2734/made"
+    publisher: "The National Archives (legislation.gov.uk)"
+    accessed: "2026-11-28"
+    note: "Read directly: article 2: 'The Intelligence Services Act 1994 shall come into force on 15th December 1994 except that for the purposes of making any Order in Council under section 12(4) thereof it shall come into force on 2nd November 1994.' Section 12(2) of the Act leaves commencement to such an order; legislation.gov.uk notes s. 12 'not in force at Royal Assent'."
   - title: "Intelligence Services Act 1994"
     url: "https://www.legislation.gov.uk/ukpga/1994/13"
     publisher: "The National Archives (legislation.gov.uk)"
@@ -57,6 +62,8 @@ sources:
 ---
 
 # Intelligence Services Act 1994
+
+> **Corrected 2026-11-28** (roadmap #775): `start_date` is the date the Act came into force, **15 December 1994**, not the date of Royal Assent (1994-05-26); nothing in the Act came into force at Royal Assent. See the commencement source in the frontmatter.
 
 > **Verified 2026-08-22.** `legislation.gov.uk` is not blocked in this
 > environment — the earlier caveat about that was wrong. The statute text

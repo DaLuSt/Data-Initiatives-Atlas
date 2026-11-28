@@ -11,5 +11,5 @@ summary: >
   discovery/candidates.md C10's figure (25 UN members without an anchor) matches countries/. Left as they are: four
   'superseded without successor' warnings (none replaced in the Atlas) and nine plain-http citations whose hosts do
   not answer over https from this container.
-prs: []
-outcome: in-progress
+prs: [864]
+outcome: merged
