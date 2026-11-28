@@ -24,7 +24,7 @@ rank: ordinary
 confidence: medium
 coverage: medium
 verification: primary-source
-start_date: "1990-12-20"
+start_date: 1990-12-30
 end_date: 2026-01-15
 last_verified: "2026-11-28"
 previous_version: null
@@ -42,6 +42,11 @@ related_entities:
 relationships: []
 
 sources:
+  - title: "Bundesgesetzblatt Jahrgang 1990 Teil I Nr. 73, Tag der Ausgabe 29. Dezember 1990 (Gesetz zur Fortentwicklung der Datenverarbeitung und des Datenschutzes, S. 2954)"
+    url: "https://media.offenegesetze.de/bgbl1/1990/bgbl1_1990_73.pdf"
+    publisher: "Bundesanzeiger Verlag (Federal Law Gazette), via the Open Knowledge Foundation's offenegesetze.de mirror"
+    accessed: "2026-11-28"
+    note: "The official Gazette PDF (a scan with a text layer), read: 'Ausgegeben zu Bonn am 29. Dezember 1990'; Artikel 3, 'Gesetz über den Militärischen Abschirmdienst (MAD-Gesetz - MADG)'; Artikel 6 (1), 'Dieses Gesetz tritt mit Ausnahme des Artikels 1 am Tage nach der Verkündung in Kraft'."
   - title: "Die Arbeit der Nachrichtendienste"
     url: "https://www.bundestag.de/webarchiv/Ausschuesse/ausschuesse20/weitere_gremien/parlamentarisches_kontrollgremium/nachrichtendienste-867434"
     publisher: "Deutscher Bundestag"
@@ -72,9 +77,10 @@ sources:
 > G 12-5 v. 20.12.1990 I 2954, 2977 (MADG)" and entered into force on 16 January 2026 (Art. 17(1) of the law of
 > 9 January 2026). This 1990 act is therefore `status: superseded` with `end_date` 2026-01-15, and its successor is
 > [[DE-MADG-2026]]. The 2026-09-05 section below concluded that `madg_2026` was only a renumbered address; that was
-> wrong. `start_date` stays the 1990 signing date (Ausfertigung): this act's own entry-into-force footnote can no
-> longer be read, since the page now shows the 2026 act. Its sibling articles of the same 1990 law, the BNDG and the
-> BVerfSchG, entered into force on 30 December 1990 under Art. 6(1) of that law, as their own footnotes state.
+> wrong. `start_date` is the date of entry into force, **30 December 1990**: the Federal Law Gazette of
+> 29 December 1990 (BGBl. I Nr. 73, read from the offenegesetze.de mirror of the official PDF) prints this act as
+> Article 3 of the Gesetz zur Fortentwicklung der Datenverarbeitung und des Datenschutzes, whose Article 6(1) puts
+> the whole law except Article 1 into force "am Tage nach der Verkündung". It was the signing date, 20 December 1990.
 
 > **Verified 2026-08-22.** The Bundestag's "Die Arbeit
 > der Nachrichtendienste" page and the BfDI's "Kontrolllandschaft

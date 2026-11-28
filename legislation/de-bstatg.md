@@ -21,9 +21,9 @@ rank: ordinary
 confidence: medium
 coverage: low
 verification: primary-source
-start_date: "1987-01-22"
+start_date: 1987-01-30
 end_date: null
-last_verified: "2026-09-05"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -36,6 +36,11 @@ related_entities:
 relationships: []
 
 sources:
+  - title: "Bundesgesetzblatt Jahrgang 1987 Teil I Nr. 8, ausgegeben zu Bonn am 29. Januar 1987 (Bundesstatistikgesetz, S. 462)"
+    url: "https://media.offenegesetze.de/bgbl1/1987/bgbl1_1987_8.pdf"
+    publisher: "Bundesanzeiger Verlag (Federal Law Gazette), via the Open Knowledge Foundation's offenegesetze.de mirror"
+    accessed: "2026-11-28"
+    note: "The official Gazette PDF (a scan with a text layer), read: 'Ausgegeben zu Bonn am 29. Januar 1987'; § 28, 'Dieses Gesetz tritt mit Ausnahme des § 26 Abs. 1 am Tage nach der Verkündung in Kraft. § 26 Abs. 1 tritt am 1. Januar 1989 in Kraft.'"
   - title: "BStatG — Gesetz über die Statistik für Bundeszwecke"
     url: "https://www.gesetze-im-internet.de/bstatg_1987/BJNR004620987.html"
     publisher: "Bundesministerium der Justiz / juris (Gesetze im Internet)"
@@ -71,6 +76,12 @@ The principles of **neutrality, objectivity and professional independence**
 attach to that work, and the office is bound to observe data protection and
 to maintain **statistical confidentiality** of the individual data it
 collects.
+
+**Corrected 2026-11-28** (roadmap #775): `start_date` is now the date of entry into force, **30 January 1987**,
+not the signing date of 22 January 1987. The Federal Law Gazette issue that carries the act, BGBl. I 1987 Nr. 8
+"Ausgegeben zu Bonn am 29. Januar 1987" (the official PDF, from the offenegesetze.de mirror), prints § 28: "Dieses
+Gesetz tritt mit Ausnahme des § 26 Abs. 1 am Tage nach der Verkündung in Kraft. § 26 Abs. 1 tritt am 1. Januar 1989
+in Kraft."
 
 Confirmed directly on the statute text (2026-08-22): "Ausfertigungsdatum:
 22.01.1987" — the Gesetze-im-Internet identifier `bstatg_1987` names the

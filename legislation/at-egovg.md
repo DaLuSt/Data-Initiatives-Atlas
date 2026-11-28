@@ -9,7 +9,8 @@ alternative_names:
   - "Federal Act on Provisions Facilitating Electronic Communications with Public Bodies"
 description: >
   Austrian federal law facilitating electronic transactions with public
-  authorities, in force since 1 January 2005 (BGBl. I Nr. 10/2004). Its
+  authorities (BGBl. I Nr. 10/2004), in force since 1 March 2004 except its
+  4th section, which followed on 1 January 2005. Its
   §§4-7 define the Elektronischer Identitätsnachweis (E-ID) function — a
   "Personenbindung" combining a qualified electronic signature with an
   encrypted Stammzahl and sector-specific personal identifiers (bPK) to
@@ -28,9 +29,9 @@ confidence: medium
 coverage: low
 verification: primary-source
 
-start_date: 2005-01-01
+start_date: 2004-03-01
 end_date: null
-last_verified: "2026-09-04"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -44,6 +45,11 @@ related_entities:
 relationships: []
 
 sources:
+  - title: "E-Government-Gesetz, § 24 (In-Kraft-Treten), original version, BGBl. I Nr. 10/2004"
+    url: "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40050254/NOR40050254.html"
+    publisher: "Bundeskanzleramt, Rechtsinformationssystem des Bundes (RIS), open-data service"
+    accessed: "2026-11-28"
+    note: "Read directly: '§ 24. Dieses Bundesgesetz tritt mit Ausnahme seines 4. Abschnitts mit 1. März 2004 in Kraft. Der 4. Abschnitt tritt mit 1. Jänner 2005 in Kraft.'"
   - title: "E-Government-Gesetz - Bundesrecht konsolidiert"
     url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003230"
     publisher: "Rechtsinformationssystem des Bundes (RIS)"
@@ -85,9 +91,15 @@ sources:
 ## Description
 
 The E-Government-Gesetz (E-GovG) is Austria's federal law facilitating
-electronic transactions with public bodies, in force since **1 January
-2005** (BGBl. I Nr. 10/2004), confirmed by reading `ris.bka.gv.at`'s own
-consolidated text directly.
+electronic transactions with public bodies (BGBl. I Nr. 10/2004), in force
+since **1 March 2004**, except its 4th section, in force from 1 January
+2005.
+
+**Corrected 2026-11-28** (roadmap #775): this entity said "in force since
+1 January 2005" for the whole act. § 24 of the act as first published, read
+directly on the RIS open-data service, says: "Dieses Bundesgesetz tritt mit
+Ausnahme seines 4. Abschnitts mit 1. März 2004 in Kraft. Der 4. Abschnitt
+tritt mit 1. Jänner 2005 in Kraft." `start_date` is now 1 March 2004.
 
 Its **§§4-7** define the **E-ID function** — Elektronischer
 Identitätsnachweis — the legal basis ID Austria implements:
