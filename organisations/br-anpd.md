@@ -23,7 +23,7 @@ coverage: low
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-10-16"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -46,7 +46,7 @@ relationships:
   - type: governed-by
     target: BR-LGPD
     source: fact
-    evidence: "The same page (read 2026-10-16): its mission is 'zelar pela proteção de dados pessoais orientada pela Lei nº 13.709, de 14 de agosto de 2018, a Lei Geral de Proteção de Dados (LGPD)'; its competences are in art. 55-J of that law (Competências page, same day)."
+    evidence: "The same page (read 2026-10-16): its mission is 'zelar pela proteção de dados pessoais orientada pela Lei nº 13.709, de 14 de agosto de 2018, a Lei Geral de Proteção de Dados (LGPD)'; its competences are in art. 55-J of that law (Competências page, same day). The law's updated text on the Câmara dos Deputados' legislation database, read 2026-11-28, Art. 55-A as rewritten by Lei nº 15.352/2026: 'Fica criada a Agência Nacional de Proteção de Dados (ANPD), autarquia de natureza especial vinculada ao Ministério da Justiça e Segurança Pública'."
     confidence: high
     valid_from: null
     valid_until: null
@@ -61,6 +61,11 @@ sources:
     url: "https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/competencias"
     publisher: "Agência Nacional de Proteção de Dados (Brasil)"
     accessed: "2026-10-16"
+  - title: "Lei nº 13.709, de 14 de agosto de 2018 — texto atualizado (Câmara dos Deputados, Legislação Informatizada)"
+    url: "https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html"
+    publisher: "Câmara dos Deputados"
+    accessed: "2026-11-28"
+    note: "Read directly: Article 55-A (creation of the ANPD) as rewritten by Medida Provisória nº 1.317/2025, converted into Lei nº 15.352/2026."
 ---
 
 # Agência Nacional de Proteção de Dados (Brazil)
