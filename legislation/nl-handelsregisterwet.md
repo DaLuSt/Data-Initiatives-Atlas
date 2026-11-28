@@ -18,9 +18,9 @@ rank: ordinary
 confidence: medium
 coverage: low
 verification: primary-source
-start_date: 2007-03-22
+start_date: 2008-07-01
 end_date: null
-last_verified: "2026-11-22"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -41,6 +41,10 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "Besluit inwerkingtreding Handelsregisterwet 2007 (Stb. 2008, 242)"
+    url: "https://zoek.officielebekendmakingen.nl/stb-2008-242.html"
+    publisher: "Staatsblad van het Koninkrijk der Nederlanden (officielebekendmakingen.nl)"
+    accessed: "2026-11-28"
   - title: "Handelsregisterwet 2007 — BWBR0021777"
     url: "https://wetten.overheid.nl/BWBR0021777"
     publisher: "Overheid.nl (wetten.nl)"
@@ -53,6 +57,8 @@ sources:
 
 # Handelsregisterwet 2007
 
+> **Corrected 2026-11-28** (roadmap #775): `start_date` is the date of entry into force, **1 July 2008**, not the date the act was signed (2007-03-22). Source: the commencement decree, Stb. 2008, 242, read directly on zoek.officielebekendmakingen.nl: "De Handelsregisterwet 2007 treedt in werking met ingang van 1 juli 2008, met uitzondering van artikel 11, onderdeel a, artikel 12, onderdeel a, artikel 14, onderdeel a, en artikel 30 tot en met 32.".
+
 > **Verified 2026-08-21.** Every cited source was read and confirmed to
 > support what this entity says. `verification: primary-source`.
 >
@@ -64,8 +70,8 @@ sources:
 
 The statutory basis of [[NL-NHR]], the Dutch commercial register. The
 statute text opens: *"Wet van 22 maart 2007, houdende regels omtrent een
-basisregister van ondernemingen"* — enacted 22 March 2007, which is now
-recorded as `start_date`. BWBR0021777 and the official abbreviation `Hrw
+basisregister van ondernemingen"* — enacted 22 March 2007 (recorded as
+`start_date` until 2026-11-28; see the correction above). BWBR0021777 and the official abbreviation `Hrw
 2007` are both confirmed on the `wetten.overheid.nl` metadata page.
 
 ## The register's European counterpart, closed 2026-09-06

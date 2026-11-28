@@ -20,9 +20,9 @@ rank: ordinary
 confidence: medium
 coverage: medium
 verification: primary-source
-start_date: 2008-01-24
+start_date: 2009-07-01
 end_date: null
-last_verified: "2026-08-21"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -42,6 +42,10 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "Besluit inwerkingtreding Wet basisregistraties adressen en gebouwen (Stb. 2009, 257)"
+    url: "https://zoek.officielebekendmakingen.nl/stb-2009-257.html"
+    publisher: "Staatsblad van het Koninkrijk der Nederlanden (officielebekendmakingen.nl)"
+    accessed: "2026-11-28"
   - title: "Wet basisregistratie adressen en gebouwen — BWBR0023466"
     url: "https://wetten.overheid.nl/BWBR0023466"
     publisher: "Overheid.nl (wetten.nl)"
@@ -61,6 +65,8 @@ sources:
 ---
 
 # Wet basisregistratie adressen en gebouwen
+
+> **Corrected 2026-11-28** (roadmap #775): `start_date` is the date of entry into force, **1 July 2009**, not the date the act was signed (2008-01-24). Source: the commencement decree, Stb. 2009, 257, read directly on zoek.officielebekendmakingen.nl: "Met ingang van 1 juli 2009 treden in werking: a. de Wet basisregistraties adressen en gebouwen, met uitzondering van paragraaf 2 van hoofdstuk 5 en de artikelen 42, 43 en 44".
 
 > **Verified 2026-08-21.** Every cited source was read and confirmed to
 > support what this entity says. `verification: primary-source`.
@@ -87,7 +93,7 @@ statute text itself, where the pre-2018 provisions are marked *"Vervallen per
 amendment's date was known. The original act's own "Origineel opschrift en
 aanhef" on `wetten.overheid.nl` reads *"Wet van 24 januari 2008, houdende
 regels omtrent de basisregistraties adressen en gebouwen"* — the original
-Wet BAG was enacted 24 January 2008, which is now recorded as `start_date`.
+Wet BAG was enacted 24 January 2008 (recorded as `start_date` until 2026-11-28; see the correction above).
 
 ## Relationships
 

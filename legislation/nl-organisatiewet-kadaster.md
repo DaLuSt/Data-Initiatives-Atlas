@@ -21,9 +21,9 @@ confidence: medium
 coverage: low
 verification: primary-source
 
-start_date: 1994-02-14
+start_date: 1994-05-01
 end_date: null
-last_verified: "2026-09-06"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -43,6 +43,10 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "Wetstechnische informatie, Organisatiewet Kadaster (BWBR0006463)"
+    url: "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0006463/BWBR0006463.WTI"
+    publisher: "Basiswettenbestand (officiele-overheidspublicaties.nl)"
+    accessed: "2026-11-28"
   - title: "Organisatiewet Kadaster — BWBR0006463"
     url: "https://wetten.overheid.nl/BWBR0006463"
     publisher: "Overheid.nl (wetten.nl)"
@@ -50,6 +54,8 @@ sources:
 ---
 
 # Organisatiewet Kadaster
+
+> **Corrected 2026-11-28** (roadmap #775): `start_date` is the date of entry into force, **1 May 1994**, not the date the act was signed (1994-02-14). Source: the BWB's technical record for the act (BWBR0006463, wetstechnische informatie, read directly), whose first entry for the new regulation is dated 1994-05-01.
 
 > **Created 2026-09-06**, closing a gap [[NL-KADASTER]] left implicit:
 > the act constituting it as a body — as distinct from
