@@ -8,5 +8,5 @@ summary: >
   BE-BRU-ORDONNANCE-2016, BE-KSZ-WET, BE-STATISTIEKWET-1962, BE-WET-BIM-2010, BE-WET-DREIGINGSANALYSE-2006) are
   listed on #775 for another route. The pattern found across the afternoon (country batches recorded the date in an
   act's title as start_date) is described on #775. Records #860 as merged.
-prs: []
-outcome: in-progress
+prs: [861]
+outcome: merged

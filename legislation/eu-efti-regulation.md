@@ -27,9 +27,9 @@ rank: ordinary
 confidence: medium
 coverage: medium
 verification: primary-source
-start_date: 2020-07-15
+start_date: 2020-08-20
 end_date: null
-last_verified: "2026-08-22"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -49,6 +49,11 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "CELEX 32020R1056 — Publications Office metadata (CELLAR), date of document and date of entry into force"
+    url: "https://publications.europa.eu/resource/celex/32020R1056"
+    publisher: "Publications Office of the European Union"
+    accessed: "2026-11-28"
+    note: "Read directly through the Publications Office's SPARQL endpoint (publications.europa.eu/webapi/rdf/sparql): cdm:work_date_document 2020-07-15, cdm:resource_legal_date_entry-into-force 2020-08-20. CELLAR also records 21 August 2024, its date of application, which this entity already describes."
   - title: "Regulation (EU) 2020/1056 of the European Parliament and of the Council of 15 July 2020 on electronic freight transport information"
     url: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32020R1056"
     publisher: "EUR-Lex — Publications Office of the European Union"
@@ -56,6 +61,8 @@ sources:
 ---
 
 # eFTI Regulation
+
+> **Corrected 2026-11-28** (roadmap #775): `start_date` is the date of entry into force, **20 August 2020**, from the Publications Office's own metadata for CELEX 32020R1056; it was 2020-07-15, the date of the act itself. CELLAR also records 21 August 2024, its date of application, which this entity already describes.
 
 > **Closes a research question with a negative result.**
 > `discovery/candidates.md` and [[EU-EMSWE]] both noted a claim, found

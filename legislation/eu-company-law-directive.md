@@ -22,9 +22,9 @@ confidence: medium
 coverage: low
 verification: primary-source
 
-start_date: 2017-06-14
+start_date: 2017-07-20
 end_date: null
-last_verified: "2026-09-06"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -36,6 +36,11 @@ related_entities:
 relationships: []
 
 sources:
+  - title: "CELEX 32017L1132 — Publications Office metadata (CELLAR), date of document and date of entry into force"
+    url: "https://publications.europa.eu/resource/celex/32017L1132"
+    publisher: "Publications Office of the European Union"
+    accessed: "2026-11-28"
+    note: "Read directly through the Publications Office's SPARQL endpoint (publications.europa.eu/webapi/rdf/sparql): cdm:work_date_document 2017-06-14, cdm:resource_legal_date_entry-into-force 2017-07-20."
   - title: "Directive (EU) 2017/1132 of the European Parliament and of the Council of 14 June 2017 relating to certain aspects of company law (codification)"
     url: "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017L1132"
     publisher: "EUR-Lex (Publications Office of the European Union)"
@@ -47,6 +52,8 @@ sources:
 ---
 
 # Directive (EU) 2017/1132 (Company Law Directive)
+
+> **Corrected 2026-11-28** (roadmap #775): `start_date` is the date of entry into force, **20 July 2017**, from the Publications Office's own metadata for CELEX 32017L1132; it was 2017-06-14, the date of the act itself.
 
 > **Created 2026-09-06**, closing a gap [[NL-HANDELSREGISTERWET]] flagged:
 > "business registers are interconnected across the Union through [BRIS]

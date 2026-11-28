@@ -22,9 +22,9 @@ confidence: high
 coverage: medium
 verification: primary-source
 
-start_date: 2014-07-23
+start_date: 2014-09-17
 end_date: null
-last_verified: "2026-10-10"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -260,6 +260,11 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "CELEX 32014R0910 — Publications Office metadata (CELLAR), date of document and date of entry into force"
+    url: "https://publications.europa.eu/resource/celex/32014R0910"
+    publisher: "Publications Office of the European Union"
+    accessed: "2026-11-28"
+    note: "Read directly through the Publications Office's SPARQL endpoint (publications.europa.eu/webapi/rdf/sparql): cdm:work_date_document 2014-07-23, cdm:resource_legal_date_entry-into-force 2014-09-17. CELLAR also records 1 July 2016, from which most of its provisions apply."
   - title: "Regulation (EU) 2024/1183 — Official Journal (amending Regulation (EU) No 910/2014)"
     url: "https://eur-lex.europa.eu/eli/reg/2024/1183/oj/eng"
     publisher: "EUR-Lex (Publications Office of the European Union)"
@@ -282,6 +287,8 @@ sources:
 ---
 
 # eIDAS Regulation (Regulation (EU) No 910/2014)
+
+> **Corrected 2026-11-28** (roadmap #775): `start_date` is the date of entry into force, **17 September 2014**, from the Publications Office's own metadata for CELEX 32014R0910; it was 2014-07-23, the date of the act itself. CELLAR also records 1 July 2016, from which most of its provisions apply.
 
 > **Verified 2026-08-21.** Every source this entity cites is on a domain the
 > repository owner confirmed read and correct — `europa.eu`. `verification:

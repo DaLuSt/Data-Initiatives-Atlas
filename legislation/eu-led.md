@@ -28,9 +28,9 @@ confidence: medium
 coverage: low
 verification: primary-source
 
-start_date: 2016-04-27
+start_date: 2016-05-05
 end_date: null
-last_verified: "2026-11-18"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -48,10 +48,15 @@ relationships:
     source: fact
     evidence: "Directive (EU) 2016/680, read directly 2026-11-18 from the Official Journal text (Publications Office, CELEX 32016L0680): Article 9(1), where personal data collected for law enforcement purposes are processed for other purposes, 'Regulation (EU) 2016/679 shall apply unless the processing is carried out in an activity which falls outside the scope of Union law'; Article 9(2), where competent authorities perform other tasks, 'Regulation (EU) 2016/679 shall apply to processing for such purposes'. First recorded 2026-09-12 as `related-to` (two instruments dividing one subject by scope, adopted the same day, 27 April 2016); retyped 2026-11-18 (roadmap #774) to `references`, because the Directive names the GDPR to hand over the processing it does not cover. Neither implements nor governs the other, which is still true."
     confidence: high
-    valid_from: 2016-04-27
+    valid_from: 2016-05-05
     valid_until: null
 
 sources:
+  - title: "CELEX 32016L0680 — Publications Office metadata (CELLAR), date of document and date of entry into force"
+    url: "https://publications.europa.eu/resource/celex/32016L0680"
+    publisher: "Publications Office of the European Union"
+    accessed: "2026-11-28"
+    note: "Read directly through the Publications Office's SPARQL endpoint (publications.europa.eu/webapi/rdf/sparql): cdm:work_date_document 2016-04-27, cdm:resource_legal_date_entry-into-force 2016-05-05."
   - title: "Directive (EU) 2016/680, Article 9, Official Journal text"
     url: "https://publications.europa.eu/resource/celex/32016L0680"
     publisher: "Publications Office of the European Union"
@@ -63,6 +68,8 @@ sources:
 ---
 
 # Directive (EU) 2016/680 — Law Enforcement Directive
+
+> **Corrected 2026-11-28** (roadmap #775): `start_date` is the date of entry into force, **5 May 2016**, from the Publications Office's own metadata for CELEX 32016L0680; it was 2016-04-27, the date of the act itself.
 
 > **Created 2026-09-12**, closing `discovery/unresolved.md` row #119: the
 > Directive was named on [[IE-DPA-2018]] (Part 5 transposes it) and on
