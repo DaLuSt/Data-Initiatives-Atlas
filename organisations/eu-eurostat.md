@@ -45,7 +45,7 @@ relationships:
     source: fact
     evidence: "Regulation (EC) No 223/2009 (CELEX 32009R0223), read directly 2026-11-17 from the Official Journal text: Article 4, the ESS 'is the partnership between the Community statistical authority, which is the Commission (Eurostat), and the national statistical institutes (NSIs) and other national authorities responsible in each Member State for the development, production and dissemination of European statistics'; Article 7(2), the ESS Committee 'shall be chaired by the Commission (Eurostat)'."
     confidence: medium
-    valid_from: 2009-03-11
+    valid_from: 2009-04-01
     valid_until: null
   - type: participates-in
     target: UN-UNSC

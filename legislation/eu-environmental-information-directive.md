@@ -29,9 +29,9 @@ confidence: medium
 coverage: medium
 verification: primary-source
 
-start_date: 2003-01-28
+start_date: 2003-02-14
 end_date: null
-last_verified: "2026-11-22"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -53,7 +53,7 @@ relationships:
     source: fact
     evidence: "Confirmed by reading environment.ec.europa.eu's own 'Aarhus Convention and the EU' page directly (2026-08-28): 'The EU and its 27 Member States are all Parties to the Aarhus Convention', and this directive 'aims to ensure that environmental information is systematically made available by the authorities to the public' — implementing the Convention's first pillar (access to information). The Directive itself, read directly 2026-11-22 from the Official Journal text (Publications Office, CELEX 32003L0004), recital 5: 'On 25 June 1998 the European Community signed the UN/ECE Convention on Access to Information, Public Participation in Decision-Making and Access to Justice in Environmental Matters (‘the Aarhus Convention’). Provisions of Community law must be consistent with that Convention with a view to its conclusion by the European Community.' Replaces an encyclopedia citation (roadmap #767)."
     confidence: high
-    valid_from: 2003-01-28
+    valid_from: 2003-02-14
     valid_until: null
   - type: applies-in
     target: PT
@@ -127,6 +127,11 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "CELEX 32003L0004 — Publications Office metadata (CELLAR), date of document and date of entry into force"
+    url: "https://publications.europa.eu/resource/celex/32003L0004"
+    publisher: "Publications Office of the European Union"
+    accessed: "2026-11-28"
+    note: "Read directly through the Publications Office's SPARQL endpoint (publications.europa.eu/webapi/rdf/sparql): cdm:work_date_document 2003-01-28, cdm:resource_legal_date_entry-into-force 2003-02-14."
   - title: "The Aarhus Convention and the EU"
     url: "https://environment.ec.europa.eu/law-and-governance/aarhus_en"
     publisher: "European Commission — Environment"
@@ -159,6 +164,8 @@ sources:
 ---
 
 # Directive 2003/4/EC — public access to environmental information
+
+> **Corrected 2026-11-28** (roadmap #775): `start_date` is the date of entry into force, **14 February 2003**, from the Publications Office's own metadata for CELEX 32003L0004; it was 2003-01-28, the date of the act itself.
 
 > **Re-verified 2026-08-28.** Three sources were read directly this pass
 > — the Commission's own Aarhus Convention page and Wikipedia's dedicated

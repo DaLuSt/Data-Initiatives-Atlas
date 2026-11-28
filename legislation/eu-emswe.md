@@ -28,9 +28,9 @@ confidence: medium
 coverage: medium
 verification: primary-source
 
-start_date: 2019-06-20
+start_date: 2019-08-14
 end_date: null
-last_verified: "2026-08-28"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -48,17 +48,22 @@ relationships:
     source: fact
     evidence: "Confirmed by reading the European Parliament's own Legislative Observatory (OEIL) procedure file directly (2026-08-28): the legislative proposal was published 17 May 2018, Parliament approved at first reading 18 April 2019, the Council adopted 13 June 2019, the final act was signed 20 June 2019, and it was published in OJ L 198 of 25 July 2019. transport.ec.europa.eu's own EMSWe page, also read directly, confirms the regulation 'harmonise[s] and simplify[ies] reporting requirements for ships arriving at, staying in, and departing from EU ports' and states explicitly that 'EMSWe becomes applicable on 15 August 2025' — an application date this entity had not previously recorded."
     confidence: high
-    valid_from: 2019-06-20
+    valid_from: 2019-08-14
     valid_until: null
   - type: references
     target: UN-LOCODE
     source: fact
     evidence: "Confirmed by reading EMSA's (European Maritime Safety Agency) own EMSWe page directly (2026-08-28): the Regulation requires a harmonised Reporting Interface Module and a common location database; transport.ec.europa.eu's own page, also read directly, names the Common Location Database as one of three databases supporting the system. The specific UN/LOCODE, SafeSeaNet-code and GISIS composition of that database was confirmed via the legislation.gov.uk retained-text mirror, also read directly."
     confidence: high
-    valid_from: 2019-06-20
+    valid_from: 2019-08-14
     valid_until: null
 
 sources:
+  - title: "CELEX 32019R1239 — Publications Office metadata (CELLAR), date of document and date of entry into force"
+    url: "https://publications.europa.eu/resource/celex/32019R1239"
+    publisher: "Publications Office of the European Union"
+    accessed: "2026-11-28"
+    note: "Read directly through the Publications Office's SPARQL endpoint (publications.europa.eu/webapi/rdf/sparql): cdm:work_date_document 2019-06-20, cdm:resource_legal_date_entry-into-force 2019-08-14. CELLAR also records 15 August 2025, its date of application, which this entity already describes."
   - title: "European maritime single window environment — OEIL procedure file"
     url: "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2018/0139(COD)"
     publisher: "European Parliament — Legislative Observatory"
@@ -81,6 +86,8 @@ sources:
 ---
 
 # EMSWe — Regulation (EU) 2019/1239
+
+> **Corrected 2026-11-28** (roadmap #775): `start_date` is the date of entry into force, **14 August 2019**, from the Publications Office's own metadata for CELEX 32019R1239; it was 2019-06-20, the date of the act itself. CELLAR also records 15 August 2025, its date of application, which this entity already describes.
 
 > **Re-verified 2026-08-28.** `eur-lex.europa.eu` remains unreadable to
 > this pass's fetch tooling. Three new sources were found and read

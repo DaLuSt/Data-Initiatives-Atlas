@@ -26,9 +26,9 @@ confidence: high
 coverage: low
 verification: primary-source
 
-start_date: 2015-11-25
+start_date: 2016-01-12
 end_date: null
-last_verified: "2026-09-18"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -41,6 +41,11 @@ related_entities:
 relationships: []
 
 sources:
+  - title: "CELEX 32015L2366 — Publications Office metadata (CELLAR), date of document and date of entry into force"
+    url: "https://publications.europa.eu/resource/celex/32015L2366"
+    publisher: "Publications Office of the European Union"
+    accessed: "2026-11-28"
+    note: "Read directly through the Publications Office's SPARQL endpoint (publications.europa.eu/webapi/rdf/sparql): cdm:work_date_document 2015-11-25, cdm:resource_legal_date_entry-into-force 2016-01-12."
   - title: "Procedure file 2013/0264(COD) — Payment services in the internal market"
     url: "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2013/0264(COD)"
     publisher: "European Parliament — Legislative Observatory (OEIL)"
@@ -56,6 +61,8 @@ sources:
 ---
 
 # Revised Payment Services Directive (PSD2)
+
+> **Corrected 2026-11-28** (roadmap #775): `start_date` is the date of entry into force, **12 January 2016**, from the Publications Office's own metadata for CELEX 32015L2366; it was 2015-11-25, the date of the act itself.
 
 > **Created 2026-09-18**, closing the second half of
 > `discovery/unresolved.md` row #123: [[EU-FIDA]]'s own entity already

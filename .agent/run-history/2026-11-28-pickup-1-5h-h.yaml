@@ -1,0 +1,13 @@
+date: "2026-11-28"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  EU slice of the 1.5-hour pickup (#775). The Publications Office's CELLAR metadata (SPARQL endpoint
+  publications.europa.eu/webapi/rdf/sparql: cdm:work_date_document and cdm:resource_legal_date_entry-into-force)
+  shows eight EU acts carrying the act's own date as start_date. They now carry the entry into force: EU-PSD2
+  2016-01-12, EU-REG-223-2009 2009-04-01 (with EU-ESS and Eurostat's edge), EU-EIDAS 2014-09-17 (application from
+  2016-07-01 noted), EU-LED 2016-05-05, EU-ENVIRONMENTAL-INFORMATION-DIRECTIVE 2003-02-14, EU-COMPANY-LAW-DIRECTIVE
+  2017-07-20, EU-EMSWE 2019-08-14, EU-EFTI-REGULATION 2020-08-20. Not changed, for the owner: the EU entities mix
+  two conventions for regulations, date of application (GDPR 2018-05-25, DMA, DSA, DORA, DGA, Data Act) and entry
+  into force (AI Act, Cybersecurity Act, NIS2, CER); the question is on #775. Records #861 as merged.
+prs: []
+outcome: in-progress

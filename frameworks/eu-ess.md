@@ -28,9 +28,9 @@ confidence: medium
 coverage: medium
 verification: primary-source
 
-start_date: 2009-03-11
+start_date: 2009-04-01
 end_date: null
-last_verified: "2026-09-13"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -52,7 +52,7 @@ relationships:
     source: fact
     evidence: "Confirmed by reading ec.europa.eu/eurostat's own 'European Statistical System' page, cso.ie's and stat.gov.pl's own pages directly (2026-08-28): the ESS 'was built up gradually with the objective of providing comparable statistics at EU level,' comprising Eurostat, the national statistical institutes and other national authorities, plus the EFTA countries; it 'operates under EU Statistical Law (Regulation 223/2009, amended 2015)' per cso.ie, and stat.gov.pl confirms the same regulation and its May 2015 amendment. eur-lex.europa.eu's own text of Regulation 223/2009 was attempted directly (multiple URL forms) but returned no readable content this pass and remains unconfirmed as a direct read; the regulation's existence and amendment history are corroborated by three independent national/EU statistical-office sources instead."
     confidence: medium
-    valid_from: 2009-03-11
+    valid_from: 2009-04-01
     valid_until: null
 
 sources:
@@ -79,6 +79,8 @@ sources:
 ---
 
 # ESS — European Statistical System
+
+> **Corrected 2026-11-28** (roadmap #775): `start_date` and the `governed-by` edge to [[EU-REG-223-2009]] move from 11 March 2009, the regulation's own date, to 1 April 2009, its entry into force (see that entity).
 
 > **Re-verified 2026-08-28.** Three of five cited pages were read directly
 > — Eurostat's own ESS overview, and the Irish and Polish national
