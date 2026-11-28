@@ -28,7 +28,8 @@ successor: null
 
 domains:
   - DOMAIN-GOVERNMENT
-organisations: []
+organisations:
+  - US-OMB
 related_entities:
   - US
   - US-E-GOV-ACT-2002
@@ -81,4 +82,4 @@ sources:
 
 ## Relationships
 
-Applies in [[US]]; `amends` [[US-E-GOV-ACT-2002]]; `related-to` [[US-DATA-GOV]].
+Applies in [[US]]; `amends` [[US-E-GOV-ACT-2002]]; `related-to` [[US-DATA-GOV]]; [[US-OMB]] is `governed-by` it (44 U.S.C. § 3520A, the Chief Data Officer Council).

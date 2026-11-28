@@ -23,7 +23,7 @@ coverage: low
 verification: primary-source
 start_date: 2005-02-14
 end_date: null
-last_verified: "2026-10-09"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -72,6 +72,15 @@ sources:
 ## Description
 
 Citation (as given by the site): "Umweltinformationsgesetz in der Fassung der Bekanntmachung vom 27. Oktober 2014 (BGBl. I S. 1643)", last amended by a law of 30 September 2026. Purpose, § 1(1): "den rechtlichen Rahmen für den freien Zugang zu Umweltinformationen bei informationspflichtigen Stellen sowie für die Verbreitung dieser Umweltinformationen zu schaffen". Scope, § 1(2): obliged bodies of the Federation and of federal public-law entities. EUR-Lex lists 33 German measures for the Directive, most of them Länder acts; none of those is modelled.
+
+## Which body (roadmap #770), read 2026-11-28
+
+No single body supervises this act, so no organisation is linked. Its duties fall on the "informationspflichtige
+Stellen" of § 2(1): the government and other bodies of public administration, and private persons under public
+control that perform public tasks. Compliance by those private bodies is monitored by "die zuständigen Stellen der
+öffentlichen Verwaltung, die die Kontrolle im Sinne des § 2 Absatz 2 [...] ausüben" (§ 13(1)), that is, by whichever
+authority controls each one. Disputes go to the administrative courts (§ 6(1)). Read directly on
+gesetze-im-internet.de.
 
 ## Relationships
 

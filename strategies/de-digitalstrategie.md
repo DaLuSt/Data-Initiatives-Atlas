@@ -27,7 +27,7 @@ verification: primary-source
 
 start_date: 2022-08-31
 end_date: null
-last_verified: "2026-09-19"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -43,7 +43,7 @@ relationships:
   - type: references
     target: EU-DIGITAL-DECADE
     source: interpretation
-    evidence: "The strategy sets a target of reaching the top ten of the European Digital Economy and Society Index (DESI) by 2025; DESI is the EU's digital performance index and was integrated into Digital Decade reporting. The strategy's use of DESI as its headline benchmark is sourced (de.wikipedia.org 'Digitalstrategie Deutschland', read directly 2026-08-28, and the Bundestag's own kurzmeldungen-909556 page, also read directly), but no source read this pass states that the strategy references the Digital Decade policy programme itself. Recorded as an Atlas reading, not a sourced fact."
+    evidence: "The Bundestag's own hib note on the strategy (kurzmeldungen-909556), read directly 2026-11-28: Germany needs a 'umfassenden digitalen Aufbruch', 'um bis zum Jahr 2025 unter die Top Ten im europäischen Index für die digitale Wirtschaft und Gesellschaft (DESI) zu gelangen. Bislang rangiere Deutschland auf Platz 13 von 27.' The Commission's DESI page, read for [[EU-DESI]] (2026-11-17), says that since 2023 DESI is integrated into the State of the Digital Decade report. No source read states that the strategy references the Digital Decade policy programme itself, so this stays an Atlas reading, not a sourced fact. The Wikipedia article read on 2026-08-28 is no longer relied on (roadmap #767)."
     confidence: low
     valid_from: null
     valid_until: null
@@ -58,7 +58,7 @@ sources:
   - title: "Bundesregierung legt Digitalstrategie vor"
     url: "https://www.bundestag.de/presse/hib/kurzmeldungen-909556"
     publisher: "Deutscher Bundestag"
-    accessed: "2026-08-28"
+    accessed: "2026-11-28"
   - title: "Kritik an schwammigen Zielen der Digitalstrategie"
     url: "https://www.bundestag.de/dokumente/textarchiv/2022/kw38-de-digitalstrategie-909088"
     publisher: "Deutscher Bundestag"

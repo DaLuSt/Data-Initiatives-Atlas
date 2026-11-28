@@ -6,9 +6,9 @@ name_en: "Statistics Estonia"
 alternative_names:
   - Statistics Estonia
 description: >
-  Estonian government agency responsible for producing official
-  statistics regarding Estonia, part of the Ministry of Finance, with
-  roughly 320 employees and headquarters in Tallinn. Official statistics
+  Estonia's national statistical office. Its own site calls it the main
+  data competence centre in Estonia, responsible for coordinating the
+  system of classifications and for data governance in the country. Official statistics
   are produced on the basis of the Official Statistics Act and in
   accordance with Regulation (EC) No 223/2009, the framework regulation
   of the European Statistical System — the partnership between Eurostat
@@ -28,7 +28,7 @@ verification: primary-source
 organisation_role: executive
 start_date: null
 end_date: null
-last_verified: "2026-08-22"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -43,7 +43,7 @@ relationships:
   - type: part-of
     target: EE
     source: fact
-    evidence: "Confirmed by reading en.wikipedia.org/wiki/Statistics_Estonia directly (2026-08-22): 'Statistics Estonia (Estonian: Statistikaamet) is the Estonian government agency responsible for producing official statistics regarding Estonia. It is part of the Ministry of Finance.' No Estonian Ministry of Finance entity exists in the Atlas, so this anchors directly to the country rather than to an unmodelled parent ministry, under metadata/relationship-types.md §2.3. Corroborated by reading stat.ee's own 'About us' and 'Official statistics and European statistics' pages directly, both of which describe the agency's Estonian statutory role."
+    evidence: "Statistics Estonia's own About us page (stat.ee), read directly 2026-11-28: 'In producing statistics, Statistics Estonia is guided by the Official Statistics Act', and 'As the main data competence centre in Estonia, Statistics Estonia is also responsible for coordinating the system of classifications and for data governance in the country.' A state statistical body: anchor edge under metadata/relationship-types.md §2.3. Its place under the Ministry of Finance is stated only by Wikipedia and is not asserted (roadmap #767)."
     confidence: medium
     valid_from: null
     valid_until: null
@@ -67,7 +67,7 @@ sources:
   - title: "About us"
     url: "https://www.stat.ee/en/statistics-estonia/about-us"
     publisher: "Statistics Estonia (Statistikaamet)"
-    accessed: "2026-08-22"
+    accessed: "2026-11-28"
   - title: "Statistics Estonia"
     url: "https://en.wikipedia.org/wiki/Statistics_Estonia"
     publisher: "Wikipedia"
@@ -93,12 +93,13 @@ sources:
 
 ## Description
 
-Confirmed by reading en.wikipedia.org/wiki/Statistics_Estonia directly
-(2026-08-22): "Statistics Estonia (Estonian: Statistikaamet) is the
-Estonian government agency responsible for producing official statistics
-regarding Estonia. It is part of the Ministry of Finance. The agency has
-approximately 320 employees." Formed in **1991** per the same article's
-infobox, headquartered at Tatari 51, Tallinn.
+The agency's own About us page (read directly 2026-11-28): "In producing statistics, Statistics Estonia is
+guided by the Official Statistics Act", and "As the main data competence centre in Estonia, Statistics Estonia
+is also responsible for coordinating the system of classifications and for data governance in the country."
+
+Wikipedia's article (read 2026-08-22) adds that the agency is part of the Ministry of Finance, has about 320
+employees and was formed in 1991. None of these is on a page of the agency's own that was read, so they are
+recorded here as Wikipedia's and not used for any edge (roadmap #767).
 
 ## The best-evidenced ESS membership since Poland's
 
@@ -150,9 +151,9 @@ establishes what that shared role means for either body's scope.
 
 ## Relationships
 
-- `part-of` [[EE]] — anchor edge; no Estonian Ministry of Finance entity
-  exists to carry the more specific parent-agency relationship
-  en.wikipedia.org names.
+- `part-of` [[EE]] — anchor edge, on the agency's own About us page. The
+  Ministry of Finance as parent is Wikipedia's claim only, and no Estonian
+  Ministry of Finance entity exists.
 - `part-of` [[EU-ESS]] — on the agency's own description of its
   membership, corroborated by its own legal-acts page.
 

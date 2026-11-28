@@ -16,5 +16,5 @@ summary: >
   (oic.gov.jm: JavaScript) and Canada (the consolidated Act gives no commencement date) were tried and are not
   dated. Riigi Teataja's JSON interface was found and recorded in discovery/unresolved.md's source-block table; it
   gives metadata, not text. Records #853 as merged.
-prs: []
-outcome: in-progress
+prs: [854]
+outcome: merged

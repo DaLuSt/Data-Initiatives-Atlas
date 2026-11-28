@@ -27,7 +27,8 @@ successor: null
 
 domains:
   - DOMAIN-GOVERNMENT
-organisations: []
+organisations:
+  - US-OMB
 related_entities:
   - US
   - US-EVIDENCE-ACT-2018
@@ -58,4 +59,4 @@ Title I, the Office of Management and Budget's electronic government services (t
 
 ## Relationships
 
-Applies in [[US]]; amended by [[US-EVIDENCE-ACT-2018]].
+Applies in [[US]]; amended by [[US-EVIDENCE-ACT-2018]]; [[US-OMB]] is `governed-by` it (44 U.S.C. § 3602, the Office of Electronic Government).

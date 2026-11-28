@@ -8,8 +8,9 @@ alternative_names:
   - MADG
   - "Act on the Military Counterintelligence Service"
 description: >
-  German federal act constituting the Militärischer Abschirmdienst and
-  defining its tasks and powers. It is one of the three service-specific
+  German federal act of 20 December 1990 constituting the Militärischer
+  Abschirmdienst and defining its tasks and powers, replaced on 16 January
+  2026 by the MAD Act of 9 January 2026 ([[DE-MADG-2026]]). It is one of the three service-specific
   acts of the federal intelligence services and is named by the federal data
   protection commissioner among the essential legal bases for intelligence
   data processing.
@@ -18,16 +19,16 @@ level: national
 country: DE
 region: EU
 
-status: active
+status: superseded
 rank: ordinary
 confidence: medium
 coverage: medium
 verification: primary-source
 start_date: "1990-12-20"
-end_date: null
-last_verified: "2026-09-26"
+end_date: 2026-01-15
+last_verified: "2026-11-28"
 previous_version: null
-successor: null
+successor: DE-MADG-2026
 
 domains:
   - DOMAIN-NATIONAL-SECURITY
@@ -37,6 +38,7 @@ related_entities:
   - DE-BNDG
   - DE-BVERFSCHG
   - DE-G10
+  - DE-MADG-2026
 relationships: []
 
 sources:
@@ -64,6 +66,15 @@ sources:
 ---
 
 # MAD-Gesetz (MADG)
+
+> **Superseded, corrected 2026-11-28** (roadmap #775). gesetze-im-internet.de, read directly, now serves the
+> `madg_2026` address as a **new act**: "MAD-Gesetz vom 9. Januar 2026 (BGBl. 2026 I Nr. 7, S. 2)", which "Ersetzt
+> G 12-5 v. 20.12.1990 I 2954, 2977 (MADG)" and entered into force on 16 January 2026 (Art. 17(1) of the law of
+> 9 January 2026). This 1990 act is therefore `status: superseded` with `end_date` 2026-01-15, and its successor is
+> [[DE-MADG-2026]]. The 2026-09-05 section below concluded that `madg_2026` was only a renumbered address; that was
+> wrong. `start_date` stays the 1990 signing date (Ausfertigung): this act's own entry-into-force footnote can no
+> longer be read, since the page now shows the 2026 act. Its sibling articles of the same 1990 law, the BNDG and the
+> BVerfSchG, entered into force on 30 December 1990 under Art. 6(1) of that law, as their own footnotes state.
 
 > **Verified 2026-08-22.** The Bundestag's "Die Arbeit
 > der Nachrichtendienste" page and the BfDI's "Kontrolllandschaft

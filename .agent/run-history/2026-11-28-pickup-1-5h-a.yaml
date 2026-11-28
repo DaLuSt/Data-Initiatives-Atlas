@@ -1,0 +1,20 @@
+date: "2026-11-28"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  First slice of a 1.5-hour pickup. #770: two new organisations, each from its founding statute read directly:
+  ES-BANCO-DE-ESPANA (Ley 13/1994 Arts 1 and 7 on the BOE; governed-by RDL 19/2018 Art. 11.2) and US-OMB (31 U.S.C.
+  § 501 and the 1970 reorganization plan in its notes, on govinfo; governed-by the E-Government Act, 44 U.S.C. § 3602,
+  and the Evidence Act, 44 U.S.C. § 3520A). DE-UIG now says which bodies it names (§ 2(1), § 13(1), § 6(1)).
+  #775 and corrections, with gesetze-im-internet.de reachable again: DE-BNDG dated 30 December 1990 and DE-PKGRG
+  4 August 2009 from their footnotes; DE-BVERFSCHG (to 30 December 1990) and DE-G10 (to 29 June 2001) carried their
+  signing dates and now carry their dates of entry into force. The madg_2026 address now serves a new MAD Act of
+  9 January 2026, in force 16 January 2026, which replaces the 1990 act: DE-MADG-2026 is added, DE-MADG is
+  superseded (end 2026-01-15), and DE-BAMAD's governed-by edge moves to the new act (the 2026-09-05 note that
+  madg_2026 was only a renumbered address was wrong). Not changed: DE-SGB-X (footnote gives no in-force date),
+  DE-GEOZG and DE-BSTATG (only a 'Textnachweis ab' date). #767: EE-STATISTIKAAMET's anchor edge now rests on its
+  own About us page and the Wikipedia-only claims (Ministry of Finance, staff, 1991) are marked as such;
+  DE-DIGITALSTRATEGIE's DESI edge rests on the Bundestag's hib note; GB-CAF's ISO 27001 edge is lowered to low
+  because the NCSC's CAF pages do not mention the standard. Tried and blocked: europeana.eu (403), cada.pt
+  (JavaScript), dof.gob.mx (no answer), PL-COI pages (no PESEL statement). Records #854 as merged.
+prs: []
+outcome: in-progress
