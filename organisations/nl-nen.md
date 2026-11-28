@@ -24,7 +24,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-26"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -40,19 +40,27 @@ relationships:
   - type: participates-in
     target: EU-CEN
     source: fact
-    evidence: "Corrected and upgraded this pass (2026-08-27): previously recorded from the composition rule alone ('membership follows... rather than from a source naming NEN'). Reading nen.nl's own 'Over NEN' page directly finds NEN named explicitly: 'NEN is lid van de Europese en internationale normalisatienetwerken CEN en ISO' (NEN is a member of the European and international standardisation networks CEN and ISO). The page also names IEC, CENELEC and ETSI as networks NEN belongs to, and states NEN manages international secretariats in areas where the Netherlands has particular expertise."
+    evidence: "Corrected and upgraded this pass (2026-08-27): previously recorded from the composition rule alone ('membership follows... rather than from a source naming NEN'). Reading nen.nl's own 'Over NEN' page directly finds NEN named explicitly: 'NEN is lid van de Europese en internationale normalisatienetwerken CEN en ISO' (NEN is a member of the European and international standardisation networks CEN and ISO). The page also names IEC, CENELEC and ETSI as networks NEN belongs to, and states NEN manages international secretariats in areas where the Netherlands has particular expertise. Re-checked 2026-11-28 on CEN's own member list (https://standards.cencenelec.eu/dyn/www/f?p=CEN:5), read directly: 'NEN | Netherlands | Nederlands Normalisatie-instituut'."
     confidence: high
     valid_from: null
     valid_until: null
   - type: participates-in
     target: INTL-ISO
     source: fact
-    evidence: "Same sentence as the EU-CEN edge above, read directly on nen.nl's own 'Over NEN' page (2026-08-27): 'NEN is lid van de Europese en internationale normalisatienetwerken CEN en ISO' names ISO alongside CEN in one breath. Picked up from `discovery/unresolved.md`, which had flagged NEN's ISO membership as recorded only from an unsourced 1947 co-founder claim (Batch 2) and asked for the same direct-naming treatment already given to the CEN edge — closed here on the source this pass already had, rather than requiring a fresh fetch."
+    evidence: "Same sentence as the EU-CEN edge above, read directly on nen.nl's own 'Over NEN' page (2026-08-27): 'NEN is lid van de Europese en internationale normalisatienetwerken CEN en ISO' names ISO alongside CEN in one breath. Picked up from `discovery/unresolved.md`, which had flagged NEN's ISO membership as recorded only from an unsourced 1947 co-founder claim (Batch 2) and asked for the same direct-naming treatment already given to the CEN edge — closed here on the source this pass already had, rather than requiring a fresh fetch. Re-checked 2026-11-28 on ISO's own member list (https://committee.iso.org/iso/home/about/iso_members.htm), read directly: 'Netherlands | NEN | Member body'."
     confidence: high
     valid_from: null
     valid_until: null
 
 sources:
+  - title: "ISO members (committee.iso.org)"
+    url: "https://committee.iso.org/iso/home/about/iso_members.htm"
+    publisher: "International Organization for Standardization (ISO)"
+    accessed: "2026-11-28"
+  - title: "CEN Community — list of national members"
+    url: "https://standards.cencenelec.eu/dyn/www/f?p=CEN:5"
+    publisher: "CEN-CENELEC"
+    accessed: "2026-11-28"
   - title: "Over NEN"
     url: "https://www.nen.nl/over-nen"
     publisher: "NEN"

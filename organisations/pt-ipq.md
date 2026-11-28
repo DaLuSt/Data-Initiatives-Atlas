@@ -24,7 +24,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-27"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -47,26 +47,34 @@ relationships:
   - type: participates-in
     target: EU-CEN
     source: fact
-    evidence: "Confirmed by reading standards.cencenelec.eu's own CEN membership list directly (2026-08-26): the entry reads 'IPQ | Portugal | Instituto Português da Qualidade | www.ipq.pt', naming IPQ directly as Portugal's CEN national member."
-    confidence: medium
+    evidence: "Confirmed by reading standards.cencenelec.eu's own CEN membership list directly (2026-08-26): the entry reads 'IPQ | Portugal | Instituto Português da Qualidade | www.ipq.pt', naming IPQ directly as Portugal's CEN national member. Re-checked 2026-11-28 on CEN's own member list (https://standards.cencenelec.eu/dyn/www/f?p=CEN:5), read directly: 'IPQ | Portugal | Instituto Português da Qualidade'."
+    confidence: high
     valid_from: null
     valid_until: null
   - type: participates-in
     target: EU-CENELEC
     source: fact
-    evidence: "CEN and CENELEC share the same national-member structure (cencenelec.eu's own 'European Standards' page, read directly, describes both bodies' National Members as the National Standardization Organizations of the same set of countries); standards.cencenelec.eu's member list, also read directly, names IPQ for Portugal's CEN membership. No page read lists CENELEC's members separately from CEN's, so this edge is carried at the same evidentiary basis as the CEN edge rather than an independently named CENELEC entry."
-    confidence: medium
+    evidence: "CEN and CENELEC share the same national-member structure (cencenelec.eu's own 'European Standards' page, read directly, describes both bodies' National Members as the National Standardization Organizations of the same set of countries); standards.cencenelec.eu's member list, also read directly, names IPQ for Portugal's CEN membership. No page read lists CENELEC's members separately from CEN's, so this edge is carried at the same evidentiary basis as the CEN edge rather than an independently named CENELEC entry. Re-checked 2026-11-28 on CENELEC's own member list (https://standards.cencenelec.eu/dyn/www/f?p=CENELEC:5), read directly: 'IPQ | Portugal | Instituto Português da Qualidade'."
+    confidence: high
     valid_from: null
     valid_until: null
   - type: participates-in
     target: INTL-ISO
     source: fact
-    evidence: "iso.org's own member page for IPQ (iso.org/member/2054) remains genuinely bot-walled (403) even with an honest, identifying User-Agent. Confirmed instead 2026-09-27 via a different, reachable iso.org subdomain — committee.iso.org/iso/home/about/iso_members.htm (the workaround documented in discovery/unresolved.md row #220) — whose member table, read directly, lists 'Portugal IPQ Member body' with 503 TC participations and 3 PDC participations, i.e. full voting Member body status rather than a lesser correspondent or subscriber tier. Restored to `source: fact`/`confidence: high` from the prior pass's downgrade, since ISO's own listing is now genuinely read rather than only recalled from a search index."
+    evidence: "iso.org's own member page for IPQ (iso.org/member/2054) remains genuinely bot-walled (403) even with an honest, identifying User-Agent. Confirmed instead 2026-09-27 via a different, reachable iso.org subdomain — committee.iso.org/iso/home/about/iso_members.htm (the workaround documented in discovery/unresolved.md row #220) — whose member table, read directly, lists 'Portugal IPQ Member body' with 503 TC participations and 3 PDC participations, i.e. full voting Member body status rather than a lesser correspondent or subscriber tier. Restored to `source: fact`/`confidence: high` from the prior pass's downgrade, since ISO's own listing is now genuinely read rather than only recalled from a search index. Re-checked 2026-11-28 on ISO's own member list (https://committee.iso.org/iso/home/about/iso_members.htm), read directly: 'Portugal | IPQ | Member body'."
     confidence: high
     valid_from: null
     valid_until: null
 
 sources:
+  - title: "CENELEC Community — list of national members"
+    url: "https://standards.cencenelec.eu/dyn/www/f?p=CENELEC:5"
+    publisher: "CEN-CENELEC"
+    accessed: "2026-11-28"
+  - title: "CEN Community — list of national members"
+    url: "https://standards.cencenelec.eu/dyn/www/f?p=CEN:5"
+    publisher: "CEN-CENELEC"
+    accessed: "2026-11-28"
   - title: "Instituto Português da Qualidade"
     url: "https://www.ipq.pt/"
     publisher: "Instituto Português da Qualidade (IPQ)"

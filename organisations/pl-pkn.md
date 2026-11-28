@@ -22,7 +22,7 @@ verification: primary-source
 
 start_date: 2004-01-01
 end_date: null
-last_verified: "2026-08-26"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -36,19 +36,38 @@ relationships:
   - type: participates-in
     target: EU-CEN
     source: fact
-    evidence: "Confirmed by reading pkn.pl's own page directly (2026-08-26): 'Since 1 January 2004, the PKN has been a member of the CEN and CENELEC' — a precise date this entity did not previously carry. standards.cencenelec.eu's own current member list, also read directly, names PKN by row: 'PKN | Poland | Polish Committee for Standardization | www.pkn.pl'."
-    confidence: medium
+    evidence: "Confirmed by reading pkn.pl's own page directly (2026-08-26): 'Since 1 January 2004, the PKN has been a member of the CEN and CENELEC' — a precise date this entity did not previously carry. standards.cencenelec.eu's own current member list, also read directly, names PKN by row: 'PKN | Poland | Polish Committee for Standardization | www.pkn.pl'. Re-checked 2026-11-28 on CEN's own member list (https://standards.cencenelec.eu/dyn/www/f?p=CEN:5), read directly: 'PKN | Poland | Polish Committee for Standardization'."
+    confidence: high
     valid_from: 2004-01-01
     valid_until: null
   - type: participates-in
     target: EU-CENELEC
     source: fact
-    evidence: "Confirmed by reading pkn.pl's own page directly (2026-08-26): 'Since 1 January 2004, the PKN has been a member of the CEN and CENELEC', and that PKN 'participates in CENELEC as a national electrotechnical committee.'"
-    confidence: medium
+    evidence: "Confirmed by reading pkn.pl's own page directly (2026-08-26): 'Since 1 January 2004, the PKN has been a member of the CEN and CENELEC', and that PKN 'participates in CENELEC as a national electrotechnical committee.' Re-checked 2026-11-28 on CENELEC's own member list (https://standards.cencenelec.eu/dyn/www/f?p=CENELEC:5), read directly: 'PKN | Poland | Polish Committee for Standardization'."
+    confidence: high
     valid_from: 2004-01-01
+    valid_until: null
+  - type: participates-in
+    target: INTL-ISO
+    source: fact
+    evidence: "ISO's own member list on committee.iso.org (iso_members.htm), read directly 2026-11-28: 'Poland | PKN | Member body' (roadmap #501)."
+    confidence: high
+    valid_from: null
     valid_until: null
 
 sources:
+  - title: "ISO members (committee.iso.org)"
+    url: "https://committee.iso.org/iso/home/about/iso_members.htm"
+    publisher: "International Organization for Standardization (ISO)"
+    accessed: "2026-11-28"
+  - title: "CENELEC Community — list of national members"
+    url: "https://standards.cencenelec.eu/dyn/www/f?p=CENELEC:5"
+    publisher: "CEN-CENELEC"
+    accessed: "2026-11-28"
+  - title: "CEN Community — list of national members"
+    url: "https://standards.cencenelec.eu/dyn/www/f?p=CEN:5"
+    publisher: "CEN-CENELEC"
+    accessed: "2026-11-28"
   - title: "European Standards"
     url: "https://www.cencenelec.eu/european-standardization/european-standards/"
     publisher: "CEN-CENELEC"
@@ -88,9 +107,7 @@ That is a small difference and worth recording, because it is the difference
 between a body's membership being stated by the organisation it belongs to
 and being stated by the body itself — and here, this pass, by both.
 
-**No [[INTL-ISO]] edge is asserted.** pkn.pl's own page, read directly,
-makes no mention of ISO, only CEN, CENELEC and ETSI — consistent with the
-reason given on [[BE-NBN]].
+**An [[INTL-ISO]] edge is now asserted (2026-11-28, roadmap #501):** ISO's own member list on committee.iso.org, read directly, names PKN as Poland's member body. Until then no edge was asserted because no source read had said so. pkn.pl's own page, read earlier, mentions only CEN, CENELEC and ETSI.
 
 ## Not modelled
 

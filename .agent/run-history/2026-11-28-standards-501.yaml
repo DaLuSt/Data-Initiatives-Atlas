@@ -1,0 +1,14 @@
+date: "2026-11-28"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  Roadmap #501, standards bodies' memberships. Read directly: CEN's and CENELEC's own member lists
+  (standards.cencenelec.eu/dyn/www/f?p=CEN:5 and CENELEC:5) and ISO's member list on committee.iso.org. Every CEN and
+  CENELEC edge on the national bodies is now confirmed by name (confidence high), with two corrections: BE-NBN's
+  CENELEC edge is removed, because Belgium's CENELEC member is CEB-BEC (not an entity); and the Czech ISO membership
+  moves from CZ-UNMZ to CZ-CAS, which ISO lists as the member body ('Czech Republic | CAS | Member body'). New ISO
+  edges for BE-NBN, ES-UNE, FR-AFNOR and PL-PKN; the others' ISO edges are confirmed. France's CENELEC member is
+  listed as AFNOR-CEF (AFNOR's Comité Electronique Français), noted on FR-AFNOR. IEC memberships were not re-checked
+  (iec.ch 403). discovery/unresolved.md row #187 (counts that reflected only the CEN rule) is closed; row #200 (NEN
+  as an ISO co-founder) is re-checked and stays open. Records #866 as merged.
+prs: []
+outcome: in-progress

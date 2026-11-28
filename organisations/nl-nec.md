@@ -30,7 +30,7 @@ organisation_role: standards-body
 
 start_date: 1911-03-17
 end_date: null
-last_verified: "2026-09-26"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -45,7 +45,7 @@ relationships:
   - type: participates-in
     target: EU-CENELEC
     source: fact
-    evidence: "NARROWS discovery/unresolved.md row #28. Confirmed by reading CENELEC's own official members list directly (standards.cencenelec.eu/ords/f?p=CENELEC:5, 2026-09-26): the organisation representing the Netherlands is named 'Nederlands Electrotechnisch Comité' with the acronym NEC. nen.nl's own history page ('Onze historie'), also read directly, gives NEC's founding (17 March 1911) and its becoming an independent foundation on 8 October 1962, stating the change 'emphasized both international and national standards in the electrotechnical field.'"
+    evidence: "NARROWS discovery/unresolved.md row #28. Confirmed by reading CENELEC's own official members list directly (standards.cencenelec.eu/ords/f?p=CENELEC:5, 2026-09-26): the organisation representing the Netherlands is named 'Nederlands Electrotechnisch Comité' with the acronym NEC. nen.nl's own history page ('Onze historie'), also read directly, gives NEC's founding (17 March 1911) and its becoming an independent foundation on 8 October 1962, stating the change 'emphasized both international and national standards in the electrotechnical field.' Re-checked 2026-11-28 on CENELEC's own member list (https://standards.cencenelec.eu/dyn/www/f?p=CENELEC:5), read directly: 'NEC | Netherlands | Nederlands Electrotechnisch Comité'."
     confidence: high
     valid_from: null
     valid_until: null
@@ -58,6 +58,10 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "CENELEC Community — list of national members"
+    url: "https://standards.cencenelec.eu/dyn/www/f?p=CENELEC:5"
+    publisher: "CEN-CENELEC"
+    accessed: "2026-11-28"
   - title: "Onze historie"
     url: "https://www.nen.nl/onze-historie"
     publisher: "NEN"

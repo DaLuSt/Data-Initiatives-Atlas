@@ -27,7 +27,7 @@ verification: primary-source
 
 start_date: 1917-12-22
 end_date: null
-last_verified: "2026-09-27"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -42,19 +42,23 @@ relationships:
   - type: participates-in
     target: INTL-ISO
     source: fact
-    evidence: "ISO's own member list on committee.iso.org (iso_members.htm), read directly 2026-09-27 and again 2026-11-22, lists 'Germany DIN Member body' (790 technical committee participations on 2026-11-22). din.de's own history page, read directly, describes DIN as the body representing Germany in international standardisation. The year DIN joined ISO is not given by either page, so no valid_from is set. iso.org itself is blocked to this environment; committee.iso.org is the reachable ISO subdomain recorded in discovery/unresolved.md row #220."
+    evidence: "ISO's own member list on committee.iso.org (iso_members.htm), read directly 2026-09-27 and again 2026-11-22, lists 'Germany DIN Member body' (790 technical committee participations on 2026-11-22). din.de's own history page, read directly, describes DIN as the body representing Germany in international standardisation. The year DIN joined ISO is not given by either page, so no valid_from is set. iso.org itself is blocked to this environment; committee.iso.org is the reachable ISO subdomain recorded in discovery/unresolved.md row #220. Re-checked 2026-11-28 on ISO's own member list (https://committee.iso.org/iso/home/about/iso_members.htm), read directly: 'Germany | DIN | Member body'."
     confidence: high
     valid_from: null
     valid_until: null
   - type: participates-in
     target: EU-CEN
     source: fact
-    evidence: "Confirmed by reading telusio.com directly (2026-08-28): DIN 'is a member of both ISO and CEN, ensuring that German interests in international and European standardization processes are represented,' and DIN standards are increasingly superseded by ISO or EN standards through harmonisation. din.de's own history page, also read directly, confirms DIN's role as Germany's recognised standards organisation without itself naming CEN specifically."
+    evidence: "Confirmed by reading telusio.com directly (2026-08-28): DIN 'is a member of both ISO and CEN, ensuring that German interests in international and European standardization processes are represented,' and DIN standards are increasingly superseded by ISO or EN standards through harmonisation. din.de's own history page, also read directly, confirms DIN's role as Germany's recognised standards organisation without itself naming CEN specifically. Re-checked 2026-11-28 on CEN's own member list (https://standards.cencenelec.eu/dyn/www/f?p=CEN:5), read directly: 'DIN | Germany | Deutsches Institut für Normung'."
     confidence: high
     valid_from: null
     valid_until: null
 
 sources:
+  - title: "CEN Community — list of national members"
+    url: "https://standards.cencenelec.eu/dyn/www/f?p=CEN:5"
+    publisher: "CEN-CENELEC"
+    accessed: "2026-11-28"
   - title: "DIN — DIN Deutsches Institut für Normung e.V. (ISO member body)"
     url: "https://www.iso.org/member/1511.html"
     publisher: "International Organization for Standardization (ISO)"
