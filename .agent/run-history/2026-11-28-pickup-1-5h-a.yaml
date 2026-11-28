@@ -16,5 +16,5 @@ summary: >
   DE-DIGITALSTRATEGIE's DESI edge rests on the Bundestag's hib note; GB-CAF's ISO 27001 edge is lowered to low
   because the NCSC's CAF pages do not mention the standard. Tried and blocked: europeana.eu (403), cada.pt
   (JavaScript), dof.gob.mx (no answer), PL-COI pages (no PESEL statement). Records #854 as merged.
-prs: []
-outcome: in-progress
+prs: [855]
+outcome: merged
