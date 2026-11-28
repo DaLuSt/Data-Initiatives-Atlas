@@ -23,7 +23,7 @@ coverage: low
 verification: primary-source
 start_date: 2019-10-01
 end_date: null
-last_verified: "2026-10-09"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -52,6 +52,9 @@ sources:
 # Шахсга доир маълумотлар тўғрисида (Law on personal data)
 
 > **Verified 2026-10-09.** The consolidated text on Lex.uz was read directly (in Uzbek, Cyrillic script; the English title is a translation by the Atlas). The page lists revisions up to 12 September 2026.
+
+> **Checked 2026-11-28** (roadmap #775), on lex.uz, read directly: "Ушбу Қонун 2019 йил 1 октябрдан эътиборан кучга
+> киради" (this Law enters into force from 1 October 2019). `start_date` is kept.
 
 ## Description
 
