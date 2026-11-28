@@ -21,7 +21,7 @@ coverage: low
 verification: primary-source
 start_date: 2023-06-12
 end_date: null
-last_verified: "2026-10-16"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -51,11 +51,23 @@ sources:
     url: "https://ndpc.gov.ng/"
     publisher: "Nigeria Data Protection Commission"
     accessed: "2026-10-16"
+  - title: "Nigeria Data Protection Act, 2023 (Act No. 37)"
+    url: "https://ndpc.gov.ng/wp-content/uploads/2024/03/Nigeria_Data_Protection_Act_2023.pdf"
+    publisher: "Nigeria Data Protection Commission"
+    accessed: "2026-11-28"
+    note: "Read directly: the commencement note '[12th Day of June, 2023]', section 4(1) (establishment of the Commission), section 64 (transitional provisions) and the Clerk's certificate and schedule (Senate 3 May 2023, House of Representatives 24 May 2023, certified 5 June 2023)."
 ---
 
 # Nigeria Data Protection Act 2023
 
 > **Created 2026-10-16** (roadmap #475, Nigeria). Known from the Commission's own pages and from the directive that implements it; the Act's text was not read. `start_date` is the date the About page gives for signature; whether the Act took effect the same day was not checked.
+>
+> **Text read 2026-11-28** (roadmaps #770 and #775), as the Act's PDF on the Commission's site. `start_date` is
+> confirmed: the Act's commencement note reads "[12th Day of June, 2023]". The Clerk to the National Assembly
+> certified the Bill on 5 June 2023, after the Senate passed it on 3 May and the House of Representatives on 24 May
+> 2023. Section 4(1): "There is established the Nigeria Data Protection Commission (in this Act, referred to as
+> 'the Commission')", that is [[NG-NDPC]]; section 64 reads references to the Nigeria Data Protection Bureau that
+> existed before the Act's commencement as references to the Commission.
 
 ## What is sourced
 
