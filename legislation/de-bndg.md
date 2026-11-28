@@ -24,9 +24,9 @@ rank: ordinary
 confidence: medium
 coverage: medium
 verification: primary-source
-start_date: null
+start_date: 1990-12-30
 end_date: null
-last_verified: "2026-09-06"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -44,7 +44,7 @@ sources:
   - title: "BNDG — Gesetz über den Bundesnachrichtendienst"
     url: "https://www.gesetze-im-internet.de/bndg/BJNR029790990.html"
     publisher: "Bundesministerium der Justiz / juris (Gesetze im Internet)"
-    accessed: "2026-08-22"
+    accessed: "2026-11-28"
   - title: "Bundestag novelliert das BND-Gesetz"
     url: "https://www.bundestag.de/dokumente/textarchiv/2021/kw12-de-nachrichtendienst-830120"
     publisher: "Deutscher Bundestag"
@@ -64,6 +64,8 @@ sources:
 ---
 
 # BND-Gesetz (BNDG)
+
+> **Dated 2026-11-28** (roadmap #775), from the footnote on gesetze-im-internet.de, read directly: "Das G wurde als Art. 4 G v. 20.12.1990 I 2954 vom Bundestag mit Zustimmung des Bundesrates beschlossen. Es ist gem. Art. 6 Abs. 1 dieses G am 30.12.1990 in Kraft getreten."
 
 > **Verified 2026-08-22.** The statute text at gesetze-im-internet.de and
 > the Bundestag's 2021 and 2023 textarchiv articles were read directly.

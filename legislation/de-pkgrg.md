@@ -23,9 +23,9 @@ rank: ordinary
 confidence: medium
 coverage: medium
 verification: primary-source
-start_date: null
+start_date: 2009-08-04
 end_date: null
-last_verified: "2026-08-22"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -43,6 +43,7 @@ sources:
   - title: "PKGrG — Gesetz über die parlamentarische Kontrolle nachrichtendienstlicher Tätigkeit des Bundes"
     url: "https://www.gesetze-im-internet.de/pkgrg/BJNR234610009.html"
     publisher: "Bundesministerium der Justiz / juris (Gesetze im Internet)"
+    accessed: "2026-11-28"
   - title: "Parlamentarisches Kontrollgremium (PKGr)"
     url: "https://www.bundestag.de/webarchiv/Ausschuesse/ausschuesse19/weitere_gremien/parlamentarisches_kontrollgremium"
     publisher: "Deutscher Bundestag"
@@ -58,6 +59,8 @@ sources:
 ---
 
 # PKGrG — Kontrollgremiumgesetz
+
+> **Dated 2026-11-28** (roadmap #775), from the footnote on gesetze-im-internet.de, read directly: "Das G wurde als Art. 1 des G v. 29.7.2009 I 2346 vom Bundestag beschlossen. Es ist gem. Art. 4 Satz 1 dieses G am 4.8.2009 in Kraft getreten."
 
 > **Verified 2026-08-22.** The PKGrG statute text at
 > gesetze-im-internet.de was read directly and confirmed the

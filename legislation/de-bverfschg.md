@@ -21,9 +21,9 @@ rank: ordinary
 confidence: medium
 coverage: medium
 verification: primary-source
-start_date: "1990-12-20"
+start_date: 1990-12-30
 end_date: null
-last_verified: "2026-09-26"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -53,7 +53,7 @@ sources:
   - title: "Bundesverfassungsschutzgesetz (BVerfSchG) — BJNR029700990"
     url: "https://www.gesetze-im-internet.de/bverfschg/BJNR029700990.html"
     publisher: "Bundesministerium der Justiz / juris (Gesetze im Internet)"
-    accessed: "2026-09-05"
+    accessed: "2026-11-28"
   - title: "Bundesverfassungsschutzgesetz (BVerfSchG)"
     url: "https://bundestag.github.io/gesetze/b/bverfschg/"
     publisher: "Deutscher Bundestag (community-maintained statute mirror)"
@@ -106,6 +106,12 @@ states "Ausfertigungsdatum: 20.12.1990", also cited there in full as
 "Bundesverfassungsschutzgesetz vom 20. Dezember 1990 (BGBl. I S. 2954,
 2970)". `start_date` is now recorded as **20 December 1990** rather than
 left `null`.
+
+**Corrected 2026-11-28** (roadmap #775): `start_date` is now the date of entry into force, **30 December 1990**,
+not the signing date. gesetze-im-internet.de, read directly: "Das G wurde als Artikel 2 des G v. 20.12.1990 I 2954
+vom Bundestag mit Zustimmung des Bundesrates beschlossen u. ist gem. Art. 6 Abs. 1 dieses G am 30.12.1990 in Kraft
+getreten". The same page records the latest amendment as Article 3 of the law of 9 January 2026 (BGBl. 2026 I Nr. 7),
+the law that also enacted [[DE-MADG-2026]].
 
 Its structure and amendment history beyond the enactment date remain
 unread — this pass confirmed the citation, not the act's substantive

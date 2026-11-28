@@ -25,7 +25,7 @@ coverage: medium
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-11-22"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -45,8 +45,8 @@ relationships:
   - type: aligned-with
     target: INTL-ISO-IEC-27001
     source: fact
-    evidence: "Confirmed by reading en.wikipedia.org's 'Cyber Assessment Framework' article (2026-08-22): 'the framework is incredibly similar to the categories of controls, created by ISO 27001, [though] they aren't exactly identical as categories of control focuses on the different types of controls, while the CAF is an assessment focused on improving cybersecurity measures.' CAVEAT: the sources describe an alignment and third-party mappings, not an NCSC-published normative mapping."
-    confidence: medium
+    evidence: "Confirmed by reading en.wikipedia.org's 'Cyber Assessment Framework' article (2026-08-22): 'the framework is incredibly similar to the categories of controls, created by ISO 27001, [though] they aren't exactly identical as categories of control focuses on the different types of controls, while the CAF is an assessment focused on improving cybersecurity measures.' CAVEAT: the sources describe an alignment and third-party mappings, not an NCSC-published normative mapping. Re-checked 2026-11-28: the NCSC's own CAF collection page and its 'Introduction to the CAF' page, read directly, do not mention ISO/IEC 27001, so the edge still rests on the encyclopedia alone and is lowered to low (roadmap #767)."
+    confidence: low
     valid_from: null
     valid_until: null
   - type: applies-in

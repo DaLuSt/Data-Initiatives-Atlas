@@ -25,7 +25,7 @@ coverage: medium
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-08-22"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -34,6 +34,7 @@ domains:
 organisations: []
 related_entities:
   - DE-MADG
+  - DE-MADG-2026
   - DE-G10
   - DE-BND
   - DE-BFV
@@ -45,6 +46,13 @@ relationships:
     evidence: "Confirmed by reading bundestag.de's 'Die Arbeit der Nachrichtendienste' page (2026-08-22): 'Die drei Nachrichtendienste des Bundes sind der Bundesnachrichtendienst (BND), der Militärische Abschirmdienst (MAD) und das Bundesamt für Verfassungsschutz (BfV).' Each of the three has its own act; the MAD's is the Gesetz über den Militärischen Abschirmdienst (MADG)."
     confidence: medium
     valid_from: null
+    valid_until: 2026-01-15
+  - type: governed-by
+    target: DE-MADG-2026
+    source: fact
+    evidence: "MAD-Gesetz of 9 January 2026 on gesetze-im-internet.de, read directly 2026-11-28, § 1(1): 'Der Bund unterhält als Verfassungsschutzbehörde und abschirmenden Nachrichtendienst der Bundeswehr das Bundesamt für den Militärischen Abschirmdienst (Militärischer Abschirmdienst) als zivile Bundesoberbehörde im Geschäftsbereich des Bundesministeriums der Verteidigung.' In force since 16 January 2026, replacing the 1990 MAD Act."
+    confidence: high
+    valid_from: 2026-01-16
     valid_until: null
   - type: governed-by
     target: DE-G10
@@ -55,6 +63,10 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "MAD-Gesetz (MADG) — Gesetz über den Militärischen Abschirmdienst (2026)"
+    url: "https://www.gesetze-im-internet.de/madg_2026/BJNR0070B0026.html"
+    publisher: "Bundesministerium der Justiz / juris (Gesetze im Internet)"
+    accessed: "2026-11-28"
   - title: "Die Arbeit der Nachrichtendienste"
     url: "https://www.bundestag.de/webarchiv/Ausschuesse/ausschuesse20/weitere_gremien/parlamentarisches_kontrollgremium/nachrichtendienste-867434"
     publisher: "Deutscher Bundestag"
@@ -116,7 +128,7 @@ abbreviation as an alternative name, the same convention used for
 
 ## Relationships
 
-- `governed-by` [[DE-MADG]] and [[DE-G10]].
+- `governed-by` [[DE-MADG-2026]] since 16 January 2026 (§ 1(1)), before that [[DE-MADG]]; and [[DE-G10]].
 
 ## Sources
 

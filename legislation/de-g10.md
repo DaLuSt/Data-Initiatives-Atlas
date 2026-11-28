@@ -24,9 +24,9 @@ rank: ordinary
 confidence: medium
 coverage: medium
 verification: primary-source
-start_date: 2001-06-26
+start_date: 2001-06-29
 end_date: null
-last_verified: "2026-09-05"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -44,6 +44,11 @@ related_entities:
 relationships: []
 
 sources:
+  - title: "G 10 — Gesetz zur Beschränkung des Brief-, Post- und Fernmeldegeheimnisses"
+    url: "https://www.gesetze-im-internet.de/g10_2001/BJNR125410001.html"
+    publisher: "Bundesministerium der Justiz / juris (Gesetze im Internet)"
+    accessed: "2026-11-28"
+    note: "Read directly: the header and the footnote on entry into force."
   - title: "Die Arbeit der Nachrichtendienste"
     url: "https://www.bundestag.de/webarchiv/Ausschuesse/ausschuesse20/weitere_gremien/parlamentarisches_kontrollgremium/nachrichtendienste-867434"
     publisher: "Deutscher Bundestag"
@@ -115,6 +120,10 @@ Poland lean on the body-based one.
 The act is universally called the *Artikel 10-Gesetz*, after the article of
 the Basic Law it limits. A statute named for the right it restricts is
 unusual and worth noticing: the constitutional cost is in the title.
+
+> **Corrected 2026-11-28** (roadmap #775): `start_date` is now the date of entry into force, **29 June 2001**, not
+> the signing date of 26 June 2001. gesetze-im-internet.de, read directly: "Das G wurde als Artikel 1 G v. 26.6.2001
+> I 1254 vom Bundestag beschlossen. Es ist gem. Art. 5 Satz 1 dieses G mWv 29.6.2001 in Kraft getreten."
 
 ## The enactment date and G10-Kommission, closed 2026-09-05
 

@@ -191,7 +191,7 @@ case of **one statute per service**.
 |---|---|---|
 | [[DE-BND]] — foreign | [[DE-BNDG]] | Federal Chancellery |
 | [[DE-BFV]] — domestic | [[DE-BVERFSCHG]] | [[DE-BMI]] |
-| [[DE-BAMAD]] — military | [[DE-MADG]] | Federal Ministry of Defence |
+| [[DE-BAMAD]] — military | [[DE-MADG-2026]] (since 16 January 2026; before it [[DE-MADG]]) | Federal Ministry of Defence |
 
 Cutting across all three: [[DE-G10]], the Artikel 10-Gesetz, which restricts
 the constitutional secrecy of correspondence, post and telecommunications

@@ -36,6 +36,7 @@ Anchor entity: [[ES]]
 - [[ES-INCIBE]] — cybersecurity institute _(society-facing)_
 - [[ES-CCN]] — Centro Criptológico Nacional _(public sector)_
 - [[ES-INE]] — national statistical office
+- [[ES-BANCO-DE-ESPANA]] — central bank; authorises payment institutions under [[ES-RDL-19-2018]]
 - [[ES-RED-ES]] — public business entity operating [[ES-DATOS-GOB-ES]]
   _(also the `.es` registry, RedIRIS and ONTSI)_
 - [[ES-AGENCIA-DIGITAL-ANDALUCIA]] — Agencia Digital de Andalucía _(subnational)_
