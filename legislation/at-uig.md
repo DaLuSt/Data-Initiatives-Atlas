@@ -23,9 +23,9 @@ rank: ordinary
 confidence: high
 coverage: low
 verification: primary-source
-start_date: null
+start_date: 1993-07-01
 end_date: null
-last_verified: "2026-10-09"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -53,6 +53,11 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "Umweltinformationsgesetz, § 18 (Inkrafttreten), original version, BGBl. Nr. 495/1993"
+    url: "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR12136664/NOR12136664.html"
+    publisher: "Bundeskanzleramt, Rechtsinformationssystem des Bundes (RIS), open-data service"
+    accessed: "2026-11-28"
+    note: "Read directly: '§ 18. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 10 Abs. 2 mit 1. Juli 1993 in Kraft. § 10 Abs. 2 tritt mit 1. Jänner 1995 in Kraft.' Found through the RIS open-data API (data.bka.gv.at/ris/api/v2.6/Bundesrecht), whose metadata gives every original 1993 paragraph an Inkrafttretensdatum of 1993-07-01. www.ris.bka.gv.at itself answered 503."
   - title: "Bundesrecht konsolidiert: Umweltinformationsgesetz (UIG), Fassung vom 09.10.2026"
     url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010766"
     publisher: "Rechtsinformationssystem des Bundes (RIS), Bundeskanzleramt"
@@ -64,6 +69,10 @@ sources:
 ---
 
 # Umweltinformationsgesetz (UIG)
+
+> **Dated 2026-11-28** (roadmap #775): in force on **1 July 1993**, from § 18(1) of the act as first published
+> (BGBl. Nr. 495/1993), read directly on the RIS open-data service: "Dieses Bundesgesetz tritt mit Ausnahme des § 10
+> Abs. 2 mit 1. Juli 1993 in Kraft. § 10 Abs. 2 tritt mit 1. Jänner 1995 in Kraft."
 
 > **Verified 2026-10-09.** The consolidated federal text on RIS (version of 9 October 2026) was read directly. No provision is marked *(Verfassungsbestimmung)*, so `rank` is `ordinary` by the Austrian basis in `metadata/rank-basis.md`. The date of entry into force is not recorded: the RIS text gives the promulgation reference, not a date.
 

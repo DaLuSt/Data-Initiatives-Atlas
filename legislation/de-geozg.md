@@ -25,9 +25,9 @@ confidence: high
 coverage: medium
 verification: primary-source
 
-start_date: 2009-02-10
+start_date: 2009-02-14
 end_date: null
-last_verified: "2026-08-28"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -43,10 +43,15 @@ relationships:
     source: fact
     evidence: "Confirmed by reading four sources directly (2026-08-28), two of them quoting the GeoZG's own statutory text: buzer.de quotes the law's preamble verbatim — 'This law serves to transpose Directive 2007/2/EG of the European Parliament and Council from March 14, 2007 regarding the establishment of a spatial data infrastructure in the European Community (INSPIRE Directive)' — and dejure.org independently confirms the enactment date (10 February 2009) and Bundesgesetzblatt citation (BGBl. I 2009 S. 278, published 13 February 2009). geoportal.rlp.de's own page and gdi.bayern.de's own page, also read directly, both state the GeoZG implements INSPIRE at federal level while the individual Länder's own geodata-infrastructure acts (e.g. Bavaria's BayGDIG, in force from 1 August 2008) implement it at Land level. The official gesetze-im-internet.de text itself returned HTTP 503 on three attempts this pass and could not be read directly; the two independent legal-database mirrors quoting its preamble and citation substitute for it."
     confidence: high
-    valid_from: 2009-02-10
+    valid_from: 2009-02-14
     valid_until: null
 
 sources:
+  - title: "Bundesgesetzblatt Jahrgang 2009 Teil I Nr. 8, ausgegeben zu Bonn am 13. Februar 2009 (Geodatenzugangsgesetz, S. 278)"
+    url: "https://media.offenegesetze.de/bgbl1/2009/bgbl1_2009_8.pdf"
+    publisher: "Bundesanzeiger Verlag (Federal Law Gazette), via the Open Knowledge Foundation's offenegesetze.de mirror"
+    accessed: "2026-11-28"
+    note: "The official Gazette PDF, read as text: the issue date (13 February 2009) and § 15, 'Inkrafttreten: Dieses Gesetz tritt am Tage nach der Verkündung in Kraft.'"
   - title: "Geodateninfrastruktur Deutschland"
     url: "https://mik.brandenburg.de/mik/de/themen/vermessung-geoinformation-grundstueckswerte/fachthemen/geodateninfrastruktur/geodateninfrastruktur-deutschland/"
     publisher: "Ministerium des Innern und für Kommunales des Landes Brandenburg"
@@ -89,6 +94,11 @@ sources:
 > primary-source`; `confidence` raised to `high`.
 
 ## Description
+
+**Entry into force, read 2026-11-28** (roadmap #775): the Federal Law Gazette issue that carries the act, BGBl. I
+2009 Nr. 8 "ausgegeben zu Bonn am 13. Februar 2009" (the official PDF, from the offenegesetze.de mirror), prints § 15:
+"Dieses Gesetz tritt am Tage nach der Verkündung in Kraft." So it entered into force on **14 February 2009**, and
+`start_date` moves there from the signing date, 10 February 2009.
 
 The GeoZG dates from **10 February 2009**, published two days later on
 **13 February 2009** as **BGBl. I 2009 S. 278** — confirmed directly this
