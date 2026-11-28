@@ -21,9 +21,9 @@ confidence: medium
 coverage: low
 verification: primary-source
 
-start_date: 2024-07-12
+start_date: 2024-04-11
 end_date: null
-last_verified: "2026-11-17"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -229,6 +229,11 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "CELEX 32024R0903 — Publications Office metadata (CELLAR), date of entry into force"
+    url: "https://publications.europa.eu/resource/celex/32024R0903"
+    publisher: "Publications Office of the European Union"
+    accessed: "2026-11-28"
+    note: "Read directly: the Official Journal text ('shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union'; published 22.3.2024) and CELLAR's cdm:resource_legal_date_entry-into-force, 2024-04-11."
   - title: "Regulation (EU) 2024/903 — Official Journal"
     url: "https://eur-lex.europa.eu/eli/reg/2024/903/oj"
     publisher: "EUR-Lex (Publications Office of the European Union)"
@@ -246,6 +251,8 @@ sources:
 ---
 
 # Interoperable Europe Act (Regulation (EU) 2024/903)
+
+> **Changed 2026-11-28** (roadmap #775, the owner's decision for EU regulations): `start_date` is the date of entry into force, **11 April 2024** (published in the Official Journal on 22.3.2024; in force on the twentieth day after, per its final article and the Publications Office's metadata); it was 2024-07-12, the date from which it applies, which stays in the text.
 
 > **Verified 2026-08-21.** Every source this entity cites is on a domain the
 > repository owner confirmed read and correct — `europa.eu`. `verification:
@@ -306,7 +313,7 @@ legal relationship above.
 
 ## Date, read directly 2026-11-17
 
-`start_date` is now 2024-07-12, from the Official Journal text (Publications Office, CELEX 32024R0903), read directly (roadmap #775). Article 23: it enters into force on the twentieth day following its publication (22 March 2024) and 'shall apply from 12 July 2024', except Article 3(1) to (4) and Article 17, which apply from 12 January 2025. As for the other EU regulations in the Atlas, `start_date` is the date of general application.
+`start_date` was set to 2024-07-12 on an earlier pass, from the Official Journal text (Publications Office, CELEX 32024R0903), read directly (roadmap #775). Article 23: it enters into force on the twentieth day following its publication (22 March 2024) and 'shall apply from 12 July 2024', except Article 3(1) to (4) and Article 17, which apply from 12 January 2025. That followed the convention then used for EU regulations (the date of general application); since 2026-11-28 the convention is the date of entry into force, 11 April 2024 (see the note above).
 
 ## Sources
 

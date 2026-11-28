@@ -22,9 +22,9 @@ confidence: high
 coverage: medium
 verification: primary-source
 
-start_date: 2023-05-02
+start_date: 2022-11-01
 end_date: null
-last_verified: "2026-11-13"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -54,6 +54,11 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "CELEX 32022R1925 — Publications Office metadata (CELLAR), date of entry into force"
+    url: "https://publications.europa.eu/resource/celex/32022R1925"
+    publisher: "Publications Office of the European Union"
+    accessed: "2026-11-28"
+    note: "Read directly: the Official Journal text ('shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union'; published 12.10.2022) and CELLAR's cdm:resource_legal_date_entry-into-force, 2022-11-01."
   - title: "Regulation (EU) 2022/1925 (Digital Markets Act), Official Journal text"
     url: "https://publications.europa.eu/resource/celex/32022R1925"
     publisher: "Publications Office of the European Union"
@@ -61,6 +66,8 @@ sources:
 ---
 
 # Digital Markets Act (Regulation (EU) 2022/1925)
+
+> **Changed 2026-11-28** (roadmap #775, the owner's decision for EU regulations): `start_date` is the date of entry into force, **1 November 2022** (published in the Official Journal on 12.10.2022; in force on the twentieth day after, per its final article and the Publications Office's metadata); it was 2023-05-02, the date from which it applies, which stays in the text.
 
 > **Created 2026-11-13** (roadmap #771, from the repository scan). The Official Journal text was downloaded from the
 > Publications Office and read directly: the title, Articles 1, 2 (opening), 3 (opening), 5(1) and (2), 30(1), 40 and 54.
@@ -72,7 +79,7 @@ sources:
   contestable and fair markets in the digital sector and amending Directives (EU) 2019/1937 and (EU) 2020/1828 (Digital
   Markets Act)", OJ L 265, 12.10.2022, p. 1. Article 54: it enters into force on the twentieth day after publication and
   applies from **2 May 2023**; Article 3(6) and (7) and Articles 40, 46 to 50 apply from 1 November 2022, and Articles 42
-  and 43 from 25 June 2023. `start_date` is the date of general application.
+  and 43 from 25 June 2023. `start_date` is the date of entry into force (1 November 2022), the convention for EU regulations since 2026-11-28.
 - **Purpose and scope** (Article 1): harmonised rules "ensuring for all businesses, contestable and fair markets in the
   digital sector across the Union where gatekeepers are present". It applies to core platform services that gatekeepers
   offer to business users established in the Union or end users established or located there, wherever the gatekeeper

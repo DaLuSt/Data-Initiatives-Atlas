@@ -109,6 +109,13 @@ sources:               # required for any entity making factual claims
   Existing entities still carrying a `YYYY-01-01` placeholder from before
   this convention was written down (e.g. [[NL-PDOK]]) are not touched
   retroactively by this decision alone — fix them at reverification.
+- **start_date on legislation** is the date of **entry into force**, not the
+  date the instrument was signed, adopted or published. Where an instrument
+  enters into force in stages, it is the first stage, and the later stages go
+  in prose. For EU regulations (and any instrument with a separate date of
+  application), the date of application is given in prose, not in
+  `start_date`. Decided by the repository owner on 2026-11-28 (roadmap #775),
+  after a pass that found many entities carrying the signing date.
 - **last_verified**: the date a human/agent last checked the sources still
   support the current field values. Required once an entity is anything
   other than a stub.

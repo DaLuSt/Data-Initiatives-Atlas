@@ -21,9 +21,9 @@ confidence: medium
 coverage: medium
 verification: primary-source
 
-start_date: 2025-09-12
+start_date: 2024-01-11
 end_date: null
-last_verified: "2026-08-21"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -229,6 +229,11 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "CELEX 32023R2854 — Publications Office metadata (CELLAR), date of entry into force"
+    url: "https://publications.europa.eu/resource/celex/32023R2854"
+    publisher: "Publications Office of the European Union"
+    accessed: "2026-11-28"
+    note: "Read directly: the Official Journal text ('shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union'; published 22.12.2023) and CELLAR's cdm:resource_legal_date_entry-into-force, 2024-01-11."
   - title: "Regulation (EU) 2023/2854 (Data Act) — Official Journal"
     url: "https://eur-lex.europa.eu/eli/reg/2023/2854/oj/eng"
     publisher: "EUR-Lex (Publications Office of the European Union)"
@@ -243,6 +248,8 @@ sources:
 ---
 
 # Data Act (Regulation (EU) 2023/2854)
+
+> **Changed 2026-11-28** (roadmap #775, the owner's decision for EU regulations): `start_date` is the date of entry into force, **11 January 2024** (published in the Official Journal on 22.12.2023; in force on the twentieth day after, per its final article and the Publications Office's metadata); it was 2025-09-12, the date from which it applies, which stays in the text.
 
 > **Verified 2026-08-21.** Every source this entity cites is on a domain the
 > repository owner confirmed read and correct — `europa.eu`. `verification:
