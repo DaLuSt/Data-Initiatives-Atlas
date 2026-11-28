@@ -22,9 +22,9 @@ confidence: high
 coverage: medium
 verification: primary-source
 
-start_date: 2006-06-09
+start_date: 2006-10-01
 end_date: null
-last_verified: "2026-09-18"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -42,7 +42,7 @@ relationships:
     source: fact
     evidence: "Confirmed by reading bip.abw.gov.pl's own College for Special Services page directly (2026-08-26): 'Szef ABW, Szef AW, Szef Centralnego Biura Antykorupcyjnego, Szef Służby Kontrwywiadu Wojskowego, Szef Służby Wywiadu Wojskowego' names SWW's head among the College's members. UPGRADED 2026-09-18: dziennikustaw.gov.pl's own scanned Journal of Laws text of the Act, read directly, gives Article 2 verbatim — SWW is created as a special service for external threats to the defence, security and combat capability of the Polish Armed Forces and other units subordinate to or supervised by the Minister of National Defence — plus Article 3.2 (subordination to that Minister) and Article 3.3 ('Działalność Szefa SWW ... podlega kontroli Sejmu' — subject to Sejm control)."
     confidence: high
-    valid_from: 2006-06-09
+    valid_from: 2006-10-01
     valid_until: null
 
 sources:
@@ -61,6 +61,8 @@ sources:
 ---
 
 # Służba Wywiadu Wojskowego (SWW)
+
+> **Corrected 2026-11-28** (roadmap #775): `start_date` and the edge dates move from 2006-06-09, the signing date of [[PL-USKWSWW-2006]], to 2006-10-01, the date it entered into force (the Sejm's ELI record; see that entity).
 
 > **Verified 2026-08-26.** Both cited pages were read directly. Both
 > describe the service rather than being published by it — the weak

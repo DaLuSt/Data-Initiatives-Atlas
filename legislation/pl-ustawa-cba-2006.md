@@ -23,9 +23,9 @@ confidence: medium
 coverage: low
 verification: primary-source
 
-start_date: 2006-06-09
+start_date: 2006-07-24
 end_date: null
-last_verified: "2026-09-06"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -38,6 +38,11 @@ related_entities:
 relationships: []
 
 sources:
+  - title: "Dz.U. 2006 nr 104 poz. 708 — Sejm ELI record and published text"
+    url: "https://api.sejm.gov.pl/eli/acts/DU/2006/708"
+    publisher: "Kancelaria Sejmu (ELI service)"
+    accessed: "2026-11-28"
+    note: "Read directly: entryIntoForce 2006-07-24; the published text at /text.pdf, Art. 216, 'Ustawa wchodzi w życie po upływie 30 dni od dnia ogłoszenia', with two later exceptions."
   - title: "Dz.U.2012.621 — Ustawa z dnia 9 czerwca 2006 r. o Centralnym Biurze Antykorupcyjnym (tekst jednolity)"
     url: "https://bip.cba.gov.pl/ftp/prawo/Ustawa_o_CBA_-_tekst_jednolity.pdf"
     publisher: "Centralne Biuro Antykorupcyjne (BIP)"
@@ -49,6 +54,8 @@ sources:
 ---
 
 # Ustawa z dnia 9 czerwca 2006 r. o Centralnym Biurze Antykorupcyjnym
+
+> **Corrected 2026-11-28** (roadmap #775): `start_date` is the date of entry into force, **24 July 2006**, not the signing date (2006-06-09). The Sejm's ELI service (api.sejm.gov.pl/eli/acts/DU/2006/708), read directly 2026-11-28, gives the act (Dz.U. 2006 nr 104 poz. 708) an entryIntoForce of 2006-07-24, after its promulgation 23 June 2006; the act's own text there (Art. 216, "Ustawa wchodzi w życie po upływie 30 dni od dnia ogłoszenia", with two later exceptions) agrees.
 
 > **Created 2026-09-06**, closing a gap flagged on [[PL-ABW]] and
 > [[PL-KSS]]: CBA is named among the five services under the College for
