@@ -23,7 +23,7 @@ coverage: medium
 verification: primary-source
 start_date: 2021-07-22
 end_date: null
-last_verified: "2026-08-22"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -65,6 +65,9 @@ sources:
 > below verbatim. The instrument was signed 21 July 2021 and came into
 > operation 22 July 2021; the description's "made on 22 July 2021" refers
 > to the latter, confirmed on both irishstatutebook.ie and data.gov.ie.
+
+> **Checked 2026-11-28** (roadmap #775), on irishstatutebook.ie, read directly: Regulation 1(2), "These
+> Regulations shall come into operation on 22 July 2021." They were signed on 21 July 2021. `start_date` is kept.
 
 ## Description
 

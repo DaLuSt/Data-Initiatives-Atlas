@@ -27,9 +27,9 @@ confidence: high
 coverage: medium
 verification: primary-source
 
-start_date: "2000-07-28"
+start_date: "2000-09-25"
 end_date: null
-last_verified: "2026-09-17"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -49,7 +49,7 @@ relationships:
     source: fact
     evidence: "Confirmed by reading legislation.gov.uk's own introductory text directly (2026-09-17): the Act provides 'for and about the interception of communications, the acquisition and disclosure of data relating to communications, the carrying out of surveillance, the use of covert human intelligence sources and the acquisition of the means by which electronic data protected by encryption or passwords may be decrypted or accessed... by the Security Service, the Secret Intelligence Service and the Government Communications Headquarters.' Anchor edge under metadata/relationship-types.md §2.3."
     confidence: high
-    valid_from: "2000-07-28"
+    valid_from: "2000-09-25"
     valid_until: null
 
 sources:
@@ -73,6 +73,11 @@ sources:
     url: "https://www.legislation.gov.uk/ukpga/2000/23/part/IV"
     publisher: "The National Archives (legislation.gov.uk)"
     accessed: "2026-09-17"
+  - title: "The Regulation of Investigatory Powers Act 2000 (Commencement No. 1 and Transitional Provisions) Order 2000 (S.I. 2000/2543)"
+    url: "https://www.legislation.gov.uk/uksi/2000/2543/made"
+    publisher: "The National Archives (legislation.gov.uk)"
+    accessed: "2026-11-28"
+    note: "Read directly (data.xml): article 2 (provisions in force on 25 September 2000) and article 3 (provisions in force on 2 October 2000, including section 65(1))."
 ---
 
 # Regulation of Investigatory Powers Act 2000 (RIPA)
@@ -84,6 +89,13 @@ sources:
 > read directly at legislation.gov.uk this pass, since which parts
 > remain in force turned out to be the actual substance worth
 > recording — RIPA is not a bare repeal fact.
+
+> **Date corrected 2026-11-28** (roadmap #775). `start_date` was Royal Assent (28 July 2000); it is now
+> **25 September 2000**, the first commencement. Section 83(2), read directly in the enacted text: "The provisions of
+> this Act, other than this section, shall come into force on such day as the Secretary of State may by order
+> appoint". The first order, S.I. 2000/2543 (made 17 September 2000), brought Part II (surveillance and covert human
+> intelligence sources) and other provisions into force on 25 September 2000, and Part I Chapter I (interception)
+> and much of Part IV on 2 October 2000. Later orders, not read, commenced the rest.
 
 ## Description
 
