@@ -24,9 +24,9 @@ confidence: medium
 coverage: low
 verification: primary-source
 
-start_date: 2019-05-28
+start_date: 2018-12-18
 end_date: null
-last_verified: "2026-11-18"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -54,6 +54,11 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "CELEX 32018R1807 — Publications Office metadata (CELLAR), date of entry into force"
+    url: "https://publications.europa.eu/resource/celex/32018R1807"
+    publisher: "Publications Office of the European Union"
+    accessed: "2026-11-28"
+    note: "Read directly: the Official Journal text ('shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union'; published 28.11.2018) and CELLAR's cdm:resource_legal_date_entry-into-force, 2018-12-18."
   - title: "Regulation (EU) 2018/1807, Article 2, Official Journal text"
     url: "https://publications.europa.eu/resource/celex/32018R1807"
     publisher: "Publications Office of the European Union"
@@ -71,6 +76,8 @@ sources:
 ---
 
 # Free Flow of Non-Personal Data Regulation
+
+> **Changed 2026-11-28** (roadmap #775, the owner's decision for EU regulations): `start_date` is the date of entry into force, **18 December 2018** (published in the Official Journal on 28.11.2018; in force on the twentieth day after, per its final article and the Publications Office's metadata); it was 2019-05-28, the date from which it applies, which stays in the text.
 
 Picked up from `discovery/unresolved.md`, which flagged this instrument
 as unmodelled despite being named as a repeal target in

@@ -22,9 +22,9 @@ confidence: low
 coverage: low
 verification: primary-source
 
-start_date: 2018-05-25
+start_date: 2016-05-24
 end_date: null
-last_verified: "2026-11-17"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -239,6 +239,11 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "CELEX 32016R0679 — Publications Office metadata (CELLAR), date of entry into force"
+    url: "https://publications.europa.eu/resource/celex/32016R0679"
+    publisher: "Publications Office of the European Union"
+    accessed: "2026-11-28"
+    note: "Read directly: the Official Journal text ('shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union'; published 4.5.2016) and CELLAR's cdm:resource_legal_date_entry-into-force, 2016-05-24."
   - title: "General data protection regulation (GDPR) — summary"
     url: "https://eur-lex.europa.eu/EN/legal-content/summary/general-data-protection-regulation-gdpr.html"
     publisher: "EUR-Lex (Publications Office of the European Union)"
@@ -253,6 +258,8 @@ sources:
 ---
 
 # General Data Protection Regulation (GDPR)
+
+> **Changed 2026-11-28** (roadmap #775, the owner's decision for EU regulations): `start_date` is the date of entry into force, **24 May 2016** (published in the Official Journal on 4.5.2016; in force on the twentieth day after, per its final article and the Publications Office's metadata); it was 2018-05-25, the date from which it applies, which stays in the text.
 
 > **Verified 2026-08-21.** Every source this entity cites is on a domain the
 > repository owner confirmed read and correct — `europa.eu`. `verification:

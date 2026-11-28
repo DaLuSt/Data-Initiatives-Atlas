@@ -22,9 +22,9 @@ confidence: high
 coverage: medium
 verification: primary-source
 
-start_date: 2025-01-17
+start_date: 2023-01-16
 end_date: null
-last_verified: "2026-11-14"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -60,6 +60,11 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "CELEX 32022R2554 — Publications Office metadata (CELLAR), date of entry into force"
+    url: "https://publications.europa.eu/resource/celex/32022R2554"
+    publisher: "Publications Office of the European Union"
+    accessed: "2026-11-28"
+    note: "Read directly: the Official Journal text ('shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union'; published 27.12.2022) and CELLAR's cdm:resource_legal_date_entry-into-force, 2023-01-16."
   - title: "Regulation (EU) 2022/2554 (Digital Operational Resilience Act), Official Journal text"
     url: "https://publications.europa.eu/resource/celex/32022R2554"
     publisher: "Publications Office of the European Union"
@@ -67,6 +72,8 @@ sources:
 ---
 
 # Digital Operational Resilience Act (Regulation (EU) 2022/2554)
+
+> **Changed 2026-11-28** (roadmap #775, the owner's decision for EU regulations): `start_date` is the date of entry into force, **16 January 2023** (published in the Official Journal on 27.12.2022; in force on the twentieth day after, per its final article and the Publications Office's metadata); it was 2025-01-17, the date from which it applies, which stays in the text.
 
 > **Created 2026-11-14** (roadmap #771). The Official Journal text was downloaded from the Publications Office and read
 > directly: the title, Articles 1, 2(1) (points a to t), 31(1), 46 (opening) and 64. The rest was not read.

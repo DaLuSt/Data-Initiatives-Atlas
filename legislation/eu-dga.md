@@ -22,9 +22,9 @@ confidence: medium
 coverage: medium
 verification: primary-source
 
-start_date: 2023-09-24
+start_date: 2022-06-23
 end_date: null
-last_verified: "2026-08-28"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -238,6 +238,11 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "CELEX 32022R0868 — Publications Office metadata (CELLAR), date of entry into force"
+    url: "https://publications.europa.eu/resource/celex/32022R0868"
+    publisher: "Publications Office of the European Union"
+    accessed: "2026-11-28"
+    note: "Read directly: the Official Journal text ('shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union'; published 3.6.2022) and CELLAR's cdm:resource_legal_date_entry-into-force, 2022-06-23."
   - title: "Data Governance Act"
     url: "https://digital-strategy.ec.europa.eu/en/policies/data-governance-act"
     publisher: "European Commission — Shaping Europe's digital future"
@@ -263,6 +268,8 @@ sources:
 ---
 
 # Data Governance Act (Regulation (EU) 2022/868)
+
+> **Changed 2026-11-28** (roadmap #775, the owner's decision for EU regulations): `start_date` is the date of entry into force, **23 June 2022** (published in the Official Journal on 3.6.2022; in force on the twentieth day after, per its final article and the Publications Office's metadata); it was 2023-09-24, the date from which it applies, which stays in the text.
 
 > **Re-verified 2026-08-28.** The Commission's own policy page and
 > Wikipedia were found and read directly this pass; both original sources

@@ -21,9 +21,9 @@ confidence: medium
 coverage: low
 verification: primary-source
 
-start_date: 2020-12-12
+start_date: 2018-12-11
 end_date: null
-last_verified: "2026-09-19"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -225,6 +225,11 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "CELEX 32018R1724 — Publications Office metadata (CELLAR), date of entry into force"
+    url: "https://publications.europa.eu/resource/celex/32018R1724"
+    publisher: "Publications Office of the European Union"
+    accessed: "2026-11-28"
+    note: "Read directly: the Official Journal text ('shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union'; published 21.11.2018) and CELLAR's cdm:resource_legal_date_entry-into-force, 2018-12-11."
   - title: "The single digital gateway — summary"
     url: "https://eur-lex.europa.eu/EN/legal-content/summary/the-single-digital-gateway.html"
     publisher: "EUR-Lex (Publications Office of the European Union)"
@@ -254,6 +259,8 @@ sources:
 ---
 
 # Single Digital Gateway Regulation (Regulation (EU) 2018/1724)
+
+> **Changed 2026-11-28** (roadmap #775, the owner's decision for EU regulations): `start_date` is the date of entry into force, **11 December 2018** (published in the Official Journal on 21.11.2018; in force on the twentieth day after, per its final article and the Publications Office's metadata); it was 2020-12-12, the date from which it applies, which stays in the text.
 
 > **Promoted to `primary-source` 2026-08-28.** Both originally cited
 > sources were retried and failed again: `eur-lex.europa.eu` returned

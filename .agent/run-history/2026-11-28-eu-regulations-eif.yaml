@@ -1,0 +1,14 @@
+date: "2026-11-28"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  The owner chose the suggestion on #775: legislation's start_date is the date of entry into force, the first stage
+  when staged, and an EU regulation's date of application goes in prose. Written into metadata/metadata-schema.md.
+  Applied to the eleven EU regulations that carried another date, each checked against its final article ('shall
+  enter into force on the twentieth day following that of its publication') with the Official Journal date, and
+  against the Publications Office's CELLAR metadata: GDPR 2016-05-24, DMA 2022-11-01, DSA 2022-11-16 (CELLAR also
+  lists 2022-02-17, which does not match the text), DORA 2023-01-16, DGA 2022-06-23, Data Act 2024-01-11, Free Flow
+  2018-12-18, Single Digital Gateway 2018-12-11, Regulation 1025/2012 2012-12-04, Interoperable Europe Act 2024-04-11,
+  European Media Freedom Act 2024-05-07 (it had the act's own date). Notes that said start_date was the date of
+  general application are updated. Edges' valid_from dates were left as they are. Records #862 as merged.
+prs: []
+outcome: in-progress

@@ -28,9 +28,9 @@ confidence: high
 coverage: medium
 verification: primary-source
 
-start_date: 2024-04-11
+start_date: 2024-05-07
 end_date: null
-last_verified: "2026-09-26"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -56,6 +56,11 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "CELEX 32024R1083 — Publications Office metadata (CELLAR), date of entry into force"
+    url: "https://publications.europa.eu/resource/celex/32024R1083"
+    publisher: "Publications Office of the European Union"
+    accessed: "2026-11-28"
+    note: "Read directly: the Official Journal text ('shall enter into force on the twentieth day following that of its publication in the Official Journal of the European Union'; published 17.4.2024) and CELLAR's cdm:resource_legal_date_entry-into-force, 2024-05-07."
   - title: "Regulation (EU) 2024/1083 — European Media Freedom Act"
     url: "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1083"
     publisher: "EUR-Lex / Publications Office of the European Union"
@@ -67,6 +72,8 @@ sources:
 ---
 
 # European Media Freedom Act (EMFA)
+
+> **Changed 2026-11-28** (roadmap #775, the owner's decision for EU regulations): `start_date` is the date of entry into force, **7 May 2024** (published in the Official Journal on 17.4.2024; in force on the twentieth day after, per its final article and the Publications Office's metadata); it was 2024-04-11, the date of the act itself.
 
 > **Created 2026-09-26**, closing a gap [[EU-MEDIA-DATA-SPACE]]'s own
 > "Not modelled" section had flagged (graph completion, not a numbered
