@@ -18,9 +18,9 @@ rank: ordinary
 confidence: medium
 coverage: medium
 verification: primary-source
-start_date: "1989-04-27"
+start_date: 1989-12-18
 end_date: null
-last_verified: "2026-08-22"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -34,6 +34,11 @@ related_entities:
 relationships: []
 
 sources:
+  - title: "Security Service Act 1989, section 7 (Short title, commencement and extent)"
+    url: "https://www.legislation.gov.uk/ukpga/1989/5/section/7"
+    publisher: "The National Archives (legislation.gov.uk)"
+    accessed: "2026-11-28"
+    note: "Read directly: section 7(2), 'This Act shall come into force on such day as the Secretary of State may by an order made by statutory instrument appoint', and legislation.gov.uk's annotation: 'Power of appointment conferred by s. 7(2) fully exercised: 18.12.1989 appointed by S.I. 1989/2093'."
   - title: "Security Service Act 1989"
     url: "https://www.legislation.gov.uk/ukpga/1989/5"
     publisher: "The National Archives (legislation.gov.uk)"
@@ -53,6 +58,8 @@ sources:
 ---
 
 # Security Service Act 1989
+
+> **Corrected 2026-11-28** (roadmap #775): `start_date` is the date the Act came into force, **18 December 1989**, not the date of Royal Assent (1989-04-27); nothing in the Act came into force at Royal Assent. See the commencement source in the frontmatter.
 
 > **Verified 2026-08-22.** The statute text at legislation.gov.uk, now
 > reachable in this environment, was read directly and confirmed the exact

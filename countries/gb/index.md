@@ -47,6 +47,7 @@ Kingdom. See [[GB]].
   UK's [[DOMAIN-GEOSPATIAL]] gap — but maps **Great Britain**, not the UK)_
 - [[GB-OFCOM]] — Ofcom _(NIS competent authority for digital
   infrastructure, alongside [[GB-ICO]] for digital service providers)_
+- [[GB-BSR]] — Building Safety Regulator _(since 27 January 2026, under [[GB-BSA-2022]])_
 - [[GB-CAA]] — Civil Aviation Authority
 - [[GB-DWQR]] — Drinking Water Quality Regulator for Scotland _(subnational)_
 - [[GB-GEMA]] — Gas and Electricity Markets Authority
