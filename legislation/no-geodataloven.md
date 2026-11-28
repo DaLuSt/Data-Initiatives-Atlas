@@ -26,7 +26,7 @@ verification: primary-source
 
 start_date: 2010-09-03
 end_date: null
-last_verified: "2026-09-13"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -65,6 +65,11 @@ sources:
 > whether Norway had transposed the INSPIRE Directive, and by which act,
 > was flagged on [[NO-KARTVERKET]] as unresearched. `lovdata.no`'s own
 > text and `europalov.no`'s tracking page were both read directly.
+
+> **Checked 2026-11-28** (roadmap #775), on Lovdata, read directly: "Ikrafttredelse 03.09.2010, 01.05.2012" and the
+> footnote to the commencement section, "Iflg. res. 3 sep 2010 nr. 1246 trådte § 1, § 2, § 3, § 4, § 6, § 7, § 9, § 10
+> og § 11 nr. 1 og 3 ikr. 3 sep 2010". `start_date` (3 September 2010) is the first stage; the rest followed on
+> 1 May 2012.
 
 ## Description
 

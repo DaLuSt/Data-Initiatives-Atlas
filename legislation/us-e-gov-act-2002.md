@@ -21,7 +21,7 @@ coverage: low
 verification: primary-source
 start_date: 2002-12-17
 end_date: null
-last_verified: "2026-10-16"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -52,6 +52,10 @@ sources:
 # E-Government Act of 2002 (United States)
 
 > **Created 2026-10-16** (roadmap #482, United States). The enrolled text was read on govinfo.gov (long title, table of contents, findings); the sections were not. `start_date` is the date printed on the law; the effective dates (Title IV, Sec. 402) were not read. **Title V of the act was repealed by the Evidence Act in 2019** ([[US-EVIDENCE-ACT-2018]], Sec. 302(c)(1)); the rest of the act is not shown as repealed by anything read here, so it stays `active`.
+
+> **Checked 2026-11-28** (roadmap #775), on govinfo.gov, read directly: section 402 makes Titles III and IV and
+> sections 207, 214 and 215 effective on the date of enactment, and the rest of Titles I and II "120 days after the
+> date of enactment". `start_date` (17 December 2002, enactment) is therefore the first stage.
 
 ## What the table of contents shows
 

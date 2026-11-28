@@ -26,7 +26,7 @@ coverage: medium
 verification: primary-source
 start_date: 2018-07-20
 end_date: null
-last_verified: "2026-08-22"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -84,6 +84,9 @@ sources:
 > confirm the claims below, verbatim in places — including
 > `eur-lex.europa.eu`, whose bot-wall status has changed; see [[NO]] for
 > the pattern this fits.
+
+> **Checked 2026-11-28** (roadmap #775), on Lovdata, read directly: "Ikrafttredelse 20.07.2018", "Kunngjort
+> 15.06.2018". `start_date` (20 July 2018) is the date of entry into force; the Act is dated 15 June 2018.
 
 ## Description
 

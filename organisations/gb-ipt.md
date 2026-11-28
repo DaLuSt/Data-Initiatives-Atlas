@@ -24,9 +24,9 @@ confidence: high
 coverage: low
 verification: primary-source
 
-start_date: "2000-07-28"
+start_date: "2000-10-02"
 end_date: null
-last_verified: "2026-09-17"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -46,14 +46,14 @@ relationships:
     source: fact
     evidence: "CLOSES A PREVIOUSLY-FLAGGED GAP (named on GB-MI5, GB-IPA-2016 and GB-RIPA-2000's own files as an unmodelled body distinct from GB-IPCO). Confirmed by reading legislation.gov.uk's own text of RIPA 2000 Part IV directly (2026-09-17): section 65 establishes 'The Tribunal', with jurisdiction to hear proceedings regarding intelligence-service conduct and complaints about investigatory-powers use, including (since a 2024 amendment) 'relevant personal data breaches'; section 67 gives it power to make compensation awards and cancel warrants or authorisations."
     confidence: high
-    valid_from: "2000-07-28"
+    valid_from: "2000-10-02"
     valid_until: null
   - type: part-of
     target: GB
     source: fact
     evidence: "Scope anchor under metadata/relationship-types.md §2.3. Confirmed by reading investigatorypowerstribunal.org.uk's own homepage directly (2026-09-17): the Tribunal describes itself as 'an independent judicial body' with UK-wide jurisdiction considering complaints about unlawful covert investigative techniques by public authorities, including UK intelligence services (MI5, MI6 and GCHQ)."
     confidence: high
-    valid_from: "2000-07-28"
+    valid_from: "2000-10-02"
     valid_until: null
 
 sources:
@@ -65,6 +65,11 @@ sources:
     url: "https://investigatorypowerstribunal.org.uk/"
     publisher: "Investigatory Powers Tribunal"
     accessed: "2026-09-17"
+  - title: "The Regulation of Investigatory Powers Act 2000 (Commencement No. 1 and Transitional Provisions) Order 2000 (S.I. 2000/2543)"
+    url: "https://www.legislation.gov.uk/uksi/2000/2543/made"
+    publisher: "The National Archives (legislation.gov.uk)"
+    accessed: "2026-11-28"
+    note: "Read directly (data.xml): article 3 brings section 65(1) of RIPA, which establishes the Tribunal, into force on 2 October 2000."
 ---
 
 # Investigatory Powers Tribunal (IPT)
@@ -110,6 +115,9 @@ warrant mechanism), while the Tribunal is the judicial forum a person
 who believes they were the target of unlawful covert activity brings
 a complaint to.
 
+
+`start_date` (corrected 2026-11-28 from RIPA's Royal Assent, 28 July 2000) is **2 October 2000**, when section
+65(1), which establishes the Tribunal, came into force under S.I. 2000/2543, article 3 (read directly).
 ## Relationships
 
 - `governed-by` [[GB-RIPA-2000]] — the Act whose own Part IV
