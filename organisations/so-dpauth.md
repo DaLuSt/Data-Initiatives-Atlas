@@ -23,7 +23,7 @@ coverage: low
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-10-09"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -41,10 +41,10 @@ relationships:
     confidence: medium
     valid_from: null
     valid_until: null
-  - type: related-to
+  - type: governed-by
     target: SO-DPA-ACT
     source: fact
-    evidence: "Established under the Act ([[SO-DPA-ACT]]) according to the Authority's own site, read directly (2026-10-09): 'Established under the Data Protection Act No. 005 of 2023'."
+    evidence: "Established under the Act ([[SO-DPA-ACT]]) according to the Authority's own site, read directly (2026-10-09): 'Established under the Data Protection Act No. 005 of 2023'. Typed governed-by on 2026-11-28 (roadmap #774), as for other bodies an act creates or empowers; it was related-to."
     confidence: medium
     valid_from: null
     valid_until: null
