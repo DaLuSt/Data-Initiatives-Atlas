@@ -26,9 +26,9 @@ confidence: high
 coverage: medium
 verification: primary-source
 
-start_date: "2018-08-01"
+start_date: "2018-08-20"
 end_date: null
-last_verified: "2026-09-13"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -46,14 +46,14 @@ relationships:
     source: fact
     evidence: "CLOSES A PREVIOUSLY-FLAGGED GAP (LU-LOI-PROTECTION-DONNEES's own 'not modelled' note). Confirmed by reading the Journal Officiel's own text directly, via data.legilux.public.lu's static filestore (which serves readable PDFs even though legilux.public.lu's own page is a JavaScript SPA returning no static content): Mémorial A No. 689 du 16 août 2018 carries the law's full official title, 'Loi du 1er août 2018 relative à la protection des personnes physiques à l'égard du traitement des données à caractère personnel en matière pénale ainsi qu'en matière de sécurité nationale', and Article 1er defines its scope as processing by any 'autorité compétente' for crime prevention, detection, investigation or prosecution, or the execution of criminal sanctions, including protection against threats to public security. A WebSearch cross-check independently confirmed the same law transposes EU Directive 2016/680 (the Law Enforcement Directive) into Luxembourg law, matching CNPD's own 'Droit luxembourgeois' page, which already named this as the LED implementation companion to LU-LOI-PROTECTION-DONNEES's GDPR implementation."
     confidence: high
-    valid_from: "2018-08-01"
+    valid_from: "2018-08-20"
     valid_until: null
   - type: applies-to
     target: LU-CNPD
     source: fact
     evidence: "Article 2(1)(15°) of the Act's own text, read directly via data.legilux.public.lu, defines 'autorité de contrôle' for its purposes as (a) the CNPD, 'instituée par la loi du 1er août 2018 portant organisation de la Commission nationale pour la protection des données' — the sibling Act, Mémorial A No. 686 — and (b) a separate judicial supervisory authority instituted by the Act's own Article 40, not itself modelled as an Atlas entity."
     confidence: high
-    valid_from: "2018-08-01"
+    valid_from: "2018-08-20"
     valid_until: null
 
 sources:
@@ -65,6 +65,16 @@ sources:
     url: "https://cnpd.public.lu/fr/legislation/droit-lux.html"
     publisher: "Commission nationale pour la protection des données (CNPD)"
     accessed: "2026-09-05"
+  - title: "Legilux SPARQL endpoint — record of a689"
+    url: "https://data.legilux.public.lu/sparqlendpoint"
+    publisher: "Journal Officiel du Grand-Duché de Luxembourg (Legilux)"
+    accessed: "2026-11-28"
+    note: "Queried directly for the act <http://data.legilux.public.lu/eli/etat/leg/loi/2018/08/01/a689/jo>: jolux:dateDocument 2018-08-01, jolux:publicationDate 2018-08-16, jolux:dateEntryInForce 2018-08-20."
+  - title: "Loi du 23 décembre 2016 concernant le Journal officiel du Grand-Duché de Luxembourg"
+    url: "https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2016/12/23/n25/jo/fr/html/eli-etat-leg-loi-2016-12-23-n25-jo-fr-html.html"
+    publisher: "Journal Officiel du Grand-Duché de Luxembourg (Legilux)"
+    accessed: "2026-11-28"
+    note: "Read directly: Article 4, acts published in the Journal officiel are binding 'le quatrième jour qui suit le jour de leur publication au Journal officiel, à moins qu'un autre délai n'ait été fixé dans l'acte'."
 ---
 
 # Loi du 1er août 2018 (Luxembourg's LED implementation)
@@ -78,6 +88,12 @@ sources:
 > on every prior pass. This is the first Luxembourg legislation entity in
 > the Atlas sourced from Legilux's own text rather than a secondary
 > description of it.
+
+> **Date corrected 2026-11-28** (roadmap #775). `start_date` was the date of the law (1 August 2018); it is now the
+> date of entry into force, **20 August 2018**, which Legilux's own metadata records (`jolux:dateEntryInForce`,
+> queried on its SPARQL endpoint). The act has no article on entry into force; it was published in the Mémorial A of
+> 16 August 2018, and the Journal officiel law of 23 December 2016 (Article 4, read directly) makes acts binding on
+> the fourth day after publication unless the act sets another period.
 
 ## Description
 

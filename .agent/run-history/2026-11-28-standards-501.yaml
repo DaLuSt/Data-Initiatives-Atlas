@@ -10,5 +10,5 @@ summary: >
   listed as AFNOR-CEF (AFNOR's Comité Electronique Français), noted on FR-AFNOR. IEC memberships were not re-checked
   (iec.ch 403). discovery/unresolved.md row #187 (counts that reflected only the CEN rule) is closed; row #200 (NEN
   as an ISO co-founder) is re-checked and stays open. Records #866 as merged.
-prs: []
-outcome: in-progress
+prs: [867]
+outcome: merged

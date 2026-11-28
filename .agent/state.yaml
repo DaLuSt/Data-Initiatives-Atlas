@@ -20,13 +20,13 @@ graph:
   entity_count: 1307
   relationship_edges: 2580
   association_edges: 5568
-  wikilink_edges: 5896
-  edges_total: 14044
+  wikilink_edges: 5897
+  edges_total: 14045
   countries: 169
   regions: 1
 
 discovery:
-  unresolved_rows_open: 96
+  unresolved_rows_open: 97
   candidates_queued: 2
   research_queue_items: 2
   needs_human_open: 0
