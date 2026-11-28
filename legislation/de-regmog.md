@@ -11,9 +11,9 @@ description: >
   BGBl. I S. 591) introducing the use of an identification number in
   public administration. It makes the tax identification number under
   § 139b Abgabenordnung a change-resistant ordering feature for assigning
-  administrative data to the correct person across the 50 register entries
-  in the promulgated Act's Anlage (the government bill listed 56 and the
-  Bundestag committee's text 51), on a phased
+  administrative data to the correct person across the 51 register entries
+  in the promulgated Act's Anlage (the government bill listed 56; the
+  current consolidated text, after later amendment, lists 50), on a phased
   implementation timeline whose core, the Identitätsnummerngesetz, entered
   into force on 31 August 2023,
   and is the legal basis on which Germany implements the once-only
@@ -29,9 +29,9 @@ confidence: medium
 coverage: medium
 verification: primary-source
 
-start_date: 2021-03-28
+start_date: 2021-04-07
 end_date: null
-last_verified: "2026-10-01"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -50,6 +50,11 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "Bundesgesetzblatt Jahrgang 2021 Teil I Nr. 14, ausgegeben zu Bonn am 6. April 2021 (Registermodernisierungsgesetz, S. 591)"
+    url: "https://media.offenegesetze.de/bgbl1/2021/bgbl1_2021_14.pdf"
+    publisher: "Bundesanzeiger Verlag (Federal Law Gazette), via the Open Knowledge Foundation's offenegesetze.de mirror"
+    accessed: "2026-11-28"
+    note: "The official Gazette PDF, read as text: the Anlage (zu § 1) with 51 entries, Nr. 41 'Register zum vorübergehenden Schutz nach § 91a des Aufenthaltsgesetzes' and Nr. 44 'Bauvorlagenberechtigungsverzeichnisse' (pp. 596-597), and Article 22 on entry into force. bgbl.de itself serves a JavaScript shell."
   - title: "Registermodernisierungsgesetz — Mit dem 'once-only'-Prinzip zur digitalen und bürgerfreundlichen Verwaltung"
     url: "https://www.walhalla.de/news/registermodernisierungsgesetz-once-only-prinzip-zur-digitalen-und-buergernahen-verwaltung"
     publisher: "Walhalla Fachverlag"
@@ -113,6 +118,10 @@ sources:
 
 # Registermodernisierungsgesetz (RegMoG)
 
+> **Corrected 2026-11-28** (row #226 closed): the Federal Law Gazette text (BGBl. I 2021 Nr. 14, pp. 596-597)
+> has **51** registers. The 50 below is today's consolidated text, after a later amendment; see the register-count
+> section. `start_date` moves from the signing date to 7 April 2021, the first entry into force under Article 22.
+>
 > **Closed 2026-10-01** (`discovery/unresolved.md` row #226 opened): the
 > Act's own statutory text on `gesetze-im-internet.de` is now read
 > directly — entry into force 31 August 2023, deadline arithmetic, the
@@ -210,7 +219,8 @@ Three primary texts, each read directly, give three different numbers:
 | Interior Committee text, 27 Jan 2021 | Drucksache 19/26247 | **51** (the bill's 56 less five deleted) |
 | Adopted by the Bundestag, 28 Jan 2021 | Bundesrat Drucksache 121/21 (Gesetzesbeschluss) | **51**, the committee's amendments taken over unchanged |
 | Bundesrat consent, 5 Mar 2021 | Bundesrat Drucksache 121/21 (Beschluss) | **51**, with a request to reword Nr. 44 |
-| Promulgated Act, current consolidated text | `gesetze-im-internet.de` | **50** |
+| Promulgated Act, 6 Apr 2021 | BGBl. I 2021 Nr. 14, pp. 596-597 (read 2026-11-28) | **51**, the Bundestag's text unchanged |
+| Current consolidated text (last amended by Art. 8f of the law of 19 Jul 2024) | `gesetze-im-internet.de` | **50** |
 
 The committee's amendments delete five entries, "Nummern 32, 40, 41, 46
 und 48": the Schuldnerverzeichnis, the Insolvenzregister, the
@@ -225,41 +235,39 @@ directory) and replaces the EMAS register with the Zulassungsregister for
 environmental verifiers, none of which changes the count.
 
 **So the "51" in this entity's secondary sources (rehm-Verlag; mgm
-technology partners) matches the committee text, not the promulgated
-Act.** Both are accurate for the stage they describe. The Act as
-promulgated has 50.
+technology partners) is the Act as passed and as promulgated.** The 50 is
+today's consolidated text.
 
-**The last step, 51 to 50, is now half explained.** The Bundestag's own
-vote of 28 January 2021 (Gesetzesbeschluss, Bundesrat Drucksache 121/21,
-read directly) adopted the committee's amendments, so the Anlage the
-Bundestag passed has **51** entries. It still contained the "Register zum
-vorübergehenden Schutz nach § 91a des Aufenthaltsgesetzes" (Nr. 41) and the
-"Bauvorlagenberechtigungsverzeichnisse" (Nr. 44). The promulgated Anlage has
-neither; it has instead a new item 43, "sämtliche von den Architekten- und
+**The last step, 51 to 50, is a later amendment, not promulgation (read
+2026-11-28).** The Federal Law Gazette itself, BGBl. I 2021 Nr. 14 of
+6 April 2021, pp. 596-597 (the official PDF, read from the
+`media.offenegesetze.de` mirror), prints the Anlage with **51** entries,
+the Bundestag's text unchanged: Nr. 41 is still the "Register zum
+vorübergehenden Schutz nach § 91a des Aufenthaltsgesetzes" and Nr. 44 still
+reads "Bauvorlagenberechtigungsverzeichnisse". The current consolidated text
+on `gesetze-im-internet.de` (last amended by Article 8f of the law of
+19 July 2024, BGBl. 2024 I Nr. 245) has 50: the § 91a register is gone and
+the Bauvorlagen item has become item 43, "sämtliche von den Architekten- und
 Ingenieurkammern der Länder auf gesetzlicher Grundlage zu führenden Listen,
-Verzeichnisse oder Register".
+Verzeichnisse oder Register", the wording the Bundesrat asked for on
+5 March 2021 (Drucksache 121/21 (Beschluss)). Both changes were therefore
+made by a later amending law, which was not identified.
 
-- **The Bauvorlagen item** is explained. On 5 March 2021 the Bundesrat
-  consented to the Act and resolved to ask the Government to replace the term
-  "Bauvorlagenberechtigungsverzeichnisse" in "Anlage Nummer 44" with exactly
-  that wording, because the chambers keep further lists (recognised experts,
-  structural designers, test engineers) and the architects have no separate
-  Bauvorlage register at all (Drucksache 121/21 (Beschluss)). The promulgated
-  text carries the requested wording, so it was applied before or at
-  promulgation (28 March 2021). The document read calls it a request for
-  "nächstmöglich" (at the next opportunity); the mechanism that put it into
-  the Act as signed (a correction before promulgation or otherwise) is not
-  documented in anything read. This replacement does not change the count.
-- **The § 91a AufenthG register** is **not explained**. It is in the 51 and
-  not in the 50, and neither the Bundesrat's resolution nor the committee
-  report mentions it. That one removal is the whole 51 to 50 difference.
+**Correction:** the notes of 2026-10-01 and 2026-10-11 took the consolidated
+text for the promulgated one. They said the promulgated Anlage had 50
+entries and that the Bundesrat's wording was applied "before or at
+promulgation"; both were wrong.
 
-The Bundestag's plenary record of 28 January 2021 (206th sitting, Plenarprotokoll
-19/206, searched in full) has the debate on the Act but no mention of the
-§ 91a register, the Bauvorlagen item or any change to the Anlage. The Gazette
-text itself (`bgbl.de` serves only a JavaScript shell) was not read, and the
-promulgated Anlage's Fundstelle, BGBl. I 2021, 596-597, carries no amendment
-note.
+**Entry into force (Article 22, read in the same Gazette issue).** The Act
+came into force in stages: Article 1 § 12, Article 2 § 11 and a few other
+provisions "am Tag nach der Verkündung" (7 April 2021, the day after the
+issue of 6 April); Articles 1 and 2 otherwise on the day the Federal
+Ministry of the Interior announces in the Gazette that the technical
+conditions are met, which `gesetze-im-internet.de` gives as 31 August 2023
+for the IDNrG ("gem. Art. 22 Satz 2 iVm Bek. v. 24.8.2023 I Nr. 230 mWv
+31.8.2023 in Kraft getreten"); and the amendments to other laws each on a
+later announcement. `start_date` is the first of these, 7 April 2021; it
+was the signing date, 28 March 2021, until 2026-11-28.
 
 Two other details from the same documents. The bill's own problem statement
 cites a 2017 National Regulatory Control Council opinion putting the number
@@ -291,8 +299,8 @@ confirmed directly to be stored as an "additional ordering
 characteristic" (zusätzliches Ordnungsmerkmal) in **51 registers**
 (rehm-Verlag's own figure, read directly, updating the entity's earlier
 "roughly 50" — the figure matches the Bundestag committee's text of
-27 January 2021, while the promulgated Act's Anlage lists 50; see the
-section above) — including the
+27 January 2021 and the promulgated Act, while today's consolidated text
+lists 50; see the section above) — including the
 residents' register, the driving licence and weapons registers, and with
 pension and health insurance funds. walhalla.de, read directly, adds
 context this entity did not previously carry: the reform addresses
