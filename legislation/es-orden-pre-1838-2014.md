@@ -28,9 +28,9 @@ confidence: high
 coverage: medium
 verification: primary-source
 
-start_date: 2014-10-09
+start_date: 2014-10-10
 end_date: null
-last_verified: "2026-09-06"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -49,6 +49,8 @@ sources:
 ---
 
 # Orden PRE/1838/2014 (Cl@ve's founding order)
+
+> **Corrected 2026-11-28** (roadmap #775): `start_date` is the date of entry into force, **10 October 2014**, as the BOE's own page for BOE-A-2014-10264 states ("Publicado en: «BOE» núm. 245, de 09/10/2014", "Entrada en vigor: 10/10/2014"), read directly; it was 2014-10-09, the date of the instrument or of its publication.
 
 > **Created 2026-09-06**, closing part of a gap [[ES-CLAVE]]'s own entity
 > flagged repeatedly across several re-verification passes: no legal

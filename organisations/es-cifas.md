@@ -24,9 +24,9 @@ confidence: high
 coverage: medium
 verification: primary-source
 
-start_date: 2005-04-19
+start_date: 2005-04-27
 end_date: null
-last_verified: "2026-09-06"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -43,7 +43,7 @@ relationships:
     source: fact
     evidence: "CLOSES A PREVIOUSLY-FLAGGED GAP. Confirmed by reading the BOE's own text of Orden DEF/1076/2005 directly (2026-09-06): its Article Sexto is dedicated entirely to CIFAS, describing its functions, joint character ('carácter conjunto, será único en materia de información e inteligencia militar en los niveles estratégico y operacional'), and the rule that its Director must be a General Officer from the Armed Forces or the Navy ('perteneciente a los Ejércitos o la Armada')."
     confidence: high
-    valid_from: 2005-04-19
+    valid_from: 2005-04-27
     valid_until: null
   - type: part-of
     target: ES
@@ -69,6 +69,8 @@ sources:
 ---
 
 # Centro de Inteligencia de las Fuerzas Armadas (CIFAS)
+
+> **Corrected 2026-11-28** (roadmap #775): dates move from 2005-04-19 to 2005-04-27, the day the governing instrument entered into force according to the BOE (see that entity).
 
 > **Created 2026-09-06**, closing a gap [[ES-CNI]]'s own entity flagged
 > under "Not modelled": "CIFAS, the armed forces' intelligence centre...

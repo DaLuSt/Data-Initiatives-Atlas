@@ -23,9 +23,9 @@ confidence: medium
 coverage: medium
 verification: primary-source
 
-start_date: 2002-05-06
+start_date: 2002-05-07
 end_date: null
-last_verified: "2026-11-22"
+last_verified: "2026-11-28"
 previous_version: ES-CESID
 successor: null
 
@@ -46,21 +46,21 @@ relationships:
     source: fact
     evidence: "Confirmed by reading the act's own text at boe.es directly (2026-08-26, BOE-A-2002-8628): Article 7.1 attaches the CNI to the Ministry of Defence; Article 7.2 gives it 'autonomía funcional bajo la figura de Organismo público con personalidad jurídica propia y plena capacidad de obrar'; Article 1 gives its mission of supplying the President of Government and Cabinet with information and analysis. The history of the CNI's ministry attachment, from an encyclopedia article, is in the prose and not needed for this edge (roadmap #767)."
     confidence: medium
-    valid_from: 2002-05-06
+    valid_from: 2002-05-07
     valid_until: null
   - type: governed-by
     target: ES-LO-2-2002
     source: fact
     evidence: "Confirmed by reading Ley Orgánica 2/2002's own text at boe.es directly (2026-08-26, BOE-A-2002-8627): it modifies Articles 125, 127 and 135 of the Ley Orgánica del Poder Judicial and adds Article 342 bis to establish judicial control of CNI activities affecting Articles 18.2 and 18.3 of the Constitution, naming a specific Supreme Court magistrate for the role."
     confidence: medium
-    valid_from: 2002-05-06
+    valid_from: 2002-05-07
     valid_until: null
   - type: supersedes
     target: ES-CESID
     source: fact
     evidence: "CLOSES A PREVIOUSLY-FLAGGED GAP (this entity's own 'not modelled' note). Confirmed by reading Ley 11/2002's own text directly at boe.es (2026-09-17, BOE-A-2002-8628), Disposición adicional segunda: 'Queda suprimido el Centro Superior de Información de la Defensa' (the CESID is hereby suppressed), immediately followed by 'El Centro Nacional de Inteligencia sucederá al Centro Superior de Información de la Defensa en el ejercicio de sus funciones' (the CNI shall succeed the CESID in the exercise of its functions) — explicit statutory succession language."
     confidence: high
-    valid_from: 2002-05-06
+    valid_from: 2002-05-07
     valid_until: null
 
 sources:
@@ -90,6 +90,8 @@ sources:
 ---
 
 # Centro Nacional de Inteligencia (CNI)
+
+> **Corrected 2026-11-28** (roadmap #775): dates move from 2002-05-06 to 2002-05-07, the day the governing instrument entered into force according to the BOE (see that entity).
 
 > **Verified 2026-08-26.** Both acts' own texts were read directly at
 > boe.es, plus es.wikipedia.org. A ministry-attachment history this

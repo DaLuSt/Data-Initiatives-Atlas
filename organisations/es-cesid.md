@@ -84,8 +84,9 @@ Centro Nacional de Inteligencia sucederá al Centro Superior de
 Información de la Defensa en el ejercicio de sus funciones" (the CNI
 shall succeed the CESID in the exercise of its functions) — explicit
 statutory succession language, not merely a shared subject-matter
-resemblance. `end_date` is set to 2002-05-06, [[ES-CNI]]'s own
-`start_date`, matching this Act's own date.
+resemblance. `end_date` is 2002-05-06, the act's own date and the day before
+it entered into force (7 May 2002, per the BOE; corrected 2026-11-28), which is
+now [[ES-CNI]]'s `start_date`.
 
 ## Relationships
 

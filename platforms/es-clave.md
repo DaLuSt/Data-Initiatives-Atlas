@@ -28,7 +28,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-13"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -56,7 +56,7 @@ relationships:
     source: fact
     evidence: "CLOSES PART OF A PREVIOUSLY-FLAGGED GAP. Confirmed by reading the BOE's own text of Orden PRE/1838/2014 directly (2026-09-06): the order publishes the Council of Ministers agreement of 19 September 2014 approving Cl@ve as the common platform of the State Public Administrative Sector for identification, authentication and electronic signature by agreed keys, under Article 13.2.c) of Ley 11/2007."
     confidence: high
-    valid_from: 2014-10-09
+    valid_from: 2014-10-10
     valid_until: null
 
 sources:
@@ -109,6 +109,8 @@ sources:
 ---
 
 # Cl@ve
+
+> **Corrected 2026-11-28** (roadmap #775): dates move from 2014-10-09 to 2014-10-10, the day the governing instrument entered into force according to the BOE (see that entity).
 
 > **Verified 2026-08-27.** Two of the three specific citations behind
 > the entity's one relationship — eidas.redsara.es and viafirma.com —
