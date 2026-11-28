@@ -1,0 +1,16 @@
+date: "2026-11-28"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  Roadmap #770, China. The Personal Information Protection Law's Chinese text was read directly on cac.gov.cn.
+  Article 60 gives the coordinating role for personal-information protection to "国家网信部门" (the national
+  cyberspace department), and Article 74 confirms entry into force on 1 November 2021. A "Which body" section records
+  both; no organisation is linked, because no page read names that department as the Cyberspace Administration of
+  China. The Data Security Law's Article 6 was already described from the NPC's English text; nothing changed there.
+  Côte d'Ivoire (roadmaps #770 and #775): the three laws' scans that the ARTCI links were read as page images
+  (no text layer). Loi 2013-450's Article 46 gives the data protection authority's missions to the telecoms and ICT
+  regulator, so CI-ARTCI's governed-by edge rises to high. None of the three texts names a date of entry into force
+  (each says only that it will be published in the Journal officiel and executed as a law of the State), so their
+  start_date stays the date of the law; new discovery/unresolved.md row #291. Cameroon's Loi 2010-012 PDF on
+  antic.cm is damaged (no readable xref) and was not read. Records #867 as merged.
+prs: []
+outcome: in-progress

@@ -22,7 +22,7 @@ coverage: low
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-10-16"
+last_verified: "2026-11-28"
 previous_version: null
 successor: null
 
@@ -45,8 +45,8 @@ relationships:
   - type: governed-by
     target: CI-LOI-2013-450
     source: fact
-    evidence: "The data protection page (read 2026-10-17): 'En Côte d'Ivoire, cette protection est encadrée par la loi n°2013-450 du 19 juin 2013 portant protection des données à caractère personnel', and a news item of 3 August 2026 signs 'L'ARTCI, Autorité de Protection des Données Personnelles'."
-    confidence: medium
+    evidence: "The data protection page (read 2026-10-17): 'En Côte d'Ivoire, cette protection est encadrée par la loi n°2013-450 du 19 juin 2013 portant protection des données à caractère personnel', and a news item of 3 August 2026 signs 'L'ARTCI, Autorité de Protection des Données Personnelles'. The law's own text, read 2026-11-28 as the Journal officiel scan of 8 August 2013 that the ARTCI links, Article 46: 'Les missions de l'Autorité de protection des données à caractère personnel sont confiées à l'Autorité administrative indépendante en charge de la Régulation des Télécommunications et des Technologies de l'Information et de la Communication.' (roadmap #770)"
+    confidence: high
     valid_from: null
     valid_until: null
 
@@ -62,6 +62,11 @@ sources:
     url: "https://www.artci.ci/wp-content/uploads/2024/05/loi_2017_803.pdf"
     publisher: "ARTCI"
     accessed: "2026-11-23"
+  - title: "Loi n° 2013-450 du 19 juin 2013 relative à la protection des données à caractère personnel (Journal officiel, 8 août 2013)"
+    url: "https://www.artci.ci/wp-content/uploads/2024/05/loi_2013_450.pdf"
+    publisher: "ARTCI"
+    accessed: "2026-11-28"
+    note: "A scan without a text layer, read as page images: Article 46 gives the data protection authority's missions to this regulator."
   - title: "A propos de l'ARTCI"
     url: "https://artci.ci/a-propos-de-lartci/"
     publisher: "Autorité de Régulation des Télécommunications/TIC de Côte d'Ivoire"
@@ -89,4 +94,4 @@ sources:
 
 ## Relationships
 
-Part of [[CI]]; `governed-by` [[CI-LOI-2013-450]] (medium confidence: the page says the law frames protection and does not itself name the regulator as authority in a quoted sentence).
+Part of [[CI]]; `governed-by` [[CI-LOI-2013-450]] (high confidence since 2026-11-28: the law's Article 46 gives the data protection authority's missions to the telecoms and ICT regulator).
