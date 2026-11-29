@@ -19,7 +19,7 @@ coverage: low
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-11-23"
+last_verified: "2026-11-29"
 previous_version: null
 successor: null
 
@@ -45,11 +45,21 @@ sources:
     url: "https://www.tas.sr/wetgeving/"
     publisher: "TAS, Suriname"
     accessed: "2026-11-06"
+  - title: "Wet van 11 november 2004, houdende regels met betrekking tot voorzieningen voor telecommunicatie (Wet Telecommunicatievoorzieningen)"
+    url: "https://www.tas.sr/media/1104/wettelecom.pdf"
+    publisher: "Telecommunicatie Autoriteit Suriname (TAS)"
+    accessed: "2026-11-29"
+    note: "Read directly: Article 131 ('Zij treedt op een door de President te bepalen tijdstip in werking') and the date 'Gegeven te Paramaribo, de 11e november 2004'."
 ---
 
 # Wet Telecommunicatievoorzieningen (Suriname)
 
 > **Created 2026-11-06** (roadmap #476). Known from the regulator's listing; the text was not read.
+
+> **Entry into force looked for 2026-11-29** (roadmap #775), in the Act's text the TAS publishes, read directly: Article
+> 131(3), "Zij treedt op een door de President te bepalen tijdstip in werking"; given at Paramaribo on 11 November
+> 2004. The presidential decree fixing the date was not found, so `start_date` stays empty and `status` stays
+> `adopted`.
 
 ## Relationships
 

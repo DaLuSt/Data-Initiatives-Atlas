@@ -18,7 +18,7 @@ coverage: low
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-11-09"
+last_verified: "2026-11-29"
 previous_version: null
 successor: null
 
@@ -49,6 +49,11 @@ sources:
 # Telecommunications Act 2007 (Liberia)
 
 > **Created 2026-11-09** (roadmap #477). Read as text from a WTO copy.
+
+> **Entry into force looked for 2026-11-29** (roadmap #775), in the same WTO copy, read directly: section 2 defines the
+> "commencement date" as "the date on which this Act comes into force, as specified in Section 1 (2)", but the copy's
+> section 1 has only subsection (1), the short title. The commencement date is therefore not in the text read;
+> `start_date` stays empty and `status` stays `adopted`.
 
 ## Relationships
 
