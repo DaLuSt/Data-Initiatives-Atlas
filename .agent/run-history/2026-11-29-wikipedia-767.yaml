@@ -9,5 +9,5 @@ summary: >
   INTL-CONVENTION-108), confidence is at most medium; where Wikipedia alone supports it (DE-XRECHNUNG to XÖV, NL-PETRA,
   VA's Council of Europe observer status), confidence is low. A case-insensitive grep now finds no evidence string
   citing Wikipedia without the note. #768 closed. Records #882 as merged.
-prs: []
-outcome: in-progress
+prs: [883]
+outcome: merged

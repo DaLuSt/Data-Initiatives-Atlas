@@ -1,0 +1,12 @@
+date: "2026-11-29"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  Roadmap #482: South Sudan added. The National Communication Authority's own site (home, About, Policies &
+  Regulations) and the National Communication Act, 2012 (Act No. 24) it publishes were read directly (PDFs are served
+  from www-nca-gov-ss.filesusr.com). New: SS (anchor and index), SS-NCA (section 7 establishes it; governed-by the
+  Act, high) and SS-NATIONAL-COMMUNICATION-ACT-2012 (in force on the date of signature, which the text does not give,
+  so start_date is empty). discovery/unresolved.md row #250 updated (Syria's tra.gov.sy has no connection; Afghanistan's
+  and Palau's sites answer but were not read). OM-TELECOM-LAW-2002's description updated for today's date. #767
+  closed. Records #883 as merged.
+prs: []
+outcome: in-progress

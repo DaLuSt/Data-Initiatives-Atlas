@@ -7,8 +7,9 @@ alternative_names:
   - "Royal Decree 30/2002"
 description: >
   Oman's Telecommunications Regulation Law, issued as Royal Decree 30/2002, under which the Telecommunications Regulatory
-  Authority was established in 2002 to liberalise and develop telecommunications services. Known here only from the Authority's
-  About page; the law's text, its date and later amendments were not read. The English name is this session's rendering of the
+  Authority was established in 2002 to liberalise and develop telecommunications services. Known from the Authority's About page
+  and, for its date, from the decree's text on Qanoon.om (in force on publication, 17 March 2002); the law's body and
+  later amendments were not read. The English name is this session's rendering of the
   Arabic title, not an official one.
 
 level: national
