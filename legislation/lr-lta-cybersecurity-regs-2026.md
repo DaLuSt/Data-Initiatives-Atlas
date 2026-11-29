@@ -36,14 +36,14 @@ relationships:
   - type: implements
     target: LR-TELECOM-ACT-2007
     source: fact
-    evidence: "The regulation's section 1.1 (LiberLaw page, read 2026-11-09 through a summarising fetch tool): issued under Part III, Section 11 (1) (q) (w) and 11(2) of the Telecommunications Act 2007."
+    evidence: "The regulation's section 1.1 (LiberLaw page, read 2026-11-09 through a summarising fetch tool; re-read directly 2026-11-29, roadmap #768): '1.1 These Regulations have been developed by the Liberia Telecommunications Authority (LTA) pursuant to Part III, Section 11 (1) (q) (w) and 11(2) of the Telecommunications Act 2007'."
     confidence: high
     valid_from: null
     valid_until: null
   - type: applies-in
     target: LR
     source: fact
-    evidence: "The regulation's page on LiberLaw (read 2026-11-09 through a summarising fetch tool): LTA REG 0013 - 2026, signed 13 January 2026, issued under the Telecommunications Act 2007."
+    evidence: "The regulation's page on LiberLaw (read 2026-11-09 through a summarising fetch tool; re-read directly 2026-11-29, roadmap #768, 'DONE BY THE LIBERIA TELECOMMUNICATIONS AUTHORITY IN MONROVIA, LIBERIA ON THIS 13 DAY OF JANUARY 2026'): LTA REG 0013 - 2026, signed 13 January 2026, issued under the Telecommunications Act 2007."
     confidence: medium
     valid_from: null
     valid_until: null

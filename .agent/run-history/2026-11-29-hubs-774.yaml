@@ -9,5 +9,5 @@ summary: >
   34 national members, read 2026-11-28). After this, none of the 23 most-depended-on non-country entities is
   coverage: low, and related-to is 360 of 2,584 typed relationships (13.9 percent, from 15). #770 closed. Records #880
   as merged.
-prs: []
-outcome: in-progress
+prs: [881]
+outcome: merged

@@ -20,7 +20,7 @@ coverage: low
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-11-06"
+last_verified: "2026-11-29"
 previous_version: null
 successor: null
 
@@ -35,7 +35,7 @@ relationships:
   - type: part-of
     target: ST
     source: fact
-    evidence: "Scope anchor under metadata/relationship-types.md §2.3. AGER's home page and legislation page (read 2026-11-06 through a summarising fetch tool): created under Decreto-Lei n.º 14/2005 of 24 August; multisector regulator."
+    evidence: "Scope anchor under metadata/relationship-types.md §2.3. AGER's home page and legislation page (read 2026-11-06 through a summarising fetch tool): created under Decreto-Lei n.º 14/2005 of 24 August; multisector regulator. Re-read directly 2026-11-29 (roadmap #768): the legislation page lists '14/2005 - Criação e Estatutos da Autoridade Geral de Regulação (AGER)'; the date of 24 August is not on that page."
     confidence: high
     valid_from: null
     valid_until: null

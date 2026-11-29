@@ -35,7 +35,7 @@ relationships:
   - type: applies-in
     target: BZ
     source: fact
-    evidence: "The PUC's legal-mandate page (read 2026-11-06 through a summarising fetch tool): 'Public Utilities Commission Act, Chapter 223' and its revised editions."
+    evidence: "The PUC's legal-mandate page (read 2026-11-06 through a summarising fetch tool; re-read directly 2026-11-29, roadmap #768: the page lists 'Public Utilities Commission Act Chapter 223 Revised Edition 2003' and 'Revised Edition 2000'): 'Public Utilities Commission Act, Chapter 223' and its revised editions."
     confidence: medium
     valid_from: null
     valid_until: null

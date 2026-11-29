@@ -35,7 +35,7 @@ relationships:
   - type: applies-in
     target: BZ
     source: fact
-    evidence: "The PUC's legal-mandate page (read 2026-11-06 through a summarising fetch tool): the Act under telecommunications."
+    evidence: "The PUC's legal-mandate page (read 2026-11-06 through a summarising fetch tool): the Act under telecommunications. Re-read directly 2026-11-29 (roadmap #768): the page lists 'Telecommunications Act Chapter 229 Revised Edition 2020'."
     confidence: medium
     valid_from: null
     valid_until: null
