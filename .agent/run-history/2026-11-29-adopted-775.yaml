@@ -10,5 +10,5 @@ summary: >
   1(2) missing from the copy), SV-LEY-CIBERSEGURIDAD-2024 (text not in the Diario Oficial extract), and the active
   ST-LEI-03-2016 ('conformément à la Loi'). Also closed #501 and #446 (to row #233's per-record practice). Records
   #875 as merged.
-prs: []
-outcome: in-progress
+prs: [877]
+outcome: merged

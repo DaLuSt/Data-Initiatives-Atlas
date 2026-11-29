@@ -26,9 +26,9 @@ confidence: medium
 coverage: low
 verification: primary-source
 
-start_date: null
+start_date: 2018-05-23
 end_date: null
-last_verified: "2026-08-30"
+last_verified: "2026-11-29"
 previous_version: null
 successor: null
 
@@ -58,6 +58,11 @@ sources:
     url: "https://www.nis-2-directive.com/Transposition/Estonia.html"
     publisher: "nis-2-directive.com"
     accessed: "2026-08-30"
+  - title: "Küberturvalisuse seadus (RT I, 22.05.2018, 1), original text — Riigi Teataja API record"
+    url: "https://www.riigiteataja.ee/api/v1/akt/122052018001"
+    publisher: "Riigi Teataja (Estonian State Gazette)"
+    accessed: "2026-11-29"
+    note: "Read directly (JSON metadata): pealkiri 'Küberturvalisuse seadus', tekstiliik 'algtekst-terviktekst' (the original text), avaldamiseKuupaev 2018-05-21T21:00:00Z and kehtivuseAlgus 2018-05-22T21:00:00Z, that is 22 and 23 May 2018 in Estonian time (UTC+3)."
 ---
 
 # Küberturvalisuse seadus (Cybersecurity Act)
@@ -70,12 +75,16 @@ sources:
 > and an independent NIS2-transposition tracker that corroborates it in
 > detail.
 
+> **Date added 2026-11-29** (roadmap #775), from Riigi Teataja's own API, read directly. The Act's original text
+> (RT I, 22.05.2018, 1) was published on 22 May 2018 and its validity began on 23 May 2018 (the API gives
+> 2018-05-22T21:00:00Z, midnight in Estonian summer time). `start_date` is 23 May 2018, the original Act's entry into
+> force; the 2026 extension described below keeps its own `valid_from`.
+
 ## Description
 
-Estonia already had a Cybersecurity Act from **2018** — the exact
-enactment date was not confirmed by either source read this pass, so
-`start_date` records only the amendment that transposes NIS2, not the
-original 2018 law. Confirmed by reading `ria.ee`'s own news article
+Estonia already had a Cybersecurity Act from **2018**, in force since
+23 May 2018 (Riigi Teataja's API, read 2026-11-29); that is `start_date`.
+The NIS2 amendment is dated on its own edge. Confirmed by reading `ria.ee`'s own news article
 directly, the **amended** Act took effect in **January 2026**, described
 there as implementing the EU's [[EU-NIS2]] Directive into Estonian law
 rather than replacing the 2018 Act outright — corroborated independently
