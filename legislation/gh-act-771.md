@@ -19,7 +19,7 @@ coverage: low
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-10-16"
+last_verified: "2026-11-29"
 previous_version: null
 successor: null
 
@@ -49,6 +49,9 @@ sources:
 # Act 771 (Ghana, 2008)
 
 > **Created 2026-10-16** (roadmap #481, Ghana). Known from one sentence on NITA's About page; neither the Act's short title nor its text was read, so the name is a description, and **no date is recorded** beyond the month ("December 2008").
+
+> **Entry into force looked for 2026-11-29** (roadmap #775). nita.gov.gh answered 404 today and no official copy of the Act was found; `start_date`
+> stays empty.
 
 ## What is sourced
 

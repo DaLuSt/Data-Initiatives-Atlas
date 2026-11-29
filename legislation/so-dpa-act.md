@@ -21,7 +21,7 @@ coverage: low
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-10-09"
+last_verified: "2026-11-29"
 previous_version: null
 successor: null
 
@@ -50,6 +50,10 @@ sources:
 # Data Protection Act No. 005 (2023)
 
 > **Verified 2026-10-09 through the Authority's own site only.** The site links the Act as a PDF; the PDF was not read, so no date, article or content is recorded beyond what the site says. Secondary sources give conflicting signing dates (21 or 22 March 2023); that is recorded in `discovery/unresolved.md`.
+
+> **Entry into force looked for 2026-11-29** (roadmap #775). The authority's home page was re-read: it names "Data Protection Act No. 005 (2023)" and its
+> "Download PDF" link serves a 40-page scan in Somali (`soo_udbin_qaraar_gole.pdf`) with no text layer, which was not
+> read; the page gives no commencement date, so `start_date` stays empty.
 
 ## Description
 

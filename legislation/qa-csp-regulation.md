@@ -22,7 +22,7 @@ coverage: low
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-11-01"
+last_verified: "2026-11-29"
 previous_version: null
 successor: null
 
@@ -57,6 +57,9 @@ sources:
 # Regulation for Certification Service Providers (Qatar)
 
 > **Created 2026-11-01** (roadmap #473). From the Authority's pages only; the regulation's document and date were not opened. `status: adopted`; `start_date` is empty. The wording of the framework (qualified trust services, a trusted list, a trust mark) resembles the EU's eIDAS Regulation, but the pages do not say it is based on it, so no such edge is asserted.
+
+> **Entry into force looked for 2026-11-29** (roadmap #775). The CRA's Law and Regulations page was re-read; it gives no date from which the regulation
+> applies. `start_date` stays empty and `status` stays `adopted`.
 
 ## Relationships
 

@@ -1,0 +1,14 @@
+date: "2026-11-29"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  Roadmap #775, closing pass. Every law recorded as adopted with no start_date now says what was looked for: notes
+  added to KI-DIGITAL-GOVERNMENT-ACT-2023 (its text read: commencement date left blank), NI-LEY-1223, MZ-TELECOM-LAW-4-2016,
+  MZ-CYBERSECURITY-LAW-13-2026, CG-LAW-29-2019, FM-FSMTC-ACT-1981, BZ-PUC-ACT, BZ-TELECOMMUNICATIONS-ACT,
+  AE-TELECOM-LAW-3-2003, QA-CSP-REGULATION, SD-TELECOM-POST-ACT-2018 and MG-LAW-2005-023. Active legislation without a
+  date also gains a note where it had none: LR-LTA-CYBERSECURITY-REGS-2026 (in effect on publication, date not given),
+  CA-PRIVACY-ACT, GH-ACT-771, SC-DPA-2023 and SO-DPA-ACT. Tried and not read: the Somali Act's scan, Ghana's NITA
+  site, Canada's Justice Laws site, Nicaragua's TELCOR download, the UN Treaty Collection's later Convention 108
+  actions (JavaScript search), the Moroccan Bulletin officiel issue (not identified). Also opened PR #876 (CodeQL,
+  #773, waiting on the owner). Records #878 as merged.
+prs: []
+outcome: in-progress

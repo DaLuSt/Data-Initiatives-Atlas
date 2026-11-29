@@ -23,7 +23,7 @@ coverage: low
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-10-16"
+last_verified: "2026-11-29"
 previous_version: null
 successor: null
 
@@ -52,6 +52,9 @@ sources:
 # Data Protection Act, 2023 (Seychelles)
 
 > **Created 2026-10-16** (roadmap #474, Seychelles). Known from the Information Commission's own page; the Act's text (on gazette.sc, which returned a 403 to the agent) was not read, so no section is described and no start date is recorded.
+
+> **Entry into force looked for 2026-11-29** (roadmap #775). The Information Commission's data protection page answered with a JavaScript page whose
+> text could not be read, so no commencement date was found; `start_date` stays empty.
 
 ## What is sourced
 

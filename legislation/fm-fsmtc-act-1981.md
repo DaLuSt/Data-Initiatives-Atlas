@@ -19,7 +19,7 @@ coverage: low
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-11-23"
+last_verified: "2026-11-29"
 previous_version: null
 successor: null
 
@@ -50,6 +50,9 @@ sources:
 # FSM Telecommunications Corporation Act of 1981
 
 > **Created 2026-11-07** (roadmap #474). Known from the FSM Code through a summarising fetch tool.
+
+> **Entry into force looked for 2026-11-29** (roadmap #775). fsmlaw.org's FSM Code page answered 406 today; the chapter read
+> earlier (section 201 and the source note PL 2-10) gives no effective date. `start_date` stays empty and `status` stays `adopted`.
 
 ## Relationships
 

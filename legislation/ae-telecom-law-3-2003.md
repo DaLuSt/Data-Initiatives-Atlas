@@ -21,7 +21,7 @@ coverage: low
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-11-01"
+last_verified: "2026-11-29"
 previous_version: null
 successor: null
 
@@ -52,6 +52,9 @@ sources:
 # Federal Law by Decree No. (3) of 2003 (UAE Telecom Law)
 
 > **Created 2026-11-01**. Known from the Authority's own pages only; `status: adopted`, `start_date` empty (number and year only).
+
+> **Entry into force looked for 2026-11-29** (roadmap #775). The TDRA's regulations page was re-read; it gives no commencement date and links no
+> text of the law (the UAE legislation portal answers 403). `start_date` stays empty and `status` stays `adopted`.
 
 ## Relationships
 

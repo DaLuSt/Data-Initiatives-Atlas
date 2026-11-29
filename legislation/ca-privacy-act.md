@@ -19,7 +19,7 @@ coverage: low
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-10-11"
+last_verified: "2026-11-29"
 previous_version: null
 successor: null
 
@@ -49,6 +49,9 @@ sources:
 # Privacy Act (Canada)
 
 > **Created 2026-10-11** (roadmap #472, Canada). The Justice Laws Website's title page was read directly; the text of the sections was not.
+
+> **Entry into force looked for 2026-11-29** (roadmap #775). laws-lois.justice.gc.ca did not answer today, so the Act's assent and coming-into-force
+> notes were not read; `start_date` stays empty.
 
 ## What is sourced
 

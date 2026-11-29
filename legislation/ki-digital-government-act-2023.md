@@ -19,7 +19,7 @@ coverage: low
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-11-01"
+last_verified: "2026-11-29"
 previous_version: null
 successor: null
 
@@ -49,11 +49,20 @@ sources:
     url: "https://www.mict.gov.ki/sites/default/files/publications/Kiribati_Cybersecurity_Act_2026.pdf"
     publisher: "Ministry of Information, Communication and Transport (MICT), Kiribati"
     accessed: "2026-11-01"
+  - title: "Digital Government Act 2023 (Kiribati)"
+    url: "https://www.mict.gov.ki/sites/default/files/publications/Digital%20Government%20Act%202023.pdf"
+    publisher: "Ministry of Information, Communication and Transport (Kiribati)"
+    accessed: "2026-11-29"
+    note: "Read directly: the cover (Act number, assent date and commencement date left blank) and section 1 (short title)."
 ---
 
 # Digital Government Act 2023 (Kiribati)
 
 > **Created 2026-11-01** (roadmap #477). Known only by citation in two other Acts; `start_date` is empty. Its text should be read before anything further is said about the Digital Transformation Office.
+
+> **Entry into force looked for 2026-11-29** (roadmap #775). The Act's text on the Ministry's site
+> (`mict.gov.ki/.../Digital Government Act 2023.pdf`, 38 pages) was read directly: the cover leaves the Act number,
+> the assent date and the "Commencement date: ___ 2023" blank, and no section sets commencement. `start_date` stays empty and `status` stays `adopted`.
 
 ## Relationships
 
