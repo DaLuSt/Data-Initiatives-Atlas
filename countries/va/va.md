@@ -35,8 +35,8 @@ relationships:
   - type: related-to
     target: INTL-COE
     source: fact
-    evidence: "Confirmed by reading Wikipedia's 'Council of Europe' article directly (2026-08-27), after coe.int itself proved genuinely, domain-wide bot-walled (403) on every path tried: the article explicitly lists the Holy See/Vatican as a 'Council observer' rather than a member state, distinct from the 46-member table in the companion 'Member states of the Council of Europe' article, also read directly, which does not include it. ISO's OBP is also confirmed blocked (403). Anchor edge recording observer status, not membership."
-    confidence: high
+    evidence: "Confirmed by reading Wikipedia's 'Council of Europe' article directly (2026-08-27), after coe.int itself proved genuinely, domain-wide bot-walled (403) on every path tried: the article explicitly lists the Holy See/Vatican as a 'Council observer' rather than a member state, distinct from the 46-member table in the companion 'Member states of the Council of Europe' article, also read directly, which does not include it. ISO's OBP is also confirmed blocked (403). Anchor edge recording observer status, not membership. Roadmap #767: this rests on Wikipedia alone and is unconfirmed from a primary source while coe.int stays blocked, so confidence is low."
+    confidence: low
     valid_from: null
     valid_until: null
 

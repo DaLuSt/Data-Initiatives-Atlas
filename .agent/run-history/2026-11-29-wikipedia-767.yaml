@@ -1,0 +1,13 @@
+date: "2026-11-29"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  Roadmap #767, the last 24 relationship evidence strings that cited Wikipedia without a #767 note. Each now says what
+  the claim rests on: where a primary source is also cited (Argentina's and Uruguay's approval laws, Morocco's data
+  protection authority, Légifrance for Tracfin and the DGSI, nictiz.nl, PL-COI's page), Wikipedia is labelled a
+  secondary pointer and the Wikipedia-only details are marked unconfirmed; where only Wikipedia and news support it
+  (the Convention 108 ratifications of Cabo Verde, Mauritius, Mexico, Senegal and Tunisia, and six edges on
+  INTL-CONVENTION-108), confidence is at most medium; where Wikipedia alone supports it (DE-XRECHNUNG to XÖV, NL-PETRA,
+  VA's Council of Europe observer status), confidence is low. A case-insensitive grep now finds no evidence string
+  citing Wikipedia without the note. #768 closed. Records #882 as merged.
+prs: []
+outcome: in-progress

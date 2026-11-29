@@ -38,8 +38,8 @@ relationships:
   - type: based-on
     target: NL-NORA
     source: fact
-    evidence: "Confirmed by reading nl.wikipedia.org's own 'Nederlandse Overheid Referentie Architectuur' article directly (2026-08-27): NORA has spawned sector-specific daughter architectures, and 'PETRA (Provinciale Referentie Architectuur) provides the foundation for the architecture of provinces' — alongside GEMMA for municipalities, WILMA for water authorities, and RORA (which the same article states has 'since 2024' replaced the earlier EAR) for central government. These stand to NORA as NORA stands to the European Interoperability Reference Architecture (EIRA) — hierarchical implementations of broader principles."
-    confidence: medium
+    evidence: "Confirmed by reading nl.wikipedia.org's own 'Nederlandse Overheid Referentie Architectuur' article directly (2026-08-27): NORA has spawned sector-specific daughter architectures, and 'PETRA (Provinciale Referentie Architectuur) provides the foundation for the architecture of provinces' — alongside GEMMA for municipalities, WILMA for water authorities, and RORA (which the same article states has 'since 2024' replaced the earlier EAR) for central government. These stand to NORA as NORA stands to the European Interoperability Reference Architecture (EIRA) — hierarchical implementations of broader principles. Roadmap #767: this rests on Wikipedia alone and is unconfirmed from a primary source, so confidence is low."
+    confidence: low
     valid_from: null
     valid_until: null
   - type: maintained-by
