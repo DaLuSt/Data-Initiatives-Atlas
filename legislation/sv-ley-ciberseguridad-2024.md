@@ -19,7 +19,7 @@ coverage: low
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-11-08"
+last_verified: "2026-11-29"
 previous_version: null
 successor: null
 
@@ -50,6 +50,11 @@ sources:
 # Law on Cybersecurity and Information Security (El Salvador)
 
 > **Created 2026-11-08** (roadmap #475). Known from the Diario Oficial's sumario and the personal data Law's references; its text was not read.
+
+> **Entry into force looked for 2026-11-29** (roadmap #775). The copy of Diario Oficial No. 219 (Tomo 445, 15 November
+> 2024) on the Ministry of Finance portal is an extract that holds only Decreto No. 144, the personal data law
+> ([[SV-LEY-PDP-2024]]); the sumario lists this law as Decreto No. 143, but its text and its entry-into-force article
+> are not in the extract. `start_date` stays empty and `status` stays `adopted` until the text is read.
 
 ## Relationships
 
