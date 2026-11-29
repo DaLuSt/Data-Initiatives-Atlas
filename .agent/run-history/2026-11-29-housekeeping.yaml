@@ -1,0 +1,8 @@
+date: "2026-11-29"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  Housekeeping: records #876 (CodeQL code scanning, merged by the owner; its first runs on main succeeded) and #886
+  (the 25 base country anchors from Wikipedia) as merged. Left on roadmap #773 for the owner: pinning actions by
+  commit, a shared composite action for the LinkedIn workflows, and a leaner decide job in linkedin-ideas.yml.
+prs: []
+outcome: in-progress
