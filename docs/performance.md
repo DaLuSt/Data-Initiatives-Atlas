@@ -63,15 +63,15 @@ each country add more over time.
 
 | Measure | Budget | Now |
 |---|---|---|
-| First graph, Slow 4G + 4x CPU | 5 s | 3.5 s (overview, 1,032 entities, 2026-10-24) |
-| `graph.json`, gzipped | 250 KB | 130 KB |
-| `details.json`, gzipped | 1 MB | 537 KB |
-| Page + scripts + `graph.json`, gzipped | 450 KB | 314 KB |
+| First graph, Slow 4G + 4x CPU | 5 s | 3.8 s (overview, 1,350 entities, 2026-11-29) |
+| `graph.json`, gzipped | 250 KB | 163 KB |
+| `details.json`, gzipped | 1 MB | 679 KB |
+| Page + scripts + `graph.json`, gzipped | 450 KB | 347 KB |
 
 The three size lines are enforced by `TestLoadBudget` in
-`tools/test_build_graph.py`; they fail at about twice today's size. The time
-line is not a CI check (timings depend on the machine); re-measure with
-`tools/measure_load.mjs` at each further 250 entities (last done at 1,032 on 2026-10-24; next at about 1,250).
+`tools/test_build_graph.py`; they were set at about twice the sizes of 2026-10, and on 2026-11-29 the
+sizes stand at 65–77% of them. The time line is not a CI check (timings depend on the machine); re-measure with
+`tools/measure_load.mjs` at each further 250 entities (last done at 1,350 on 2026-11-29; next at about 1,600).
 
 **The time budget is met, with little room** (written at 855 entities; the overview of 2026-10-16 below moved the first graph from 4.7 s to about 3.3 s, and 1,032 entities measure 3.5 s). The size budget leaves room to
 double, but reading the table above, the time budget is reached at about 1,000
@@ -119,6 +119,15 @@ Same machine and method as above, median of 3, the overview as the default: **0.
 4x CPU slowdown (`details.json` arrived at 0.8 s and 6.5 s). Gzipped: `graph.json` 130 KB, `details.json` 537 KB, the page and its
 scripts 183 KB (314 KB with `graph.json`). Entities grew 14% since 902 (2026-10-16) and the first graph 6% (3.3 s to 3.5 s), because the
 overview grows with the number of bodies and countries, not with every entity. The budget of 5 s still has 1.5 s of room.
+
+### Re-measured at 1,350 entities and 195 countries (2026-11-29)
+
+Re-run for roadmap #508 once every UN member state had an anchor. Median of 3, `tools/measure_load.mjs`, in a cloud
+container (not the machine of the earlier runs, so compare trends, not tenths): the overview's first graph took **0.5 s**
+unthrottled and **3.8 s** on Slow 4G with the 4x CPU slowdown (`details.json` arrived at 0.7 s and 7.4 s); every entity
+(`#all=1`) took **4.5 s** (`details.json` at 8.1 s). Gzipped: `graph.json` 163 KB, `details.json` 679 KB, the page and its
+scripts with `graph.json` 347 KB. Entities grew 31% since 2026-10-24 and the overview's first graph about 9% (3.5 s to
+3.8 s), so the 5 s budget still has about 1.2 s of room; of the size budgets the first-graph path is the closest, at 77%.
 
 ## What to do when the budget is missed
 

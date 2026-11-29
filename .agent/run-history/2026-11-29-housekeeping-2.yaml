@@ -1,0 +1,15 @@
+date: "2026-11-29"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  Housekeeping after the country-slice PRs (#888-#893). The README claimed all 1,350 entities were primary-source;
+  25 are the unverified Wikipedia anchors, so tools/update_counts.py now counts entities by their verification value
+  and writes "1,325 of 1,350" (with a test, and an error if a search-only entity ever appears while the README says
+  none does). The README also gains an `unverified` bullet, a line that every UN member state now has an anchor, and
+  the missing workflows (codeql, linkedin-page-post, linkedin-ideas), tools (build_layout, build_og_image,
+  linkedin_ideas), site/og-image.png and docs/repo-scan-2026-11.md in its tree. state.yaml's C10 note updated. Load time
+  re-measured for roadmap #508 (overview 3.8 s on Slow 4G + 4x CPU at 1,350 entities; sizes 65-77% of budget), recorded
+  in docs/performance.md. Issues: country groups #477 and #479 closed as complete; #473-#483 bodies updated (the 17
+  Wikipedia anchors still without a sourced entity are unticked); #451 retitled and given a status. Records #893 as
+  merged.
+prs: []
+outcome: in-progress
