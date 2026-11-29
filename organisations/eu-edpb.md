@@ -20,12 +20,12 @@ region: EU
 
 status: active
 confidence: medium
-coverage: low
+coverage: medium
 verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-08-28"
+last_verified: "2026-11-29"
 previous_version: null
 successor: null
 
@@ -69,6 +69,11 @@ sources:
     url: "https://gdpr-info.eu/art-68-gdpr/"
     publisher: "gdpr-info.eu (Intersoft Consulting)"
     accessed: "2026-08-28"
+  - title: "Regulation (EU) 2016/679 (General Data Protection Regulation), OJ L 119, 4.5.2016, p. 1"
+    url: "https://publications.europa.eu/resource/celex/32016R0679"
+    publisher: "Publications Office of the European Union"
+    accessed: "2026-11-29"
+    note: "Read directly (XHTML): Articles 63 to 68, 70 and 94."
 ---
 
 # European Data Protection Board (EDPB)
@@ -113,9 +118,19 @@ of that verification. Nothing about those five edges is changed here; they
 remain recorded on the national entities per the batch's file-ownership
 rule.
 
-`coverage: low`: the Board's guidelines catalogue, the consistency
-mechanism procedure, and the details of enforcement coordination under
-Articles 63–67 were not researched this pass.
+**Deepened 2026-11-29 (roadmap #774)**, from the GDPR's own text (CELLAR, CELEX 32016R0679, read directly):
+
+- **Establishment and membership (Article 68):** "hereby established as a body of the Union and shall have legal
+  personality", represented by its Chair, and composed of the head of one supervisory authority of each Member State
+  and of the European Data Protection Supervisor.
+- **The consistency mechanism (Articles 63–67):** the Board issues opinions on draft decisions of supervisory
+  authorities (Article 64), adopts binding decisions to resolve disputes between them (Article 65), can act under an
+  urgency procedure (Article 66), and the Commission may specify the electronic exchange of information (Article 67).
+- **Tasks (Article 70(1)):** "The Board shall ensure the consistent application of this Regulation", among other
+  things by monitoring its application in the cases of Articles 64 and 65 and by advising the Commission.
+- **Predecessor (Article 94(2)):** references to the Article 29 Working Party are read as references to the Board.
+
+`coverage` moves from `low` to `medium`. The Board's guidelines catalogue is still not described.
 
 ## Relationships
 

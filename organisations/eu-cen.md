@@ -20,12 +20,12 @@ region: EU
 
 status: active
 confidence: medium
-coverage: low
+coverage: medium
 verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-08-28"
+last_verified: "2026-11-29"
 previous_version: null
 successor: null
 
@@ -51,6 +51,11 @@ sources:
     url: "https://www.cencenelec.eu/european-standardization/european-standards/"
     publisher: "CEN-CENELEC"
     accessed: "2026-08-28"
+  - title: "CEN Community — list of national members"
+    url: "https://standards.cencenelec.eu/dyn/www/f?p=CEN:5"
+    publisher: "CEN-CENELEC"
+    accessed: "2026-11-28"
+    note: "Read directly: the national members, one per country, 34 in all."
 ---
 
 # CEN (European Committee for Standardisation)
@@ -111,6 +116,15 @@ It is now [[EU-REG-1025-2012]], created on 2026-08-21 together with
 [[EU-REG-223-2009]] — the other statutory base the Atlas had been describing
 without modelling — so that the pair closes in one move. The `applies-to`
 edges live on the regulation, which is the instrument doing the recognising.
+
+## National members, read 2026-11-28 (roadmap #774)
+
+CEN's own list of national members (https://standards.cencenelec.eu/dyn/www/f?p=CEN:5), read directly, has **34** members, one per country:
+Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary,
+Iceland, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, the Netherlands, Norway, Poland, Portugal, the Republic
+of North Macedonia, Romania, Serbia, Slovakia, Slovenia, Spain, Sweden, Switzerland, Türkiye and the United Kingdom. The national bodies the Atlas models carry `participates-in` edges to this entity, each checked by name against
+the list on 2026-11-28 (roadmap #501). `coverage` moves from `low` to `medium`; the technical-committee structure is
+still not described.
 
 ## Relationships
 

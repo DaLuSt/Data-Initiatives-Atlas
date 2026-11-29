@@ -19,12 +19,12 @@ region: EU
 status: active
 rank: ordinary
 confidence: low
-coverage: low
+coverage: medium
 verification: primary-source
 
 start_date: 2023-01-16
 end_date: null
-last_verified: "2026-11-17"
+last_verified: "2026-11-29"
 previous_version: EU-NIS
 successor: null
 
@@ -261,6 +261,27 @@ eighteen named sectors, since the Atlas groups a few pairs (Banking with
 Financial market infrastructure; Drinking water with Waste water; the
 three digital/ICT sectors) under one domain rather than distinguishing
 them where no Atlas entity yet needs the finer split.
+
+## Annexes and authorities, read 2026-11-29 (roadmap #774)
+
+The Directive's own text (Publications Office, CELEX 32022L2555, XHTML; OJ L 333 of 27.12.2022, p. 80) was read
+directly, including the annexes that `eur-lex.europa.eu` would not serve earlier:
+
+- **Annex I, "Sectors of high criticality"**, eleven sectors: energy, transport, banking, financial market
+  infrastructures, health, drinking water, waste water, digital infrastructure, ICT service management
+  (business-to-business), public administration and space. **Annex II, "Other critical sectors"**, seven: postal and
+  courier services, waste management, chemicals, food, manufacturing, digital providers and research. Both lists
+  match the corroborated lists above.
+- **Essential and important entities (Article 3):** the annexes are not themselves the two tiers. Essential entities
+  are, among others, "entities of a type referred to in Annex I which exceed the ceilings for medium-sized
+  enterprises", plus named types regardless of size (qualified trust service providers, top-level domain registries
+  and DNS service providers) and public administration entities; the other covered entities are important entities.
+  "Essential (Annex I)" and "important (Annex II)" above are therefore a simplification.
+- **Authorities (Articles 8 and 10):** each Member State "shall designate or establish one or more competent
+  authorities responsible for cybersecurity and for the supervisory tasks referred to in Chapter VII", and a single
+  point of contact; and "one or more CSIRTs", which may sit within a competent authority.
+
+`coverage` moves from `low` to `medium`; the country-by-country transposition detail is still partial.
 
 ## Scope note
 

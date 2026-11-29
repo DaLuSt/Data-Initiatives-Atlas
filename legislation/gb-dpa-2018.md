@@ -17,11 +17,11 @@ region: null
 status: active
 rank: ordinary
 confidence: medium
-coverage: low
+coverage: medium
 verification: primary-source
 start_date: 2018-05-23
 end_date: null
-last_verified: "2026-11-17"
+last_verified: "2026-11-29"
 previous_version: null
 successor: null
 
@@ -67,6 +67,11 @@ sources:
     url: "https://www.legislation.gov.uk/uksi/2018/625/regulation/2/made"
     publisher: "The National Archives (legislation.gov.uk)"
     accessed: "2026-11-17"
+  - title: "Data Protection Act 2018 — table of contents (current text)"
+    url: "https://www.legislation.gov.uk/ukpga/2018/12/contents"
+    publisher: "The National Archives (legislation.gov.uk)"
+    accessed: "2026-11-29"
+    note: "Read directly (data.xml): the seven Parts and the 23 Schedules with their part titles."
 ---
 
 # Data Protection Act 2018
@@ -123,6 +128,15 @@ services' own entities ([[GB-MI5]], [[GB-SIS]], [[GB-GCHQ]]). The Act's
 broader structure beyond Part 4 — the general and law-enforcement
 processing regimes, most of what makes the Act long — was still not read
 this pass, so `coverage: low` stands.
+
+**Deepened 2026-11-29 (roadmap #774).** The Act's table of contents on legislation.gov.uk (current text, read
+directly as data.xml) gives its structure: **Part 1** Preliminary; **Part 2** General processing; **Part 3** Law
+enforcement processing; **Part 4** Intelligence services processing; **Part 5** The Information Commission (the
+title as amended); **Part 6** Enforcement; **Part 7** Supplementary and final provision; and 23 Schedules, among them
+the conditions for sensitive processing (Schedule 1), the exemptions and restrictions under Articles 6(3) and 23(1)
+of the UK GDPR (Schedules 2 to 4), and the transitional provision (Schedule 20). So the general, law-enforcement and
+intelligence-services regimes sit in Parts 2, 3 and 4 respectively; Part 4 is quoted above. `coverage` moves to
+`medium`; the contents of Parts 2 and 3 are still not described.
 
 ## Relationships
 
