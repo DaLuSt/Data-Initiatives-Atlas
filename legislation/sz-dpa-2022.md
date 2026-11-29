@@ -14,13 +14,13 @@ level: national
 country: SZ
 region: null
 
-status: adopted
+status: active
 confidence: medium
 coverage: low
 verification: primary-source
-start_date: null
+start_date: 2022-03-04
 end_date: null
-last_verified: "2026-11-01"
+last_verified: "2026-11-29"
 previous_version: null
 successor: null
 
@@ -38,7 +38,7 @@ relationships:
     source: fact
     evidence: "The EDPA home page (read directly 2026-11-01): 'The Eswatini Data Protection Authority (EDPA) is charged with the mandate to administer and foster compliance under the Data Protection Act, 2022.' The Act's text was not read."
     confidence: medium
-    valid_from: null
+    valid_from: 2022-03-04
     valid_until: null
 
 sources:
@@ -46,11 +46,21 @@ sources:
     url: "https://www.edpa.org.sz/"
     publisher: "Eswatini Communications Commission (ESCCOM)"
     accessed: "2026-11-01"
+  - title: "The Data Protection Act, 2022 (Act No. 5 of 2022), Eswatini Government Gazette Extraordinary Vol. LX No. 41, 4 March 2022"
+    url: "https://esccom.org.sz/wp-content/uploads/2026/02/DATA-PROTECTION-ACT.pdf"
+    publisher: "Eswatini Communications Commission (ESCCOM)"
+    accessed: "2026-11-29"
+    note: "Read directly: the Gazette header (Mbabane, Friday, March 4th 2022, No. 41) and section 1(2), 'This Act shall come into operation on the date of publication in the Gazette.' The assent date is left blank in this copy."
 ---
 
 # Data Protection Act, 2022 (Eswatini)
 
 > **Created 2026-11-01** (roadmap #478). Known from the authority's pages; `start_date` is empty. Search results mention Act No. 5 of 2022, signature on 4 March 2022 and enforcement from September 2025; none of that was seen on a page the agent could read.
+
+> **Entry into force read 2026-11-29** (roadmap #775), in the Gazette copy ESCCOM publishes, read directly: section 1(2),
+> "This Act shall come into operation on the date of publication in the Gazette", and the issue is the Government
+> Gazette Extraordinary, Vol. LX No. 41, of Friday 4 March 2022. `start_date` is 4 March 2022 and `status` is now
+> `active`. The enforcement date in September 2025 that search results mention was not seen on a readable page.
 
 ## Relationships
 

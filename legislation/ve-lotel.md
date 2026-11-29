@@ -19,7 +19,7 @@ coverage: low
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-11-23"
+last_verified: "2026-11-29"
 previous_version: null
 successor: null
 
@@ -45,11 +45,21 @@ sources:
     url: "https://conatel.gob.ve/leyes/"
     publisher: "CONATEL, Venezuela"
     accessed: "2026-11-06"
+  - title: "Ley Orgánica de Telecomunicaciones (Gaceta Oficial Nº 39.610, 7 de febrero de 2011)"
+    url: "https://conatel.gob.ve/wp-content/uploads/2024/08/Ley-Organica-de-Telecomunicaciones-LOTEL.pdf"
+    publisher: "Comisión Nacional de Telecomunicaciones (CONATEL)"
+    accessed: "2026-11-29"
+    note: "Read directly: the header 'Publicada en Gaceta Oficial Nº 39.610, del 7 de febrero de 2011'. The final provisions and the promulgation text are garbled in the PDF's text layer and could not be read."
 ---
 
 # Ley Orgánica de Telecomunicaciones (Venezuela)
 
 > **Created 2026-11-06** (roadmap #481). Known from the regulator's listing; no number, date or text was read.
+
+> **Entry into force looked for 2026-11-29** (roadmap #775), in the text CONATEL publishes: its header reads "Publicada en
+> Gaceta Oficial Nº 39.610, del 7 de febrero de 2011" (the reformed text), but the final provisions and the
+> promulgation text are garbled in the PDF's text layer, so no entry-into-force article was read. `start_date` stays
+> empty and `status` stays `adopted`.
 
 ## Relationships
 

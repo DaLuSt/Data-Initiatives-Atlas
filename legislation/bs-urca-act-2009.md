@@ -11,13 +11,13 @@ level: national
 country: BS
 region: null
 
-status: adopted
+status: active
 confidence: high
 coverage: low
 verification: primary-source
-start_date: null
+start_date: 2009-08-01
 end_date: null
-last_verified: "2026-11-01"
+last_verified: "2026-11-29"
 previous_version: null
 successor: null
 
@@ -35,7 +35,7 @@ relationships:
     source: fact
     evidence: "URCA's Governance page (read directly 2026-11-01): 'In 2009, The Bahamas adopted a new regulatory regime for electronic communications with the enactment of three (3) key pieces of legislation. The Communications Act of 2009, the Utilities Regulation and Competition Authority (URCA) Act of 2009, and the Utilities Appeal Tribunal (UAT) Act of 2009.' Whether later amendments are consolidated was not read."
     confidence: high
-    valid_from: null
+    valid_from: 2009-08-01
     valid_until: null
 
 sources:
@@ -43,11 +43,21 @@ sources:
     url: "https://urcabahamas.bs/about/governance/"
     publisher: "Utilities Regulation and Competition Authority (URCA), the Bahamas"
     accessed: "2026-11-01"
+  - title: "Utilities Regulation and Competition Authority Act, 2009"
+    url: "https://www.urcabahamas.bs/wp-content/uploads/2016/08/URCA-Act-2009.pdf"
+    publisher: "Utilities Regulation and Competition Authority (URCA), The Bahamas"
+    accessed: "2026-11-29"
+    note: "Read directly: the header, '[Assent – 15th June, 2009]' and '[Commencement – 1st August 2009] S.I. 75/2009', and section 3(1), which establishes URCA."
 ---
 
 # Utilities Regulation and Competition Authority (URCA) Act, 2009 (the Bahamas)
 
 > **Created 2026-11-01** (roadmap #479). One page read; `start_date` is empty (year only).
+
+> **Entry into force read 2026-11-29** (roadmap #775), in the Act's text as URCA publishes it, read directly: "[Assent –
+> 15th June, 2009]" and "[Commencement – 1st August 2009] S.I. 75/2009". `start_date` is 1 August 2009 and `status`
+> is now `active`. Section 3(1): "A public authority called the Utilities Regulation and Competition Authority
+> ('URCA') is hereby established."
 
 ## Relationships
 

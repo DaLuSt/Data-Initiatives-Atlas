@@ -15,13 +15,13 @@ level: national
 country: OM
 region: null
 
-status: adopted
+status: active
 confidence: medium
 coverage: low
 verification: primary-source
-start_date: null
+start_date: 2002-03-17
 end_date: null
-last_verified: "2026-11-01"
+last_verified: "2026-11-29"
 previous_version: null
 successor: null
 
@@ -39,7 +39,7 @@ relationships:
     source: fact
     evidence: "The Authority's About page (read directly 2026-11-01, Arabic): 'تأسست عام 2002 بموجب قانون تنظيم الاتصالات (المرسوم السلطاني 30/2002) لتحرير وتطوير خدمات الاتصالات' (established in 2002 under the Telecommunications Regulation Law, Royal Decree 30/2002, to liberalise and develop telecommunications services). Later amendments were not read."
     confidence: medium
-    valid_from: null
+    valid_from: 2002-03-17
     valid_until: null
 
 sources:
@@ -47,11 +47,22 @@ sources:
     url: "https://www.tra.gov.om/about"
     publisher: "Telecommunications Regulatory Authority (TRA), Oman"
     accessed: "2026-11-01"
+  - title: "مرسوم سلطاني رقم ٣٠ / ٢٠٠٢ بإصدار قانون تنظيم الاتصالات (Royal Decree 30/2002 issuing the Telecommunications Regulation Law)"
+    url: "https://qanoon.om/p/2002/rd2002030/"
+    publisher: "Qanoon.om"
+    accessed: "2026-11-29"
+    note: "Read directly (Arabic): Article 4 of the decree, 'ينشر هذا المرسوم في الجريدة الرسمية ويعمل به اعتبارا من تاريخ نشره'; issued 12 March 2002; the closing note, published in Official Gazette No. 715 of 17/3/2002."
 ---
 
 # Telecommunications Regulation Law (Oman)
 
 > **Created 2026-11-01** (roadmap #483). Known from one sentence of the Authority's Arabic About page. `status: adopted`; `start_date` is empty: the page gives the decree's number and year only. The Authority's legal framework page lists 19 laws, of which none was opened.
+
+> **Entry into force read 2026-11-29** (roadmap #775), on Qanoon.om, read directly in Arabic. Article 4 of Royal Decree
+> 30/2002 says the decree is published in the Official Gazette and applies from the date of its publication; it was
+> issued on 12 March 2002 and, by the page's closing note, published in Official Gazette No. 715 of 17 March 2002.
+> `start_date` is 17 March 2002 and `status` is now `active`. (Qanoon.om is a legislation portal that reproduces the
+> Gazette texts; the Gazette itself was not read.)
 
 ## Relationships
 
