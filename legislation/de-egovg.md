@@ -27,7 +27,7 @@ coverage: medium
 verification: primary-source
 start_date: "2013-08-01"
 end_date: null
-last_verified: "2026-08-22"
+last_verified: "2026-11-29"
 previous_version: null
 successor: null
 
@@ -138,3 +138,10 @@ the package that amended it, and from the entities that name it here.
 
 Listed in frontmatter, including the consolidated text on Gesetze im
 Internet and the FITKO's own architecture-compass page.
+
+## Which body (roadmap #770), 2026-11-29
+
+The Act, read on gesetze-im-internet.de on 2026-11-29, names no supervising body: its duties fall on each federal
+authority. It gives the [[DE-BMI]] ordinance-making powers (for example § 2a, the central seal service) and requires
+the implementation of the [[DE-IT-PLANUNGSRAT]]'s standardisation decisions (§ 10). Neither is a body that keeps or
+enforces the Act, so no edge is drawn.

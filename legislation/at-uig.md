@@ -25,7 +25,7 @@ coverage: low
 verification: primary-source
 start_date: 1993-07-01
 end_date: null
-last_verified: "2026-11-28"
+last_verified: "2026-11-29"
 previous_version: null
 successor: null
 
@@ -79,6 +79,11 @@ sources:
 ## Description
 
 Goal, § 1: "die Information der Öffentlichkeit über die Umwelt", by guaranteeing the right of access to environmental information held by the obliged bodies and promoting its systematic availability and dissemination, preferably electronically. Original act BGBl. Nr. 495/1993; amended, among others, by BGBl. I Nr. 6/2005 (for Directive 2003/4/EC), BGBl. I Nr. 95/2015 and BGBl. I Nr. 74/2018. EUR-Lex lists 15 Austrian measures for the Directive, mostly Länder acts; none of those is modelled.
+
+## Which body (roadmap #770), 2026-11-29
+
+The sources read put the duty to give access on each body the Act obliges and name no supervising body, so none is
+linked.
 
 ## Relationships
 

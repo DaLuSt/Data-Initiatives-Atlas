@@ -23,7 +23,7 @@ coverage: low
 verification: primary-source
 start_date: null
 end_date: 2026-10-06
-last_verified: "2026-11-08"
+last_verified: "2026-11-29"
 previous_version: null
 successor: null
 
@@ -89,6 +89,11 @@ an absence, not a statement: the Congreso's own file page, which would say the s
 ## Content, from the explanatory memorandum
 
 The memorandum describes a law of forty-one articles in five chapters, two additional provisions, one repealing provision and eight final provisions. Article 1 gives its object: to adapt Spanish law to Regulation (EU) 2024/1689, by regulating the governance and supervision regime through the designation of the national competent authorities (the Regulation's article 70.1 requires at least one notifying authority and one market surveillance authority), and further matters listed in that article. The memorandum also recalls the statute of the Agencia Española de Supervisión de Inteligencia Artificial ([[ES-AESIA]]), Real Decreto 729/2023, and the sandbox Real Decreto 817/2023. Which authority the bill designates for which role was not read.
+
+## Which body (roadmap #770), 2026-11-29
+
+The bill would have designated the national competent authorities under the AI Act; its memorandum recalls the
+statute of [[ES-AESIA]]. It lapsed without becoming law, so no body is `governed-by` it.
 
 ## Relationships
 

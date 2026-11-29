@@ -27,7 +27,7 @@ verification: primary-source
 
 start_date: 2026-08-15
 end_date: null
-last_verified: "2026-09-05"
+last_verified: "2026-11-29"
 previous_version: null
 successor: null
 
@@ -102,6 +102,11 @@ critical entity designated under the Wwke **automatically becomes an
 essential entity** under the Cyberbeveiligingswet, making physical
 resilience (Wwke) and digital/cyber resilience (Cbw) complementary,
 sector-linked obligations rather than two independent regimes.
+
+## Which body (roadmap #770), 2026-11-29
+
+The sources read say significant incidents are reported to "a competent authority combining the responsible
+ministry and a supervisor", by sector; no single body is named, so none is linked.
 
 ## Relationships
 

@@ -30,7 +30,7 @@ verification: primary-source
 
 start_date: 2015-12-28
 end_date: null
-last_verified: "2026-08-26"
+last_verified: "2026-11-29"
 previous_version: null
 successor: null
 
@@ -151,6 +151,10 @@ For this reason **no `implements-requirement-from` edge to
 [[EU-OPEN-DATA-DIRECTIVE]] is asserted from France.** The comparison matrix
 in the graph viewer will show France with an `applies-in` edge and no
 national implementer on that row. That is the finding, not a gap.
+
+## Which body (roadmap #770), 2026-11-29
+
+The sources read name no supervising body, so none is linked.
 
 ## Relationships
 

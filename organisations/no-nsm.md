@@ -28,7 +28,7 @@ coverage: medium
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-09-13"
+last_verified: "2026-11-29"
 previous_version: null
 successor: null
 
@@ -41,6 +41,7 @@ related_entities:
   - NO-SIKKERHETSLOVEN
   - NO-ETTERRETNINGSTJENESTEN
   - NO-PST
+  - NO-FOREBYGGENDE-SIKKERHETSTJENESTE-1998
 relationships:
   - type: part-of
     target: "NO"
@@ -56,6 +57,13 @@ relationships:
     confidence: high
     valid_from: 2019-01-01
     valid_until: null
+  - type: governed-by
+    target: NO-FOREBYGGENDE-SIKKERHETSTJENESTE-1998
+    source: fact
+    evidence: "The Act's own Chapter 3 ('Nasjonal sikkerhetsmyndighet'), read directly on lovdata.no and recorded on NO-FOREBYGGENDE-SIKKERHETSTJENESTE-1998: it defined the authority's operational role (coordinating preventive security measures, monitoring the security situation, supervising organisations' compliance, access rights under §§ 8–10). The Act presumes the authority exists rather than creating it, so valid_from is left empty; it ends with the Act's repeal on 1 January 2019, when NO-SIKKERHETSLOVEN took over (roadmap #770)."
+    confidence: high
+    valid_from: null
+    valid_until: 2019-01-01
 
 sources:
   - title: "Dette er NSM"

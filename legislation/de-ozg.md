@@ -28,7 +28,7 @@ verification: primary-source
 
 start_date: 2017-08-18
 end_date: null
-last_verified: "2026-10-01"
+last_verified: "2026-11-29"
 previous_version: null
 successor: null
 
@@ -161,6 +161,11 @@ single entity with the amendment recorded as a fact in the body (the Atlas
 still has no amendment-lineage relationship type — see [[DE-NIS2UMSUCG]]),
 but its own entry-into-force date and its own stated rationale (33 of 575
 service bundles delivered) are now both sourced rather than absent.
+
+## Which body (roadmap #770), 2026-11-29
+
+The sources read put the obligation on the federation, the Länder and the municipalities and name no supervising
+body, so none is linked.
 
 ## Relationships
 

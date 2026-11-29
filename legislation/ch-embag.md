@@ -25,7 +25,7 @@ coverage: medium
 verification: primary-source
 start_date: 2024-01-01
 end_date: null
-last_verified: "2026-10-01"
+last_verified: "2026-11-29"
 previous_version: null
 successor: null
 
@@ -188,3 +188,9 @@ carries the `amends` edge, per the "record the edge once" convention.
 Listed in frontmatter, all five read directly in the 2026-08-22 pass
 (Fedlex retrieved but not readable at that time). **The Fedlex pdf-a text
 is now read directly** (2026-09-19) — see "Read directly at last" above.
+
+## Which body (roadmap #770), 2026-11-29
+
+The sources read name the Federal Council, which set the Act's staggered entry into force, and the Federal
+Chancellery, which the not-yet-in-force amendment by [[CH-BGEID]] would make operator of an e-ID authentication system
+(Art. 11 para. 3bis). Neither is named as the body that supervises or keeps the Act as a whole, so none is linked.

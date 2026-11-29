@@ -24,7 +24,7 @@ verification: primary-source
 
 start_date: 1992-05-01
 end_date: 2022-05-01
-last_verified: "2026-11-22"
+last_verified: "2026-11-29"
 previous_version: null
 successor: NL-WOO
 
@@ -82,6 +82,10 @@ the landscape can be reconstructed at a past date (brief §11), and so that
 documents and initiatives citing the Wob remain resolvable. Its own
 commencement date has not been established — neither page read this pass
 states when the Wob itself entered into force, only when it ended.
+
+## Which body (roadmap #770), 2026-11-29
+
+The sources read name no supervising or keeping body, so none is linked. The Act was replaced by [[NL-WOO]] on 1 May 2022.
 
 ## Relationships
 

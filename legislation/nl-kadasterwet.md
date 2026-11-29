@@ -21,7 +21,7 @@ coverage: medium
 verification: primary-source
 start_date: 1992-01-01
 end_date: null
-last_verified: "2026-11-28"
+last_verified: "2026-11-29"
 previous_version: null
 successor: null
 
@@ -110,6 +110,13 @@ one-to-one, and the Atlas can now show that.
   organisation. The Kadasterwet governs the registers; the Organisatiewet
   governs the body. That pair is the cleanest example in the Atlas of the
   distinction, and only one half is modelled.
+
+## Which body (roadmap #770), 2026-11-29
+
+The sources recorded above state that the registers kept under the Act are maintained by the Dienst voor het
+kadaster en de openbare registers, [[NL-KADASTER]]. No edge is drawn from this Act because its text was not read
+directly (wetten.overheid.nl blocks automated requests); the body's own legal basis is the Organisatiewet Kadaster
+([[NL-ORGANISATIEWET-KADASTER]]), to which [[NL-KADASTER]] is linked.
 
 ## Relationships
 

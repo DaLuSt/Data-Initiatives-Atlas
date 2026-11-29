@@ -30,7 +30,7 @@ verification: primary-source
 
 start_date: 2010-10-21
 end_date: null
-last_verified: "2026-09-04"
+last_verified: "2026-11-29"
 previous_version: null
 successor: null
 
@@ -83,6 +83,11 @@ extends the EU emissions trading system to aircraft operators, **Article
 1272/2008, and **Article 5** creates provisions on geological CO2
 storage and third-party access to storage sites. Only Article 1 is
 relevant to this Atlas.
+
+## Which body (roadmap #770), 2026-11-29
+
+The sources read name no body that keeps the geographic information infrastructure the ordinance creates, so none
+is linked.
 
 ## Relationships
 
