@@ -116,6 +116,11 @@ sources:               # required for any entity making factual claims
   application), the date of application is given in prose, not in
   `start_date`. Decided by the repository owner on 2026-11-28 (roadmap #775),
   after a pass that found many entities carrying the signing date.
+  The same holds for Commission decisions, adequacy decisions included (the
+  owner's decision of 2026-11-29): the date of entry into force, which CELLAR
+  records as `cdm:resource_legal_date_entry-into-force`, not the date of the
+  decision. A decision addressed to the Member States usually takes effect on
+  notification, a few days after it is dated.
 - **last_verified**: the date a human/agent last checked the sources still
   support the current field values. Required once an entity is anything
   other than a stub.

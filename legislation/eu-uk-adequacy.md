@@ -25,7 +25,7 @@ coverage: medium
 verification: primary-source
 start_date: 2025-12-19
 end_date: 2031-12-27
-last_verified: "2026-09-12"
+last_verified: "2026-11-29"
 previous_version: null
 successor: null
 
@@ -111,6 +111,10 @@ sources:
 > pages. The unattested alternative name "UK data adequacy" has been
 > removed and replaced with "adequacy decisions for the UK," confirmed
 > verbatim on ico.org.uk.
+
+> **Checked 2026-11-29** (roadmap #775). The Publications Office's CELLAR metadata for CELEX 32025D2574 (GDPR) and 32025D2571 (Law Enforcement Directive) gives the date of
+> entry into force as 19 December 2025, the same day as the decision, so `start_date` already follows the rule for Commission
+> decisions (`metadata/metadata-schema.md`).
 
 ## Description
 

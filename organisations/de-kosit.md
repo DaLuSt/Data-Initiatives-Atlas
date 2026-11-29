@@ -30,7 +30,7 @@ verification: primary-source
 
 start_date: 2010-09-24
 end_date: null
-last_verified: "2026-11-22"
+last_verified: "2026-11-29"
 previous_version: null
 successor: null
 
@@ -48,11 +48,11 @@ relationships:
     confidence: high
     valid_from: null
     valid_until: null
-  - type: related-to
+  - type: cooperates-with
     target: DE-FITKO
     source: fact
-    evidence: "FITKO's own page on federal IT standards (fitko.de), read directly 2026-11-22: the KoSIT 'berät bei Standardisierungsvorhaben im Auftrag der FITKO'; 'Das Institut ist verwaltungsorganisatorisch beim Referat der Abteilung 4 der Senatorin für Finanzen der Freien Hansestadt Bremen angesiedelt'; 'Die Rahmenvereinbarung zwischen FITKO und KoSIT regelt die grundsätzliche Beziehung zwischen beiden Institutionen im Auftrag des IT-Planungsrats. Die konkreten Aufgaben der KoSIT werden in Einzelvereinbarungen zwischen der FITKO und der KoSIT geregelt'; and FITKO commissions partners 'wie z.B. die Koordinierungsstelle für IT-Standards (KoSIT)' to maintain recognised standards. So the KoSIT is a Bremen-hosted institution that works for the FITKO under a framework agreement, not a unit of it: this plain association (metadata/relationship-types.md §2.6, decided 2026-10-11 under roadmap #535) plus the governance edge above, with the hosting told in the entity text."
-    confidence: medium
+    evidence: "FITKO's own page on federal IT standards (fitko.de), read directly 2026-11-22: the KoSIT 'berät bei Standardisierungsvorhaben im Auftrag der FITKO'; 'Das Institut ist verwaltungsorganisatorisch beim Referat der Abteilung 4 der Senatorin für Finanzen der Freien Hansestadt Bremen angesiedelt'; 'Die Rahmenvereinbarung zwischen FITKO und KoSIT regelt die grundsätzliche Beziehung zwischen beiden Institutionen im Auftrag des IT-Planungsrats. Die konkreten Aufgaben der KoSIT werden in Einzelvereinbarungen zwischen der FITKO und der KoSIT geregelt'; and FITKO commissions partners 'wie z.B. die Koordinierungsstelle für IT-Standards (KoSIT)' to maintain recognised standards. So the KoSIT is a Bremen-hosted institution that works for the FITKO under a framework agreement, not a unit of it. The framework agreement is the formal arrangement `cooperates-with` asks for (metadata/relationship-types.md §2.1); changed from `related-to` (medium) on 2026-11-29 by the owner's decision under roadmap #535, revising §2.6."
+    confidence: high
     valid_from: null
     valid_until: null
 
@@ -136,12 +136,18 @@ told here, because the Atlas has no sub-national level (see
 `countries/de/index.md`). The earlier `part-of` [[DE-FITKO]] at low
 confidence asserted containment that no source states, and
 `cooperates-with` would assert a formal agreement between the two that no
-source describes either. See `metadata/relationship-types.md` §2.6.
+source described at the time. See `metadata/relationship-types.md` §2.6.
+
+**Revised 2026-11-29 (roadmap #535):** FITKO's own page, read 2026-11-22, does
+describe that agreement ("Die Rahmenvereinbarung zwischen FITKO und KoSIT regelt
+die grundsätzliche Beziehung zwischen beiden Institutionen"), so on the owner's
+decision the edge to [[DE-FITKO]] is now `cooperates-with` at high confidence.
+The `governed-by` [[DE-IT-PLANUNGSRAT]] edge and the Bremen hosting are unchanged.
 
 ## Relationships
 
 - `governed-by` [[DE-IT-PLANUNGSRAT]] — created by its decision 2010/19.
-- `related-to` [[DE-FITKO]] — under its roof, hosted in Bremen; see above.
+- `cooperates-with` [[DE-FITKO]] — under their framework agreement; hosted in Bremen; see above.
 
 Inbound: [[DE-XRECHNUNG]] and [[DE-XOEV]] are both `maintained-by` this
 entity.
