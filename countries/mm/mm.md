@@ -28,6 +28,7 @@ domains: []
 organisations: []
 related_entities:
   - UN
+  - MM-TELECOMMUNICATIONS-LAW-2013
 relationships:
   - type: participates-in
     target: UN
@@ -60,5 +61,5 @@ sources:
 ## Description
 
 Myanmar (ISO 3166-1 alpha-2: **`MM`**) is a United Nations member state and a **base country anchor**: it exists so
-that entities scoped to Myanmar have somewhere to attach. No national legislation, body or initiative has been sourced
-yet; the country-group roadmap issues record what was tried.
+that entities scoped to Myanmar have somewhere to attach. Since 2026-11-29 it carries the Telecommunications Law, 2013
+([[MM-TELECOMMUNICATIONS-LAW-2013]]), read in Burmese on the Posts and Telecommunications Department's site.

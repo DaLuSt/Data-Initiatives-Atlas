@@ -26,6 +26,7 @@ domains: []
 organisations: []
 related_entities:
   - UN
+  - CF-ARCEP
 relationships:
   - type: participates-in
     target: UN
@@ -58,5 +59,5 @@ sources:
 ## Description
 
 Central African Republic (ISO 3166-1 alpha-2: **`CF`**) is a United Nations member state and a **base country anchor**: it exists so
-that entities scoped to Central African Republic have somewhere to attach. No national legislation, body or initiative has been sourced
-yet; the country-group roadmap issues record what was tried.
+that entities scoped to Central African Republic have somewhere to attach. Since 2026-11-29 it carries the electronic-communications regulator ([[CF-ARCEP]]), known only from its own
+holding page.
