@@ -10,5 +10,5 @@ summary: >
   both said in the evidence. GB-CSRB gains the Bills API's stages since 23 November (Commons consideration of Lords
   amendments 24 November; Lords consideration listed for 7 December 2026). Every evidence line that mentions a
   summarised read now also records a direct read or why one is not possible. #774 closed. Records #881 as merged.
-prs: []
-outcome: in-progress
+prs: [882]
+outcome: merged

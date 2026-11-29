@@ -58,8 +58,8 @@ relationships:
   - type: based-on
     target: DE-XOEV
     source: fact
-    evidence: "Confirmed by reading de.wikipedia.org's dedicated XRechnung article directly (2026-08-28): 'XRechnung was developed within XÖV (XML in Public Administration), Germany's framework for standardized electronic data exchange across government.'"
-    confidence: high
+    evidence: "Confirmed by reading de.wikipedia.org's dedicated XRechnung article directly (2026-08-28): 'XRechnung was developed within XÖV (XML in Public Administration), Germany's framework for standardized electronic data exchange across government.' Roadmap #767: this rests on Wikipedia alone and is unconfirmed from a primary source, so confidence is low."
+    confidence: low
     valid_from: null
     valid_until: null
 
