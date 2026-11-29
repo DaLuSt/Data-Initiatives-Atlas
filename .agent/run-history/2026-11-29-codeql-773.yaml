@@ -1,0 +1,10 @@
+date: "2026-11-29"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  Roadmap #773: adds .github/workflows/codeql.yml, CodeQL code scanning for the Python and the site's JavaScript
+  (no build step; weekly schedule plus pushes and pull requests to main; contents read and security-events write
+  only, 30-minute timeout). A workflow change, so the pull request waits for the owner. Left on #773 for the owner:
+  pinning actions by commit, a shared composite action for the LinkedIn workflows, and a leaner decide job in
+  linkedin-ideas.yml.
+prs: []
+outcome: in-progress
