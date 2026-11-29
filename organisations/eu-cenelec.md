@@ -17,12 +17,12 @@ region: EU
 
 status: active
 confidence: medium
-coverage: low
+coverage: medium
 verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-26"
+last_verified: "2026-11-29"
 previous_version: null
 successor: null
 
@@ -44,6 +44,11 @@ sources:
     url: "https://en.wikipedia.org/wiki/European_Committee_for_Electrotechnical_Standardization"
     publisher: "Wikipedia"
     accessed: "2026-08-28"
+  - title: "CENELEC Community — list of national members"
+    url: "https://standards.cencenelec.eu/dyn/www/f?p=CENELEC:5"
+    publisher: "CEN-CENELEC"
+    accessed: "2026-11-28"
+    note: "Read directly: the national members, one per country, 34 in all."
 ---
 
 # CENELEC
@@ -83,13 +88,22 @@ mainly through the ISO/IEC standards underpinning [[NL-BIO]], where the IEC
 side of NEN-EN-ISO/IEC 27001 and 27002 runs through the electrotechnical
 chain. That chain cannot be completed until IEC exists (Batch 13).
 
-`coverage: low`. **The Dutch counterpart, closed 2026-09-26**: [[NL-NEN]]
+**The Dutch counterpart, closed 2026-09-26**: [[NL-NEN]]
 has been the name of a cooperation between the NNI foundation and the
 Dutch electrotechnical committee since 2000 — that committee, CENELEC's
 Dutch national counterpart, is now separately modelled as [[NL-NEC]],
 closing the modelling question `discovery/unresolved.md` row #28 raised
 in Batch 2. NEC's own `participates-in` edge to this entity is recorded
 on NEC's file, per the Atlas's one-sided edge convention.
+
+## National members, read 2026-11-28 (roadmap #774)
+
+CENELEC's own list of national members (https://standards.cencenelec.eu/dyn/www/f?p=CENELEC:5), read directly, has **34** members, one per country:
+Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary,
+Iceland, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, the Netherlands, Norway, Poland, Portugal, the Republic
+of North Macedonia, Romania, Serbia, Slovakia, Slovenia, Spain, Sweden, Switzerland, Türkiye and the United Kingdom. The national bodies the Atlas models carry `participates-in` edges to this entity, each checked by name against
+the list on 2026-11-28 (roadmap #501). `coverage` moves from `low` to `medium`; the technical-committee structure is
+still not described.
 
 ## Relationships
 

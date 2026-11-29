@@ -8,5 +8,5 @@ summary: >
   each saying what the sources read name: GeoZG § 10's Lenkungsgremium and EGovG (read on gesetze-im-internet.de), the
   Cl@ve order's bodies, the Kadasterwet's Kadaster (no edge: the text was not read directly), and for the rest that no
   body is named or the text was not read. Records #879 as merged; #775 closed.
-prs: []
-outcome: in-progress
+prs: [880]
+outcome: merged

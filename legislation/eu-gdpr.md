@@ -19,12 +19,12 @@ region: EU
 status: active
 rank: ordinary
 confidence: low
-coverage: low
+coverage: medium
 verification: primary-source
 
 start_date: 2016-05-24
 end_date: null
-last_verified: "2026-11-28"
+last_verified: "2026-11-29"
 previous_version: null
 successor: null
 
@@ -281,6 +281,30 @@ researched in its own right.
 **Batch 8 reviewed but did not fully deepen this entity.** The full Official
 Journal citation, legislative history, and the EDPB/EDPS relationships are
 still outstanding — the latter awaiting Batch 9. `coverage` stays `low`.
+
+**Deepened 2026-11-29 (roadmap #774):** the Regulation's own text, read directly from the Publications Office
+(CELLAR, CELEX 32016R0679, XHTML), now gives the citation and structure below; `coverage` moves to `medium`. Its
+legislative history and its guidance catalogue are still not described.
+
+## Structure and key provisions (read 2026-11-29)
+
+- **Citation:** Official Journal L 119 of 4.5.2016, p. 1. Adopted 27 April 2016; in force on the twentieth day after
+  publication and applicable from 25 May 2018 (Article 99).
+- **Eleven chapters:** I General provisions; II Principles; III Rights of the data subject; IV Controller and
+  processor; V Transfers of personal data to third countries or international organisations; VI Independent
+  supervisory authorities; VII Cooperation and consistency; VIII Remedies, liability and penalties; IX Provisions
+  relating to specific processing situations; X Delegated acts and implementing acts; XI Final provisions.
+- **Supervisory authorities (Article 51(1)):** "Each Member State shall provide for one or more independent public
+  authorities to be responsible for monitoring the application of this Regulation" — the national bodies linked to
+  it in the Atlas, such as [[NL-AP]] and [[BE-APD]].
+- **The Board (Article 68(1) and (3)):** "The European Data Protection Board (the 'Board') is hereby established as a
+  body of the Union and shall have legal personality", composed of the head of one supervisory authority of each
+  Member State and of the European Data Protection Supervisor; see [[EU-EDPB]].
+- **Consistency (Articles 63–67):** supervisory authorities cooperate through the consistency mechanism: opinions of
+  the Board (Article 64), binding decisions in disputes (Article 65), an urgency procedure (Article 66) and
+  electronic exchange of information (Article 67).
+- **Repeal (Article 94):** Directive 95/46/EC is repealed with effect from 25 May 2018, and references to its Article
+  29 Working Party are read as references to the Board.
 
 ## ⚠ Amendment proposed
 
