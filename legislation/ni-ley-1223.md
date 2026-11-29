@@ -20,7 +20,7 @@ coverage: low
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-11-01"
+last_verified: "2026-11-29"
 previous_version: null
 successor: null
 
@@ -51,6 +51,10 @@ sources:
 # Law No. 1223, General Law on Converging Telecommunications (Nicaragua)
 
 > **Created 2026-11-01** (roadmap #475). Known from the listing only; `start_date` is empty.
+
+> **Entry into force looked for 2026-11-29** (roadmap #775). TELCOR's legal-framework page lists "1223 – LEY GENERAL DE
+> TELECOMUNICACIONES CONVERGENTES" behind a download form; requesting the file returned the page itself, not the
+> PDF, so the law's entry-into-force article was not read. `start_date` stays empty and `status` stays `adopted`.
 
 ## Relationships
 

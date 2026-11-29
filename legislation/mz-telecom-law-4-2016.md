@@ -19,7 +19,7 @@ coverage: low
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-11-23"
+last_verified: "2026-11-29"
 previous_version: null
 successor: null
 
@@ -50,6 +50,10 @@ sources:
 # Telecommunications Law (Lei n.º 4/2016)
 
 > **Created 2026-11-01** (roadmap #478). Known from the regulator's citation of it; the Law's text was not read.
+
+> **Entry into force looked for 2026-11-29** (roadmap #775). The INCM's telecommunications-legislation page was re-read; as
+> fetched it links a service charter and refers to "Lei n.º 4/2016, de 3 de Junho, Lei das Telecomunicações" in a
+> later instrument, but does not link the law's text, so its entry-into-force article was not read. `start_date` stays empty and `status` stays `adopted`.
 
 ## Relationships
 

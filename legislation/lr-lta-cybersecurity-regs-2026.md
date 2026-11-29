@@ -19,7 +19,7 @@ coverage: low
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-11-09"
+last_verified: "2026-11-29"
 previous_version: null
 successor: null
 
@@ -58,6 +58,11 @@ sources:
 # Cybersecurity Regulations 2026 (LTA REG 0013 - 2026, Liberia)
 
 > **Created 2026-11-09** (roadmap #477). Through a summarising fetch tool; the LTA's own copy was not reached.
+
+> **Entry into force looked for 2026-11-29** (roadmap #775). The text on liblaw.org (a private legal-information site), read
+> directly, ends: "These Regulations shall come into effect on the day published. DONE BY THE LIBERIA
+> TELECOMMUNICATIONS AUTHORITY IN MONROVIA, LIBERIA ON THIS 13 DAY OF JANUARY 2026". The publication date is not given,
+> so `start_date` stays empty.
 
 ## Relationships
 

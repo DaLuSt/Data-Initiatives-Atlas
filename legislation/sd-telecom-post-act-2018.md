@@ -18,7 +18,7 @@ coverage: low
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-11-23"
+last_verified: "2026-11-29"
 previous_version: null
 successor: null
 
@@ -49,6 +49,9 @@ sources:
 # Telecommunications and Post Act, 2018 (Sudan)
 
 > **Created 2026-11-01** (roadmap #478). Known from the ministry's description; no number, date or text was read.
+
+> **Entry into force looked for 2026-11-29** (roadmap #775). The ministry's page was re-read; it says only that the Act "was approved" in early
+> 2018 and gives no commencement date. `start_date` stays empty and `status` stays `adopted`.
 
 ## Relationships
 

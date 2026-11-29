@@ -19,7 +19,7 @@ coverage: low
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-11-06"
+last_verified: "2026-11-29"
 previous_version: null
 successor: null
 
@@ -50,6 +50,9 @@ sources:
 # Public Utilities Commission Act, Chapter 223 (Belize)
 
 > **Created 2026-11-06** (roadmap #472). Known from the regulator's listing; the text was not read.
+
+> **Entry into force looked for 2026-11-29** (roadmap #775). The PUC's legal-mandate page was re-read; it names the Act but links no text and gives no
+> commencement date. `start_date` stays empty and `status` stays `adopted`.
 
 ## Relationships
 

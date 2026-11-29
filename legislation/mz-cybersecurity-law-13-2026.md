@@ -19,7 +19,7 @@ coverage: low
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-11-23"
+last_verified: "2026-11-29"
 previous_version: null
 successor: null
 
@@ -50,6 +50,9 @@ sources:
 # Cyber Security Law (Lei n.º 13/2026)
 
 > **Created 2026-11-01** (roadmap #478). Known from a listing on the regulator's site; no date or text was read. The companion Lei N.º 14/2026 on cybercrime (Crimes Cibernéticos) is recorded in `discovery/unresolved/other.md` row 248, not modelled.
+
+> **Entry into force looked for 2026-11-29** (roadmap #775). The INCM's telecommunications-legislation page was re-read; as
+> fetched it does not link this law's text, so its entry-into-force article was not read. `start_date` stays empty and `status` stays `adopted`.
 
 ## Relationships
 
