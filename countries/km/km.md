@@ -28,6 +28,8 @@ domains: []
 organisations: []
 related_entities:
   - UN
+  - KM-ANRTIC
+  - KM-LOI-23-024
 relationships:
   - type: participates-in
     target: UN
@@ -60,5 +62,5 @@ sources:
 ## Description
 
 Comoros (ISO 3166-1 alpha-2: **`KM`**) is a United Nations member state and a **base country anchor**: it exists so
-that entities scoped to Comoros have somewhere to attach. No national legislation, body or initiative has been sourced
-yet; the country-group roadmap issues record what was tried.
+that entities scoped to Comoros have somewhere to attach. Since 2026-11-29 it carries the ICT regulator ([[KM-ANRTIC]]) and
+the electronic-communications law ([[KM-LOI-23-024]]), both read on the regulator's own site.
