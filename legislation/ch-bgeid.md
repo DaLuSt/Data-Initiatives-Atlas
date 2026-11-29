@@ -30,7 +30,7 @@ verification: primary-source
 
 start_date: 2024-12-20
 end_date: null
-last_verified: "2026-11-23"
+last_verified: "2026-11-29"
 previous_version: null
 successor: null
 
@@ -205,6 +205,11 @@ The programme's own record of how the date has moved:
 - **Re-checked 2026-10-16** (roadmap #502): the programme's blog and front
   page (eid.admin.ch) show no post newer than 15 Sep 2026, so no new date for
   entry into force; status stays `adopted`.
+- **Re-checked 29 Nov 2026** (roadmap #502), on the e-ID programme's own site (eid.admin.ch, English, read directly):
+  still no date of entry into force. The latest items are a notice of 25 November 2026 on possible interruptions
+  while the swiyu infrastructure's security is improved; a WTO tender of 15 September 2026 for the e-ID launch
+  campaign, with an agency sought "to implement and further develop the campaign from 2027 onwards"; and the Public
+  Beta becoming a Sandbox on 4 September 2026. `status` stays `adopted`.
 
 ## Re-checked 2026-11-09: still not in force
 
