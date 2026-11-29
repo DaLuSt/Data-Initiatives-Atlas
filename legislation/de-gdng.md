@@ -23,7 +23,7 @@ coverage: low
 verification: primary-source
 start_date: "2024-03-27"
 end_date: null
-last_verified: "2026-11-22"
+last_verified: "2026-11-29"
 previous_version: null
 successor: null
 
@@ -105,6 +105,11 @@ that direction. Recorded as an open question in prose rather than asserted.
 DVPMG. Both are named here and neither was researched; creating them from a
 single passing mention is the thin encyclopedic entity the taxonomy threshold
 prevents.
+
+## Which body (roadmap #770), 2026-11-29
+
+The Act provides for the Forschungsdatenzentrum Gesundheit, which is not an Atlas entity, so no organisation is
+linked.
 
 ## Relationships
 

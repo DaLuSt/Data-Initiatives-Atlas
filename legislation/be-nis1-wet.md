@@ -27,7 +27,7 @@ verification: primary-source
 
 start_date: null
 end_date: 2024-10-18
-last_verified: "2026-08-26"
+last_verified: "2026-11-29"
 previous_version: null
 successor: BE-NIS2-WET
 
@@ -112,6 +112,11 @@ date, the act's substantive obligations — scope, designated authorities,
 penalties — are still not recorded. The three original sources, all about
 the NIS2 successor, were not re-fetched this pass; they say nothing about
 this act's own content that the new reading does not already supersede.
+
+## Which body (roadmap #770), 2026-11-29
+
+The sources read do not name the authorities the Act designated, so none is linked; the Act was replaced by the NIS2
+act on 18 October 2024.
 
 ## Relationships
 

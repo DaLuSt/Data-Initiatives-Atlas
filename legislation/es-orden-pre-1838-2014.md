@@ -30,7 +30,7 @@ verification: primary-source
 
 start_date: 2014-10-10
 end_date: null
-last_verified: "2026-11-28"
+last_verified: "2026-11-29"
 previous_version: null
 successor: null
 
@@ -81,6 +81,13 @@ Moneda y Timbre-Real Casa de la Moneda (FNMT-RCM).
 None of these five bodies is currently an Atlas entity, so no
 `governed-by`-style edge is asserted from this order to any operator
 beyond the relationship [[ES-CLAVE]] itself carries back to this act.
+
+## Which body (roadmap #770), 2026-11-29
+
+The order assigns operational responsibility for Cl@ve to the Dirección de Tecnologías de la Información y las
+Comunicaciones and shares it with the Agencia Estatal de Administración Tributaria, the Gerencia de Informática de la
+Seguridad Social, the Dirección General de la Policía and the FNMT-RCM. None of these is an Atlas entity, so no
+organisation is linked.
 
 ## Relationships
 

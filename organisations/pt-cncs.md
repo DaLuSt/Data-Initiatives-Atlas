@@ -21,7 +21,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-08-26"
+last_verified: "2026-11-29"
 previous_version: null
 successor: null
 
@@ -44,6 +44,13 @@ relationships:
     target: EU-NIS2
     source: fact
     evidence: "Confirmed by reading RTP's report directly (2026-08-26): [[PT-DECRETO-LEI-125-2025]], Portugal's NIS2 transposition, 'reinforces CNCS's role as the national cybersecurity authority while establishing sectoral and specialised supervisory bodies.' This is CNCS's own transposing instrument, previously unidentified for this entity — see [[PT-DECRETO-LEI-125-2025]] for the full account."
+    confidence: medium
+    valid_from: 2026-04-03
+    valid_until: null
+  - type: governed-by
+    target: PT-DECRETO-LEI-125-2025
+    source: fact
+    evidence: "RTP's report, recorded on PT-DECRETO-LEI-125-2025: the decree-law, published 4 December 2025 and in force from 3 April 2026, 'reinforces CNCS's role as the national cybersecurity authority while establishing sectoral and specialised supervisory bodies'. Medium: a news report, not the decree-law's text (roadmap #770)."
     confidence: medium
     valid_from: 2026-04-03
     valid_until: null

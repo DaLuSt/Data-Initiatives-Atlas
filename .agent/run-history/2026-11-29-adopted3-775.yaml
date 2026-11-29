@@ -10,5 +10,5 @@ summary: >
   site, Canada's Justice Laws site, Nicaragua's TELCOR download, the UN Treaty Collection's later Convention 108
   actions (JavaScript search), the Moroccan Bulletin officiel issue (not identified). Also opened PR #876 (CodeQL,
   #773, waiting on the owner). Records #878 as merged.
-prs: []
-outcome: in-progress
+prs: [879]
+outcome: merged

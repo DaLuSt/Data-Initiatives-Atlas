@@ -20,7 +20,7 @@ coverage: low
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-11-01"
+last_verified: "2026-11-29"
 previous_version: null
 successor: null
 
@@ -49,6 +49,10 @@ sources:
 # National Data Management Act, 2026 (Bangladesh)
 
 > **Created 2026-11-01** (roadmap #470 area, Bangladesh). The English title is this session's rendering of the Bengali title; the Act's text could not be read (the gazette PDF is in a legacy font). `start_date` is empty: 15 April 2026 is the date the Division listed it. The gazette PDFs are Gazette Extras of 10 April 2026 and 1 July 2026 (assent dates) and carry Act numbers 63, 80 and 99 of 2026; the mapping of numbers to titles is unread.
+
+## Which body (roadmap #770), 2026-11-29
+
+Known only from a listing; the Act's text was not read, so no body is linked.
 
 ## Relationships
 

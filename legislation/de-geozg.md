@@ -27,7 +27,7 @@ verification: primary-source
 
 start_date: 2009-02-14
 end_date: null
-last_verified: "2026-11-28"
+last_verified: "2026-11-29"
 previous_version: null
 successor: null
 
@@ -145,6 +145,15 @@ recorded in `countries/de/index.md`, [[DE-KOSIT]] and
 `discovery/unresolved.md` as an open ontology question. It is a genuine
 limitation, and it would matter for any federal state added later —
 Austria, Belgium, Spain, Switzerland.
+
+## Which body (roadmap #770), 2026-11-29
+
+Section 10 of the Act, read on gesetze-im-internet.de: "Die Organisation der nationalen Geodateninfrastruktur
+erfolgt in der Verantwortung eines nationalen Lenkungsgremiums des Bundes und der Länder", which also acts as the
+national contact point under Article 19(2) of the INSPIRE Directive; the details are left to a Bund–Länder agreement
+([[DE-VV-GDI-DE]]). The geodata themselves are provided by "die hierfür zuständigen Stellen des Bundes und der Länder".
+The Lenkungsgremium GDI-DE is not modelled as a separate organisation (see [[DE-GDI-DE]]), so no organisation is
+linked.
 
 ## Relationships
 

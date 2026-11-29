@@ -24,7 +24,7 @@ verification: primary-source
 
 start_date: 2022-05-01
 end_date: null
-last_verified: "2026-08-27"
+last_verified: "2026-11-29"
 previous_version: NL-WOB
 successor: null
 
@@ -95,6 +95,11 @@ Dutch national legislation per `metadata/taxonomy.md` §2: `type: act`,
 `level: national`, `country: NL`, `region: null` — no EU instrument
 originates its obligations, which distinguishes it from [[NL-WHO]], covering
 adjacent ground but transposing an EU directive.
+
+## Which body (roadmap #770), 2026-11-29
+
+The sources read describe duties on each public body (disclosure on request and active disclosure) and name no
+supervising body, so none is linked.
 
 ## Relationships
 

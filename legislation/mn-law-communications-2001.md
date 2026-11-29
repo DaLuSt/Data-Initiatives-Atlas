@@ -19,7 +19,7 @@ coverage: low
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-11-01"
+last_verified: "2026-11-29"
 previous_version: null
 successor: null
 
@@ -52,6 +52,11 @@ sources:
 # Law of Mongolia on Communications
 
 > **Created 2026-11-01** (roadmap #482). Known from the Commission's list and history page only; the date is the adoption date the history confirms for October 2001. `start_date` is empty: no commencement date was read.
+
+## Which body (roadmap #770), 2026-11-29
+
+The Communications Regulatory Commission ([[MN-CRC]]) lists the law and recounts it in its history, but the law's
+text was not read, so no edge saying that the Commission is governed by it is drawn.
 
 ## Relationships
 

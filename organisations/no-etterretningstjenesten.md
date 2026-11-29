@@ -30,7 +30,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-13"
+last_verified: "2026-11-29"
 previous_version: null
 successor: null
 
@@ -42,6 +42,7 @@ related_entities:
   - NO-ETTERRETNINGSTJENESTELOVEN
   - NO-NSM
   - NO-PST
+  - NO-ETTERRETNINGSTJENESTE-1998
 relationships:
   - type: part-of
     target: "NO"
@@ -57,6 +58,13 @@ relationships:
     confidence: high
     valid_from: 2021-01-01
     valid_until: null
+  - type: governed-by
+    target: NO-ETTERRETNINGSTJENESTE-1998
+    source: fact
+    evidence: "The Act's seven sections, read directly on lovdata.no and recorded on NO-ETTERRETNINGSTJENESTE-1998: its purpose, the service's organisation within Defence, its tasks and the limits on domestic collection. In force 20 March 1998 and repealed 1 January 2021 by the Act of 19 June 2020 no. 77 (roadmap #770)."
+    confidence: high
+    valid_from: 1998-03-20
+    valid_until: 2021-01-01
 
 sources:
   - title: "The Norwegian Intelligence Service"

@@ -24,7 +24,7 @@ verification: primary-source
 
 start_date: 2006-12-19
 end_date: 2021-07-23
-last_verified: "2026-11-22"
+last_verified: "2026-11-29"
 previous_version: null
 successor: DE-DNG
 
@@ -118,6 +118,10 @@ directly."
 The same judgement produced [[NL-WOB]], [[NL-EAR]] and [[EU-NIS]] on the
 other layers. [[NL-WOB]] is the direct parallel: a superseded national
 information-access act retained under a successor.
+
+## Which body (roadmap #770), 2026-11-29
+
+The sources read name no body that supervised or kept the Act, so none is linked. Its successor is [[DE-DNG]].
 
 ## Relationships
 

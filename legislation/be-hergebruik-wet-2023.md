@@ -30,7 +30,7 @@ verification: primary-source
 
 start_date: 2023-12-25
 end_date: null
-last_verified: "2026-09-20"
+last_verified: "2026-11-29"
 previous_version: null
 successor: null
 
@@ -192,6 +192,10 @@ two and a half years and is modelled too.
 One correction the research produced: Flanders did not transpose *early*. Its
 decree was **adopted** on 2 July 2021 and its open-data provisions **entered
 into force on 17 July 2021** — the deadline itself, to the day.
+
+## Which body (roadmap #770), 2026-11-29
+
+The sources read name no supervising body, so none is linked.
 
 ## Relationships
 

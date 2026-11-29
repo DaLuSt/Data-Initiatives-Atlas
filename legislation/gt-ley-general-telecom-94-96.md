@@ -19,7 +19,7 @@ coverage: low
 verification: primary-source
 start_date: 1996-11-17
 end_date: null
-last_verified: "2026-11-14"
+last_verified: "2026-11-29"
 previous_version: null
 successor: null
 
@@ -48,6 +48,11 @@ sources:
 # General Telecommunications Law (Guatemala, Decreto 94-96)
 
 > **Created 2026-11-08** (roadmap #477). First known from WIPO Lex's page through a summarising fetch tool. **Re-read directly 2026-11-14** (roadmap #775): see the note at the end.
+
+## Which body (roadmap #770), 2026-11-29
+
+The WIPO Lex record read does not mention the telecommunications regulator; the Superintendencia de
+Telecomunicaciones is not an Atlas entity, so no organisation is linked.
 
 ## Relationships
 

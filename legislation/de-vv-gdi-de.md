@@ -28,7 +28,7 @@ verification: primary-source
 
 start_date: 2017-12-05
 end_date: null
-last_verified: "2026-09-20"
+last_verified: "2026-11-29"
 previous_version: null
 successor: null
 
@@ -99,6 +99,12 @@ the split but not closed.
 different policy area (open data rather than spatial data) — see that
 entity's own file for the parallel case, sourced independently from the
 agreement's own text.
+
+## Which body (roadmap #770), 2026-11-29
+
+The agreement sets up the joint Bund–Länder steering of the national geodata infrastructure, the Lenkungsgremium
+GDI-DE, which [[DE-GEOZG]] § 10 names. The Lenkungsgremium is not modelled as a separate organisation (see
+[[DE-GDI-DE]], which is `governed-by` this agreement), so no organisation is linked.
 
 ## Relationships
 

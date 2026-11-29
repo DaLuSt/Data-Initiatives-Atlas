@@ -23,7 +23,7 @@ coverage: low
 verification: primary-source
 start_date: 1981-01-01
 end_date: null
-last_verified: "2026-11-28"
+last_verified: "2026-11-29"
 previous_version: null
 successor: null
 
@@ -75,3 +75,8 @@ sources:
 ## Description
 
 The act's chapter 2, "Schutz der Sozialdaten", starts at § 67 with definitions and covers the collection, storage, use, transmission and other processing of social data. Chapter 1 regulates the administrative procedure of the authorities acting under the Social Code. The act is part of the Social Code, which the Atlas models here only through this book.
+
+## Which body (roadmap #770), 2026-11-29
+
+The Code applies to the public-law administrative activity of the authorities acting under the Social Code; its
+provisions on data-protection supervision were not read, so no supervising body is linked.
