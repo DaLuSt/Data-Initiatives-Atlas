@@ -1,0 +1,76 @@
+---
+id: TO-PRIVACY-ACT-2025
+type: act
+name: "Privacy Act 2025 (Tonga)"
+alternative_names:
+  - "Act 34 of 2025"
+description: >
+  Tonga's personal information protection law, "an Act for the protection of personal information", assented to by King
+  Tupou VI on 16 December 2025. It sets principles for processing personal information, including digital privacy and
+  security, gives individuals rights over the processing, and establishes an independent Privacy Commission and a
+  Privacy Commissioner. It comes into force on a date proclaimed by Cabinet, which was not found.
+
+level: national
+country: TO
+region: null
+
+status: adopted
+confidence: high
+coverage: low
+verification: primary-source
+start_date: null
+end_date: null
+last_verified: "2026-11-29"
+previous_version: null
+successor: null
+
+domains:
+  - DOMAIN-GOVERNMENT
+organisations:
+  - TO-PRIVACY-COMMISSION
+related_entities:
+  - TO
+  - TO-PRIVACY-COMMISSION
+  - TO-CRDI-ACT-2025
+relationships:
+  - type: applies-in
+    target: TO
+    source: fact
+    evidence: "Scope anchor under metadata/relationship-types.md §2.3. The Act's text on the Attorney General's Office legislation site (ago.gov.to), read directly 2026-11-29: 'PRIVACY ACT 2025 — Act 34 of 2025 — AN ACT FOR THE PROTECTION OF PERSONAL INFORMATION', assented to by Tupou VI on 16 December 2025 and 'ENACTED by the King and Legislative Assembly of Tonga'."
+    confidence: high
+    valid_from: null
+    valid_until: null
+
+sources:
+  - title: "Privacy Act 2025 (Act 34 of 2025)"
+    url: "https://ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2025/2025-0052/PrivacyAct2025_1.pdf"
+    publisher: "Attorney General's Office, Kingdom of Tonga"
+    accessed: "2026-11-29"
+    note: "Read directly (48 pages, text layer): the long title, the assent, sections 1 and 2, the definitions of 'Commission' and 'Commissioner', and section 7."
+---
+
+# Privacy Act 2025 (Tonga)
+
+> **Created 2026-11-29** (roadmap #477, Tonga). Read directly on the Attorney General's Office legislation site; only
+> the sections cited were read.
+
+## What the text says
+
+- **Assent:** "I assent, TUPOU VI, 16th December 2025."
+- **Commencement (section 1(2)):** "This Act shall come into force on a date proclaimed by Cabinet." No proclamation
+  was found, so `start_date` stays empty and `status` is `adopted`.
+- **Objectives (section 2):** that the processing of personal information complies with principles of personal
+  information protection, "including digital privacy and personal information security", and that individuals have
+  rights over the processing of their personal information.
+- **The Commission (section 7):** "The Privacy Commission is hereby established", a body corporate that "shall act
+  independently"; a Privacy Commissioner is appointed under section 11 ([[TO-PRIVACY-COMMISSION]]).
+- **Related law:** the [[TO-CRDI-ACT-2025]], assented the same day, refers to this Act for definitions such as
+  "biometric data" and sets the Registrar General's responsibilities under it (section 57).
+
+## Which body (roadmap #770)
+
+[[TO-PRIVACY-COMMISSION]], which section 7 establishes, is `governed-by` this Act.
+
+## Relationships
+
+Applies in [[TO]]; [[TO-PRIVACY-COMMISSION]] is `governed-by` it.
