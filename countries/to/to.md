@@ -28,6 +28,9 @@ domains: []
 organisations: []
 related_entities:
   - UN
+  - TO-PRIVACY-ACT-2025
+  - TO-PRIVACY-COMMISSION
+  - TO-CRDI-ACT-2025
 relationships:
   - type: participates-in
     target: UN
@@ -60,5 +63,6 @@ sources:
 ## Description
 
 Tonga (ISO 3166-1 alpha-2: **`TO`**) is a United Nations member state and a **base country anchor**: it exists so
-that entities scoped to Tonga have somewhere to attach. No national legislation, body or initiative has been sourced
-yet; the country-group roadmap issues record what was tried.
+that entities scoped to Tonga have somewhere to attach. Since 2026-11-29 it carries the Privacy Act 2025 ([[TO-PRIVACY-ACT-2025]]), the Privacy Commission it
+establishes ([[TO-PRIVACY-COMMISSION]]) and the Civil Registration and Digital Identification Act 2025
+([[TO-CRDI-ACT-2025]]), all from the Attorney General's Office legislation site, read directly.

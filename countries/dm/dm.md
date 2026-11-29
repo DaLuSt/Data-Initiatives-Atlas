@@ -28,6 +28,8 @@ domains: []
 organisations: []
 related_entities:
   - UN
+  - DM-NTRC
+  - DM-TELECOMMUNICATIONS-ACT-2000
 relationships:
   - type: participates-in
     target: UN
@@ -60,5 +62,5 @@ sources:
 ## Description
 
 Dominica (ISO 3166-1 alpha-2: **`DM`**) is a United Nations member state and a **base country anchor**: it exists so
-that entities scoped to Dominica have somewhere to attach. No national legislation, body or initiative has been sourced
-yet; the country-group roadmap issues record what was tried.
+that entities scoped to Dominica have somewhere to attach. Since 2026-11-29 it carries the National Telecommunications Regulatory Commission ([[DM-NTRC]]) and the
+Telecommunications Act, 2000 ([[DM-TELECOMMUNICATIONS-ACT-2000]]), both from the Commission's own site, read directly.
