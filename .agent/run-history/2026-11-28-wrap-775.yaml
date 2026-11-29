@@ -8,5 +8,5 @@ summary: >
   Belgian acts stay unchecked; etaamb.be answers but is an unofficial mirror and was not used; legifrance.gouv.fr and
   lex.bg answer 403, normattiva.it does not answer. Next for #775: the EU adequacy decisions wait on the owner's
   answer about whether they follow the entry-into-force rule. Records #873 as merged.
-prs: []
-outcome: in-progress
+prs: [874]
+outcome: merged

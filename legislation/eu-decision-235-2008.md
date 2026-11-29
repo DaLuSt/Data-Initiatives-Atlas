@@ -21,9 +21,9 @@ rank: ordinary
 confidence: high
 coverage: low
 verification: primary-source
-start_date: 2008-03-11
+start_date: 2008-03-16
 end_date: null
-last_verified: "2026-10-11"
+last_verified: "2026-11-29"
 previous_version: null
 successor: null
 
@@ -47,11 +47,21 @@ sources:
     url: "https://publications.europa.eu/resource/celex/32008D0235"
     publisher: "Publications Office of the European Union"
     accessed: "2026-10-11"
+  - title: "CELLAR SPARQL endpoint — record of CELEX 32008D0235"
+    url: "https://publications.europa.eu/webapi/rdf/sparql"
+    publisher: "Publications Office of the European Union"
+    accessed: "2026-11-29"
+    note: "Queried directly: cdm:work_date_document 2008-03-11, cdm:resource_legal_date_entry-into-force 2008-03-16."
 ---
 
 # Decision No 235/2008/EC — European Statistical Governance Advisory Board
 
 > **Created 2026-10-11** (roadmap #459, oversight bodies above statistical offices). The Official Journal text was read in full through the Publications Office's CELEX resolver.
+
+> **Date changed 2026-11-29** (roadmap #775). `start_date` was the date of the decision (11 March 2008); it is now the
+> date of entry into force, **16 March 2008**, as the Publications Office's CELLAR metadata records it for CELEX 32008D0235. The
+> owner decided on 2026-11-29 that Commission decisions, adequacy decisions included, follow the same rule as other
+> legislation (`metadata/metadata-schema.md`).
 
 ## What it does
 

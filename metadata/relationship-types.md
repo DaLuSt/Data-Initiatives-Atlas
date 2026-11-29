@@ -231,6 +231,12 @@ backlog's count of it.
    `related-to`; tell the host Land in the entity text, because the Atlas has no sub-national
    level. No new type: §2.4 asks for a case the existing types cannot hold, and this one is held by
    two true statements. [[DE-KOSIT]] is the first case.
+   **Revised 2026-11-29 (roadmap #535):** FITKO's own page on federal IT standards, read
+   2026-11-22, names a framework agreement ("Rahmenvereinbarung") between FITKO and the KoSIT, so the
+   condition for `cooperates-with` is met and, on the owner's decision, [[DE-KOSIT]]'s edge to
+   [[DE-FITKO]] is `cooperates-with` instead of `related-to`. The rule stands for an office that works
+   under a cooperation without a stated agreement: `governed-by` its creator, `related-to` the
+   cooperation.
 2. **A rename with no new thing** ([[DE-BUNDID]] to DeutschlandID; closes row #18). A new name for
    a service that has the same operator, legal basis and users is an `alternative_name`, not a
    `supersedes` edge. **Revisit** when a source gives the successor an operator, a legal basis or a

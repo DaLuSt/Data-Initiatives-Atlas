@@ -19,7 +19,7 @@ coverage: medium
 verification: primary-source
 start_date: 2026-01-26
 end_date: null
-last_verified: "2026-11-07"
+last_verified: "2026-11-29"
 previous_version: null
 successor: null
 
@@ -70,6 +70,10 @@ sources:
 # European Commission adequacy decision for Brazil
 
 > **Created 2026-11-07** (data-sharing links beyond Europe). The decision’s own text and the Commission’s adequacy page were read through a fetch tool that returns a model’s summary unless stated in the evidence; the Brazil decision was read in full from the Commission’s PDF.
+
+> **Checked 2026-11-29** (roadmap #775). The Publications Office's CELLAR metadata for CELEX 32026D0179 gives the date of
+> entry into force as 26 January 2026, the same day as the decision, so `start_date` already follows the rule for Commission
+> decisions (`metadata/metadata-schema.md`).
 
 ## What it says
 

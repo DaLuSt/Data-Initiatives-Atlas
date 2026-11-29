@@ -17,9 +17,9 @@ rank: delegated
 confidence: medium
 coverage: medium
 verification: primary-source
-start_date: 2012-08-21
+start_date: 2012-08-22
 end_date: null
-last_verified: "2026-11-07"
+last_verified: "2026-11-29"
 previous_version: null
 successor: null
 
@@ -35,7 +35,7 @@ relationships:
     source: fact
     evidence: "The decision’s text on the National Archives mirror (read 2026-11-07): Article 1(1), 'the Eastern Republic of Uruguay is considered as ensuring an adequate level of protection'; Article 1(2) names the supervisory authority in the Annex; based on Article 25(6) of Directive 95/46/EC."
     confidence: high
-    valid_from: 2012-08-21
+    valid_from: 2012-08-22
     valid_until: null
 
 sources:
@@ -51,11 +51,21 @@ sources:
     url: "https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en"
     publisher: "European Commission"
     accessed: "2026-11-07"
+  - title: "CELLAR SPARQL endpoint — record of CELEX 32012D0484"
+    url: "https://publications.europa.eu/webapi/rdf/sparql"
+    publisher: "Publications Office of the European Union"
+    accessed: "2026-11-29"
+    note: "Queried directly: cdm:work_date_document 2012-08-21, cdm:resource_legal_date_entry-into-force 2012-08-22."
 ---
 
 # European Commission adequacy decision for Uruguay
 
 > **Created 2026-11-07** (data-sharing links beyond Europe). The decision’s own text and the Commission’s adequacy page were read through a fetch tool that returns a model’s summary unless stated in the evidence; the Brazil decision was read in full from the Commission’s PDF.
+
+> **Date changed 2026-11-29** (roadmap #775). `start_date` was the date of the decision (21 August 2012); it is now the
+> date of entry into force, **22 August 2012**, as the Publications Office's CELLAR metadata records it for CELEX 32012D0484. The
+> owner decided on 2026-11-29 that Commission decisions, adequacy decisions included, follow the same rule as other
+> legislation (`metadata/metadata-schema.md`).
 
 ## What it says
 

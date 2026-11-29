@@ -27,9 +27,9 @@ confidence: medium
 coverage: medium
 verification: primary-source
 
-start_date: 2000-07-26
+start_date: 2000-08-25
 end_date: null
-last_verified: "2026-08-28"
+last_verified: "2026-11-29"
 previous_version: null
 successor: null
 
@@ -49,7 +49,7 @@ relationships:
     source: fact
     evidence: "Confirmed by reading legislation.gov.uk's mirror of the adopted decision directly (2026-08-28), which quotes Article 1 verbatim: 'For the purposes of Article 25(2) of Directive 95/46/EC, for all the activities falling within the scope of that Directive, Switzerland is considered as providing an adequate level of protection for personal data transferred from the Community.' edoeb.admin.ch, the Swiss data protection commissioner's own page, also read directly, confirms the decision's continuity and the 2024 re-confirmation. `bj.admin.ch`, the URL originally cited here, now returns HTTP 404 — the Swiss Federal Office of Justice appears to have reorganised its site; a working replacement page at the same domain was found but no longer covers this specific decision's content, so it was dropped rather than kept as a citation that no longer supports the claim."
     confidence: high
-    valid_from: 2000-07-26
+    valid_from: 2000-08-25
     valid_until: null
   - type: references
     target: CH-REVDSG
@@ -71,6 +71,11 @@ sources:
     url: "https://www.edoeb.admin.ch/en/15012024-eu-adequacy-decision-regarding-switzerland"
     publisher: "Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter (EDÖB)"
     accessed: "2026-08-28"
+  - title: "CELLAR SPARQL endpoint — record of CELEX 32000D0518"
+    url: "https://publications.europa.eu/webapi/rdf/sparql"
+    publisher: "Publications Office of the European Union"
+    accessed: "2026-11-29"
+    note: "Queried directly: cdm:work_date_document 2000-07-26, cdm:resource_legal_date_entry-into-force 2000-08-25."
 ---
 
 # EU adequacy decision for Switzerland (2000/518/EC)
@@ -83,6 +88,11 @@ sources:
 > commissioner's own page (re-confirmed). `bj.admin.ch`, previously cited,
 > is now a dead link (HTTP 404) and has been dropped. `verification`
 > moves from `search-only` to `primary-source`.
+
+> **Date changed 2026-11-29** (roadmap #775). `start_date` was the date of the decision (26 July 2000); it is now the
+> date of entry into force, **25 August 2000**, as the Publications Office's CELLAR metadata records it for CELEX 32000D0518. The
+> owner decided on 2026-11-29 that Commission decisions, adequacy decisions included, follow the same rule as other
+> legislation (`metadata/metadata-schema.md`).
 
 ## Description
 

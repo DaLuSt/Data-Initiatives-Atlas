@@ -17,9 +17,9 @@ rank: delegated
 confidence: medium
 coverage: medium
 verification: primary-source
-start_date: 2001-12-20
+start_date: 2002-01-04
 end_date: null
-last_verified: "2026-11-17"
+last_verified: "2026-11-29"
 previous_version: null
 successor: null
 
@@ -37,14 +37,14 @@ relationships:
     source: fact
     evidence: "The decision’s text (read 2026-11-07): Article 1, 'Canada is considered as providing an adequate level of protection for personal data', for recipients subject to the Canadian Act, dated 20 December 2001 (C(2001) 4539); the Commission’s adequacy page marks it 'commercial organisations'."
     confidence: high
-    valid_from: 2001-12-20
+    valid_from: 2002-01-04
     valid_until: null
   - type: references
     target: CA-PIPEDA
     source: fact
     evidence: "The decision’s title and Article 1 (mirror and EUR-Lex, re-read directly 2026-11-17 from the Official Journal text (Publications Office, CELEX 32002D0002, PDF), which confirms every quotation here; first read 2026-11-07 through a summarising fetch tool) are about recipients subject to the Canadian Personal Information Protection and Electronic Documents Act; the Commission’s adequacy page says commercial organisations only."
     confidence: medium
-    valid_from: 2001-12-20
+    valid_from: 2002-01-04
     valid_until: null
 
 sources:
@@ -64,6 +64,11 @@ sources:
     url: "https://publications.europa.eu/resource/celex/32002D0002"
     publisher: "Publications Office of the European Union"
     accessed: "2026-11-17"
+  - title: "CELLAR SPARQL endpoint — record of CELEX 32002D0002"
+    url: "https://publications.europa.eu/webapi/rdf/sparql"
+    publisher: "Publications Office of the European Union"
+    accessed: "2026-11-29"
+    note: "Queried directly: cdm:work_date_document 2001-12-20, cdm:resource_legal_date_entry-into-force 2002-01-04."
 ---
 
 # European Commission adequacy decision for Canada
@@ -71,6 +76,11 @@ sources:
 > **Created 2026-11-07** (data-sharing links beyond Europe). The decision’s own text and the Commission’s adequacy page were read through a fetch tool that returns a model’s summary unless stated in the evidence; the Brazil decision was read in full from the Commission’s PDF.
 >
 > **Re-read directly 2026-11-17** (roadmap #768). The decision's Official Journal text was downloaded from the Publications Office and its enacting terms read in full: every quotation and article reference in the evidence above matches it.
+
+> **Date changed 2026-11-29** (roadmap #775). `start_date` was the date of the decision (20 December 2001); it is now the
+> date of entry into force, **4 January 2002**, as the Publications Office's CELLAR metadata records it for CELEX 32002D0002. The
+> owner decided on 2026-11-29 that Commission decisions, adequacy decisions included, follow the same rule as other
+> legislation (`metadata/metadata-schema.md`).
 
 ## What it says
 
