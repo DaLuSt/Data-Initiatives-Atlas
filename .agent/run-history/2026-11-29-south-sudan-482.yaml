@@ -8,5 +8,5 @@ summary: >
   so start_date is empty). discovery/unresolved.md row #250 updated (Syria's tra.gov.sy has no connection; Afghanistan's
   and Palau's sites answer but were not read). OM-TELECOM-LAW-2002's description updated for today's date. #767
   closed. Records #883 as merged.
-prs: []
-outcome: in-progress
+prs: [884]
+outcome: merged
