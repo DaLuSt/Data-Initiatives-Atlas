@@ -16,6 +16,7 @@ Anchor entity: [[MH]]
 
 ## Legislation
 
+- [[MH-CYBERSECURITY-ACT-2025]]
 - [[MH-PERSONAL-DATA-PROTECTION-ACT-2025]]
 
 ## Frameworks and standards

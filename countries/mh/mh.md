@@ -30,6 +30,7 @@ related_entities:
   - UN
   - MH-PERSONAL-DATA-PROTECTION-ACT-2025
   - MH-EPPSO
+  - MH-CYBERSECURITY-ACT-2025
 relationships:
   - type: participates-in
     target: UN
@@ -63,4 +64,5 @@ sources:
 
 Marshall Islands (ISO 3166-1 alpha-2: **`MH`**) is a United Nations member state and a **base country anchor**: it exists so
 that entities scoped to Marshall Islands have somewhere to attach. Since 2026-11-29 it carries the Personal Data Protection Act 2025
-([[MH-PERSONAL-DATA-PROTECTION-ACT-2025]]) and its competent authority ([[MH-EPPSO]]), read on the Nitijela's site.
+([[MH-PERSONAL-DATA-PROTECTION-ACT-2025]]) and its competent authority ([[MH-EPPSO]]), and the Cybersecurity Act 2025
+([[MH-CYBERSECURITY-ACT-2025]]), read on the Nitijela's site.
