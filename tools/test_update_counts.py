@@ -18,7 +18,8 @@ import update_counts as uc  # noqa: E402
 N = uc.numbers(
     {"entities": 801, "edges_total": 10002, "relationships": 1700, "associations": 3500, "wikilinks": 4802,
      "countries": 64, "regions": 1},
-    countries_with_entities=30, unresolved_rows=55)
+    countries_with_entities=30, unresolved_rows=55,
+    verification={"primary-source": 776, "unverified": 25})
 
 README = """*Search, filter and explore 774 entities and 9,644 connections across sixty-three
 countries — no install, no account.*
@@ -26,11 +27,11 @@ countries — no install, no account.*
 | **Entities** | 774 |
 | **Connections** | 9,644 — of which **1,618** are typed relationships, each with its provenance |
 | **Country scopes** | **63** — 28 with national entities beyond the anchor itself, the rest base anchors |
-| **✅ Sourcing** | **All 774 entities are `verification: primary-source`** — every cited source |
+| **✅ Sourcing** | **750 of 774 entities are `verification: primary-source`** — every cited source; the other **24** are `unverified` |
 
 *Figures as of 2026-10-08. The live counts are always on the site itself.*
 
-the primary source. **All 774 entities have moved past this stage**, after
+the primary source. **None of the 774 entities is still at this stage**, after
 """
 
 STATE = """updated: "2026-10-09"
@@ -73,8 +74,9 @@ class TestPatchReadme(unittest.TestCase):
         self.assertIn("| **Entities** | 801 |", out)
         self.assertIn("| **Connections** | 10,002 — of which **1,700** are typed", out)
         self.assertIn("**64** — 30 with national entities", out)
-        self.assertIn("**All 801 entities are `verification: primary-source`**", out)
-        self.assertIn("**All 801 entities have moved past this stage**", out)
+        self.assertIn("**776 of 801 entities are `verification: primary-source`**", out)
+        self.assertIn("the other **25** are `unverified`", out)
+        self.assertIn("**None of the 801 entities is still at this stage**", out)
         self.assertIn("*Figures as of 2026-11-01.", out)
         self.assertNotIn("774", out)
 
@@ -86,6 +88,12 @@ class TestPatchReadme(unittest.TestCase):
     def test_a_missing_pattern_is_an_error(self):
         with self.assertRaises(SystemExit):
             uc.patch_readme("nothing to see here\n", N, None)
+
+    def test_a_search_only_entity_stops_the_rewrite(self):
+        n = uc.numbers({"entities": 801, "edges_total": 1, "relationships": 1, "associations": 0, "wikilinks": 0,
+                        "countries": 64, "regions": 1}, 30, 55, {"primary-source": 800, "search-only": 1})
+        with self.assertRaises(SystemExit):
+            uc.patch_readme(README, n, None)
 
     def test_the_same_numbers_change_nothing(self):
         once = uc.patch_readme(README, N, None)

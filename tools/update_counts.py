@@ -56,7 +56,11 @@ def open_questions(text: str) -> int:
     return sum(1 for line in text.splitlines() if re.match(r"\| \d+ \|", line))
 
 
-def numbers(stats: dict, countries_with_entities: int, unresolved_rows: int) -> dict:
+def numbers(stats: dict, countries_with_entities: int, unresolved_rows: int,
+            verification: dict | None = None) -> dict:
+    """The headline numbers. `verification` counts entities by their `verification` value; when it is
+    not given, every entity counts as `primary-source` (the tests' default)."""
+    verification = verification if verification is not None else {"primary-source": stats["entities"]}
     return {
         "entities": stats["entities"],
         "connections": stats["edges_total"],
@@ -67,6 +71,9 @@ def numbers(stats: dict, countries_with_entities: int, unresolved_rows: int) -> 
         "regions": stats["regions"],
         "countries_with_entities": countries_with_entities,
         "unresolved_rows": unresolved_rows,
+        "primary_source": verification.get("primary-source", 0),
+        "not_primary": stats["entities"] - verification.get("primary-source", 0),
+        "search_only": verification.get("search-only", 0),
     }
 
 
@@ -81,11 +88,17 @@ def patch_readme(text: str, n: dict, as_of: str | None) -> str:
          lambda m: f"{m.group(1)}{commas(n['connections'])}{m.group(2)}{commas(n['relationships'])}{m.group(3)}"),
         (r"(\| \*\*Country scopes\*\* \| \*\*)\d+(\*\* — )\d+( with national entities)",
          lambda m: f"{m.group(1)}{n['countries']}{m.group(2)}{n['countries_with_entities']}{m.group(3)}"),
-        (r"(\*\*All )[\d,]+( entities are `verification: primary-source`)",
-         lambda m: f"{m.group(1)}{commas(n['entities'])}{m.group(2)}"),
-        (r"(\*\*All )[\d,]+( entities have moved past this stage)",
+        (r"(\*\*)[\d,]+( of )[\d,]+( entities are `verification: primary-source`\*\*)",
+         lambda m: f"{m.group(1)}{commas(n['primary_source'])}{m.group(2)}{commas(n['entities'])}{m.group(3)}"),
+        (r"(the other \*\*)[\d,]+(\*\* are `unverified`)",
+         lambda m: f"{m.group(1)}{commas(n['not_primary'])}{m.group(2)}"),
+        (r"(\*\*None of the )[\d,]+( entities is still at this stage\*\*)",
          lambda m: f"{m.group(1)}{commas(n['entities'])}{m.group(2)}"),
     ]
+    if n["search_only"]:
+        # The README says no entity is search-only; a number cannot fix that sentence, a person must.
+        raise SystemExit(f"update_counts: {n['search_only']} entities are `search-only`, but README.md says "
+                         "none is; reword the 'None of the ... entities is still at this stage' sentence")
     for pattern, repl in steps:
         text, count = re.subn(pattern, repl, text)
         if count == 0:
@@ -128,7 +141,20 @@ def current_numbers() -> dict:
     graph = payload["graph"]
     anchors = {n["country"] for n in graph["nodes"] if n.get("country") and n.get("type") != "country"}
     return numbers(graph["stats"], len(anchors),
-                   open_questions(UNRESOLVED.read_text(encoding="utf-8")))
+                   open_questions(UNRESOLVED.read_text(encoding="utf-8")),
+                   verification_counts(n["path"] for n in graph["nodes"]))
+
+
+def verification_counts(paths) -> dict:
+    """Entities by the `verification` value in their frontmatter (a missing value counts as 'none')."""
+    counts: dict = {}
+    for rel in paths:
+        text = (REPO_ROOT / rel).read_text(encoding="utf-8")
+        front = text.split("\n---", 1)[0]
+        m = re.search(r"(?m)^verification:\s*([\w-]+)", front)
+        key = m.group(1) if m else "none"
+        counts[key] = counts.get(key, 0) + 1
+    return counts
 
 
 def main(argv: list[str] | None = None) -> int:
