@@ -21,7 +21,7 @@ coverage: low
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-11-09"
+last_verified: "2026-11-29"
 previous_version: null
 successor: null
 
@@ -36,7 +36,7 @@ relationships:
   - type: part-of
     target: GW
     source: fact
-    evidence: "Scope anchor under metadata/relationship-types.md §2.3. ARN-TIC's home page (read 2026-11-09 through a summarising fetch tool): the national ICT regulator, successor to the ICGB, with a Conselho de Administração."
+    evidence: "Scope anchor under metadata/relationship-types.md §2.3. ARN-TIC's home page (read 2026-11-09 through a summarising fetch tool): the national ICT regulator, successor to the ICGB, with a Conselho de Administração. A direct re-read on 2026-11-29 (roadmap #768) was not possible: the home page is a JavaScript application with no readable text; the 'nacionais' page, read directly, shows the 'Conselho de Administração' menu entry but not the ICGB succession, which stays unconfirmed."
     confidence: high
     valid_from: null
     valid_until: null

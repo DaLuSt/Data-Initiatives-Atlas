@@ -19,7 +19,7 @@ coverage: low
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-11-06"
+last_verified: "2026-11-29"
 previous_version: null
 successor: null
 
@@ -35,7 +35,7 @@ relationships:
   - type: applies-in
     target: BI
     source: fact
-    evidence: "ARCT's Décrets et Lois page (read 2026-11-06 through a summarising fetch tool): 'Décret–Loi N° 1/011 du 4 Septembre 1997 portant dispositions organiques sur les télécommunications'."
+    evidence: "ARCT's Décrets et Lois page (read 2026-11-06 through a summarising fetch tool; re-read directly 2026-11-29, roadmap #768, and the quotation below is on the page): 'Décret–Loi N° 1/011 du 4 Septembre 1997 portant dispositions organiques sur les télécommunications'."
     confidence: medium
     valid_from: null
     valid_until: null
