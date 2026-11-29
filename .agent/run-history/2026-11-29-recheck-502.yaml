@@ -6,5 +6,5 @@ summary: >
   CH-BGEID: the e-ID programme's site still gives no date of entry into force (latest: a 25 November 2026 security
   notice, the 15 September 2026 launch-campaign tender "from 2027 onwards", the Public Beta becoming a Sandbox on 4
   September). Both stay as they are. Also ticked South Sudan on #482. Records #884 as merged.
-prs: []
-outcome: in-progress
+prs: [885]
+outcome: merged

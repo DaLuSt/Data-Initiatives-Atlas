@@ -1,0 +1,12 @@
+date: "2026-11-29"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  Roadmap #451, on the owner's instruction ("Create the remaining country pages based on Wikipedia or similar, i will
+  verify later"): the last 25 UN member states get base country anchors and empty indexes, so all 193 now have one.
+  Sources: each country's English Wikipedia article (ISO 3166 code and official name from the infobox) and Wikipedia's
+  "Member states of the United Nations" table (UN admission dates), all read directly; un.org answered 403. Each anchor
+  is verification: unverified, confidence: low, with a low participates-in UN edge dated from admission. Capitals were
+  not recorded because the extraction was unreliable. Tracked as discovery/unresolved.md row #293; countries/README.md
+  lists them in a separate section; candidates.md C10 updated. Records #885 as merged.
+prs: []
+outcome: in-progress

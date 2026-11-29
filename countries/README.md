@@ -115,6 +115,41 @@ Base anchors with a first sourced slice each, added from the roadmap's country g
 | Somalia | `SO` | [`so/`](so/) |
 | Uzbekistan | `UZ` | [`uz/`](uz/) |
 
+### Base anchors from Wikipedia, awaiting verification (2026-11-29)
+
+So that every UN member state has an anchor, the owner asked on 2026-11-29 for the last 25 to be created from
+Wikipedia, to be verified later. Each carries `verification: unverified`, `confidence: low` and a `low`
+`participates-in` [[UN]] edge with its admission date; none has national entities yet. `discovery/unresolved.md`
+row #293 tracks the verification.
+
+| Country | Code | Folder |
+|---|---|---|
+| Afghanistan | `AF` | [`af/`](af/) |
+| Bhutan | `BT` | [`bt/`](bt/) |
+| Cambodia | `KH` | [`kh/`](kh/) |
+| Central African Republic | `CF` | [`cf/`](cf/) |
+| Comoros | `KM` | [`km/`](km/) |
+| Cuba | `CU` | [`cu/`](cu/) |
+| Democratic People's Republic of Korea | `KP` | [`kp/`](kp/) |
+| Democratic Republic of the Congo | `CD` | [`cd/`](cd/) |
+| Djibouti | `DJ` | [`dj/`](dj/) |
+| Dominica | `DM` | [`dm/`](dm/) |
+| Equatorial Guinea | `GQ` | [`gq/`](gq/) |
+| Eritrea | `ER` | [`er/`](er/) |
+| Iran (Islamic Republic of) | `IR` | [`ir/`](ir/) |
+| Israel | `IL` | [`il/`](il/) |
+| Lao People's Democratic Republic | `LA` | [`la/`](la/) |
+| Libya | `LY` | [`ly/`](ly/) |
+| Marshall Islands | `MH` | [`mh/`](mh/) |
+| Myanmar | `MM` | [`mm/`](mm/) |
+| Palau | `PW` | [`pw/`](pw/) |
+| Syrian Arab Republic | `SY` | [`sy/`](sy/) |
+| Tajikistan | `TJ` | [`tj/`](tj/) |
+| Tonga | `TO` | [`to/`](to/) |
+| Turkmenistan | `TM` | [`tm/`](tm/) |
+| Yemen | `YE` | [`ye/`](ye/) |
+| Zambia | `ZM` | [`zm/`](zm/) |
+
 ### Which states count as European
 
 There is no single authoritative list, so the Atlas states its rule instead
