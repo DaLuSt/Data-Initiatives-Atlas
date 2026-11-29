@@ -28,6 +28,7 @@ domains: []
 organisations: []
 related_entities:
   - UN
+  - PW-OPS
 relationships:
   - type: participates-in
     target: UN
@@ -60,5 +61,5 @@ sources:
 ## Description
 
 Palau (ISO 3166-1 alpha-2: **`PW`**) is a United Nations member state and a **base country anchor**: it exists so
-that entities scoped to Palau have somewhere to attach. No national legislation, body or initiative has been sourced
-yet; the country-group roadmap issues record what was tried.
+that entities scoped to Palau have somewhere to attach. Since 2026-11-29 it carries the statistical office ([[PW-OPS]]),
+read on the Government of Palau's own site.
