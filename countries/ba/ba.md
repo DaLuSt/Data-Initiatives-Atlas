@@ -10,8 +10,8 @@ description: >
   Country anchor entity for Bosnia and Herzegovina, a candidate country
   for European Union membership since 2022. It is a base anchor: it
   carries the country's position in the European legal and institutional
-  frameworks so that entities scoped to it have somewhere to attach, and
-  no national entities are modelled yet.
+  frameworks so that entities scoped to it have somewhere to attach, and since 2026-11-30 its national
+  statistics office is modelled.
 
 level: national
 country: BA
@@ -31,6 +31,7 @@ successor: null
 domains: []
 organisations: []
 related_entities:
+  - BA-BHAS
   - INTL-COE
 relationships:
   - type: part-of
@@ -113,8 +114,8 @@ hold most of the competences that a data atlas would want to model.
 
 ## What this anchor does not yet carry
 
-Nothing beyond membership. There is no national data protection authority,
-no open data portal, no statistics office, no interoperability framework
+Nothing beyond membership. Since 2026-11-30 it carries the national statistics office ([[BA-BHAS]]). There is no national data protection authority,
+no open data portal, no interoperability framework
 and no legislation attached to this entity. Each of those exists in
 reality; none has been researched.
 

@@ -11,8 +11,8 @@ description: >
   Country anchor entity for Türkiye, a candidate country for European
   Union membership since 1999. It is a base anchor: it carries the
   country's position in the European legal and institutional frameworks so
-  that entities scoped to it have somewhere to attach, and no national
-  entities are modelled yet.
+  that entities scoped to it have somewhere to attach, and since 2026-11-30 its national
+  statistics office is modelled.
 
 level: national
 country: TR
@@ -32,6 +32,7 @@ successor: null
 domains: []
 organisations: []
 related_entities:
+  - TR-TUIK
   - INTL-COE
 relationships:
   - type: part-of
@@ -118,8 +119,8 @@ under the Council of Europe and enlargement criteria.
 
 ## What this anchor does not yet carry
 
-Nothing beyond membership. There is no national data protection authority,
-no open data portal, no statistics office, no interoperability framework
+Nothing beyond membership. Since 2026-11-30 it carries the national statistics office ([[TR-TUIK]]). There is no national data protection authority,
+no open data portal, no interoperability framework
 and no legislation attached to this entity. Each of those exists in
 reality; none has been researched.
 

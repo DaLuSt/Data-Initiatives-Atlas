@@ -9,8 +9,8 @@ alternative_names:
 description: >
   Country anchor entity for Azerbaijan. It is a base anchor: it carries
   the country's position in the European legal and institutional
-  frameworks so that entities scoped to it have somewhere to attach, and
-  no national entities are modelled yet.
+  frameworks so that entities scoped to it have somewhere to attach, and since 2026-11-30 its national
+  statistics office is modelled.
 
 level: national
 country: AZ
@@ -30,6 +30,7 @@ successor: null
 domains: []
 organisations: []
 related_entities:
+  - AZ-SSC
   - INTL-COE
 relationships:
   - type: part-of
@@ -103,8 +104,8 @@ rather than on geography.
 
 ## What this anchor does not yet carry
 
-Nothing beyond membership. There is no national data protection authority,
-no open data portal, no statistics office, no interoperability framework
+Nothing beyond membership. Since 2026-11-30 it carries the national statistics office ([[AZ-SSC]]). There is no national data protection authority,
+no open data portal, no interoperability framework
 and no legislation attached to this entity. Each of those exists in
 reality; none has been researched.
 

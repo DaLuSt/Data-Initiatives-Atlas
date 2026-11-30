@@ -7,14 +7,12 @@ to belong on the country's front page (`CONTRIBUTING.md`).
 
 Anchor entity: [[AL]]
 
-> **This country has no entities yet.** The anchor exists so that Albania
-> entities have somewhere to attach; the sections below are the standard
-> skeleton, kept empty rather than removed so that the first contributor has
-> somewhere to put things.
+> The first national entity, Albania's national statistics office, was added on 2026-11-30 from the UN Statistics
+> Division's list of national statistical offices.
 
 ## Organisations
 
-_None yet._
+- [[AL-INSTAT]]
 
 ## Legislation
 

@@ -5,13 +5,12 @@ the Atlas.
 
 Anchor entity: [[MX]]
 
-> **This country has no entities yet, and may not gain many.** It is in the
-> Atlas as a party to [[INTL-CONVENTION-108]], not as a national layer in
-> its own right. See `countries/README.md` on the scope rule.
+> The first national entity, Mexico's national statistics office, was added on 2026-11-30 from the UN Statistics
+> Division's list of national statistical offices.
 
 ## Organisations
 
-_None yet._
+- [[MX-INEGI]]
 
 ## Legislation
 
