@@ -16,7 +16,7 @@ Anchor entity: [[HU]]
 
 ## Legislation
 
-_None yet._
+- [[HU-INFOTV]]
 
 ## Frameworks and standards
 
