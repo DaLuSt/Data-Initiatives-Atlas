@@ -32,6 +32,8 @@ organisations: []
 related_entities:
   - EU
   - SI-IP
+  - SI-ZINFP
+  - SI-ZVOP-2
 relationships:
   - type: part-of
     target: EU

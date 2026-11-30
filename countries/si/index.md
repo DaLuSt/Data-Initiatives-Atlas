@@ -16,7 +16,8 @@ Anchor entity: [[SI]]
 
 ## Legislation
 
-_None yet._
+- [[SI-ZINFP]]
+- [[SI-ZVOP-2]]
 
 ## Frameworks and standards
 
