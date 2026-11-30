@@ -32,6 +32,7 @@ domains: []
 organisations: []
 related_entities:
   - MD-NCPDP
+  - MD-LAW-195-2024
   - INTL-COE
 relationships:
   - type: part-of

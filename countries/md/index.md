@@ -15,7 +15,7 @@ Anchor entity: [[MD]]
 
 ## Legislation
 
-_None yet._
+- [[MD-LAW-195-2024]]
 
 ## Frameworks and standards
 
