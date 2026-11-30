@@ -7,7 +7,7 @@ alternative_names:
 description: >
   Country anchor entity for Eritrea. A base anchor created on 2026-11-29 so that every UN member state has an
   anchor; its name, ISO 3166 code and date of UN admission were verified on 2026-11-30 against the UN's own
-  member-state list and the UN Statistics Division's M49 table. It carries no national entities yet.
+  member-state list and the UN Statistics Division's M49 table. Its national entities are listed in its index.
 
 level: national
 country: ER
@@ -28,6 +28,7 @@ domains: []
 organisations: []
 related_entities:
   - UN
+  - ER-NSO
 relationships:
   - type: participates-in
     target: UN
@@ -65,5 +66,5 @@ sources:
 ## Description
 
 Eritrea (ISO 3166-1 alpha-2: **`ER`**) is a United Nations member state and a **base country anchor**: it exists so
-that entities scoped to Eritrea have somewhere to attach. No national legislation, body or initiative has been sourced
-yet; the country-group roadmap issues record what was tried.
+that entities scoped to Eritrea have somewhere to attach. Since 2026-11-30 it carries the National Statistics Office
+([[ER-NSO]]), known only from an article on the Ministry of Information's site.
