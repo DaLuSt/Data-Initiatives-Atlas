@@ -32,6 +32,7 @@ organisations: []
 related_entities:
   - EU
   - SK-UOOU
+  - SK-ACT-18-2018
 relationships:
   - type: part-of
     target: EU

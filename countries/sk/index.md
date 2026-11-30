@@ -16,7 +16,7 @@ Anchor entity: [[SK]]
 
 ## Legislation
 
-_None yet._
+- [[SK-ACT-18-2018]]
 
 ## Frameworks and standards
 
