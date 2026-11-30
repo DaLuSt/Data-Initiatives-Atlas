@@ -7,14 +7,11 @@ to belong on the country's front page (`CONTRIBUTING.md`).
 
 Anchor entity: [[XK]]
 
-> **This country has no entities yet.** The anchor exists so that Kosovo
-> entities have somewhere to attach; the sections below are the standard
-> skeleton, kept empty rather than removed so that the first contributor has
-> somewhere to put things.
+> The first national entity, Kosovo's national statistics office, was added on 2026-11-30 from its own site.
 
 ## Organisations
 
-_None yet._
+- [[XK-ASK]]
 
 ## Legislation
 

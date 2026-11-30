@@ -7,14 +7,12 @@ to belong on the country's front page (`CONTRIBUTING.md`).
 
 Anchor entity: [[UA]]
 
-> **This country has no entities yet.** The anchor exists so that Ukraine
-> entities have somewhere to attach; the sections below are the standard
-> skeleton, kept empty rather than removed so that the first contributor has
-> somewhere to put things.
+> The first national entity, Ukraine's national statistics office, was added on 2026-11-30 from the UN Statistics
+> Division's list of national statistical offices.
 
 ## Organisations
 
-_None yet._
+- [[UA-UKRSTAT]]
 
 ## Legislation
 

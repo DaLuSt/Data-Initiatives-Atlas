@@ -7,5 +7,5 @@ summary: >
   TR-TUIK, ZM-ZAMSTATS. Libya and Zambia were among the 13 UN members with no national entity (now 11). Rows #241 and
   #251 updated. The offices of Cuba, Israel, Iran, Cambodia, Russia, Senegal, Tajikistan and Ukraine are on the UN list
   but their sites did not connect. Records #903 as merged.
-prs: []
-outcome: in-progress
+prs: [904]
+outcome: merged

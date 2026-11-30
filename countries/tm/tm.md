@@ -5,7 +5,7 @@ name: "Turkmenistan"
 description: >
   Country anchor entity for Turkmenistan. A base anchor created on 2026-11-29 so that every UN member state has an
   anchor; its name, ISO 3166 code and date of UN admission were verified on 2026-11-30 against the UN's own
-  member-state list and the UN Statistics Division's M49 table. It carries no national entities yet.
+  member-state list and the UN Statistics Division's M49 table. Its national entities are listed in its index.
 
 level: national
 country: TM
@@ -25,6 +25,7 @@ successor: null
 domains: []
 organisations: []
 related_entities:
+  - TM-STAT
   - UN
 relationships:
   - type: participates-in
@@ -57,5 +58,5 @@ sources:
 ## Description
 
 Turkmenistan (ISO 3166-1 alpha-2: **`TM`**) is a United Nations member state and a **base country anchor**: it exists so
-that entities scoped to Turkmenistan have somewhere to attach. No national legislation, body or initiative has been sourced
-yet; the country-group roadmap issues record what was tried.
+that entities scoped to Turkmenistan have somewhere to attach. Since 2026-11-30 it carries the national
+statistics office ([[TM-STAT]]), from the office's own site.
