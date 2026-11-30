@@ -31,6 +31,7 @@ domains: []
 organisations: []
 related_entities:
   - MC-APDP
+  - MC-LOI-1565
   - INTL-COE
 relationships:
   - type: part-of
