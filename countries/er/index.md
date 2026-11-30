@@ -7,13 +7,11 @@ to belong on the country's front page (`CONTRIBUTING.md`).
 
 Anchor entity: [[ER]]
 
-> **This country has no entities yet.** The anchor was created on 2026-11-29 from Wikipedia and verified against UN sources on 2026-11-30;
-> the sections below are the standard skeleton, kept empty rather than removed so that the first contributor has
-> somewhere to put things.
+> The anchor was created on 2026-11-29 from Wikipedia and verified against UN sources on 2026-11-30; the first sourced entities were added on 2026-11-30 from official sites.
 
 ## Organisations
 
-_None yet._
+- [[ER-NSO]]
 
 ## Legislation
 

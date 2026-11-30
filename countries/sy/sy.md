@@ -7,7 +7,7 @@ alternative_names:
 description: >
   Country anchor entity for Syrian Arab Republic. A base anchor created on 2026-11-29 so that every UN member state has an
   anchor; its name, ISO 3166 code and date of UN admission were verified on 2026-11-30 against the UN's own
-  member-state list and the UN Statistics Division's M49 table. It carries no national entities yet.
+  member-state list and the UN Statistics Division's M49 table. Its national entities are listed in its index.
 
 level: national
 country: SY
@@ -28,6 +28,10 @@ domains: []
 organisations: []
 related_entities:
   - UN
+  - SY-PDPA
+  - SY-PERSONAL-DATA-PROTECTION-LAW-2024
+  - SY-CYBERCRIME-LAW-2022
+  - SY-DIGITAL-SIGNATURE-LAW-2023
 relationships:
   - type: participates-in
     target: UN
@@ -65,5 +69,7 @@ sources:
 ## Description
 
 Syrian Arab Republic (ISO 3166-1 alpha-2: **`SY`**) is a United Nations member state and a **base country anchor**: it exists so
-that entities scoped to Syrian Arab Republic have somewhere to attach. No national legislation, body or initiative has been sourced
-yet; the country-group roadmap issues record what was tried.
+that entities scoped to Syrian Arab Republic have somewhere to attach. Since 2026-11-30 it carries the Personal Data Protection Law
+of 2024 ([[SY-PERSONAL-DATA-PROTECTION-LAW-2024]]) and its Authority ([[SY-PDPA]]), the Cybercrime Law of 2022
+([[SY-CYBERCRIME-LAW-2022]]) and the Digital Signature Law of 2023 ([[SY-DIGITAL-SIGNATURE-LAW-2023]]), read in Arabic
+on the Ministry of Communications and Information Technology's site.

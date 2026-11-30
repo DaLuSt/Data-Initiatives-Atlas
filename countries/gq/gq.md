@@ -7,7 +7,7 @@ alternative_names:
 description: >
   Country anchor entity for Equatorial Guinea. A base anchor created on 2026-11-29 so that every UN member state has an
   anchor; its name, ISO 3166 code and date of UN admission were verified on 2026-11-30 against the UN's own
-  member-state list and the UN Statistics Division's M49 table. It carries no national entities yet.
+  member-state list and the UN Statistics Division's M49 table. Its national entities are listed in its index.
 
 level: national
 country: GQ
@@ -28,6 +28,7 @@ domains: []
 organisations: []
 related_entities:
   - UN
+  - GQ-LEY-7-2024
 relationships:
   - type: participates-in
     target: UN
@@ -65,5 +66,5 @@ sources:
 ## Description
 
 Equatorial Guinea (ISO 3166-1 alpha-2: **`GQ`**) is a United Nations member state and a **base country anchor**: it exists so
-that entities scoped to Equatorial Guinea have somewhere to attach. No national legislation, body or initiative has been sourced
-yet; the country-group roadmap issues record what was tried.
+that entities scoped to Equatorial Guinea have somewhere to attach. Since 2026-11-30 it carries Ley Núm. 7/2024 on social networks,
+computer crime and cybercrime ([[GQ-LEY-7-2024]]), read on the Government's press office site.
