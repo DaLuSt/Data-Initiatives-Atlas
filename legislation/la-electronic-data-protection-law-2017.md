@@ -27,9 +27,11 @@ successor: null
 domains:
   - DOMAIN-GOVERNMENT
   - DOMAIN-DIGITAL-INFRASTRUCTURE
-organisations: []
+organisations:
+  - LA-MTC
 related_entities:
   - LA
+  - LA-MTC
 relationships:
   - type: applies-in
     target: LA
@@ -44,7 +46,7 @@ sources:
     url: "https://www.mtc.gov.la/index.php?r=site/downloadfile&file=a-4blUS5neIzJaRKjJAVeH/fe48aec1e8e039a9c5caf6af25a9ac3e.pdf"
     publisher: "Ministry of Technology and Communications, Lao PDR"
     accessed: "2026-11-30"
-    note: "Read directly as page images (17 pages, no text layer): page 1 (the promulgating decree) and the last page (Articles 53 to 56 and the signature of the President of the National Assembly). Listed on the Ministry's laws page, https://www.mtc.gov.la/index.php?r=site/contents&id=4."
+    note: "Read directly as page images (17 pages, no text layer): page 1 (the promulgating decree), page 11 (Articles 36 to 41) and the last page (Articles 53 to 56 and the signature of the President of the National Assembly). Listed on the Ministry's laws page, https://www.mtc.gov.la/index.php?r=site/contents&id=4."
   - title: "ຄຳແນະນຳ ການຈັດຕັ້ງປະຕິບັດ ກົດໝາຍວ່າດ້ວຍ ການປົກປ້ອງຂໍ້ມູນເອເລັກໂຕຣນິກ — Official Gazette entry"
     url: "https://laoofficialgazette.gov.la/index.php?r=site/display&id=1366"
     publisher: "Official Gazette of the Lao PDR (Ministry of Justice)"
@@ -71,6 +73,12 @@ sources:
 - **In force by 2018:** the Official Gazette lists the Ministry of Technology and Communications' instruction on
   implementing the Law, dated 8 August 2018 and published on 17 August 2018, which is why `status` is `active`.
 
+## Which body (roadmap #770)
+
+Article 40 (page 11, read 2026-11-30): the Government manages electronic data protection centrally and assigns the
+Ministry of Posts, Telecommunications and Communications to lead, with its provincial and district offices; see
+[[LA-MTC]], which is `governed-by` this Law.
+
 ## Relationships
 
-Applies in [[LA]]. The body responsible under the Law was not read, so no `governed-by` edge is drawn.
+Applies in [[LA]]; [[LA-MTC]] is `governed-by` it.

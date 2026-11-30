@@ -17,16 +17,16 @@ updated: "2026-11-30"
 updated_by_session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 
 graph:
-  entity_count: 1366
-  relationship_edges: 2656
-  association_edges: 5737
-  wikilink_edges: 5991
-  edges_total: 14384
+  entity_count: 1369
+  relationship_edges: 2662
+  association_edges: 5756
+  wikilink_edges: 6006
+  edges_total: 14424
   countries: 195
   regions: 1
 
 discovery:
-  unresolved_rows_open: 98
+  unresolved_rows_open: 97
   candidates_queued: 2
   research_queue_items: 2
   needs_human_open: 0

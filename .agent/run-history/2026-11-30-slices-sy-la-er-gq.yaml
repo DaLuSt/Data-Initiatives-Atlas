@@ -10,5 +10,5 @@ summary: >
   and cybercrime, from the Government press office's reproduction of the full text). Row #291 gains three laws whose
   entry-into-force date depends on a publication date not found. Tried without result: Israel (gov.il and nevo.co.il
   403, knesset.gov.il empty), Iran, the DPRK and Syria's parliament (hosts unreachable). Records #897 as merged.
-prs: []
-outcome: in-progress
+prs: [898]
+outcome: merged

@@ -6,7 +6,7 @@ alternative_names:
   - "Privacy Act 1988 (Cth)"
 description: >
   The Australian Government's privacy statute (Act No. 119 of 1988),
-  made on 14 December 1988 and still in force. The Federal Register shows
+  made on 14 December 1988, in force since 1 January 1989 and still in force. The Federal Register shows
   it administered by the Attorney-General's Department and the Department of
   the Treasury; its latest compilation read is C104 of 4 June 2026. It
   contains the Australian Privacy Principles, the notifiable data-breach
@@ -21,9 +21,9 @@ status: active
 confidence: high
 coverage: low
 verification: primary-source
-start_date: 1988-12-14
+start_date: 1989-01-01
 end_date: null
-last_verified: "2026-10-16"
+last_verified: "2026-11-30"
 previous_version: null
 successor: null
 
@@ -55,6 +55,11 @@ sources:
     publisher: "Federal Register of Legislation (Australian Government)"
     accessed: "2026-10-16"
     note: "Making date 1988-12-14, status InForce."
+  - title: "Privacy Act 1988 — Compilation No. 104 (C2026C00227), PDF via the Federal Register API"
+    url: "https://api.prod.legislation.gov.au/v1/documents(titleid='C2004A03712',start=2026-06-04,retrospectivestart=2026-06-04,rectificationversionnumber=0,type='Primary',uniqueTypeNumber=0,volumeNumber=0,format='Pdf')"
+    publisher: "Federal Register of Legislation (Australian Government)"
+    accessed: "2026-11-30"
+    note: "Read directly (472 pages, text layer): Endnote 3, Legislation history, first row: 'Privacy Act 1988 119, 1988 14 Dec 1988 1 Jan 1989 (s 2 and gaz 1988, No S399)'."
 ---
 
 # Privacy Act 1988 (Australia)
@@ -63,8 +68,12 @@ sources:
 >
 > **Section 2 read 2026-11-28** (roadmap #775), in the Act as made on the register
 > (`/C2004A03712/asmade/1988-12-14/text/original/pdf`): "[Assented to 14 December 1988]" and "2. This Act commences on
-> a day to be fixed by Proclamation." The Proclamation's date was not read, so `start_date` stays the assent date and
-> is not yet the date of entry into force.
+> a day to be fixed by Proclamation."
+>
+> **Commencement read 2026-11-30** (discovery/unresolved.md row #292, now closed). The legislation history in Endnote 3
+> of the latest compilation (C2026C00227, C104, through the register's API) gives "Privacy Act 1988 | 119, 1988 |
+> 14 Dec 1988 | 1 Jan 1989 (s 2 and gaz 1988, No S399)", so `start_date` is 1 January 1989, the date of entry into
+> force.
 
 ## What is sourced
 

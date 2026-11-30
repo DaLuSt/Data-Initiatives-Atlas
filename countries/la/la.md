@@ -28,6 +28,7 @@ domains: []
 organisations: []
 related_entities:
   - UN
+  - LA-MTC
   - LA-ELECTRONIC-DATA-PROTECTION-LAW-2017
   - LA-CYBERSECURITY-LAW-2025
 relationships:
@@ -69,4 +70,4 @@ sources:
 Lao People's Democratic Republic (ISO 3166-1 alpha-2: **`LA`**) is a United Nations member state and a **base country anchor**: it exists so
 that entities scoped to Lao People's Democratic Republic have somewhere to attach. Since 2026-11-30 it carries the Law on Electronic Data Protection
 of 2017 ([[LA-ELECTRONIC-DATA-PROTECTION-LAW-2017]]) and the Law on Cybersecurity of 2025
-([[LA-CYBERSECURITY-LAW-2025]]), read as scans on the Ministry of Technology and Communications' site.
+([[LA-CYBERSECURITY-LAW-2025]]), read as scans on the Ministry of Technology and Communications' site ([[LA-MTC]]).

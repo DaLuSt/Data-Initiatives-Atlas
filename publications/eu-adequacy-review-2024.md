@@ -38,6 +38,7 @@ related_entities:
   - EU-NZ-ADEQUACY
   - EU-UY-ADEQUACY
   - EU-CH-ADEQUACY
+  - EU-IL-ADEQUACY
 relationships:
   - type: measures
     target: EU-AD-ADEQUACY
@@ -81,6 +82,13 @@ relationships:
     confidence: medium
     valid_from: 2024-01-15
     valid_until: null
+  - type: measures
+    target: EU-IL-ADEQUACY
+    source: fact
+    evidence: "COM(2024) 7 final (CELEX 52024DC0007, re-read directly 2026-11-17 from the Publications Office, as recorded for the other edges here): Israel is one of the eleven countries and territories reviewed, and the report concludes that each of them continues to ensure an adequate level of protection. Edge added 2026-11-30, when the Israel decision was modelled; the report's section on Israel was not re-read for it."
+    confidence: medium
+    valid_from: 2024-01-15
+    valid_until: null
 
 sources:
   - title: "Report on the first review of the functioning of the adequacy decisions adopted pursuant to Article 25(6) of Directive 95/46/EC, COM(2024) 7 final"
@@ -107,4 +115,4 @@ It reviews the eleven adequacy decisions that predate the GDPR and finds that al
 
 ## Relationships
 
-`measures` the five decisions the Atlas holds for [[EU-AD-ADEQUACY]], [[EU-AR-ADEQUACY]], [[EU-CA-ADEQUACY]], [[EU-NZ-ADEQUACY]] and [[EU-UY-ADEQUACY]], and [[EU-CH-ADEQUACY]]. The decisions for the Faroe Islands, Guernsey, the Isle of Man, Jersey and Israel are not modelled (row #282).
+`measures` the five decisions the Atlas holds for [[EU-AD-ADEQUACY]], [[EU-AR-ADEQUACY]], [[EU-CA-ADEQUACY]], [[EU-NZ-ADEQUACY]] and [[EU-UY-ADEQUACY]], and [[EU-CH-ADEQUACY]]. Since 2026-11-30 it also `measures` [[EU-IL-ADEQUACY]]; the decisions for the Faroe Islands, Guernsey, the Isle of Man and Jersey are not modelled (row #282).

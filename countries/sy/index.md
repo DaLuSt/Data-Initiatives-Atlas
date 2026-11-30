@@ -11,6 +11,7 @@ Anchor entity: [[SY]]
 
 ## Organisations
 
+- [[SY-NAITS]]
 - [[SY-PDPA]]
 
 ## Legislation
