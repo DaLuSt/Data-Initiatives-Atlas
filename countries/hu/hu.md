@@ -31,6 +31,7 @@ organisations: []
 related_entities:
   - EU
   - HU-NAIH
+  - HU-INFOTV
 relationships:
   - type: part-of
     target: EU
