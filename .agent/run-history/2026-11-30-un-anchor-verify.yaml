@@ -1,0 +1,12 @@
+date: "2026-11-30"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  The 25 base country anchors created from Wikipedia on 2026-11-29 verified against UN sources: the UN's Member States
+  page (un.org, which answered 403 on 2026-11-29 and 200 today) for each name and date of admission, and the UN
+  Statistics Division's M49 overview for each name and ISO alpha-2 code. All 25 matched; each is now primary-source,
+  confidence medium, with a high UN edge citing un.org. Wikipedia stays in their sources, labelled secondary, only for
+  names in alternative_names. Unresolved row #293 removed (closed). C10 re-measured against the live UN list: all 193
+  entries match an anchor. tools/update_counts.py now writes "All N entities are primary-source" when that is so (and
+  "P of N" otherwise), and stops if the README's "No entity is unverified today" goes stale. Records #894 as merged.
+prs: []
+outcome: in-progress

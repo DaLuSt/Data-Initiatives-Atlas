@@ -5,22 +5,22 @@ name: "Dominica"
 alternative_names:
   - "Commonwealth of Dominica"
 description: >
-  Country anchor entity for Dominica. A base anchor created on 2026-11-29 from the country's English Wikipedia article,
-  on the owner's instruction, so that every UN member state has an anchor; it carries no national entities yet and awaits
-  verification against a primary source.
+  Country anchor entity for Dominica. A base anchor created on 2026-11-29 so that every UN member state has an
+  anchor; its name, ISO 3166 code and date of UN admission were verified on 2026-11-30 against the UN's own
+  member-state list and the UN Statistics Division's M49 table. Its national entities are listed in its index.
 
 level: national
 country: DM
 region: null
 
 status: active
-confidence: low
+confidence: medium
 coverage: low
-verification: unverified
+verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-11-29"
+last_verified: "2026-11-30"
 previous_version: null
 successor: null
 
@@ -34,30 +34,35 @@ relationships:
   - type: participates-in
     target: UN
     source: fact
-    evidence: "Wikipedia's 'Member states of the United Nations' table, read directly 2026-11-29, lists 'Dominica' with the date of admission 18 December 1978. A secondary source, used on the owner's instruction of 2026-11-29; to be verified against the UN's own member-state list (un.org answered 403 that day). Anchor edge under metadata/relationship-types.md §2.3."
-    confidence: low
+    evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-11-30, lists 'Dominica' with 'Date of Admission: 18-12-1978'. Anchor edge under metadata/relationship-types.md §2.3."
+    confidence: high
     valid_from: 1978-12-18
     valid_until: null
 
 sources:
+  - title: "Member States — United Nations"
+    url: "https://www.un.org/en/about-us/member-states"
+    publisher: "United Nations"
+    accessed: "2026-11-30"
+    note: "Read directly: lists 'Dominica' with 'Date of Admission: 18-12-1978'."
+  - title: "Standard country or area codes for statistical use (M49) — Overview"
+    url: "https://unstats.un.org/unsd/methodology/m49/overview/"
+    publisher: "United Nations Statistics Division"
+    accessed: "2026-11-30"
+    note: "Read directly: 'Dominica', M49 code 212, ISO-alpha2 code DM, ISO-alpha3 code DMA."
   - title: "Dominica — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Dominica"
     publisher: "Wikipedia"
     accessed: "2026-11-29"
-    note: "Read directly: the infobox gives the ISO 3166 code DM and the official name 'Commonwealth of Dominica'. A secondary source, used on the owner's instruction of 2026-11-29; to be verified against a primary source."
-  - title: "Member states of the United Nations — Wikipedia"
-    url: "https://en.wikipedia.org/wiki/Member_states_of_the_United_Nations"
-    publisher: "Wikipedia"
-    accessed: "2026-11-29"
-    note: "Read directly: the table of member states and their dates of admission."
+    note: "Read directly 2026-11-29. A secondary source: only 'Commonwealth of Dominica' in alternative_names rests on it; the name, code and admission date come from the two UN sources above."
 ---
 
 # Dominica
 
-> **Base anchor from Wikipedia, awaiting verification** (created 2026-11-29, roadmap #451). Created on the owner's
-> instruction from the country's English Wikipedia article, read directly, which gives the ISO 3166 code `DM`.
-> `verification: unverified` and `confidence: low` mark it for a later check against a primary source (the UN's
-> member-state list, an official government site); `discovery/unresolved.md` row #293 lists all 25 such anchors.
+> **Base anchor, verified against UN sources** (created 2026-11-29 from Wikipedia on the owner's instruction,
+> roadmap #451; verified 2026-11-30). The name, the ISO 3166 code `DM` and the date of UN admission (1978-12-18) were
+> read on the UN's member-state list and the UN Statistics Division's M49 table.
+> "Commonwealth of Dominica" in `alternative_names` still rests on the country's English Wikipedia article, a secondary source.
 
 ## Description
 

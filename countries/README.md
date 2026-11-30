@@ -115,12 +115,15 @@ Base anchors with a first sourced slice each, added from the roadmap's country g
 | Somalia | `SO` | [`so/`](so/) |
 | Uzbekistan | `UZ` | [`uz/`](uz/) |
 
-### Base anchors from Wikipedia, awaiting verification (2026-11-29)
+### Base anchors created from Wikipedia, verified against UN sources (2026-11-29 and 2026-11-30)
 
 So that every UN member state has an anchor, the owner asked on 2026-11-29 for the last 25 to be created from
-Wikipedia, to be verified later. Each carries `verification: unverified`, `confidence: low` and a `low`
-`participates-in` [[UN]] edge with its admission date; none has national entities yet. `discovery/unresolved.md`
-row #293 tracks the verification.
+Wikipedia, to be verified later. On 2026-11-30 each was checked against the UN's own member-state list (name and date
+of admission) and the UN Statistics Division's M49 table (name and ISO code); all 25 matched, and each is now
+`verification: primary-source`, `confidence: medium`, with a `high` `participates-in` [[UN]] edge. Where an anchor
+lists another name in `alternative_names` (a long official name, or a common short one), that name alone still rests
+on Wikipedia, which stays in its sources labelled as secondary. Eight of them have since gained national entities
+from official sites; the country-group roadmap issues record the rest.
 
 | Country | Code | Folder |
 |---|---|---|

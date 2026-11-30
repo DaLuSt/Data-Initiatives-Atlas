@@ -74,7 +74,18 @@ def numbers(stats: dict, countries_with_entities: int, unresolved_rows: int,
         "primary_source": verification.get("primary-source", 0),
         "not_primary": stats["entities"] - verification.get("primary-source", 0),
         "search_only": verification.get("search-only", 0),
+        "unverified": verification.get("unverified", 0),
     }
+
+
+def sourcing_row(n: dict) -> str:
+    """The README's Sourcing row: "All N" when every entity is primary-source, "P of N" otherwise."""
+    if n["not_primary"] == 0:
+        return (f"| **✅ Sourcing** | **All {commas(n['entities'])} entities are `verification: primary-source`** — "
+                "every cited source has been opened, read and confirmed |")
+    return (f"| **✅ Sourcing** | **{commas(n['primary_source'])} of {commas(n['entities'])} entities are "
+            "`verification: primary-source`** — every cited source has been opened, read and confirmed; the other "
+            f"**{commas(n['not_primary'])}** are not yet, and their `verification` field says what they rest on |")
 
 
 def patch_readme(text: str, n: dict, as_of: str | None) -> str:
@@ -88,13 +99,13 @@ def patch_readme(text: str, n: dict, as_of: str | None) -> str:
          lambda m: f"{m.group(1)}{commas(n['connections'])}{m.group(2)}{commas(n['relationships'])}{m.group(3)}"),
         (r"(\| \*\*Country scopes\*\* \| \*\*)\d+(\*\* — )\d+( with national entities)",
          lambda m: f"{m.group(1)}{n['countries']}{m.group(2)}{n['countries_with_entities']}{m.group(3)}"),
-        (r"(\*\*)[\d,]+( of )[\d,]+( entities are `verification: primary-source`\*\*)",
-         lambda m: f"{m.group(1)}{commas(n['primary_source'])}{m.group(2)}{commas(n['entities'])}{m.group(3)}"),
-        (r"(the other \*\*)[\d,]+(\*\* are `unverified`)",
-         lambda m: f"{m.group(1)}{commas(n['not_primary'])}{m.group(2)}"),
+        (r"(?m)^\| \*\*✅ Sourcing\*\* \|.*\|$", lambda m: sourcing_row(n)),
         (r"(\*\*None of the )[\d,]+( entities is still at this stage\*\*)",
          lambda m: f"{m.group(1)}{commas(n['entities'])}{m.group(2)}"),
     ]
+    if n["unverified"] and "No entity is `unverified` today" in text:
+        raise SystemExit(f"update_counts: {n['unverified']} entities are `unverified`, but README.md says none is; "
+                         "reword the `verification: unverified` bullet")
     if n["search_only"]:
         # The README says no entity is search-only; a number cannot fix that sentence, a person must.
         raise SystemExit(f"update_counts: {n['search_only']} entities are `search-only`, but README.md says "

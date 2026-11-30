@@ -27,7 +27,7 @@ countries — no install, no account.*
 | **Entities** | 774 |
 | **Connections** | 9,644 — of which **1,618** are typed relationships, each with its provenance |
 | **Country scopes** | **63** — 28 with national entities beyond the anchor itself, the rest base anchors |
-| **✅ Sourcing** | **750 of 774 entities are `verification: primary-source`** — every cited source; the other **24** are `unverified` |
+| **✅ Sourcing** | **All 774 entities are `verification: primary-source`** — every cited source has been opened, read and confirmed |
 
 *Figures as of 2026-10-08. The live counts are always on the site itself.*
 
@@ -75,7 +75,7 @@ class TestPatchReadme(unittest.TestCase):
         self.assertIn("| **Connections** | 10,002 — of which **1,700** are typed", out)
         self.assertIn("**64** — 30 with national entities", out)
         self.assertIn("**776 of 801 entities are `verification: primary-source`**", out)
-        self.assertIn("the other **25** are `unverified`", out)
+        self.assertIn("the other **25** are not yet", out)
         self.assertIn("**None of the 801 entities is still at this stage**", out)
         self.assertIn("*Figures as of 2026-11-01.", out)
         self.assertNotIn("774", out)
@@ -88,6 +88,19 @@ class TestPatchReadme(unittest.TestCase):
     def test_a_missing_pattern_is_an_error(self):
         with self.assertRaises(SystemExit):
             uc.patch_readme("nothing to see here\n", N, None)
+
+    def test_all_primary_source_says_all(self):
+        n = uc.numbers({"entities": 801, "edges_total": 1, "relationships": 1, "associations": 0, "wikilinks": 0,
+                        "countries": 64, "regions": 1}, 30, 55, {"primary-source": 801})
+        out = uc.patch_readme(README, n, None)
+        self.assertIn("**All 801 entities are `verification: primary-source`** — every cited source", out)
+        self.assertEqual(uc.patch_readme(out, n, None), out)
+
+    def test_an_unverified_entity_stops_the_rewrite_when_the_readme_says_none(self):
+        n = uc.numbers({"entities": 801, "edges_total": 1, "relationships": 1, "associations": 0, "wikilinks": 0,
+                        "countries": 64, "regions": 1}, 30, 55, {"primary-source": 800, "unverified": 1})
+        with self.assertRaises(SystemExit):
+            uc.patch_readme(README + "No entity is `unverified` today.\n", n, None)
 
     def test_a_search_only_entity_stops_the_rewrite(self):
         n = uc.numbers({"entities": 801, "edges_total": 1, "relationships": 1, "associations": 0, "wikilinks": 0,

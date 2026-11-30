@@ -11,5 +11,5 @@ summary: >
   in docs/performance.md. Issues: country groups #477 and #479 closed as complete; #473-#483 bodies updated (the 17
   Wikipedia anchors still without a sourced entity are unticked); #451 retitled and given a status. Records #893 as
   merged.
-prs: []
-outcome: in-progress
+prs: [894]
+outcome: merged
