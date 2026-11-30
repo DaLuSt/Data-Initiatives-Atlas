@@ -32,6 +32,7 @@ domains: []
 organisations: []
 related_entities:
   - MK-AZLP
+  - MK-LPDP-2020
   - INTL-COE
 relationships:
   - type: part-of

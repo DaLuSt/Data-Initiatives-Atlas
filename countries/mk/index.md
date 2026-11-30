@@ -15,7 +15,7 @@ Anchor entity: [[MK]]
 
 ## Legislation
 
-_None yet._
+- [[MK-LPDP-2020]]
 
 ## Frameworks and standards
 
