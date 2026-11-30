@@ -9,7 +9,8 @@ description: >
   Country anchor entity for Argentina, a party to Convention 108 and one
   of the eight states outside the Council of Europe that have ratified it.
   It is a base anchor: it exists because the Convention reaches Argentina,
-  and no national entities are modelled yet.
+  and since 2026-11-30 its data
+  protection authority is modelled.
 
 level: national
 country: AR
@@ -29,6 +30,7 @@ successor: null
 domains: []
 organisations: []
 related_entities:
+  - AR-AAIP
   - INTL-CONVENTION-108
 relationships:
   - type: related-to
@@ -87,8 +89,8 @@ Argentina holds an EU adequacy decision, granted in 2003 and one of the earliest
 
 ## What this anchor does not yet carry
 
-Nothing beyond treaty membership. There is no national data protection
-authority, no legislation, no portal and no statistics office attached to
+Nothing beyond treaty membership. Since 2026-11-30 it carries the data protection authority ([[AR-AAIP]]). There is
+no legislation, no portal and no statistics office attached to
 this entity. The Atlas's scope is European data governance; these eight
 anchors are the reach of one treaty, not the start of a global country
 layer.

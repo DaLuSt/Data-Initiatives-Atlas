@@ -9,8 +9,8 @@ alternative_names:
 description: >
   Country anchor entity for San Marino. It is a base anchor: it carries
   the country's position in the European legal and institutional
-  frameworks so that entities scoped to it have somewhere to attach, and
-  no national entities are modelled yet.
+  frameworks so that entities scoped to it have somewhere to attach, and since 2026-11-30 its data
+  protection authority is modelled.
 
 level: national
 country: SM
@@ -30,6 +30,7 @@ successor: null
 domains: []
 organisations: []
 related_entities:
+  - SM-GARANTE
   - INTL-COE
 relationships:
   - type: part-of
@@ -102,7 +103,7 @@ accessions that brought in most of central and eastern Europe.
 
 ## What this anchor does not yet carry
 
-Nothing beyond membership. There is no national data protection authority,
+Nothing beyond membership. Since 2026-11-30 it carries the data protection authority ([[SM-GARANTE]]). There is
 no open data portal, no statistics office, no interoperability framework
 and no legislation attached to this entity. Each of those exists in
 reality; none has been researched.
