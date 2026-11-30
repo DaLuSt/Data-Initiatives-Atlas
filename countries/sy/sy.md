@@ -29,6 +29,7 @@ organisations: []
 related_entities:
   - UN
   - SY-PDPA
+  - SY-NAITS
   - SY-PERSONAL-DATA-PROTECTION-LAW-2024
   - SY-CYBERCRIME-LAW-2022
   - SY-DIGITAL-SIGNATURE-LAW-2023
@@ -71,5 +72,6 @@ sources:
 Syrian Arab Republic (ISO 3166-1 alpha-2: **`SY`**) is a United Nations member state and a **base country anchor**: it exists so
 that entities scoped to Syrian Arab Republic have somewhere to attach. Since 2026-11-30 it carries the Personal Data Protection Law
 of 2024 ([[SY-PERSONAL-DATA-PROTECTION-LAW-2024]]) and its Authority ([[SY-PDPA]]), the Cybercrime Law of 2022
-([[SY-CYBERCRIME-LAW-2022]]) and the Digital Signature Law of 2023 ([[SY-DIGITAL-SIGNATURE-LAW-2023]]), read in Arabic
+([[SY-CYBERCRIME-LAW-2022]]) and the Digital Signature Law of 2023 ([[SY-DIGITAL-SIGNATURE-LAW-2023]]) with the
+National Authority for Information Technology Services it establishes ([[SY-NAITS]]), read in Arabic
 on the Ministry of Communications and Information Technology's site.

@@ -28,9 +28,11 @@ successor: null
 domains:
   - DOMAIN-DIGITAL-INFRASTRUCTURE
   - DOMAIN-CYBERSECURITY
-organisations: []
+organisations:
+  - SY-NAITS
 related_entities:
   - SY
+  - SY-NAITS
 relationships:
   - type: applies-in
     target: SY
@@ -64,6 +66,10 @@ sources:
 - **Entry into force (Article 43):** "This Law shall be published in the Official Gazette", with no date of entry into
   force, so `start_date` is the date of the Law (roadmap #775; discovery/unresolved.md row #291).
 
+## Which body (roadmap #770)
+
+[[SY-NAITS]], which Article 3 establishes, is `governed-by` this Law.
+
 ## Relationships
 
-Applies in [[SY]]. The National Authority for Information Technology Services it establishes has no entity yet.
+Applies in [[SY]]; [[SY-NAITS]] is `governed-by` it.
