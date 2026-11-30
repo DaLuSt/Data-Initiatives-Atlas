@@ -10,8 +10,8 @@ description: >
   Country anchor entity for Croatia, a member state of the European Union
   since 1 July 2013. It is a base anchor: it carries the country's
   position in the European legal and institutional frameworks so that
-  entities scoped to it have somewhere to attach, and no national entities
-  are modelled yet.
+  entities scoped to it have somewhere to attach, and since 2026-11-30 its data
+  protection authority is modelled.
 
 level: national
 country: HR
@@ -31,6 +31,7 @@ domains: []
 organisations: []
 related_entities:
   - EU
+  - HR-AZOP
 relationships:
   - type: part-of
     target: EU
