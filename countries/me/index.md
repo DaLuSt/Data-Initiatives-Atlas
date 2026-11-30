@@ -15,7 +15,7 @@ Anchor entity: [[ME]]
 
 ## Legislation
 
-_None yet._
+- [[ME-ZZPL-2026]]
 
 ## Frameworks and standards
 

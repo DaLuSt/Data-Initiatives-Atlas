@@ -32,6 +32,7 @@ domains: []
 organisations: []
 related_entities:
   - ME-AZLP
+  - ME-ZZPL-2026
   - INTL-COE
 relationships:
   - type: part-of
