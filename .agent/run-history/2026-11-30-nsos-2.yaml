@@ -1,0 +1,12 @@
+date: "2026-11-30"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  Five more country anchors with no national entity get their national statistics office: UA-UKRSTAT (stat.gov.ua;
+  the UN list gives the older State Committee of Statistics) and KH-NIS (UN list and own site); XK-ASK, DJ-INSTAD and
+  TM-STAT from their own sites only (the UN list has no entry naming them), at medium confidence. Cambodia, Djibouti and
+  Turkmenistan were among the UN members with no national entity (now 8: Afghanistan, Cuba, the DPRK, the DR Congo,
+  Iran, Israel, Tajikistan, Yemen). Rows #240 and #253 updated. Yemen's former statistics domain now serves an
+  unrelated gambling page and was not used; the DR Congo's institute is behind a Cloudflare challenge. Records #904 as
+  merged.
+prs: []
+outcome: in-progress
