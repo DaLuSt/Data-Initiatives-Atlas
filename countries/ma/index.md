@@ -13,4 +13,4 @@ Anchor entity: [[MA]]
 
 ## Legislation
 
-_None yet._
+- [[MA-LOI-09-08]]

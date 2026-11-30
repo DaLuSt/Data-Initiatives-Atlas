@@ -32,6 +32,7 @@ domains: []
 organisations: []
 related_entities:
   - MA-CNDP
+  - MA-LOI-09-08
   - INTL-CONVENTION-108
 relationships:
   - type: related-to
