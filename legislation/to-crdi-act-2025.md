@@ -20,7 +20,7 @@ coverage: low
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-11-29"
+last_verified: "2026-11-30"
 previous_version: null
 successor: null
 
@@ -52,6 +52,11 @@ sources:
     publisher: "Attorney General's Office, Kingdom of Tonga"
     accessed: "2026-11-29"
     note: "Read directly (41 pages, text layer): the long title, the assent, sections 1 to 3 and the table of contents."
+  - title: "Tonga Government Gazette Supplement Extraordinary No. 17, 17 December 2025"
+    url: "https://ago.gov.to/cms/images/LEGISLATION/GAZETTES/2025/2025-0044/GazetteSupplementExtraordinaryNo.172025.pdf"
+    publisher: "Attorney General's Office, Kingdom of Tonga"
+    accessed: "2026-11-30"
+    note: "Read directly: lists the Acts of the 2025 session 'issued with this Gazette', among them the Civil Registration and Digital Identification Act 2025 (Act 33 of 2025) and the Privacy Act 2025 (Act 34 of 2025). The later supplements linked from the site's home page (Nos. 18 of 2025 and 01 to 05 of 2026) were read for a commencement proclamation of either Act and carry none."
 ---
 
 # Civil Registration and Digital Identification Act 2025 (Tonga)
@@ -66,6 +71,8 @@ sources:
 - **Commencement (section 1(2)):** "Part III of this Act shall come into force on a date proclaimed by Cabinet and
   published in a notice in the Gazette." The sections read do not say when the other Parts commence, so `start_date`
   stays empty and `status` is `adopted`.
+- **Publication:** issued with the Tonga Government Gazette Supplement Extraordinary No. 17 of 17 December 2025; the
+  2026 supplements linked from the Attorney General's site (up to No. 05) carry no notice bringing Part III into force.
 - **Registrar General (section 3):** "The Prime Minister with the consent of Cabinet may appoint a Registrar General of
   Civil Registration and Digital Identification", with sub-registrars. The office is not an Atlas entity.
 - **Privacy:** it borrows definitions from [[TO-PRIVACY-ACT-2025]] and sets the Registrar General's responsibilities

@@ -20,7 +20,7 @@ coverage: low
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-11-29"
+last_verified: "2026-11-30"
 previous_version: null
 successor: null
 
@@ -47,6 +47,11 @@ sources:
     publisher: "Attorney General's Office, Kingdom of Tonga"
     accessed: "2026-11-29"
     note: "Read directly (48 pages, text layer): the long title, the assent, sections 1 and 2, the definitions of 'Commission' and 'Commissioner', and section 7."
+  - title: "Tonga Government Gazette Supplement Extraordinary No. 17, 17 December 2025"
+    url: "https://ago.gov.to/cms/images/LEGISLATION/GAZETTES/2025/2025-0044/GazetteSupplementExtraordinaryNo.172025.pdf"
+    publisher: "Attorney General's Office, Kingdom of Tonga"
+    accessed: "2026-11-30"
+    note: "Read directly: lists the Acts of the 2025 session 'issued with this Gazette', among them the Civil Registration and Digital Identification Act 2025 (Act 33 of 2025) and the Privacy Act 2025 (Act 34 of 2025). The later supplements linked from the site's home page (Nos. 18 of 2025 and 01 to 05 of 2026) were read for a commencement proclamation of either Act and carry none."
 ---
 
 # Privacy Act 2025 (Tonga)
@@ -59,6 +64,9 @@ sources:
 - **Assent:** "I assent, TUPOU VI, 16th December 2025."
 - **Commencement (section 1(2)):** "This Act shall come into force on a date proclaimed by Cabinet." No proclamation
   was found, so `start_date` stays empty and `status` is `adopted`.
+- **Publication:** issued with the Tonga Government Gazette Supplement Extraordinary No. 17 of 17 December 2025. The
+  supplements of 2026 linked from the Attorney General's site (up to No. 05) were read on 2026-11-30 and carry no
+  proclamation bringing it into force.
 - **Objectives (section 2):** that the processing of personal information complies with principles of personal
   information protection, "including digital privacy and personal information security", and that individuals have
   rights over the processing of their personal information.

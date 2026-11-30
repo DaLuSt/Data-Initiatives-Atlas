@@ -516,6 +516,8 @@ Each is a candidate for a pass with a browser, OCR or a runner; none needs its o
 
 *Area: Coverage (roadmap #451, country slices).*
 
+**2026-11-30.** The Personal Data Protection Law's own Arabic text was read on the portal (the Dubai Judicial Institute edition linked from u.ae), confirming Article 31's entry into force on 2 January 2022 and the gazette date; `uaelegislation.gov.ae` still answers 403, so the Telecom Law's text remains unread.
+
 **2026-11-01.** `tra.gov.ae/en` (the Telecommunications and Digital Government Regulatory Authority, TDRA) answers: its Vision, Mission & Values, Regulations and Ruling and Open Data Policy pages were read directly. [[AE-TDRA]], [[AE-TELECOM-LAW-3-2003]] and [[AE-TDRA-OPEN-DATA-POLICY]] added to the UAE anchor. **Not read:** the Telecom Law's text, date and amendments and its executive regulation, the Authority's regulatory instruments, the Digital Government programme (`dgov.tdra.gov.ae`), the trust services licensing framework and the cyber incident service, and the federal digital government and cybersecurity bodies outside TDRA.
 
 <a id="row-282"></a>
