@@ -31,6 +31,7 @@ domains: []
 organisations: []
 related_entities:
   - BY-NCPDP
+  - BY-LAW-99-Z-2021
   - INTL-COE
 relationships:
   - type: related-to
