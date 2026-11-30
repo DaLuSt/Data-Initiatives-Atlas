@@ -32,6 +32,7 @@ organisations: []
 related_entities:
   - EU
   - MT-IDPC
+  - MT-DATA-PROTECTION-ACT-2018
 relationships:
   - type: part-of
     target: EU

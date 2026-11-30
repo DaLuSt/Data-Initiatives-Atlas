@@ -8,5 +8,5 @@ summary: >
   Iran, Israel, Tajikistan, Yemen). Rows #240 and #253 updated. Yemen's former statistics domain now serves an
   unrelated gambling page and was not used; the DR Congo's institute is behind a Cloudflare challenge. Records #904 as
   merged.
-prs: []
-outcome: in-progress
+prs: [905]
+outcome: merged
