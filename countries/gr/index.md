@@ -16,7 +16,7 @@ Anchor entity: [[GR]]
 
 ## Legislation
 
-_None yet._
+- [[GR-LAW-4624-2019]]
 
 ## Frameworks and standards
 

@@ -34,6 +34,7 @@ organisations: []
 related_entities:
   - EU
   - GR-HDPA
+  - GR-LAW-4624-2019
 relationships:
   - type: part-of
     target: EU
