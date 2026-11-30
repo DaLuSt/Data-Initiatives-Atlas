@@ -31,6 +31,7 @@ domains: []
 organisations: []
 related_entities:
   - SM-GARANTE
+  - SM-LEGGE-171-2018
   - INTL-COE
 relationships:
   - type: part-of

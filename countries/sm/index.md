@@ -15,7 +15,7 @@ Anchor entity: [[SM]]
 
 ## Legislation
 
-_None yet._
+- [[SM-LEGGE-171-2018]]
 
 ## Frameworks and standards
 
