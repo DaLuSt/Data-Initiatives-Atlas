@@ -16,7 +16,7 @@ Anchor entity: [[MT]]
 
 ## Legislation
 
-_None yet._
+- [[MT-DATA-PROTECTION-ACT-2018]]
 
 ## Frameworks and standards
 

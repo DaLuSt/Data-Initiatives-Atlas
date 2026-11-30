@@ -5,9 +5,10 @@ name: "Office of the Information and Data Protection Commissioner (Malta)"
 alternative_names:
   - "IDPC"
 description: >
-  Malta's national supervisory authority for data protection, listed as Malta's member of the European
-  Data Protection Board on the Board's members page, based in Sliema. Only its listing and, where reachable, its own
-  home page were read; its founding law and powers were not.
+  Malta's national supervisory authority for data protection, established by article 11 of the Data Protection Act
+  (Cap. 586) to perform the duties of supervisory authority under the GDPR. The Commissioner is appointed by the Prime
+  Minister on the advice of the Cabinet after consulting the Leader of the Opposition, acts with complete independence
+  and has separate legal personality. Listed as Malta's member of the European Data Protection Board, based in Sliema.
 
 level: national
 country: MT
@@ -16,7 +17,7 @@ region: EU
 status: active
 organisation_role: regulatory
 confidence: medium
-coverage: low
+coverage: medium
 verification: primary-source
 start_date: null
 end_date: null
@@ -30,6 +31,7 @@ organisations: []
 related_entities:
   - MT
   - EU-EDPB
+  - MT-DATA-PROTECTION-ACT-2018
 relationships:
   - type: part-of
     target: MT
@@ -46,6 +48,13 @@ relationships:
     valid_from: null
     valid_until: null
 
+  - type: governed-by
+    target: MT-DATA-PROTECTION-ACT-2018
+    source: fact
+    evidence: "Data Protection Act (Cap. 586), read directly 2026-11-30 on legislation.mt: article 11(1), 'There shall be an Information and Data Protection Commissioner, who shall be appointed by the Prime Minister acting on the advice of the Cabinet of Ministers after consulting the Leader of the Opposition, to perform the duties of supervisory authority for the purposes of Chapter VI of the Regulation'; article 12(1), 'the Commissioner shall act with complete independence'; article 13(1), 'a separate and distinct legal personality'."
+    confidence: high
+    valid_from: 2018-05-28
+    valid_until: null
 sources:
   - title: "European Data Protection Board - Members"
     url: "https://www.edpb.europa.eu/about-edpb/about-edpb/members_en"
@@ -57,14 +66,18 @@ sources:
     publisher: "Office of the Information and Data Protection Commissioner (Malta)"
     accessed: "2026-11-30"
     note: "The Office's own site (idpc.org.mt), read 2026-11-30, is titled 'Home - IDPC'."
+  - title: "Data Protection Act, Chapter 586 (consolidated PDF)"
+    url: "https://legislation.mt/getpdf/651a79f58a3ed60ca89ae68f"
+    publisher: "Legislation Malta (Government of Malta)"
+    accessed: "2026-11-30"
+    note: "Read directly: articles 3 and 11 to 13."
 ---
 
 # Office of the Information and Data Protection Commissioner (Malta)
 
 > **Created 2026-11-30** (coverage: EU member states with no national entity). From the European Data Protection
-> Board's members page and the authority's own home page, read directly. Its founding law,
-> powers and date were not read.
+> Board's members page and the authority's own home page, read directly. Its founding law, the [[MT-DATA-PROTECTION-ACT-2018]], was read the same day (articles 11 to 13).
 
 ## Relationships
 
-Part of [[MT]]; `participates-in` [[EU-EDPB]].
+Part of [[MT]]; `governed-by` [[MT-DATA-PROTECTION-ACT-2018]]; `participates-in` [[EU-EDPB]].
