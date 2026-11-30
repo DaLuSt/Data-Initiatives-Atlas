@@ -31,6 +31,8 @@ domains: []
 organisations: []
 related_entities:
   - AR-AAIP
+  - AR-LEY-25326
+  - AR-LEY-27275
   - INTL-CONVENTION-108
 relationships:
   - type: related-to

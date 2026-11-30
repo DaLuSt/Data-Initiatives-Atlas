@@ -13,4 +13,5 @@ Anchor entity: [[AR]]
 
 ## Legislation
 
-_None yet._
+- [[AR-LEY-25326]]
+- [[AR-LEY-27275]]
