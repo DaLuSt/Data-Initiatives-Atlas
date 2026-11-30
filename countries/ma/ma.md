@@ -10,8 +10,8 @@ alternative_names:
 description: >
   Country anchor entity for Morocco, a party to Convention 108 and one of
   the eight states outside the Council of Europe that have ratified it. It
-  is a base anchor: it exists because the Convention reaches Morocco, and
-  no national entities are modelled yet.
+  is a base anchor: it exists because the Convention reaches Morocco, and since 2026-11-30 its data
+  protection authority is modelled.
 
 level: national
 country: MA
@@ -31,6 +31,7 @@ successor: null
 domains: []
 organisations: []
 related_entities:
+  - MA-CNDP
   - INTL-CONVENTION-108
 relationships:
   - type: related-to
@@ -87,8 +88,8 @@ Morocco is one of five African parties to Convention 108. It is not a Council of
 
 ## What this anchor does not yet carry
 
-Nothing beyond treaty membership. There is no national data protection
-authority, no legislation, no portal and no statistics office attached to
+Nothing beyond treaty membership. Since 2026-11-30 it carries the data protection authority ([[MA-CNDP]]). There is
+no legislation, no portal and no statistics office attached to
 this entity. The Atlas's scope is European data governance; these eight
 anchors are the reach of one treaty, not the start of a global country
 layer.

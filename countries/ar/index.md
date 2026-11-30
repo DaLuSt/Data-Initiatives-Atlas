@@ -5,13 +5,11 @@ the Atlas.
 
 Anchor entity: [[AR]]
 
-> **This country has no entities yet, and may not gain many.** It is in the
-> Atlas as a party to [[INTL-CONVENTION-108]], not as a national layer in
-> its own right. See `countries/README.md` on the scope rule.
+> The first national entity, Argentina's data protection authority, was added on 2026-11-30 from its own site.
 
 ## Organisations
 
-_None yet._
+- [[AR-AAIP]]
 
 ## Legislation
 
