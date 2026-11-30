@@ -30,6 +30,7 @@ domains: []
 organisations: []
 related_entities:
   - UY-URCDP
+  - UY-LEY-18331
   - INTL-CONVENTION-108
 relationships:
   - type: related-to
