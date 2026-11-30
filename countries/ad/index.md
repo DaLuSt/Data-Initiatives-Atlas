@@ -15,7 +15,7 @@ Anchor entity: [[AD]]
 
 ## Legislation
 
-_None yet._
+- [[AD-LLEI-29-2021]]
 
 ## Frameworks and standards
 
