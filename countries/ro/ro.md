@@ -31,6 +31,7 @@ organisations: []
 related_entities:
   - EU
   - RO-ANSPDCP
+  - RO-LEGE-102-2005
 relationships:
   - type: part-of
     target: EU
