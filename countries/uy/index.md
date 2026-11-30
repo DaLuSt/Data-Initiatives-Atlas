@@ -13,4 +13,4 @@ Anchor entity: [[UY]]
 
 ## Legislation
 
-_None yet._
+- [[UY-LEY-18331]]
