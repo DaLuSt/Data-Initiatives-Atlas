@@ -15,7 +15,7 @@ Anchor entity: [[MC]]
 
 ## Legislation
 
-_None yet._
+- [[MC-LOI-1565]]
 
 ## Frameworks and standards
 
