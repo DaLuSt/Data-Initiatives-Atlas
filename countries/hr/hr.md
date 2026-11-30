@@ -32,6 +32,7 @@ organisations: []
 related_entities:
   - EU
   - HR-AZOP
+  - HR-ZAKON-PROVEDBA-GDPR-2018
 relationships:
   - type: part-of
     target: EU

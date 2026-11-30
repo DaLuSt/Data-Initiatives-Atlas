@@ -7,9 +7,9 @@ alternative_names:
   - "Croatian Personal Data Protection Agency"
   - "AZOP"
 description: >
-  Croatia's national supervisory authority for data protection, listed as Croatia's member of the European
-  Data Protection Board on the Board's members page, based in Zagreb. Only its listing and, where reachable, its own
-  home page were read; its founding law and powers were not.
+  Croatia's national supervisory authority for data protection: under Article 4 of the Act implementing the GDPR
+  (NN 42/2018, in force 25 May 2018), an independent state body, autonomous in its work and accountable to the Croatian
+  Parliament, seated in Zagreb. Listed as Croatia's member of the European Data Protection Board.
 
 level: national
 country: HR
@@ -18,7 +18,7 @@ region: EU
 status: active
 organisation_role: regulatory
 confidence: medium
-coverage: low
+coverage: medium
 verification: primary-source
 start_date: null
 end_date: null
@@ -32,6 +32,7 @@ organisations: []
 related_entities:
   - HR
   - EU-EDPB
+  - HR-ZAKON-PROVEDBA-GDPR-2018
 relationships:
   - type: part-of
     target: HR
@@ -48,20 +49,32 @@ relationships:
     valid_from: null
     valid_until: null
 
+  - type: governed-by
+    target: HR-ZAKON-PROVEDBA-GDPR-2018
+    source: fact
+    evidence: "Zakon o provedbi Opće uredbe o zaštiti podataka (NN 42/2018), read directly 2026-11-30 in the official gazette: Article 4(1), 'Nadzorno tijelo u smislu odredbe članka 51. Opće uredbe o zaštiti podataka je Agencija za zaštitu osobnih podataka'; Article 4(2), 'Agencija je neovisno državno tijelo. Agencija je u svom radu samostalna i neovisna i za svoj rad odgovara Hrvatskome saboru'; Article 4(3), its seat is in Zagreb; Article 6 sets its powers beyond those of the GDPR."
+    confidence: high
+    valid_from: 2018-05-25
+    valid_until: null
 sources:
   - title: "European Data Protection Board - Members"
     url: "https://www.edpb.europa.eu/about-edpb/about-edpb/members_en"
     publisher: "European Data Protection Board"
     accessed: "2026-11-30"
     note: "Read directly: the entry for Croatia, with the authority's name, address, website and head."
+  - title: "Zakon o provedbi Opće uredbe o zaštiti podataka (NN 42/2018-805)"
+    url: "https://narodne-novine.nn.hr/clanci/sluzbeni/2018_05_42_805.html"
+    publisher: "Narodne novine (official gazette of the Republic of Croatia)"
+    accessed: "2026-11-30"
+    note: "Read directly: Articles 4 to 6 and 57."
 ---
 
 # Agencija za zaštitu osobnih podataka
 
 > **Created 2026-11-30** (coverage: EU member states with no national entity). From the European Data Protection
-> Board's members page, read directly. Its own site answered 403 on 2026-11-30 or showed a challenge page, so it was not read. Its founding law,
-> powers and date were not read.
+> Board's members page, read directly. Its own site showed a challenge page on 2026-11-30, so it was not read. Its governing law,
+> [[HR-ZAKON-PROVEDBA-GDPR-2018]], was read the same day in the official gazette.
 
 ## Relationships
 
-Part of [[HR]]; `participates-in` [[EU-EDPB]].
+Part of [[HR]]; `governed-by` [[HR-ZAKON-PROVEDBA-GDPR-2018]]; `participates-in` [[EU-EDPB]].

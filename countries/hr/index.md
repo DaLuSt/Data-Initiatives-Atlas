@@ -16,7 +16,7 @@ Anchor entity: [[HR]]
 
 ## Legislation
 
-_None yet._
+- [[HR-ZAKON-PROVEDBA-GDPR-2018]]
 
 ## Frameworks and standards
 
