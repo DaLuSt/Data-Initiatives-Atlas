@@ -39,9 +39,9 @@ hand-maintained.
 | **Layers** | UN · Council of Europe · EU · national · subnational (sector is carried by `domains`) |
 | **Source of truth** | Git + Markdown/YAML — no database |
 | **Licence** | CC0 1.0 |
-| **✅ Sourcing** | **1,325 of 1,350 entities are `verification: primary-source`** — every cited source has been opened, read and confirmed; the other **25** are `unverified` base country anchors created from Wikipedia on the owner's instruction, awaiting a primary source (`discovery/unresolved.md` row #293) |
+| **✅ Sourcing** | **All 1,350 entities are `verification: primary-source`** — every cited source has been opened, read and confirmed |
 
-*Figures as of 2026-11-29. The live counts are always on the site itself.*
+*Figures as of 2026-11-30. The live counts are always on the site itself.*
 
 ### Read this before you cite anything
 
@@ -55,10 +55,10 @@ exactly what it says:
   a sustained multi-batch re-verification effort, though a newly-added entity
   can still start out there before it is verified.
 - **`verification: unverified`** — the entity rests on a secondary source and
-  no primary source has been read. Today this is only the base country
-  anchors created from Wikipedia on 2026-11-29 on the owner's instruction, so
-  that every UN member state has an anchor; they carry `confidence: low` and
-  are listed in `discovery/unresolved.md` row #293.
+  no primary source has been read. No entity is `unverified` today: the 25
+  base country anchors created from Wikipedia on 2026-11-29, on the owner's
+  instruction, were verified against the UN's member-state list and the UN
+  Statistics Division's M49 table on 2026-11-30.
 - **`verification: primary-source`** — someone opened every cited page
   directly, confirmed it supports what the entity says, and recorded the
   date in `accessed:` (for entities whose sources are all on the five domains the
