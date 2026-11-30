@@ -5,9 +5,10 @@ name: "National Supervisory Authority for Personal Data Processing (Romania)"
 alternative_names:
   - "ANSPDCP"
 description: >
-  Romania's national supervisory authority for data protection, listed as Romania's member of the European
-  Data Protection Board on the Board's members page, based in Bucharest. Only its listing and, where reachable, its own
-  home page were read; its founding law and powers were not.
+  Romania's national supervisory authority for data protection, established by Law No. 102/2005 as an autonomous public
+  authority with legal personality, independent of any other public administration; its tasks are set mainly by the
+  GDPR, and its president and vice-president are appointed by the Senate for five years. Listed as Romania's member of
+  the European Data Protection Board, based in Bucharest.
 
 level: national
 country: RO
@@ -16,7 +17,7 @@ region: EU
 status: active
 organisation_role: regulatory
 confidence: medium
-coverage: low
+coverage: medium
 verification: primary-source
 start_date: null
 end_date: null
@@ -30,6 +31,7 @@ organisations: []
 related_entities:
   - RO
   - EU-EDPB
+  - RO-LEGE-102-2005
 relationships:
   - type: part-of
     target: RO
@@ -46,21 +48,32 @@ relationships:
     valid_from: null
     valid_until: null
 
+  - type: governed-by
+    target: RO-LEGE-102-2005
+    source: fact
+    evidence: "Law No. 102/2005 (republished), read directly 2026-11-30 on dataprotection.ro: Article 1(1), 'Se înfiinţează Autoritatea Naţională de Supraveghere a Prelucrării Datelor cu Caracter Personal ... ca autoritate publică cu personalitate juridică, autonomă şi independentă faţă de orice altă autoritate a administraţiei publice'; Article 1(3), its tasks are mainly regulated by Regulation (EU) 2016/679; Article 6(1), 'Preşedintele şi vicepreşedintele ... sunt numiţi de Senat, pentru un mandat cu durata de 5 ani'."
+    confidence: high
+    valid_from: null
+    valid_until: null
 sources:
   - title: "European Data Protection Board - Members"
     url: "https://www.edpb.europa.eu/about-edpb/about-edpb/members_en"
     publisher: "European Data Protection Board"
     accessed: "2026-11-30"
     note: "Read directly: the entry for Romania, with the authority's name, address, website and head."
+  - title: "Legea nr. 102/2005 — republicare (PDF)"
+    url: "https://www.dataprotection.ro/servlet/ViewDocument?id=1563"
+    publisher: "ANSPDCP"
+    accessed: "2026-11-30"
+    note: "Read directly: Articles 1 and 6."
 ---
 
 # National Supervisory Authority for Personal Data Processing (Romania)
 
 > **Created 2026-11-30** (coverage: EU member states with no national entity). From the European Data Protection
-> Board's members page, read directly. Its own site (dataprotection.ro) answered, but only its home page title ('Pagina principală') was seen, so it is not
-> cited. Its founding law,
-> powers and date were not read.
+> Board's members page, read directly. Its founding law, [[RO-LEGE-102-2005]], was read the same day on its own site
+> (dataprotection.ro).
 
 ## Relationships
 
-Part of [[RO]]; `participates-in` [[EU-EDPB]].
+Part of [[RO]]; `governed-by` [[RO-LEGE-102-2005]]; `participates-in` [[EU-EDPB]].
