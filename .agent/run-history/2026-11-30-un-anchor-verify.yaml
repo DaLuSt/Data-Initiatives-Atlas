@@ -8,5 +8,5 @@ summary: >
   names in alternative_names. Unresolved row #293 removed (closed). C10 re-measured against the live UN list: all 193
   entries match an anchor. tools/update_counts.py now writes "All N entities are primary-source" when that is so (and
   "P of N" otherwise), and stops if the README's "No entity is unverified today" goes stale. Records #894 as merged.
-prs: []
-outcome: in-progress
+prs: [896]
+outcome: merged
