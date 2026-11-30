@@ -31,6 +31,7 @@ domains: []
 organisations: []
 related_entities:
   - AD-APDA
+  - AD-LLEI-29-2021
   - INTL-COE
 relationships:
   - type: part-of
