@@ -1,0 +1,10 @@
+date: "2026-12-01"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  Roadmap #482 (group 13), Afghanistan, its last country without a sourced entity. AF-ATRA, the Afghanistan Telecom
+  Regulatory Authority, from its own site (rendered with a headless browser: title, Pashto header naming the Ministry of
+  Communications and IT, operators list; the site's data API returned 500). The Ministry of Justice's laws database lists
+  the 2006 Telecommunications Services Regulation Law with the status 'ملغی'; its text was not read, so no law or
+  governed-by edge. Closes #482. Records #949 as merged.
+prs: []
+outcome: in-progress
