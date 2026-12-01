@@ -31,6 +31,7 @@ domains: []
 organisations: []
 related_entities:
   - TN-INS
+  - TN-LOI-99-32
   - INTL-CONVENTION-108
 relationships:
   - type: related-to
