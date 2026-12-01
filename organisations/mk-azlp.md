@@ -46,7 +46,7 @@ relationships:
     source: fact
     evidence: "Law on Personal Data Protection (Official Gazette No. 42/20), in the Agency's unofficial English translation read directly 2026-11-30, Article 57: '(1) The Agency is an independent and autonomous state administration body responsible for monitoring the lawfulness of activities taken when processing personal data on the territory of the Republic of North Macedonia ... (2) The Agency shall be held accountable for its work before the Parliament ... (3) The Agency shall have a status of a legal entity.'"
     confidence: high
-    valid_from: null
+    valid_from: 2020-02-24
     valid_until: null
 sources:
   - title: "Агенција за заштита на личните податоци"

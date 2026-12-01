@@ -18,12 +18,12 @@ country: MK
 region: null
 
 status: active
-confidence: high
+confidence: medium
 coverage: low
 verification: primary-source
-start_date: null
+start_date: 2020-02-24
 end_date: null
-last_verified: "2026-11-30"
+last_verified: "2026-12-01"
 previous_version: null
 successor: null
 
@@ -54,6 +54,11 @@ sources:
     publisher: "Personal Data Protection Agency (North Macedonia)"
     accessed: "2026-11-30"
     note: "Read directly: the list of laws, with the gazette numbers 42/20 and 294/21 (amendments)."
+  - title: "Закон за заштита на личните податоци (Службен весник на РСМ, бр. 42 од 16.2.2020)"
+    url: "https://azlp.mk/wp-content/uploads/2022/11/zakon_za_zastita_na_licnite_podatoci.pdf"
+    publisher: "Агенција за заштита на личните податоци"
+    accessed: "2026-12-01"
+    note: "Read directly (Macedonian, the gazette pages, linked from the Agency's 'Домашни прописи' page): the gazette header 'Службен весник на РСМ, бр. 42 од 16.2.2020 година', the promulgation decree of 16 February 2020 and Article 124."
 ---
 
 # Law on Personal Data Protection (North Macedonia, 2020)
@@ -74,8 +79,10 @@ sources:
   Articles 46 and 47), V and VIII "shall cease to apply until the accession of the Republic of North Macedonia to the
   European Union"; the Macedonian original was not read, so the provision is reported as translated.
 - **Repeal (Article 123):** the Law on Personal Data Protection of 2005 (Official Gazette No. 7/2005 and amendments).
-- **Entry into force (Article 124):** "on the eighth day following its publishing in the Official Gazette"; the
-  publication date of No. 42/20 was not read, so `start_date` is empty (discovery/unresolved.md row #291).
+- **Entry into force (Article 124):** "on the eighth day following its publishing in the Official Gazette". The
+  Macedonian original on the Agency's site carries the gazette header "Службен весник на РСМ, бр. 42 од 16.2.2020
+  година" and Article 124 reads "Овој закон влегува во сила осмиот ден од денот на објавувањето". The eighth day from
+  16 February 2020 is **24 February 2020**, the `start_date`; it is computed, so the entity is held at medium confidence.
 
 ## Which body (roadmap #770)
 
