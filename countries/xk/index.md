@@ -15,7 +15,7 @@ Anchor entity: [[XK]]
 
 ## Legislation
 
-_None yet._
+- [[XK-LAW-04-L-036]]
 
 ## Frameworks and standards
 
