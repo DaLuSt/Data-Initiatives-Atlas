@@ -7,5 +7,5 @@ summary: >
   date not given, so start_date null and the law joins unresolved row #291). governed-by at medium (the Law names 'the
   Authorized Agency', not the Agency). Also corrects TM-STAT's description, which wrongly said UNSD lists Turkmenistan.
   Closes #480. Records #946 as merged.
-prs: []
-outcome: in-progress
+prs: [947]
+outcome: "carried: #947 stalled clean and green after its auto-merge was switched off and could not be switched back on; its commit is carried by the Israel PR, which merges it"
