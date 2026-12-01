@@ -5,5 +5,5 @@ summary: >
   the 2017 and 2023 amendments) read in Turkmen in the text the State Committee publishes: Articles 8-11 and 30. In force
   on official publication, a date not read, so start_date is null and it joins unresolved row #291. TM-STAT governed-by it
   at high (Articles 8, 10, 11 name it). Records #935 as merged.
-prs: []
-outcome: in-progress
+prs: [936]
+outcome: merged

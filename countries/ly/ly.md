@@ -28,6 +28,7 @@ domains: []
 organisations: []
 related_entities:
   - LY-BSC
+  - LY-LAW-16-1963
   - UN
 relationships:
   - type: participates-in
