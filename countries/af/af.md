@@ -5,7 +5,8 @@ name: "Afghanistan"
 description: >
   Country anchor entity for Afghanistan. A base anchor created on 2026-11-29 so that every UN member state has an
   anchor; its name, ISO 3166 code and date of UN admission were verified on 2026-11-30 against the UN's own
-  member-state list and the UN Statistics Division's M49 table. It carries no national entities yet.
+  member-state list and the UN Statistics Division's M49 table. Since 2026-12-01 it carries its telecommunications
+  regulator.
 
 level: national
 country: AF
@@ -18,7 +19,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-11-30"
+last_verified: "2026-12-01"
 previous_version: null
 successor: null
 
@@ -26,6 +27,7 @@ domains: []
 organisations: []
 related_entities:
   - UN
+  - AF-ATRA
 relationships:
   - type: participates-in
     target: UN
@@ -57,5 +59,4 @@ sources:
 ## Description
 
 Afghanistan (ISO 3166-1 alpha-2: **`AF`**) is a United Nations member state and a **base country anchor**: it exists so
-that entities scoped to Afghanistan have somewhere to attach. No national legislation, body or initiative has been sourced
-yet; the country-group roadmap issues record what was tried.
+that entities scoped to Afghanistan have somewhere to attach. Since 2026-12-01 it carries the Afghanistan Telecom Regulatory Authority ([[AF-ATRA]]), read on its own site.

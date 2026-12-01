@@ -7,5 +7,5 @@ summary: >
   digital minister, the Digital Regulatory Authority, the National Electronic Certification Authority, the National
   Cybersecurity Agency, the National Digital Council). Commencement provisions not in the excerpt, so start_date is the
   date of the Ordinance-Law and it joins row #291. Carries #947 and #948, which stalled. Closes #480 and #483.
-prs: []
-outcome: in-progress
+prs: [949]
+outcome: merged
