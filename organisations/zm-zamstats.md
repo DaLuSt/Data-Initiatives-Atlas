@@ -46,7 +46,7 @@ relationships:
     source: fact
     evidence: "Statistics Act No. 13 of 2018 (Government Printer's text on zamstats.gov.zm, read directly 2026-12-01), section 5(1): 'There is established the Zambia Statistics Agency which is a body corporate with perpetual succession'; section 7(1): 'The Agency is the sole designated entity responsible for the publication of official statistics'; long title: 're-constitute the Central Statistical Office as the Zambia Statistics Agency'."
     confidence: high
-    valid_from: null
+    valid_from: 2019-09-13
     valid_until: null
 sources:
   - title: "UNSD — Partners: national statistical offices"
