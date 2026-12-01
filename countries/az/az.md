@@ -31,6 +31,7 @@ domains: []
 organisations: []
 related_entities:
   - AZ-SSC
+  - AZ-LAW-789-1994
   - INTL-COE
 relationships:
   - type: part-of

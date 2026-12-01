@@ -16,7 +16,7 @@ Anchor entity: [[AZ]]
 
 ## Legislation
 
-_None yet._
+- [[AZ-LAW-789-1994]]
 
 ## Frameworks and standards
 
