@@ -14,4 +14,4 @@ Anchor entity: [[TN]]
 
 ## Legislation
 
-_None yet._
+- [[TN-LOI-99-32]]

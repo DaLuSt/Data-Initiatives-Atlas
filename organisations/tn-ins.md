@@ -7,9 +7,11 @@ alternative_names:
   - "National Institute of Statistics (Tunisia)"
   - "INS"
 description: >
-  Tunisia's national statistics office, listed for Tunisia on the UN Statistics Division's list of national
-  statistical offices and named on its own website. Only the listing and the site's home page were read; its legal basis,
-  place in government and date were not.
+  Tunisia's national statistics office. Created by Article 21 of Finance Law No. 69-64 of 31 December 1969 as a public
+  body with legal personality and financial autonomy under the Prime Ministry. Under Law No. 99-32 on the national
+  statistical system it collects, processes, analyses and disseminates statistical information in coordination with the
+  other public statistical bodies, which enjoy scientific independence. Listed for Tunisia on the UN Statistics Division's
+  list.
 
 level: national
 country: TN
@@ -18,7 +20,7 @@ region: null
 status: active
 organisation_role: executive
 confidence: medium
-coverage: low
+coverage: medium
 verification: primary-source
 start_date: null
 end_date: null
@@ -31,6 +33,7 @@ domains:
 organisations: []
 related_entities:
   - TN
+  - TN-LOI-99-32
 relationships:
   - type: part-of
     target: TN
@@ -40,6 +43,13 @@ relationships:
     valid_from: null
     valid_until: null
 
+  - type: governed-by
+    target: TN-LOI-99-32
+    source: fact
+    evidence: "Loi n° 99-32 (INS compilation, read directly 2026-12-01), Article 12: the national statistical system comprises '... L'Institut National de la Statistique ...'; Article 19: 'L'Institut National de la Statistique a pour mission d'assurer, en coordination avec les autres structures statistiques publiques spécialisées, la collecte, le traitement, l'analyse et la diffusion de l'information statistique'."
+    confidence: high
+    valid_from: 1999-04-13
+    valid_until: null
 sources:
   - title: "UNSD — Partners: national statistical offices"
     url: "https://unstats.un.org/home/nso_sites/"
@@ -51,14 +61,19 @@ sources:
     publisher: "Institut national de la statistique (Tunisia)"
     accessed: "2026-11-30"
     note: "Read directly: the home page title only."
+  - title: "Lois et décrets relatifs à l'Institut National de la Statistique (compilation)"
+    url: "https://www.ins.tn/sites/default/files-ftp3/files/2020-04/Lois_Decrets-fr_0.pdf"
+    publisher: "Institut National de la Statistique (Tunisie)"
+    accessed: "2026-12-01"
+    note: "Read directly: Article 21 of Loi n° 69-64 of 31 December 1969 ('Il est créé un Institut National de la Statistique ... établissement public doté de la personnalité civile, de l'autonomie financière ... relevant du Premier Ministère') and Articles 12 and 19 of Loi n° 99-32."
 ---
 
 # Institut national de la statistique (Tunisia)
 
 > **Created 2026-11-30** (coverage: country anchors with no national entity). From the UN Statistics Division's list of
 > national statistical offices and the office's own home page, read directly. The UN list gives an older name, kept in `alternative_names`.
-> Its legal basis, place in government and date were not read.
+> Its law, [[TN-LOI-99-32]], was read on 2026-12-01.
 
 ## Relationships
 
-Part of [[TN]].
+Part of [[TN]]; `governed-by` [[TN-LOI-99-32]].
