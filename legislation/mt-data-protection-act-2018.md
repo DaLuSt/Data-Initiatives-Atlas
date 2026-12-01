@@ -55,6 +55,21 @@ sources:
     publisher: "Legislation Malta (Office of the State Advocate / Government of Malta)"
     accessed: "2026-11-30"
     note: "Read directly (21 pages, text layer): the long title and date, the arrangement of the Act, articles 1 to 3, 11 to 13 and 34. Reached from https://legislation.mt/eli/cap/586/eng."
+  - title: "Act No. XX of 2018 — Data Protection Act, 2018 (as printed)"
+    url: "https://legislation.mt/eli/act/2018/20/eng/pdf"
+    publisher: "Legislation Malta"
+    accessed: "2026-12-01"
+    note: "Read directly: the assent block ('I assent ... 28th May, 2018') and the closing note (passed at Sitting No. 117 of 24 May 2018). The print gives no Gazette date."
+  - title: "Constitution of Malta, article 72"
+    url: "https://legislation.mt/eli/const/eng/pdf"
+    publisher: "Legislation Malta"
+    accessed: "2026-12-01"
+    note: "Read directly: article 72(4), an assented law 'shall without delay be published in the Gazette and shall not come into operation until it has been so published'."
+  - title: "Interpretation Act (Cap. 249), article 5"
+    url: "https://legislation.mt/eli/cap/249/eng/pdf"
+    publisher: "Legislation Malta"
+    accessed: "2026-12-01"
+    note: "Read directly: article 5 defines 'commencement' and sets no default date of operation."
 ---
 
 # Data Protection Act (Cap. 586), Malta
@@ -76,8 +91,13 @@ sources:
 - **Other Parts (arrangement):** restrictions, consultation and prior authorisation (articles 5 to 9), transborder data
   transfers (10), administrative fines and penalties (20 to 23), appeals (24 to 31).
 - **Repeal (article 34):** the Data Protection Act, Cap. 440, is repealed.
-- **Entry into force:** the text read has no commencement article, so `start_date` is the date the consolidated text
-  gives under the long title, 28 May 2018 (roadmap #775; discovery/unresolved.md row #291).
+- **Entry into force:** the text read has no commencement article. The Act as printed (Act No. XX of 2018) shows that
+  28 May 2018, the date under the long title, is the date of the President's assent ("I assent ... 28th May, 2018";
+  passed by the House at Sitting No. 117 of 24 May 2018). Under the Constitution, article 72(4), an assented law "shall
+  without delay be published in the Gazette and shall not come into operation until it has been so published"; the
+  Interpretation Act (Cap. 249, article 5) sets no default date. The Gazette date was not read (the Department of
+  Information's gazette pages returned HTTP 403), so `start_date` stays the assent date, 28 May 2018 (roadmap #775;
+  discovery/unresolved.md row #291).
 
 ## Which body (roadmap #770)
 

@@ -1,0 +1,9 @@
+date: "2026-12-01"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  Unresolved row #291, Malta, narrowed. MT-DATA-PROTECTION-ACT-2018: Act XX of 2018 as printed shows 28 May 2018 is the
+  assent date; Constitution article 72(4) puts an assented law in operation on its publication in the Gazette, and the
+  Interpretation Act sets no default. The Gazette date was not read (DOI gazette pages return 403), so start_date stays
+  28 May 2018 and the row entry is reworded. Records #945 as merged.
+prs: []
+outcome: in-progress
