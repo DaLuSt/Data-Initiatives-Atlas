@@ -28,6 +28,7 @@ domains: []
 organisations: []
 related_entities:
   - DJ-INSTAD
+  - DJ-LOI-124-AN-11
   - UN
 relationships:
   - type: participates-in
