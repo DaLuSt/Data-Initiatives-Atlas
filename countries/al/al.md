@@ -32,6 +32,7 @@ domains: []
 organisations: []
 related_entities:
   - AL-INSTAT
+  - AL-LAW-17-2018
   - INTL-COE
 relationships:
   - type: part-of
