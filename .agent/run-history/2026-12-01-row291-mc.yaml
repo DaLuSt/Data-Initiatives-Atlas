@@ -6,5 +6,5 @@ summary: >
   the Journal de Monaco (13 December 2024); the Civil Code, Article 1, refers to it. Computed, so confidence medium; the
   MC-APDP governed-by edge's valid_from follows. Removed from row #291. Romania was tried first: the Constitution page on
   senat.ro did not render its text and the 2005 publication date is on blocked portals. Records #939 as merged.
-prs: []
-outcome: in-progress
+prs: [940]
+outcome: merged

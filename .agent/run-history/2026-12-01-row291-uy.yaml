@@ -1,0 +1,9 @@
+date: "2026-12-01"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  Unresolved row #291, Uruguay. UY-LEY-18331's start_date moves from the promulgation date (2008-08-11) to 2008-08-21:
+  the Civil Code, Article 1 (read on IMPO), makes a promulgation 'reputed known ten days after it is made in the
+  capital'. Computed, so confidence medium; the UY-URCDP governed-by edge's valid_from follows. Removed from row #291.
+  Records #940 as merged.
+prs: []
+outcome: in-progress

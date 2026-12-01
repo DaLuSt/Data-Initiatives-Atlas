@@ -46,7 +46,7 @@ relationships:
     source: fact
     evidence: "Law No. 18,331 on IMPO (read directly 2026-11-30), Article 31: 'Créase como órgano desconcentrado de la Agencia para el Desarrollo del Gobierno de Gestión Electrónica y la Sociedad de la Información y del Conocimiento (AGESIC), dotado de la más amplia autonomía técnica, la Unidad Reguladora y de Control de Datos Personales. Estará dirigida por un Consejo integrado por tres miembros'; Article 34 sets its tasks ('Cometidos')."
     confidence: high
-    valid_from: 2008-08-11
+    valid_from: 2008-08-21
     valid_until: null
 sources:
   - title: "Unidad Reguladora y de Control de Datos Personales"
