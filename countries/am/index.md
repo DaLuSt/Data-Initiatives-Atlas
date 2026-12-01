@@ -16,7 +16,7 @@ Anchor entity: [[AM]]
 
 ## Legislation
 
-_None yet._
+- [[AM-LAW-HO-194-N-2018]]
 
 ## Frameworks and standards
 

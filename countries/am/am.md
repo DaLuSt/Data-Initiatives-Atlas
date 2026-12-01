@@ -31,6 +31,7 @@ domains: []
 organisations: []
 related_entities:
   - AM-ARMSTAT
+  - AM-LAW-HO-194-N-2018
   - INTL-COE
 relationships:
   - type: part-of
