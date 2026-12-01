@@ -16,7 +16,7 @@ Anchor entity: [[LY]]
 
 ## Legislation
 
-_None yet._
+- [[LY-LAW-16-1963]]
 
 ## Frameworks and standards
 
