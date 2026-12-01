@@ -514,6 +514,23 @@ class TestWorkflow(unittest.TestCase):
     def test_least_privilege(self):
         self.assertEqual(self.wf["permissions"], {"contents": "read", "issues": "write"})
 
+    def test_the_wake_up_job_checks_out_only_what_it_needs(self):
+        # #773: the 15-minute wake-ups need the script and the bank of posts, nothing else.
+        uses = [s.get("uses", "") for s in self.decide["steps"]]
+        self.assertFalse(any(u.startswith("actions/setup-python") for u in uses), uses)
+        checkout = next(s for s in self.decide["steps"] if s.get("uses", "").startswith("actions/checkout"))
+        files = set(checkout["with"]["sparse-checkout"].split())
+        self.assertEqual(files, {"tools/linkedin_ideas.py", "docs/linkedin-page-posts.md"})
+        self.assertIs(checkout["with"]["sparse-checkout-cone-mode"], False)
+        self.assertIn("python3 tools/linkedin_ideas.py decide", self.step(self.decide, "Is a post due?")["run"])
+
+    def test_the_deciding_script_needs_only_the_standard_library(self):
+        import ast
+        tree = ast.parse((REPO_ROOT / "tools" / "linkedin_ideas.py").read_text(encoding="utf-8"))
+        mods = {a.name.split(".")[0] for n in ast.walk(tree) if isinstance(n, ast.Import) for a in n.names}
+        mods |= {n.module.split(".")[0] for n in ast.walk(tree) if isinstance(n, ast.ImportFrom) and n.module}
+        self.assertLessEqual(mods, set(sys.stdlib_module_names), mods - set(sys.stdlib_module_names))
+
     def test_one_run_at_a_time(self):
         self.assertEqual(self.wf["concurrency"]["group"], "linkedin-ideas")
         self.assertIs(self.wf["concurrency"]["cancel-in-progress"], False)
