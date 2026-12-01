@@ -28,6 +28,7 @@ domains: []
 organisations: []
 related_entities:
   - ZM-ZAMSTATS
+  - ZM-STATISTICS-ACT-2018
   - UN
 relationships:
   - type: participates-in
