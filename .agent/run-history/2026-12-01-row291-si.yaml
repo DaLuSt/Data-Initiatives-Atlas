@@ -1,0 +1,9 @@
+date: "2026-12-01"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  Unresolved row #291, Slovenia. SI-ZINFP's start_date, empty until now, is 2005-12-31: the PISRS record ZAKO4498
+  (read with a headless browser) states 'Objavljeno: 16. 12. 2005 — Veljavno od: 31. 12. 2005'. Stated by the register,
+  so confidence stays high. SI-IP, which Article 1 establishes, gets start_date 2005-12-31 and the same valid_from on its
+  governed-by edge. Removed from row #291. Records #943 as merged.
+prs: []
+outcome: in-progress

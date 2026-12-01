@@ -20,9 +20,9 @@ status: active
 confidence: high
 coverage: low
 verification: primary-source
-start_date: null
+start_date: 2005-12-31
 end_date: null
-last_verified: "2026-11-30"
+last_verified: "2026-12-01"
 previous_version: null
 successor: null
 
@@ -48,6 +48,11 @@ sources:
     publisher: "Information Commissioner of the Republic of Slovenia"
     accessed: "2026-11-30"
     note: "Read directly: the whole text (Articles 1 to 20). The translation is for information only; the authentic text is the Slovene publication in the Official Gazette, which was not reached (uradni-list.si failed with a TLS error; pisrs.si serves a JavaScript application)."
+  - title: "Zakon o Informacijskem pooblaščencu (ZInfP) — PISRS record ZAKO4498"
+    url: "https://pisrs.si/pregledPredpisa?id=ZAKO4498"
+    publisher: "Služba Vlade Republike Slovenije za zakonodajo — PISRS"
+    accessed: "2026-12-01"
+    note: "Read directly (Slovenian; the site needs JavaScript and was read with a headless browser): the record data 'Sprejeto: 30. 11. 2005, Objavljeno: 16. 12. 2005, Veljavno od: 31. 12. 2005', 'Uradni list RS, št. 113/05 z dne 16. 12. 2005', and Article 20 ('Ta zakon začne veljati petnajsti dan po objavi v Uradnem listu Republike Slovenije')."
 ---
 
 # Information Commissioner Act (Slovenia)
@@ -71,8 +76,9 @@ sources:
   Commissioner; the Commissioner takes over the staff, cases and archives of the Inspectorate for Personal Data
   Protection.
 - **Entry into force (Article 20):** "on the 15th day following its publication in the Official gazette"; dated
-  Ljubljana, 30 November 2005. The gazette's publication date was not read, so `start_date` is empty
-  (discovery/unresolved.md row #291).
+  Ljubljana, 30 November 2005. The national legal register PISRS (record ZAKO4498) gives "Sprejeto: 30. 11. 2005 —
+  Objavljeno: 16. 12. 2005 — Veljavno od: 31. 12. 2005" (Uradni list RS, št. 113/05 z dne 16. 12. 2005), so `start_date`
+  is **31 December 2005**.
 
 ## Which body (roadmap #770)
 

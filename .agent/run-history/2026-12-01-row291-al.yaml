@@ -6,5 +6,5 @@ summary: >
   17/2018 of 5 April 2018, promulgated by decree 10769 of 23 April 2018, in force 15 days after publication. Computed,
   medium; the anchor and the AL-INSTAT governed-by edge get the same valid_from. Removed from row #291. Records #942 as
   merged.
-prs: []
-outcome: in-progress
+prs: [943]
+outcome: merged
