@@ -47,7 +47,7 @@ relationships:
     source: fact
     evidence: "Law No. 1.565 of 3 December 2024 on Legimonaco (read directly 2026-11-30), Article 37: 'Il est créé une autorité administrative indépendante dénommée Autorité de Protection des Données Personnelles (A.P.D.P.) ... Elle est chargée de contrôler et vérifier que les données personnelles sont traitées en conformité avec les dispositions législatives et réglementaires en vigueur'; Article 107: it 'succède à la Commission de Contrôle des Informations Nominatives, créée par la loi n° 1.165 du 23 décembre 1993'."
     confidence: high
-    valid_from: 2024-12-03
+    valid_from: 2024-12-14
     valid_until: null
 sources:
   - title: "Autorité de protection des données personnelles (Monaco)"

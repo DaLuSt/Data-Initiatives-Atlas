@@ -1,0 +1,10 @@
+date: "2026-12-01"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  Unresolved row #291, Monaco. MC-LOI-1565's start_date moves from the date of the law (2024-12-03) to 2024-12-14: the
+  Constitution, Article 69 (read on Legimonaco), makes laws binding on third parties from the day after publication in
+  the Journal de Monaco (13 December 2024); the Civil Code, Article 1, refers to it. Computed, so confidence medium; the
+  MC-APDP governed-by edge's valid_from follows. Removed from row #291. Romania was tried first: the Constitution page on
+  senat.ro did not render its text and the 2005 publication date is on blocked portals. Records #939 as merged.
+prs: []
+outcome: in-progress
