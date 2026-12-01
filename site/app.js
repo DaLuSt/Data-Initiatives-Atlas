@@ -2475,6 +2475,22 @@
     if (location.hash !== hash) {
       history.replaceState(null, "", hash || location.pathname + location.search);
     }
+    updateTitle();
+  }
+
+  /** The tab title names the view, and in the Explorer the focused entity, so
+   *  screen-reader users and anyone with several tabs open can tell where they
+   *  are (WCAG 2.4.2; docs/accessibility-audit-2026-10.md, roadmap #497). The
+   *  Global Atlas keeps the page's own title from index.html. */
+  var BASE_TITLE = "Data Initiatives Atlas";
+  var VIEW_TITLES = { explorer: "Explorer", compare: "Compare", list: "List" };
+  function updateTitle() {
+    var parts = [];
+    if (view === "explorer" && focusId && nodeById[focusId]) parts.push(nodeById[focusId].label);
+    if (VIEW_TITLES[view]) parts.push(VIEW_TITLES[view]);
+    document.title = parts.length
+      ? parts.join(" \u2014 ") + " \u2014 " + BASE_TITLE
+      : BASE_TITLE + " \u2014 Interactive Knowledge Graph";
   }
 
   /** decodeURIComponent throws on a stray or truncated percent escape ("#%",

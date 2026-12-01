@@ -6,5 +6,5 @@ summary: >
   Communications and IT, operators list; the site's data API returned 500). The Ministry of Justice's laws database lists
   the 2006 Telecommunications Services Regulation Law with the status 'ملغی'; its text was not read, so no law or
   governed-by edge. Closes #482. Records #949 as merged.
-prs: []
-outcome: in-progress
+prs: [950]
+outcome: merged

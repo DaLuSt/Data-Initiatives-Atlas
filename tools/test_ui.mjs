@@ -313,6 +313,10 @@ if (runs('desktop')) {
   check('deep link #NL-NORA opens that entity', /NORA|Nederlandse Overheid/i.test(dlTitle), dlTitle);
   var viewPressed = await page.getAttribute('#view-explorer', 'aria-pressed');
   check('deep link switches to Entity Explorer', viewPressed === 'true');
+  // WCAG 2.4.2: the tab title names the focused entity and the view (roadmap #497).
+  var dlDocTitle = await page.title();
+  check('page title names the focused entity and the Explorer',
+    /NORA|Nederlandse Overheid/i.test(dlDocTitle) && /Explorer/.test(dlDocTitle) && /Data Initiatives Atlas$/.test(dlDocTitle), dlDocTitle);
 
   // The original single-entity hash predates the whole state-encoding
   // feature. Switching to Explorer is a side effect of focusing an entity,
@@ -617,6 +621,8 @@ if (runs('desktop')) {
   // survive its own filter, or the tagged entities lose their shared hub.
   await page.click('#view-list');
   await page.waitForTimeout(400);
+  var listDocTitle = await page.title();
+  check('page title names the List view', /^List \u2014 Data Initiatives Atlas$/.test(listDocTitle), listDocTitle);
   var domRows = await page.$$eval('#list-body tr td:first-child', els => els.map(e => e.textContent.trim()));
   check('domain filter keeps the domain entity itself',
     domRows.some(r => /Cybersecurity/i.test(r)), `${domRows.length} rows`);
@@ -624,6 +630,8 @@ if (runs('desktop')) {
     domRows.length === n5 && domRows.length > 2, `${domRows.length} rows vs ${n5} nodes`);
   await page.click('#view-atlas');
   await page.waitForTimeout(400);
+  var atlasDocTitle = await page.title();
+  check('page title is the site title in the Global Atlas', atlasDocTitle === 'Data Initiatives Atlas \u2014 Interactive Knowledge Graph', atlasDocTitle);
   await page.click('#reset-filters');
   await page.waitForTimeout(400);
 

@@ -43,8 +43,10 @@ schemes; against the old CSS five of them fail.
   gradients) and 12 "label in name" items, which are the icon buttons whose visible label is a
   symbol (`+`, `−`, `✕`) while the accessible name is words ("Zoom in"). A speech-input user who says
   "click plus" may not reach them; it is a real question, not a failure.
-- **The page title** is the same in every view (the criterion only asks for a descriptive title, so
-  it passes); naming the view or the entity in it would help screen-reader users and browser tabs.
+- **The page title** was the same in every view (the criterion only asks for a descriptive title, so
+  it passed). Since 2026-12-01 it names the view, and in the Explorer the focused entity ("Nederlandse
+  Overheid Referentie Architectuur — Explorer — Data Initiatives Atlas"); the Global Atlas keeps the site
+  title. Three checks in `tools/test_ui.mjs` hold it.
 - **Names in other languages** carry no `lang` attribute (known limitation 4 in `ACCESSIBILITY.md`).
 
 ## Not done: needs a person
