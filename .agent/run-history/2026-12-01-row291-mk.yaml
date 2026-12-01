@@ -1,0 +1,9 @@
+date: "2026-12-01"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  Unresolved row #291, North Macedonia. MK-LPDP-2020's start_date, empty until now, is 2020-02-24: the Macedonian
+  original on the Agency's site carries the gazette header 'Службен весник на РСМ, бр. 42 од 16.2.2020', and Article 124
+  puts it in force on the eighth day from publication. Computed, medium; the MK-AZLP governed-by edge gets the same
+  valid_from. Removed from row #291. Records #941 as merged.
+prs: []
+outcome: in-progress
