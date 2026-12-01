@@ -6,5 +6,5 @@ summary: >
   publication 11 March 1981, in force, one original and thirteen amending laws, latest 14 August 2024; the text was not
   read because the Knesset pages sit behind a bot check and gov.il blocks). start_date is the publication date and the law
   joins unresolved row #291. EU-IL-ADEQUACY's note now points at the new law. Also carries #947 (Tajikistan, closes #480).
-prs: []
-outcome: in-progress
+prs: [948]
+outcome: "carried: #948 also stalled clean and green with auto-merge on; its commits are carried by the DR Congo PR"

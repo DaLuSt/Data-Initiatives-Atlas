@@ -1,0 +1,11 @@
+date: "2026-12-01"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  Roadmap #483 (group 14), the DR Congo, its last country without a sourced entity. CD-ORDONNANCE-LOI-23-010 (the
+  Digital Code, Ordinance-Law No. 23/010 of 13 March 2023, published 10 April 2023, in force per the Journal officiel de la
+  RDC's 'Codes en vigueur' record), read in French: Articles 1-50, including the institutional framework (Article 5: the
+  digital minister, the Digital Regulatory Authority, the National Electronic Certification Authority, the National
+  Cybersecurity Agency, the National Digital Council). Commencement provisions not in the excerpt, so start_date is the
+  date of the Ordinance-Law and it joins row #291. Carries #947 and #948, which stalled. Closes #480 and #483.
+prs: []
+outcome: in-progress
