@@ -5,5 +5,5 @@ summary: >
   adopted 30 November 2015, Senate review 14 December 2015, repealing the 2005 law) read in Khmer as page images of the
   NIS scan: the Royal Kram, Articles 1-7, 33-38. No commencement article and a handwritten signature day, so start_date
   is null and it joins unresolved row #291. KH-NIS governed-by it at high (Article 7 names it). Records #937 as merged.
-prs: []
-outcome: in-progress
+prs: [938]
+outcome: merged
