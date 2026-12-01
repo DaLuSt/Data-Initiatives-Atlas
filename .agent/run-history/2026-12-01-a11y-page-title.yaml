@@ -1,0 +1,10 @@
+date: "2026-12-01"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  Roadmap #497 (accessibility), one item from the October audit's "worth knowing" list: the tab title now names the view,
+  and in the Explorer the focused entity ("<entity> — Explorer — Data Initiatives Atlas"); the Global Atlas keeps the site
+  title. updateTitle() runs at the end of syncUrl(), which every state change calls. Three new checks in
+  tools/test_ui.mjs; both shards pass locally (108/108 desktop, 62/62 rest). The audit page records it. Records #950 as
+  merged.
+prs: []
+outcome: in-progress
