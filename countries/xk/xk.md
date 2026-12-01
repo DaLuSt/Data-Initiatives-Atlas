@@ -32,6 +32,7 @@ domains: []
 organisations: []
 related_entities:
   - XK-ASK
+  - XK-LAW-04-L-036
   - EU
 relationships:
   - type: related-to
