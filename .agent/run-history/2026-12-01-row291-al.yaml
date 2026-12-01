@@ -1,0 +1,10 @@
+date: "2026-12-01"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  Unresolved row #291, Albania. AL-LAW-17-2018's start_date, empty until now, is 2018-05-11: the Official Journal No. 59
+  of 26 April 2018 (found through the Centre for Official Publications' gazette listing API, qbz.gov.al) prints Law
+  17/2018 of 5 April 2018, promulgated by decree 10769 of 23 April 2018, in force 15 days after publication. Computed,
+  medium; the anchor and the AL-INSTAT governed-by edge get the same valid_from. Removed from row #291. Records #942 as
+  merged.
+prs: []
+outcome: in-progress

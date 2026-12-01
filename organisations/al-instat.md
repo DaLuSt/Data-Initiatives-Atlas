@@ -44,7 +44,7 @@ relationships:
     source: fact
     evidence: "Law No. 17/2018 (INSTAT's English translation, read directly 2026-12-01), Article 14(1): 'INSTAT is the main producer of official statistics in the Republic of Albania'; Article 15(1): 'INSTAT shall be a public, independent legal person'; Article 16(1): the General Director is 'the highest governing body of INSTAT'."
     confidence: high
-    valid_from: null
+    valid_from: 2018-05-11
     valid_until: null
 sources:
   - title: "UNSD — Partners: national statistical offices"
