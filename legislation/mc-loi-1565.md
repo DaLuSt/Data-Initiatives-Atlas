@@ -17,12 +17,12 @@ country: MC
 region: null
 
 status: active
-confidence: high
+confidence: medium
 coverage: low
 verification: primary-source
-start_date: 2024-12-03
+start_date: 2024-12-14
 end_date: null
-last_verified: "2026-11-30"
+last_verified: "2026-12-01"
 previous_version: null
 successor: null
 
@@ -48,6 +48,16 @@ sources:
     publisher: "Legimonaco — Gouvernement Princier de Monaco"
     accessed: "2026-11-30"
     note: "Read directly: the record (date, Journal de Monaco publication), Articles 1, 2, 37, 107, 108 and 112 to 118."
+  - title: "Constitution de la Principauté (17 décembre 1962), Article 69"
+    url: "https://legimonaco.mc/constitution/"
+    publisher: "Legimonaco — Gouvernement Princier de Monaco"
+    accessed: "2026-12-01"
+    note: "Read directly: Article 69, 'Les lois et Ordonnances Souveraines ne sont opposables aux tiers qu'à compter du lendemain de leur publication au Journal de Monaco'."
+  - title: "Code civil (Monaco), Article 1"
+    url: "https://legimonaco.mc/code/code-civil/"
+    publisher: "Legimonaco — Gouvernement Princier de Monaco"
+    accessed: "2026-12-01"
+    note: "Read directly: Article 1 as worded by Loi n° 803 of 10 June 1966 ('Les lois acquièrent force obligatoire du fait de leur promulgation par le Prince ... Elles sont opposables aux tiers dans les conditions fixées par la Constitution')."
 ---
 
 # Loi n° 1.565 relative à la protection des données personnelles (Monaco)
@@ -67,8 +77,12 @@ sources:
 - **Implementation (Article 117):** by sovereign ordinance.
 - **Repeal (Article 118):** Law No. 1.165 of 23 December 1993 on the protection of nominative information.
 - **Dates:** dated 3 December 2024, published in the Journal de Monaco on 13 December 2024. No article read sets a
-  separate date of entry into force, so `start_date` is the date of the law (roadmap #775; discovery/unresolved.md row
-  #291).
+  separate date of entry into force.
+- **When it applies (Constitution, Article 69; Civil Code, Article 1):** under the Civil Code laws "acquièrent force
+  obligatoire du fait de leur promulgation par le Prince" and "sont opposables aux tiers dans les conditions fixées par la
+  Constitution"; Article 69 of the Constitution: "Les lois et Ordonnances Souveraines ne sont opposables aux tiers qu'à
+  compter du lendemain de leur publication au Journal de Monaco". `start_date` is therefore **14 December 2024**, the day
+  after publication, from which the Law binds third parties; it is computed, so the entity is held at medium confidence.
 
 ## Which body (roadmap #770)
 
