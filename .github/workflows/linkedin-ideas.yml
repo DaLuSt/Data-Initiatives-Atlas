@@ -67,11 +67,15 @@ jobs:
       date: ${{ steps.decide.outputs.date }}
       issue: ${{ steps.log.outputs.issue }}
     steps:
+      # A wake-up every 15 minutes only needs the deciding script (standard library only) and the
+      # bank of posts it reads: a sparse checkout of those two files and the runner's own Python 3,
+      # no full checkout and no setup-python (roadmap #773).
       - uses: actions/checkout@v7
-
-      - uses: actions/setup-python@v7
         with:
-          python-version: "3.12"
+          sparse-checkout: |
+            tools/linkedin_ideas.py
+            docs/linkedin-page-posts.md
+          sparse-checkout-cone-mode: false
 
       - name: Find or create the log issue
         id: log
@@ -95,7 +99,7 @@ jobs:
           flag=""
           # A manual run means "show me the next one now": it ignores the day and the time.
           if [ "$EVENT" = "workflow_dispatch" ]; then flag="--force"; fi
-          python tools/linkedin_ideas.py decide --comments-file comments.json --trusted "github-actions,github-actions[bot],$OWNER" $flag | tee decision.txt >> "$GITHUB_OUTPUT"
+          python3 tools/linkedin_ideas.py decide --comments-file comments.json --trusted "github-actions,github-actions[bot],$OWNER" $flag | tee decision.txt >> "$GITHUB_OUTPUT"
           {
             echo "### LinkedIn idea post"
             echo
