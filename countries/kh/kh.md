@@ -28,6 +28,7 @@ domains: []
 organisations: []
 related_entities:
   - KH-NIS
+  - KH-LAW-STATISTICS-2015
   - UN
 relationships:
   - type: participates-in

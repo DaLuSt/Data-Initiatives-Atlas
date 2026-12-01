@@ -16,7 +16,7 @@ Anchor entity: [[KH]]
 
 ## Legislation
 
-_None yet._
+- [[KH-LAW-STATISTICS-2015]]
 
 ## Frameworks and standards
 
