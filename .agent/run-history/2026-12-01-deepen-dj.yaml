@@ -6,5 +6,5 @@ summary: >
   No entry-into-force date, so start_date is the date of the law (medium) and it joins unresolved row #291. The Law names
   the DISED, not INSTAD; DJ-INSTAD governed-by it at medium (the act turning the DISED into INSTAD was not found).
   Records #934 as merged.
-prs: []
-outcome: in-progress
+prs: [935]
+outcome: merged

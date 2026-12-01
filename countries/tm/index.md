@@ -15,7 +15,7 @@ Anchor entity: [[TM]]
 
 ## Legislation
 
-_None yet._
+- [[TM-LAW-288-IV-2012]]
 
 ## Frameworks and standards
 
