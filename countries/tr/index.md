@@ -16,7 +16,7 @@ Anchor entity: [[TR]]
 
 ## Legislation
 
-_None yet._
+- [[TR-LAW-5429]]
 
 ## Frameworks and standards
 

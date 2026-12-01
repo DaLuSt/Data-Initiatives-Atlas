@@ -8,9 +8,9 @@ alternative_names:
   - "TÜİK"
   - "TurkStat"
 description: >
-  Türkiye's national statistics office, listed for Türkiye on the UN Statistics Division's list of national
-  statistical offices and named on its own website. Only the listing and the site's home page were read; its legal basis,
-  place in government and date were not.
+  Türkiye's national statistics office. Under the Statistics Law No. 5429 (2005) its Presidency prepares and runs the
+  five-year Official Statistics Programme and produces official statistics together with the bodies the Programme names.
+  The Law's articles on its organisation were repealed in 2018. Listed for Türkiye on the UN Statistics Division's list.
 
 level: national
 country: TR
@@ -19,7 +19,7 @@ region: null
 status: active
 organisation_role: executive
 confidence: medium
-coverage: low
+coverage: medium
 verification: primary-source
 start_date: null
 end_date: null
@@ -32,6 +32,7 @@ domains:
 organisations: []
 related_entities:
   - TR
+  - TR-LAW-5429
 relationships:
   - type: part-of
     target: TR
@@ -41,6 +42,13 @@ relationships:
     valid_from: null
     valid_until: null
 
+  - type: governed-by
+    target: TR-LAW-5429
+    source: fact
+    evidence: "Law No. 5429 (mevzuat.gov.tr consolidated text, read directly 2026-12-01), Article 2(a): 'Kurum: Türkiye İstatistik Kurumunu (TÜİK)'; Article 6: 'Resmî istatistikler Türkiye İstatistik Kurumu Başkanlığı ve Programda belirtilen kurum ve kuruluşlar tarafından üretilir, dağıtılır ve yayımlanır'; Article 3: the Presidency prepares the Official Statistics Programme and 'Programın yürütülmesinden Başkanlık sorumludur'."
+    confidence: high
+    valid_from: 2005-11-18
+    valid_until: null
 sources:
   - title: "UNSD — Partners: national statistical offices"
     url: "https://unstats.un.org/home/nso_sites/"
@@ -52,14 +60,19 @@ sources:
     publisher: "Türkiye İstatistik Kurumu"
     accessed: "2026-11-30"
     note: "Read directly: the home page title only."
+  - title: "Türkiye İstatistik Kanunu (Kanun No. 5429)"
+    url: "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.5429.pdf"
+    publisher: "T.C. Cumhurbaşkanlığı — Mevzuat Bilgi Sistemi"
+    accessed: "2026-12-01"
+    note: "Read directly: Articles 2, 3, 6, 16-25 and 59."
 ---
 
 # Türkiye İstatistik Kurumu
 
 > **Created 2026-11-30** (coverage: country anchors with no national entity). From the UN Statistics Division's list of
 > national statistical offices and the office's own home page, read directly.
-> Its legal basis, place in government and date were not read.
+> Its law, [[TR-LAW-5429]], was read on 2026-12-01.
 
 ## Relationships
 
-Part of [[TR]].
+Part of [[TR]]; `governed-by` [[TR-LAW-5429]].

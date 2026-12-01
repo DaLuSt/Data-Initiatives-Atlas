@@ -33,6 +33,7 @@ domains: []
 organisations: []
 related_entities:
   - TR-TUIK
+  - TR-LAW-5429
   - INTL-COE
 relationships:
   - type: part-of
