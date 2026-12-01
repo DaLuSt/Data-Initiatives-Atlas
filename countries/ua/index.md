@@ -16,7 +16,7 @@ Anchor entity: [[UA]]
 
 ## Legislation
 
-_None yet._
+- [[UA-LAW-OFFICIAL-STATISTICS-2022]]
 
 ## Frameworks and standards
 

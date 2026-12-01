@@ -31,6 +31,7 @@ domains: []
 organisations: []
 related_entities:
   - UA-UKRSTAT
+  - UA-LAW-OFFICIAL-STATISTICS-2022
   - INTL-COE
 relationships:
   - type: part-of
