@@ -16,7 +16,7 @@ Anchor entity: [[ZM]]
 
 ## Legislation
 
-_None yet._
+- [[ZM-STATISTICS-ACT-2018]]
 
 ## Frameworks and standards
 
