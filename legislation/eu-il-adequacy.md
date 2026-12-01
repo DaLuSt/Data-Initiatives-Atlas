@@ -33,6 +33,7 @@ domains:
 organisations:
   - EU-COMMISSION
 related_entities:
+  - IL-PROTECTION-OF-PRIVACY-LAW-1981
   - IL
   - EU-ADEQUACY-REVIEW-2024
 relationships:
@@ -89,7 +90,8 @@ not re-read here.
 ## Relationships
 
 - `applies-in` [[IL]] — the country the finding is about.
-- No edge to the Israeli law is asserted: the Israeli Protection of Privacy Law is not modelled, and a Commission
-  finding assesses a country's law, it is not governed by it.
+- No edge to the Israeli law is asserted: the Israeli Protection of Privacy Law is now modelled as
+  [[IL-PROTECTION-OF-PRIVACY-LAW-1981]] (from the Knesset's database record only), but a Commission finding assesses a
+  country's law, it is not governed by it.
 
 Compare [[EU-AD-ADEQUACY]] and [[EU-CH-ADEQUACY]], also adopted under Directive 95/46/EC.

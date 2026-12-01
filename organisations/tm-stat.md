@@ -9,7 +9,8 @@ description: >
   Turkmenistan's national statistics office. Under the Law on Statistics (No. 288-IV, 2012) the State Committee of
   Turkmenistan on Statistics shares state regulation of statistics with the Cabinet of Ministers, carries out state
   statistical policy, approves statistical methodology, and heads the system of state statistical bodies with the regional
-  statistics directorates. Listed for Turkmenistan on the UN Statistics Division's list.
+  statistics directorates. The UN Statistics Division's list of national statistical offices has no entry for
+  Turkmenistan.
 
 level: national
 country: TM
