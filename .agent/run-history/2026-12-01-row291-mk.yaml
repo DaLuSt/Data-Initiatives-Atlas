@@ -5,5 +5,5 @@ summary: >
   original on the Agency's site carries the gazette header 'Службен весник на РСМ, бр. 42 од 16.2.2020', and Article 124
   puts it in force on the eighth day from publication. Computed, medium; the MK-AZLP governed-by edge gets the same
   valid_from. Removed from row #291. Records #941 as merged.
-prs: []
-outcome: in-progress
+prs: [942]
+outcome: merged
