@@ -7,7 +7,8 @@ alternative_names:
 description: >
   Country anchor entity for Tajikistan. A base anchor created on 2026-11-29 so that every UN member state has an
   anchor; its name, ISO 3166 code and date of UN admission were verified on 2026-11-30 against the UN's own
-  member-state list and the UN Statistics Division's M49 table. It carries no national entities yet.
+  member-state list and the UN Statistics Division's M49 table. Since 2026-12-01 it carries its statistics agency and
+  the Law on State Statistics.
 
 level: national
 country: TJ
@@ -20,7 +21,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-11-30"
+last_verified: "2026-12-01"
 previous_version: null
 successor: null
 
@@ -28,6 +29,8 @@ domains: []
 organisations: []
 related_entities:
   - UN
+  - TJ-STAT
+  - TJ-LAW-588-2010
 relationships:
   - type: participates-in
     target: UN
@@ -65,5 +68,5 @@ sources:
 ## Description
 
 Tajikistan (ISO 3166-1 alpha-2: **`TJ`**) is a United Nations member state and a **base country anchor**: it exists so
-that entities scoped to Tajikistan have somewhere to attach. No national legislation, body or initiative has been sourced
-yet; the country-group roadmap issues record what was tried.
+that entities scoped to Tajikistan have somewhere to attach. Since 2026-12-01 it carries the Agency on Statistics under
+the President ([[TJ-STAT]]) and the Law on State Statistics of 2010 ([[TJ-LAW-588-2010]]), read on the Agency's site.

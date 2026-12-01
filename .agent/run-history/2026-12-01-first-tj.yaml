@@ -1,0 +1,11 @@
+date: "2026-12-01"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  Roadmap #480 (group 11), Tajikistan, the group's last country without a sourced entity. TJ-STAT (Agency on
+  Statistics under the President; UNSD lists it as the State Statistical Committee at stat.tj) and TJ-LAW-588-2010 (Law
+  'On State Statistics' of 12 January 2010, read in the agency's English translation; in force on official publication,
+  date not given, so start_date null and the law joins unresolved row #291). governed-by at medium (the Law names 'the
+  Authorized Agency', not the Agency). Also corrects TM-STAT's description, which wrongly said UNSD lists Turkmenistan.
+  Closes #480. Records #946 as merged.
+prs: []
+outcome: in-progress
