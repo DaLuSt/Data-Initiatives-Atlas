@@ -16,7 +16,7 @@ Anchor entity: [[AL]]
 
 ## Legislation
 
-_None yet._
+- [[AL-LAW-17-2018]]
 
 ## Frameworks and standards
 
