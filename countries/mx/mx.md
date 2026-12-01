@@ -31,6 +31,7 @@ domains: []
 organisations: []
 related_entities:
   - MX-INEGI
+  - MX-LSNIEG
   - INTL-CONVENTION-108
 relationships:
   - type: related-to
