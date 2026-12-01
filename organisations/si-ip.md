@@ -19,7 +19,7 @@ organisation_role: regulatory
 confidence: medium
 coverage: medium
 verification: primary-source
-start_date: null
+start_date: 2005-12-31
 end_date: null
 last_verified: "2026-11-30"
 previous_version: null
@@ -54,7 +54,7 @@ relationships:
     source: fact
     evidence: "Information Commissioner Act (Official Gazette No. 113/2005), in the Commissioner's English translation read directly 2026-11-30: Article 1(1), 'With this Act an Information Commissioner ... is established and his duties and powers defined'; Article 2(1), 'The Information Commissioner is an autonomous and independent state body', competent among other things for 'inspection supervision over implementation of the Act and other regulations, governing protection or processing of personal data'; Article 18, it takes over the staff, cases and archives of the Inspectorate for Personal Data Protection."
     confidence: high
-    valid_from: null
+    valid_from: 2005-12-31
     valid_until: null
 sources:
   - title: "European Data Protection Board - Members"
