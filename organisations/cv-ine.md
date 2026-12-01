@@ -7,9 +7,10 @@ alternative_names:
   - "National Statistics Institute (Cabo Verde)"
   - "INE"
 description: >
-  Cabo Verde's national statistics office, listed for Cabo Verde on the UN Statistics Division's list of national
-  statistical offices and named on its own website. Only the listing and the site's home page were read; its legal basis,
-  place in government and date were not.
+  Cabo Verde's national statistics office. Under Law No. 48/IX/2019 on the National Statistical System, INE is the
+  central executive body for producing and disseminating official statistics, a technically independent authority with
+  administrative, financial and patrimonial autonomy under the Prime Minister's superintendence, led by a three-member
+  board appointed after a parliamentary hearing. Listed for Cabo Verde on the UN Statistics Division's list.
 
 level: national
 country: CV
@@ -18,7 +19,7 @@ region: null
 status: active
 organisation_role: executive
 confidence: medium
-coverage: low
+coverage: medium
 verification: primary-source
 start_date: null
 end_date: null
@@ -31,6 +32,7 @@ domains:
 organisations: []
 related_entities:
   - CV
+  - CV-LEI-48-IX-2019
 relationships:
   - type: part-of
     target: CV
@@ -40,6 +42,13 @@ relationships:
     valid_from: null
     valid_until: null
 
+  - type: governed-by
+    target: CV-LEI-48-IX-2019
+    source: fact
+    evidence: "Lei n.º 48/IX/2019 (Boletim Oficial I Série n.º 18 of 19 February 2019, INE's copy, read directly 2026-12-01), Article 24: 'O INE é o órgão executivo central de produção e difusão das estatísticas oficiais no âmbito do SEN, revestindo a natureza de autoridade tecnicamente independente, dotada de autonomia administrativa, financeira e patrimonial'; Article 25: superintendence by the Prime Minister."
+    confidence: high
+    valid_from: 2019-02-20
+    valid_until: null
 sources:
   - title: "UNSD — Partners: national statistical offices"
     url: "https://unstats.un.org/home/nso_sites/"
@@ -51,14 +60,19 @@ sources:
     publisher: "Instituto Nacional de Estatística (Cabo Verde)"
     accessed: "2026-11-30"
     note: "Read directly: the home page title only."
+  - title: "Boletim Oficial, I Série, n.º 18, 19 de fevereiro de 2019 — Lei n.º 48/IX/2019"
+    url: "https://bdmi.ine.cv/site_deploy_api/api/GenericFile/Download/3382"
+    publisher: "Instituto Nacional de Estatística de Cabo Verde"
+    accessed: "2026-12-01"
+    note: "Read directly: Articles 24, 25 and 28."
 ---
 
 # Instituto Nacional de Estatística (Cabo Verde)
 
 > **Created 2026-11-30** (coverage: country anchors with no national entity). From the UN Statistics Division's list of
 > national statistical offices and the office's own home page, read directly. The UN list gives an older name, kept in `alternative_names`.
-> Its legal basis, place in government and date were not read.
+> Its law, [[CV-LEI-48-IX-2019]], was read on 2026-12-01.
 
 ## Relationships
 
-Part of [[CV]].
+Part of [[CV]]; `governed-by` [[CV-LEI-48-IX-2019]].

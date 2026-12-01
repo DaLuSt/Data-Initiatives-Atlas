@@ -14,4 +14,4 @@ Anchor entity: [[CV]]
 
 ## Legislation
 
-_None yet._
+- [[CV-LEI-48-IX-2019]]
