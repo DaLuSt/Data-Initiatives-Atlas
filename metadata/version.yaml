@@ -1,10 +1,10 @@
 # Written by tools/release.py when a release is prepared. Do not edit by hand.
-data_release: "2026.11.3"
+data_release: "2026.12.1"
 schema_version: "1.0.0"
-released: "2026-11-16"
-prepared_from: "3b8ee81f6c43bda76318dba1304bd8dc12902df5"
-prepared_at: "2026-11-16T13:41:12Z"
+released: "2026-12-01"
+prepared_from: "14900c137f86c7e850363f9f542a82580b53c8f8"
+prepared_at: "2026-12-01T23:55:31Z"
 counts:
-  entities: 1295
-  relationships: 2540
-  countries: 169
+  entities: 1446
+  relationships: 2791
+  countries: 195
