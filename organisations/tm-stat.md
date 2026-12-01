@@ -6,8 +6,10 @@ name_en: "State Committee of Turkmenistan on Statistics"
 alternative_names:
   - "State Committee of Turkmenistan on Statistics"
 description: >
-  Turkmenistan's national statistics office, known from its own website. Only the listing and the site's home page were read; its legal basis,
-  place in government and date were not.
+  Turkmenistan's national statistics office. Under the Law on Statistics (No. 288-IV, 2012) the State Committee of
+  Turkmenistan on Statistics shares state regulation of statistics with the Cabinet of Ministers, carries out state
+  statistical policy, approves statistical methodology, and heads the system of state statistical bodies with the regional
+  statistics directorates. Listed for Turkmenistan on the UN Statistics Division's list.
 
 level: national
 country: TM
@@ -16,7 +18,7 @@ region: null
 status: active
 organisation_role: executive
 confidence: medium
-coverage: low
+coverage: medium
 verification: primary-source
 start_date: null
 end_date: null
@@ -29,6 +31,7 @@ domains:
 organisations: []
 related_entities:
   - TM
+  - TM-LAW-288-IV-2012
 relationships:
   - type: part-of
     target: TM
@@ -38,19 +41,31 @@ relationships:
     valid_from: null
     valid_until: null
 
+  - type: governed-by
+    target: TM-LAW-288-IV-2012
+    source: fact
+    evidence: "Law No. 288-IV on Statistics (consolidated text on stat.gov.tm, read directly 2026-12-01), Article 8: 'Statistika babatynda döwlet tarapyndan düzgünleşdirmegi Türkmenistanyň Ministrler Kabineti we Türkmenistanyň Statistika baradaky döwlet komiteti amala aşyrýar'; Article 10(1)(1): the Committee 'statistika babatynda döwlet syýasatyny durmuşa geçirýär'; Article 11(1): the system of state statistical bodies comprises the Committee and the regional offices."
+    confidence: high
+    valid_from: null
+    valid_until: null
 sources:
   - title: "Türkmenistanyň Statistika baradaky döwlet komiteti"
     url: "https://www.stat.gov.tm/"
     publisher: "Türkmenistanyň Statistika baradaky döwlet komiteti"
     accessed: "2026-11-30"
     note: "Read directly: the home page title only."
+  - title: "Türkmenistanyň «Statistika hakynda» Kanuny (№ 288-IV)"
+    url: "https://www.stat.gov.tm/storage/forms/236/statistika-hakynda-tuerkmenistanyn-kanuny-form-pdf.pdf"
+    publisher: "Türkmenistanyň Statistika baradaky döwlet komiteti"
+    accessed: "2026-12-01"
+    note: "Read directly: Articles 8, 10 and 11."
 ---
 
 # Türkmenistanyň Statistika baradaky döwlet komiteti
 
 > **Created 2026-11-30** (coverage: country anchors with no national entity). From the office's own home page, read directly.
-> Its legal basis, place in government and date were not read.
+> Its law, [[TM-LAW-288-IV-2012]], was read on 2026-12-01.
 
 ## Relationships
 
-Part of [[TM]].
+Part of [[TM]]; `governed-by` [[TM-LAW-288-IV-2012]].

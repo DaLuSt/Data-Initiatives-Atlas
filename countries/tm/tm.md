@@ -26,6 +26,7 @@ domains: []
 organisations: []
 related_entities:
   - TM-STAT
+  - TM-LAW-288-IV-2012
   - UN
 relationships:
   - type: participates-in
