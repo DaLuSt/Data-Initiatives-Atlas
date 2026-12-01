@@ -32,6 +32,7 @@ domains: []
 organisations: []
 related_entities:
   - GE-GEOSTAT
+  - GE-LAW-OFFICIAL-STATISTICS-2023
   - INTL-COE
 relationships:
   - type: part-of
