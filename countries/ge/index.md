@@ -16,7 +16,7 @@ Anchor entity: [[GE]]
 
 ## Legislation
 
-_None yet._
+- [[GE-LAW-OFFICIAL-STATISTICS-2023]]
 
 ## Frameworks and standards
 
