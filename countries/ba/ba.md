@@ -32,6 +32,7 @@ domains: []
 organisations: []
 related_entities:
   - BA-BHAS
+  - BA-ZAKON-STATISTIKA-2004
   - INTL-COE
 relationships:
   - type: part-of

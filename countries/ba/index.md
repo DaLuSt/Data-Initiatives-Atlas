@@ -16,7 +16,7 @@ Anchor entity: [[BA]]
 
 ## Legislation
 
-_None yet._
+- [[BA-ZAKON-STATISTIKA-2004]]
 
 ## Frameworks and standards
 
