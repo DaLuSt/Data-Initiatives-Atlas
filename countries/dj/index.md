@@ -15,7 +15,7 @@ Anchor entity: [[DJ]]
 
 ## Legislation
 
-_None yet._
+- [[DJ-LOI-124-AN-11]]
 
 ## Frameworks and standards
 
