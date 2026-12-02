@@ -6,5 +6,5 @@ summary: >
   checkout and no setup-python. Two tests hold it (the job's shape; the script imports only the standard library). The
   decide step was run locally on a two-file copy. A workflow change, so the PR is opened without auto-merge for the
   owner. Records #951 as merged.
-prs: []
-outcome: in-progress
+prs: [952]
+outcome: merged
