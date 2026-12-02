@@ -62,6 +62,8 @@
   // The first screen is an overview, not all entities (see overviewActive()).
   // True once the visitor has chosen to see everything; kept in the address.
   var showAll = false;
+  // Countries opened in the overview: their entities are drawn in place (roadmap #508).
+  var openCountries = new Set();
   var sugIndex = -1, sugItems = [];
   var pathTargetId = null;
   var pathSugIndex = -1, pathSugItems = [];
@@ -266,8 +268,8 @@
       s.entities.toLocaleString() + " entities joined by " +
       s.relationships.toLocaleString() + " relationships, each with its source. " +
       "Every dot is one of them and every line a link. The first screen is an overview " +
-      "(the international and regional bodies and every country); a button under the " +
-      "graph shows all of them. Pick a question to begin.";
+      "(the international and regional bodies and every country); click a country to open " +
+      "its entities, or use the button under the graph to show all of them. Pick a question to begin.";
     $("start-list").innerHTML = START_EXAMPLES.map(function (x) {
       return '<li><a href="' + esc(x.hash) + '">' +
         '<span class="st-title">' + esc(x.title) + "</span>" +
@@ -706,7 +708,11 @@
       zoomHintTimer = setTimeout(updateStatus, 120);
     });
 
-    cy.on("tap", "node", function (ev) { selectEntity(ev.target.id(), true); });
+    cy.on("tap", "node", function (ev) {
+      var id = ev.target.id();
+      if (isOverviewCountry(id)) toggleCountry(id);
+      selectEntity(id, true);
+    });
     cy.on("tap", "edge", function (ev) { showEdgeDetail(ev.target); });
     cy.on("tap", function (ev) { if (ev.target === cy) closeDetail(); });
     // Edges carry real data (type, provenance, confidence, evidence) but
@@ -758,7 +764,11 @@
     // faster route for bulk scanning, but the canvas itself is no longer a
     // keyboard dead end.
     $("cy").addEventListener("keydown", function (ev) {
-      if (ev.key === "Enter" && focusId) { showDetail(focusId); return; }
+      if (ev.key === "Enter" && focusId) {
+        if (isOverviewCountry(focusId)) { toggleCountry(focusId); syncUrl(); refresh(); highlight(focusId); }
+        showDetail(focusId);
+        return;
+      }
       var dir = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[ev.key];
       if (dir) { ev.preventDefault(); moveKbFocus(dir); }
     });
@@ -934,7 +944,20 @@
   // it is in the address (all=1) so a shared link shows what its sender saw.
   function inOverview(n) {
     return n.level === "international" || n.level === "regional" ||
-      n.type === "country" || n.type === "region";
+      n.type === "country" || n.type === "region" ||
+      !!(n.country && openCountries.has(n.country));
+  }
+
+  /** Open or close a country in the overview (roadmap #508, decided 2026-12-02):
+   *  its own entities are drawn in place, at their stored positions, and the
+   *  rest of the overview stays as it was. */
+  function toggleCountry(code) {
+    if (openCountries.has(code)) openCountries.delete(code); else openCountries.add(code);
+  }
+
+  function isOverviewCountry(id) {
+    var n = nodeById[id];
+    return !!(n && n.type === "country" && overviewActive());
   }
 
   function filtersUntouched() {
@@ -948,7 +971,10 @@
   }
 
   function overviewActive() {
-    return view === "atlas" && !showAll && !focusId && !pathTargetId && filtersUntouched();
+    // An entity the overview itself draws (a country, a body, an opened
+    // country's entity) keeps the overview; any other choice ends it.
+    return view === "atlas" && !showAll && !pathTargetId && filtersUntouched() &&
+      (!focusId || !!(nodeById[focusId] && inOverview(nodeById[focusId])));
   }
 
   function setShowAll(v) {
@@ -1552,10 +1578,21 @@
     var total = G.stats.entities;
     if (overviewActive()) {
       el.hidden = false;
+      var open = [];
+      openCountries.forEach(function (c) { open.push((nodeById[c] || {}).label || c); });
       el.innerHTML = "<span>Overview: the international and regional bodies and every country. " +
-        "Filter or pick an entity to bring in the rest.</span> " +
+        "Click a country to open its entities; filter or pick an entity to bring in the rest.</span> " +
+        (open.length ? '<span id="overview-open">Open: ' + esc(open.sort().join(", ")) + ".</span> " +
+          '<button class="linklike" id="overview-close">Close all</button> ' : "") +
         '<button class="linklike" id="overview-all">Show all ' + total.toLocaleString() + " entities</button>";
       $("overview-all").addEventListener("click", function () { setShowAll(true); });
+      if (open.length) {
+        $("overview-close").addEventListener("click", function () {
+          openCountries.clear();
+          syncUrl();
+          refresh();
+        });
+      }
     } else if (view === "atlas" && showAll && !focusId && !pathTargetId && filtersUntouched()) {
       el.hidden = false;
       el.innerHTML = '<span>Showing every entity.</span> ' +
@@ -2470,6 +2507,9 @@
     layoutMode = LAYOUT_MODES.indexOf(params.get("layout")) >= 0 ? params.get("layout") : "grouped";
     if ($("layout-mode")) $("layout-mode").value = layoutMode;
     showAll = params.get("all") === "1";
+    openCountries = new Set((params.get("open") || "").split(",").filter(function (c) {
+      return nodeById[c] && nodeById[c].type === "country";
+    }));
 
     var q = params.get("q");
     // Setting .value directly does not fire the "input" event that would
@@ -2501,11 +2541,15 @@
   function currentStateParams() {
     var p = new URLSearchParams();
     if (view !== "atlas") p.set("view", view);
+    // A focus alone reopens in the Explorer (the legacy #ENTITY-ID rule), so a
+    // shared overview with open countries names its view to come back to it.
+    else if (openCountries.size && focusId) p.set("view", "atlas");
     if (depthUser !== null) p.set("depth", String(depthUser));
     if (compareShowEmpty) p.set("empty", "1");
     if (compareByRegion) p.set("byregion", "1");
     if (layoutMode !== "grouped") p.set("layout", layoutMode);
     if (showAll) p.set("all", "1");
+    if (openCountries.size) p.set("open", Array.from(openCountries).sort().join(","));
     if (nameMode !== "en") p.set("names", nameMode);
     var q = $("search") ? $("search").value.trim() : "";
     if (q) p.set("q", q);

@@ -1221,6 +1221,39 @@ if (runs('rest')) {
   check('"Back to the overview" returns to it and drops all=1 from the address',
     back.nodes === first.nodes && !/all=1/.test(page.url()), `${back.nodes} drawn · ${page.url().split('#')[1] || ''}`);
 
+  // Clicking a country in the overview opens its entities in place; clicking again closes it
+  // (roadmap #508, decided 2026-12-02).
+  const tapNode = (id) => page.evaluate((id) => document.getElementById('cy')._cyreg.cy.getElementById(id).emit('tap'), id);
+  const outsideCountries = () => page.evaluate(() => [...new Set(document.getElementById('cy')._cyreg.cy.nodes()
+    .filter(n => !['international', 'regional'].includes(n.data('level')) && !['country', 'region'].includes(n.data('type')))
+    .map(n => n.data('country') || '?'))]);
+  await tapNode('NL');
+  await page.waitForTimeout(700);
+  var opened = await state();
+  var openedFrom = await outsideCountries();
+  check('clicking a country in the overview opens its entities in place',
+    opened.nodes > first.nodes && opened.nonOverview > 20 && openedFrom.join(',') === 'NL' &&
+    /Open: Netherlands/.test(opened.note), `${opened.nodes} drawn, from ${openedFrom.join(',')}; ${opened.note.slice(0, 120)}`);
+  check('an opened country is kept in the address, with the view',
+    /open=NL/.test(page.url()) && /view=atlas/.test(page.url()), page.url().split('#')[1] || '');
+  await tapNode('DE');
+  await page.waitForTimeout(700);
+  var two = await outsideCountries();
+  check('a second country opens alongside the first', two.sort().join(',') === 'DE,NL', two.join(','));
+  await tapNode('DE');
+  await page.waitForTimeout(700);
+  check('clicking an open country again closes it', (await outsideCountries()).join(',') === 'NL');
+  await page.click('#overview-close');
+  await page.waitForTimeout(700);
+  var closed = await state();
+  check('"Close all" returns to the plain overview',
+    closed.nodes === first.nodes && closed.nonOverview === 0 && !/open=/.test(page.url()), `${closed.nodes} drawn`);
+  await page.goto('about:blank');
+  await page.goto(BASE + '/index.html#open=ES', { waitUntil: 'networkidle' });
+  await page.waitForFunction(() => document.getElementById('loading').hidden, null, { timeout: 20000 });
+  check('a shared link with open=ES reopens the overview with Spain open',
+    (await outsideCountries()).join(',') === 'ES' && /Open: Spain/.test((await state()).note));
+
   // Anything chosen ends the overview by itself: a filter narrows from the whole Atlas.
   await page.goto(BASE + '/index.html#country=NL', { waitUntil: 'networkidle' });
   await page.waitForFunction(() => document.getElementById('loading').hidden, null, { timeout: 20000 });

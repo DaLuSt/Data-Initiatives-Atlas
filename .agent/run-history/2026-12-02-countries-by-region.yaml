@@ -7,5 +7,5 @@ summary: >
   the five M49 regions with All/None per region, and the find box hides empty regions; Compare gains a 'Group the
   countries by UN region' toggle with a region header row, kept in the address (byregion=1). Nine browser checks and seven
   unit tests (tools/test_m49_regions.py, now in check_all: 19 checks). Records #954 as merged (#956, the action pinning, is separate and waits for the owner).
-prs: []
-outcome: in-progress
+prs: [957]
+outcome: merged
