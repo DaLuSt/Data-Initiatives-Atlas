@@ -22,7 +22,7 @@ coverage: medium
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-10-23"
+last_verified: "2026-12-02"
 previous_version: null
 successor: null
 
@@ -62,6 +62,11 @@ sources:
     url: "https://www.itu.int/en/ITU-D/Projects/ITU-EC-ACP/HIPSSA/Documents/FINAL%20DOCUMENTS/FINAL%20DOCS%20ENGLISH/sadc_model_law_data_protection.pdf"
     publisher: "International Telecommunication Union"
     accessed: "2026-10-23"
+  - title: "Consultancy for Revision and Modernisation of the SADC Data Protection Model Law (request for expressions of interest, SADC/3/5/2/204, 4 February 2022)"
+    url: "https://www.sadc.int/procurement-opportunities/consultancy-revision-and-modernisation-sadc-data-protection-model-law-0"
+    publisher: "SADC Secretariat"
+    accessed: "2026-12-02"
+    note: "Read directly, with its attached request (CONSULTANCY_FOR_THE_SADC_DATA_PROTECTION_MODEL_LAW_04022022.pdf). The same procurement section lists the earlier rounds: SADC/3/5/2/146 of 30 August 2021 and SADC/3/5/2/204 of 24 November 2021."
 ---
 
 # Data Protection: SADC Model Law (2012)
@@ -74,7 +79,11 @@ Thirteen parts: definitions; scope; the Data Protection Authority; quality of da
 
 ## Not in the Atlas
 
-Two companion HIPSSA model laws for SADC (on computer crime and cybercrime, and on electronic transactions and electronic commerce) exist per search results; their texts were not read. A MISA report says the data protection model law is being revised by SADC (secondary source, not recorded).
+Two companion HIPSSA model laws for SADC (on computer crime and cybercrime, and on electronic transactions and electronic commerce) exist per search results; their texts were not read. **A revision is under way, by SADC's own record (read 2026-12-02):** the SADC Secretariat invited individual consultants
+for a "Consultancy for Revision and Modernisation of the SADC Data Protection Model Law" three times: on 30 August 2021
+(reference SADC/3/5/2/146, closing 21 September 2021), on 24 November 2021 and again on 4 February 2022 (reference
+SADC/3/5/2/204, closing 25 February 2022, a ceiling of US$9,000). No revised model law, and no adoption of one by the
+SADC ministers, was found; the 2012 text is still the one recorded here.
 
 ## Relationships
 
