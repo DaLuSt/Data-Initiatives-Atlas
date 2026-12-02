@@ -1,0 +1,1999 @@
+{
+ "source": "United Nations Statistics Division, Standard country or area codes for statistical use (M49), overview table (English)",
+ "url": "https://unstats.un.org/unsd/methodology/m49/overview/",
+ "retrieved": "2026-12-02",
+ "generated_by": "tools/m49_regions.py — regenerate, do not edit by hand",
+ "region_order": [
+  "Africa",
+  "Americas",
+  "Asia",
+  "Europe",
+  "Oceania"
+ ],
+ "countries": [
+  {
+   "iso2": "AD",
+   "m49": "020",
+   "name": "Andorra",
+   "region": "Europe",
+   "subregion": "Southern Europe",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "AE",
+   "m49": "784",
+   "name": "United Arab Emirates",
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "AF",
+   "m49": "004",
+   "name": "Afghanistan",
+   "region": "Asia",
+   "subregion": "Southern Asia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "AG",
+   "m49": "028",
+   "name": "Antigua and Barbuda",
+   "region": "Americas",
+   "subregion": "Latin America and the Caribbean",
+   "intermediate_region": "Caribbean"
+  },
+  {
+   "iso2": "AI",
+   "m49": "660",
+   "name": "Anguilla",
+   "region": "Americas",
+   "subregion": "Latin America and the Caribbean",
+   "intermediate_region": "Caribbean"
+  },
+  {
+   "iso2": "AL",
+   "m49": "008",
+   "name": "Albania",
+   "region": "Europe",
+   "subregion": "Southern Europe",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "AM",
+   "m49": "051",
+   "name": "Armenia",
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "AO",
+   "m49": "024",
+   "name": "Angola",
+   "region": "Africa",
+   "subregion": "Sub-Saharan Africa",
+   "intermediate_region": "Middle Africa"
+  },
+  {
+   "iso2": "AQ",
+   "m49": "010",
+   "name": "Antarctica",
+   "region": "",
+   "subregion": "",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "AR",
+   "m49": "032",
+   "name": "Argentina",
+   "region": "Americas",
+   "subregion": "Latin America and the Caribbean",
+   "intermediate_region": "South America"
+  },
+  {
+   "iso2": "AS",
+   "m49": "016",
+   "name": "American Samoa",
+   "region": "Oceania",
+   "subregion": "Polynesia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "AT",
+   "m49": "040",
+   "name": "Austria",
+   "region": "Europe",
+   "subregion": "Western Europe",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "AU",
+   "m49": "036",
+   "name": "Australia",
+   "region": "Oceania",
+   "subregion": "Australia and New Zealand",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "AW",
+   "m49": "533",
+   "name": "Aruba",
+   "region": "Americas",
+   "subregion": "Latin America and the Caribbean",
+   "intermediate_region": "Caribbean"
+  },
+  {
+   "iso2": "AX",
+   "m49": "248",
+   "name": "Åland Islands",
+   "region": "Europe",
+   "subregion": "Northern Europe",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "AZ",
+   "m49": "031",
+   "name": "Azerbaijan",
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "BA",
+   "m49": "070",
+   "name": "Bosnia and Herzegovina",
+   "region": "Europe",
+   "subregion": "Southern Europe",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "BB",
+   "m49": "052",
+   "name": "Barbados",
+   "region": "Americas",
+   "subregion": "Latin America and the Caribbean",
+   "intermediate_region": "Caribbean"
+  },
+  {
+   "iso2": "BD",
+   "m49": "050",
+   "name": "Bangladesh",
+   "region": "Asia",
+   "subregion": "Southern Asia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "BE",
+   "m49": "056",
+   "name": "Belgium",
+   "region": "Europe",
+   "subregion": "Western Europe",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "BF",
+   "m49": "854",
+   "name": "Burkina Faso",
+   "region": "Africa",
+   "subregion": "Sub-Saharan Africa",
+   "intermediate_region": "Western Africa"
+  },
+  {
+   "iso2": "BG",
+   "m49": "100",
+   "name": "Bulgaria",
+   "region": "Europe",
+   "subregion": "Eastern Europe",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "BH",
+   "m49": "048",
+   "name": "Bahrain",
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "BI",
+   "m49": "108",
+   "name": "Burundi",
+   "region": "Africa",
+   "subregion": "Sub-Saharan Africa",
+   "intermediate_region": "Eastern Africa"
+  },
+  {
+   "iso2": "BJ",
+   "m49": "204",
+   "name": "Benin",
+   "region": "Africa",
+   "subregion": "Sub-Saharan Africa",
+   "intermediate_region": "Western Africa"
+  },
+  {
+   "iso2": "BL",
+   "m49": "652",
+   "name": "Saint Barthélemy",
+   "region": "Americas",
+   "subregion": "Latin America and the Caribbean",
+   "intermediate_region": "Caribbean"
+  },
+  {
+   "iso2": "BM",
+   "m49": "060",
+   "name": "Bermuda",
+   "region": "Americas",
+   "subregion": "Northern America",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "BN",
+   "m49": "096",
+   "name": "Brunei Darussalam",
+   "region": "Asia",
+   "subregion": "South-eastern Asia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "BO",
+   "m49": "068",
+   "name": "Bolivia (Plurinational State of)",
+   "region": "Americas",
+   "subregion": "Latin America and the Caribbean",
+   "intermediate_region": "South America"
+  },
+  {
+   "iso2": "BQ",
+   "m49": "535",
+   "name": "Bonaire, Sint Eustatius and Saba",
+   "region": "Americas",
+   "subregion": "Latin America and the Caribbean",
+   "intermediate_region": "Caribbean"
+  },
+  {
+   "iso2": "BR",
+   "m49": "076",
+   "name": "Brazil",
+   "region": "Americas",
+   "subregion": "Latin America and the Caribbean",
+   "intermediate_region": "South America"
+  },
+  {
+   "iso2": "BS",
+   "m49": "044",
+   "name": "Bahamas",
+   "region": "Americas",
+   "subregion": "Latin America and the Caribbean",
+   "intermediate_region": "Caribbean"
+  },
+  {
+   "iso2": "BT",
+   "m49": "064",
+   "name": "Bhutan",
+   "region": "Asia",
+   "subregion": "Southern Asia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "BV",
+   "m49": "074",
+   "name": "Bouvet Island",
+   "region": "Americas",
+   "subregion": "Latin America and the Caribbean",
+   "intermediate_region": "South America"
+  },
+  {
+   "iso2": "BW",
+   "m49": "072",
+   "name": "Botswana",
+   "region": "Africa",
+   "subregion": "Sub-Saharan Africa",
+   "intermediate_region": "Southern Africa"
+  },
+  {
+   "iso2": "BY",
+   "m49": "112",
+   "name": "Belarus",
+   "region": "Europe",
+   "subregion": "Eastern Europe",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "BZ",
+   "m49": "084",
+   "name": "Belize",
+   "region": "Americas",
+   "subregion": "Latin America and the Caribbean",
+   "intermediate_region": "Central America"
+  },
+  {
+   "iso2": "CA",
+   "m49": "124",
+   "name": "Canada",
+   "region": "Americas",
+   "subregion": "Northern America",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "CC",
+   "m49": "166",
+   "name": "Cocos (Keeling) Islands",
+   "region": "Oceania",
+   "subregion": "Australia and New Zealand",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "CD",
+   "m49": "180",
+   "name": "Democratic Republic of the Congo",
+   "region": "Africa",
+   "subregion": "Sub-Saharan Africa",
+   "intermediate_region": "Middle Africa"
+  },
+  {
+   "iso2": "CF",
+   "m49": "140",
+   "name": "Central African Republic",
+   "region": "Africa",
+   "subregion": "Sub-Saharan Africa",
+   "intermediate_region": "Middle Africa"
+  },
+  {
+   "iso2": "CG",
+   "m49": "178",
+   "name": "Congo",
+   "region": "Africa",
+   "subregion": "Sub-Saharan Africa",
+   "intermediate_region": "Middle Africa"
+  },
+  {
+   "iso2": "CH",
+   "m49": "756",
+   "name": "Switzerland",
+   "region": "Europe",
+   "subregion": "Western Europe",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "CI",
+   "m49": "384",
+   "name": "Côte d’Ivoire",
+   "region": "Africa",
+   "subregion": "Sub-Saharan Africa",
+   "intermediate_region": "Western Africa"
+  },
+  {
+   "iso2": "CK",
+   "m49": "184",
+   "name": "Cook Islands",
+   "region": "Oceania",
+   "subregion": "Polynesia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "CL",
+   "m49": "152",
+   "name": "Chile",
+   "region": "Americas",
+   "subregion": "Latin America and the Caribbean",
+   "intermediate_region": "South America"
+  },
+  {
+   "iso2": "CM",
+   "m49": "120",
+   "name": "Cameroon",
+   "region": "Africa",
+   "subregion": "Sub-Saharan Africa",
+   "intermediate_region": "Middle Africa"
+  },
+  {
+   "iso2": "CN",
+   "m49": "156",
+   "name": "China",
+   "region": "Asia",
+   "subregion": "Eastern Asia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "CO",
+   "m49": "170",
+   "name": "Colombia",
+   "region": "Americas",
+   "subregion": "Latin America and the Caribbean",
+   "intermediate_region": "South America"
+  },
+  {
+   "iso2": "CR",
+   "m49": "188",
+   "name": "Costa Rica",
+   "region": "Americas",
+   "subregion": "Latin America and the Caribbean",
+   "intermediate_region": "Central America"
+  },
+  {
+   "iso2": "CU",
+   "m49": "192",
+   "name": "Cuba",
+   "region": "Americas",
+   "subregion": "Latin America and the Caribbean",
+   "intermediate_region": "Caribbean"
+  },
+  {
+   "iso2": "CV",
+   "m49": "132",
+   "name": "Cabo Verde",
+   "region": "Africa",
+   "subregion": "Sub-Saharan Africa",
+   "intermediate_region": "Western Africa"
+  },
+  {
+   "iso2": "CW",
+   "m49": "531",
+   "name": "Curaçao",
+   "region": "Americas",
+   "subregion": "Latin America and the Caribbean",
+   "intermediate_region": "Caribbean"
+  },
+  {
+   "iso2": "CX",
+   "m49": "162",
+   "name": "Christmas Island",
+   "region": "Oceania",
+   "subregion": "Australia and New Zealand",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "CY",
+   "m49": "196",
+   "name": "Cyprus",
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "CZ",
+   "m49": "203",
+   "name": "Czechia",
+   "region": "Europe",
+   "subregion": "Eastern Europe",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "DE",
+   "m49": "276",
+   "name": "Germany",
+   "region": "Europe",
+   "subregion": "Western Europe",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "DJ",
+   "m49": "262",
+   "name": "Djibouti",
+   "region": "Africa",
+   "subregion": "Sub-Saharan Africa",
+   "intermediate_region": "Eastern Africa"
+  },
+  {
+   "iso2": "DK",
+   "m49": "208",
+   "name": "Denmark",
+   "region": "Europe",
+   "subregion": "Northern Europe",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "DM",
+   "m49": "212",
+   "name": "Dominica",
+   "region": "Americas",
+   "subregion": "Latin America and the Caribbean",
+   "intermediate_region": "Caribbean"
+  },
+  {
+   "iso2": "DO",
+   "m49": "214",
+   "name": "Dominican Republic",
+   "region": "Americas",
+   "subregion": "Latin America and the Caribbean",
+   "intermediate_region": "Caribbean"
+  },
+  {
+   "iso2": "DZ",
+   "m49": "012",
+   "name": "Algeria",
+   "region": "Africa",
+   "subregion": "Northern Africa",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "EC",
+   "m49": "218",
+   "name": "Ecuador",
+   "region": "Americas",
+   "subregion": "Latin America and the Caribbean",
+   "intermediate_region": "South America"
+  },
+  {
+   "iso2": "EE",
+   "m49": "233",
+   "name": "Estonia",
+   "region": "Europe",
+   "subregion": "Northern Europe",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "EG",
+   "m49": "818",
+   "name": "Egypt",
+   "region": "Africa",
+   "subregion": "Northern Africa",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "EH",
+   "m49": "732",
+   "name": "Western Sahara",
+   "region": "Africa",
+   "subregion": "Northern Africa",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "ER",
+   "m49": "232",
+   "name": "Eritrea",
+   "region": "Africa",
+   "subregion": "Sub-Saharan Africa",
+   "intermediate_region": "Eastern Africa"
+  },
+  {
+   "iso2": "ES",
+   "m49": "724",
+   "name": "Spain",
+   "region": "Europe",
+   "subregion": "Southern Europe",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "ET",
+   "m49": "231",
+   "name": "Ethiopia",
+   "region": "Africa",
+   "subregion": "Sub-Saharan Africa",
+   "intermediate_region": "Eastern Africa"
+  },
+  {
+   "iso2": "FI",
+   "m49": "246",
+   "name": "Finland",
+   "region": "Europe",
+   "subregion": "Northern Europe",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "FJ",
+   "m49": "242",
+   "name": "Fiji",
+   "region": "Oceania",
+   "subregion": "Melanesia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "FK",
+   "m49": "238",
+   "name": "Falkland Islands (Malvinas)",
+   "region": "Americas",
+   "subregion": "Latin America and the Caribbean",
+   "intermediate_region": "South America"
+  },
+  {
+   "iso2": "FM",
+   "m49": "583",
+   "name": "Micronesia (Federated States of)",
+   "region": "Oceania",
+   "subregion": "Micronesia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "FO",
+   "m49": "234",
+   "name": "Faroe Islands",
+   "region": "Europe",
+   "subregion": "Northern Europe",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "FR",
+   "m49": "250",
+   "name": "France",
+   "region": "Europe",
+   "subregion": "Western Europe",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "GA",
+   "m49": "266",
+   "name": "Gabon",
+   "region": "Africa",
+   "subregion": "Sub-Saharan Africa",
+   "intermediate_region": "Middle Africa"
+  },
+  {
+   "iso2": "GB",
+   "m49": "826",
+   "name": "United Kingdom of Great Britain and Northern Ireland",
+   "region": "Europe",
+   "subregion": "Northern Europe",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "GD",
+   "m49": "308",
+   "name": "Grenada",
+   "region": "Americas",
+   "subregion": "Latin America and the Caribbean",
+   "intermediate_region": "Caribbean"
+  },
+  {
+   "iso2": "GE",
+   "m49": "268",
+   "name": "Georgia",
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "GF",
+   "m49": "254",
+   "name": "French Guiana",
+   "region": "Americas",
+   "subregion": "Latin America and the Caribbean",
+   "intermediate_region": "South America"
+  },
+  {
+   "iso2": "GG",
+   "m49": "831",
+   "name": "Guernsey",
+   "region": "Europe",
+   "subregion": "Northern Europe",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "GH",
+   "m49": "288",
+   "name": "Ghana",
+   "region": "Africa",
+   "subregion": "Sub-Saharan Africa",
+   "intermediate_region": "Western Africa"
+  },
+  {
+   "iso2": "GI",
+   "m49": "292",
+   "name": "Gibraltar",
+   "region": "Europe",
+   "subregion": "Southern Europe",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "GL",
+   "m49": "304",
+   "name": "Greenland",
+   "region": "Americas",
+   "subregion": "Northern America",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "GM",
+   "m49": "270",
+   "name": "Gambia",
+   "region": "Africa",
+   "subregion": "Sub-Saharan Africa",
+   "intermediate_region": "Western Africa"
+  },
+  {
+   "iso2": "GN",
+   "m49": "324",
+   "name": "Guinea",
+   "region": "Africa",
+   "subregion": "Sub-Saharan Africa",
+   "intermediate_region": "Western Africa"
+  },
+  {
+   "iso2": "GP",
+   "m49": "312",
+   "name": "Guadeloupe",
+   "region": "Americas",
+   "subregion": "Latin America and the Caribbean",
+   "intermediate_region": "Caribbean"
+  },
+  {
+   "iso2": "GQ",
+   "m49": "226",
+   "name": "Equatorial Guinea",
+   "region": "Africa",
+   "subregion": "Sub-Saharan Africa",
+   "intermediate_region": "Middle Africa"
+  },
+  {
+   "iso2": "GR",
+   "m49": "300",
+   "name": "Greece",
+   "region": "Europe",
+   "subregion": "Southern Europe",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "GS",
+   "m49": "239",
+   "name": "South Georgia and the South Sandwich Islands",
+   "region": "Americas",
+   "subregion": "Latin America and the Caribbean",
+   "intermediate_region": "South America"
+  },
+  {
+   "iso2": "GT",
+   "m49": "320",
+   "name": "Guatemala",
+   "region": "Americas",
+   "subregion": "Latin America and the Caribbean",
+   "intermediate_region": "Central America"
+  },
+  {
+   "iso2": "GU",
+   "m49": "316",
+   "name": "Guam",
+   "region": "Oceania",
+   "subregion": "Micronesia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "GW",
+   "m49": "624",
+   "name": "Guinea-Bissau",
+   "region": "Africa",
+   "subregion": "Sub-Saharan Africa",
+   "intermediate_region": "Western Africa"
+  },
+  {
+   "iso2": "GY",
+   "m49": "328",
+   "name": "Guyana",
+   "region": "Americas",
+   "subregion": "Latin America and the Caribbean",
+   "intermediate_region": "South America"
+  },
+  {
+   "iso2": "HK",
+   "m49": "344",
+   "name": "China, Hong Kong Special Administrative Region",
+   "region": "Asia",
+   "subregion": "Eastern Asia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "HM",
+   "m49": "334",
+   "name": "Heard Island and McDonald Islands",
+   "region": "Oceania",
+   "subregion": "Australia and New Zealand",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "HN",
+   "m49": "340",
+   "name": "Honduras",
+   "region": "Americas",
+   "subregion": "Latin America and the Caribbean",
+   "intermediate_region": "Central America"
+  },
+  {
+   "iso2": "HR",
+   "m49": "191",
+   "name": "Croatia",
+   "region": "Europe",
+   "subregion": "Southern Europe",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "HT",
+   "m49": "332",
+   "name": "Haiti",
+   "region": "Americas",
+   "subregion": "Latin America and the Caribbean",
+   "intermediate_region": "Caribbean"
+  },
+  {
+   "iso2": "HU",
+   "m49": "348",
+   "name": "Hungary",
+   "region": "Europe",
+   "subregion": "Eastern Europe",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "ID",
+   "m49": "360",
+   "name": "Indonesia",
+   "region": "Asia",
+   "subregion": "South-eastern Asia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "IE",
+   "m49": "372",
+   "name": "Ireland",
+   "region": "Europe",
+   "subregion": "Northern Europe",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "IL",
+   "m49": "376",
+   "name": "Israel",
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "IM",
+   "m49": "833",
+   "name": "Isle of Man",
+   "region": "Europe",
+   "subregion": "Northern Europe",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "IN",
+   "m49": "356",
+   "name": "India",
+   "region": "Asia",
+   "subregion": "Southern Asia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "IO",
+   "m49": "086",
+   "name": "British Indian Ocean Territory",
+   "region": "Africa",
+   "subregion": "Sub-Saharan Africa",
+   "intermediate_region": "Eastern Africa"
+  },
+  {
+   "iso2": "IQ",
+   "m49": "368",
+   "name": "Iraq",
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "IR",
+   "m49": "364",
+   "name": "Iran (Islamic Republic of)",
+   "region": "Asia",
+   "subregion": "Southern Asia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "IS",
+   "m49": "352",
+   "name": "Iceland",
+   "region": "Europe",
+   "subregion": "Northern Europe",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "IT",
+   "m49": "380",
+   "name": "Italy",
+   "region": "Europe",
+   "subregion": "Southern Europe",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "JE",
+   "m49": "832",
+   "name": "Jersey",
+   "region": "Europe",
+   "subregion": "Northern Europe",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "JM",
+   "m49": "388",
+   "name": "Jamaica",
+   "region": "Americas",
+   "subregion": "Latin America and the Caribbean",
+   "intermediate_region": "Caribbean"
+  },
+  {
+   "iso2": "JO",
+   "m49": "400",
+   "name": "Jordan",
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "JP",
+   "m49": "392",
+   "name": "Japan",
+   "region": "Asia",
+   "subregion": "Eastern Asia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "KE",
+   "m49": "404",
+   "name": "Kenya",
+   "region": "Africa",
+   "subregion": "Sub-Saharan Africa",
+   "intermediate_region": "Eastern Africa"
+  },
+  {
+   "iso2": "KG",
+   "m49": "417",
+   "name": "Kyrgyzstan",
+   "region": "Asia",
+   "subregion": "Central Asia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "KH",
+   "m49": "116",
+   "name": "Cambodia",
+   "region": "Asia",
+   "subregion": "South-eastern Asia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "KI",
+   "m49": "296",
+   "name": "Kiribati",
+   "region": "Oceania",
+   "subregion": "Micronesia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "KM",
+   "m49": "174",
+   "name": "Comoros",
+   "region": "Africa",
+   "subregion": "Sub-Saharan Africa",
+   "intermediate_region": "Eastern Africa"
+  },
+  {
+   "iso2": "KN",
+   "m49": "659",
+   "name": "Saint Kitts and Nevis",
+   "region": "Americas",
+   "subregion": "Latin America and the Caribbean",
+   "intermediate_region": "Caribbean"
+  },
+  {
+   "iso2": "KP",
+   "m49": "408",
+   "name": "Democratic People's Republic of Korea",
+   "region": "Asia",
+   "subregion": "Eastern Asia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "KR",
+   "m49": "410",
+   "name": "Republic of Korea",
+   "region": "Asia",
+   "subregion": "Eastern Asia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "KW",
+   "m49": "414",
+   "name": "Kuwait",
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "KY",
+   "m49": "136",
+   "name": "Cayman Islands",
+   "region": "Americas",
+   "subregion": "Latin America and the Caribbean",
+   "intermediate_region": "Caribbean"
+  },
+  {
+   "iso2": "KZ",
+   "m49": "398",
+   "name": "Kazakhstan",
+   "region": "Asia",
+   "subregion": "Central Asia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "LA",
+   "m49": "418",
+   "name": "Lao People's Democratic Republic",
+   "region": "Asia",
+   "subregion": "South-eastern Asia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "LB",
+   "m49": "422",
+   "name": "Lebanon",
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "LC",
+   "m49": "662",
+   "name": "Saint Lucia",
+   "region": "Americas",
+   "subregion": "Latin America and the Caribbean",
+   "intermediate_region": "Caribbean"
+  },
+  {
+   "iso2": "LI",
+   "m49": "438",
+   "name": "Liechtenstein",
+   "region": "Europe",
+   "subregion": "Western Europe",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "LK",
+   "m49": "144",
+   "name": "Sri Lanka",
+   "region": "Asia",
+   "subregion": "Southern Asia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "LR",
+   "m49": "430",
+   "name": "Liberia",
+   "region": "Africa",
+   "subregion": "Sub-Saharan Africa",
+   "intermediate_region": "Western Africa"
+  },
+  {
+   "iso2": "LS",
+   "m49": "426",
+   "name": "Lesotho",
+   "region": "Africa",
+   "subregion": "Sub-Saharan Africa",
+   "intermediate_region": "Southern Africa"
+  },
+  {
+   "iso2": "LT",
+   "m49": "440",
+   "name": "Lithuania",
+   "region": "Europe",
+   "subregion": "Northern Europe",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "LU",
+   "m49": "442",
+   "name": "Luxembourg",
+   "region": "Europe",
+   "subregion": "Western Europe",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "LV",
+   "m49": "428",
+   "name": "Latvia",
+   "region": "Europe",
+   "subregion": "Northern Europe",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "LY",
+   "m49": "434",
+   "name": "Libya",
+   "region": "Africa",
+   "subregion": "Northern Africa",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "MA",
+   "m49": "504",
+   "name": "Morocco",
+   "region": "Africa",
+   "subregion": "Northern Africa",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "MC",
+   "m49": "492",
+   "name": "Monaco",
+   "region": "Europe",
+   "subregion": "Western Europe",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "MD",
+   "m49": "498",
+   "name": "Republic of Moldova",
+   "region": "Europe",
+   "subregion": "Eastern Europe",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "ME",
+   "m49": "499",
+   "name": "Montenegro",
+   "region": "Europe",
+   "subregion": "Southern Europe",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "MF",
+   "m49": "663",
+   "name": "Saint Martin (French Part)",
+   "region": "Americas",
+   "subregion": "Latin America and the Caribbean",
+   "intermediate_region": "Caribbean"
+  },
+  {
+   "iso2": "MG",
+   "m49": "450",
+   "name": "Madagascar",
+   "region": "Africa",
+   "subregion": "Sub-Saharan Africa",
+   "intermediate_region": "Eastern Africa"
+  },
+  {
+   "iso2": "MH",
+   "m49": "584",
+   "name": "Marshall Islands",
+   "region": "Oceania",
+   "subregion": "Micronesia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "MK",
+   "m49": "807",
+   "name": "North Macedonia",
+   "region": "Europe",
+   "subregion": "Southern Europe",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "ML",
+   "m49": "466",
+   "name": "Mali",
+   "region": "Africa",
+   "subregion": "Sub-Saharan Africa",
+   "intermediate_region": "Western Africa"
+  },
+  {
+   "iso2": "MM",
+   "m49": "104",
+   "name": "Myanmar",
+   "region": "Asia",
+   "subregion": "South-eastern Asia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "MN",
+   "m49": "496",
+   "name": "Mongolia",
+   "region": "Asia",
+   "subregion": "Eastern Asia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "MO",
+   "m49": "446",
+   "name": "China, Macao Special Administrative Region",
+   "region": "Asia",
+   "subregion": "Eastern Asia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "MP",
+   "m49": "580",
+   "name": "Northern Mariana Islands",
+   "region": "Oceania",
+   "subregion": "Micronesia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "MQ",
+   "m49": "474",
+   "name": "Martinique",
+   "region": "Americas",
+   "subregion": "Latin America and the Caribbean",
+   "intermediate_region": "Caribbean"
+  },
+  {
+   "iso2": "MR",
+   "m49": "478",
+   "name": "Mauritania",
+   "region": "Africa",
+   "subregion": "Sub-Saharan Africa",
+   "intermediate_region": "Western Africa"
+  },
+  {
+   "iso2": "MS",
+   "m49": "500",
+   "name": "Montserrat",
+   "region": "Americas",
+   "subregion": "Latin America and the Caribbean",
+   "intermediate_region": "Caribbean"
+  },
+  {
+   "iso2": "MT",
+   "m49": "470",
+   "name": "Malta",
+   "region": "Europe",
+   "subregion": "Southern Europe",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "MU",
+   "m49": "480",
+   "name": "Mauritius",
+   "region": "Africa",
+   "subregion": "Sub-Saharan Africa",
+   "intermediate_region": "Eastern Africa"
+  },
+  {
+   "iso2": "MV",
+   "m49": "462",
+   "name": "Maldives",
+   "region": "Asia",
+   "subregion": "Southern Asia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "MW",
+   "m49": "454",
+   "name": "Malawi",
+   "region": "Africa",
+   "subregion": "Sub-Saharan Africa",
+   "intermediate_region": "Eastern Africa"
+  },
+  {
+   "iso2": "MX",
+   "m49": "484",
+   "name": "Mexico",
+   "region": "Americas",
+   "subregion": "Latin America and the Caribbean",
+   "intermediate_region": "Central America"
+  },
+  {
+   "iso2": "MY",
+   "m49": "458",
+   "name": "Malaysia",
+   "region": "Asia",
+   "subregion": "South-eastern Asia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "MZ",
+   "m49": "508",
+   "name": "Mozambique",
+   "region": "Africa",
+   "subregion": "Sub-Saharan Africa",
+   "intermediate_region": "Eastern Africa"
+  },
+  {
+   "iso2": "NA",
+   "m49": "516",
+   "name": "Namibia",
+   "region": "Africa",
+   "subregion": "Sub-Saharan Africa",
+   "intermediate_region": "Southern Africa"
+  },
+  {
+   "iso2": "NC",
+   "m49": "540",
+   "name": "New Caledonia",
+   "region": "Oceania",
+   "subregion": "Melanesia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "NE",
+   "m49": "562",
+   "name": "Niger",
+   "region": "Africa",
+   "subregion": "Sub-Saharan Africa",
+   "intermediate_region": "Western Africa"
+  },
+  {
+   "iso2": "NF",
+   "m49": "574",
+   "name": "Norfolk Island",
+   "region": "Oceania",
+   "subregion": "Australia and New Zealand",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "NG",
+   "m49": "566",
+   "name": "Nigeria",
+   "region": "Africa",
+   "subregion": "Sub-Saharan Africa",
+   "intermediate_region": "Western Africa"
+  },
+  {
+   "iso2": "NI",
+   "m49": "558",
+   "name": "Nicaragua",
+   "region": "Americas",
+   "subregion": "Latin America and the Caribbean",
+   "intermediate_region": "Central America"
+  },
+  {
+   "iso2": "NL",
+   "m49": "528",
+   "name": "Netherlands (Kingdom of the)",
+   "region": "Europe",
+   "subregion": "Western Europe",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "NO",
+   "m49": "578",
+   "name": "Norway",
+   "region": "Europe",
+   "subregion": "Northern Europe",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "NP",
+   "m49": "524",
+   "name": "Nepal",
+   "region": "Asia",
+   "subregion": "Southern Asia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "NR",
+   "m49": "520",
+   "name": "Naoero",
+   "region": "Oceania",
+   "subregion": "Micronesia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "NU",
+   "m49": "570",
+   "name": "Niue",
+   "region": "Oceania",
+   "subregion": "Polynesia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "NZ",
+   "m49": "554",
+   "name": "New Zealand",
+   "region": "Oceania",
+   "subregion": "Australia and New Zealand",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "OM",
+   "m49": "512",
+   "name": "Oman",
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "PA",
+   "m49": "591",
+   "name": "Panama",
+   "region": "Americas",
+   "subregion": "Latin America and the Caribbean",
+   "intermediate_region": "Central America"
+  },
+  {
+   "iso2": "PE",
+   "m49": "604",
+   "name": "Peru",
+   "region": "Americas",
+   "subregion": "Latin America and the Caribbean",
+   "intermediate_region": "South America"
+  },
+  {
+   "iso2": "PF",
+   "m49": "258",
+   "name": "French Polynesia",
+   "region": "Oceania",
+   "subregion": "Polynesia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "PG",
+   "m49": "598",
+   "name": "Papua New Guinea",
+   "region": "Oceania",
+   "subregion": "Melanesia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "PH",
+   "m49": "608",
+   "name": "Philippines",
+   "region": "Asia",
+   "subregion": "South-eastern Asia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "PK",
+   "m49": "586",
+   "name": "Pakistan",
+   "region": "Asia",
+   "subregion": "Southern Asia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "PL",
+   "m49": "616",
+   "name": "Poland",
+   "region": "Europe",
+   "subregion": "Eastern Europe",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "PM",
+   "m49": "666",
+   "name": "Saint Pierre and Miquelon",
+   "region": "Americas",
+   "subregion": "Northern America",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "PN",
+   "m49": "612",
+   "name": "Pitcairn",
+   "region": "Oceania",
+   "subregion": "Polynesia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "PR",
+   "m49": "630",
+   "name": "Puerto Rico",
+   "region": "Americas",
+   "subregion": "Latin America and the Caribbean",
+   "intermediate_region": "Caribbean"
+  },
+  {
+   "iso2": "PS",
+   "m49": "275",
+   "name": "State of Palestine",
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "PT",
+   "m49": "620",
+   "name": "Portugal",
+   "region": "Europe",
+   "subregion": "Southern Europe",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "PW",
+   "m49": "585",
+   "name": "Palau",
+   "region": "Oceania",
+   "subregion": "Micronesia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "PY",
+   "m49": "600",
+   "name": "Paraguay",
+   "region": "Americas",
+   "subregion": "Latin America and the Caribbean",
+   "intermediate_region": "South America"
+  },
+  {
+   "iso2": "QA",
+   "m49": "634",
+   "name": "Qatar",
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "RE",
+   "m49": "638",
+   "name": "Réunion",
+   "region": "Africa",
+   "subregion": "Sub-Saharan Africa",
+   "intermediate_region": "Eastern Africa"
+  },
+  {
+   "iso2": "RO",
+   "m49": "642",
+   "name": "Romania",
+   "region": "Europe",
+   "subregion": "Eastern Europe",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "RS",
+   "m49": "688",
+   "name": "Serbia",
+   "region": "Europe",
+   "subregion": "Southern Europe",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "RU",
+   "m49": "643",
+   "name": "Russian Federation",
+   "region": "Europe",
+   "subregion": "Eastern Europe",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "RW",
+   "m49": "646",
+   "name": "Rwanda",
+   "region": "Africa",
+   "subregion": "Sub-Saharan Africa",
+   "intermediate_region": "Eastern Africa"
+  },
+  {
+   "iso2": "SA",
+   "m49": "682",
+   "name": "Saudi Arabia",
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "SB",
+   "m49": "090",
+   "name": "Solomon Islands",
+   "region": "Oceania",
+   "subregion": "Melanesia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "SC",
+   "m49": "690",
+   "name": "Seychelles",
+   "region": "Africa",
+   "subregion": "Sub-Saharan Africa",
+   "intermediate_region": "Eastern Africa"
+  },
+  {
+   "iso2": "SD",
+   "m49": "729",
+   "name": "Sudan",
+   "region": "Africa",
+   "subregion": "Northern Africa",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "SE",
+   "m49": "752",
+   "name": "Sweden",
+   "region": "Europe",
+   "subregion": "Northern Europe",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "SG",
+   "m49": "702",
+   "name": "Singapore",
+   "region": "Asia",
+   "subregion": "South-eastern Asia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "SH",
+   "m49": "654",
+   "name": "Saint Helena",
+   "region": "Africa",
+   "subregion": "Sub-Saharan Africa",
+   "intermediate_region": "Western Africa"
+  },
+  {
+   "iso2": "SI",
+   "m49": "705",
+   "name": "Slovenia",
+   "region": "Europe",
+   "subregion": "Southern Europe",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "SJ",
+   "m49": "744",
+   "name": "Svalbard and Jan Mayen Islands",
+   "region": "Europe",
+   "subregion": "Northern Europe",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "SK",
+   "m49": "703",
+   "name": "Slovakia",
+   "region": "Europe",
+   "subregion": "Eastern Europe",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "SL",
+   "m49": "694",
+   "name": "Sierra Leone",
+   "region": "Africa",
+   "subregion": "Sub-Saharan Africa",
+   "intermediate_region": "Western Africa"
+  },
+  {
+   "iso2": "SM",
+   "m49": "674",
+   "name": "San Marino",
+   "region": "Europe",
+   "subregion": "Southern Europe",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "SN",
+   "m49": "686",
+   "name": "Senegal",
+   "region": "Africa",
+   "subregion": "Sub-Saharan Africa",
+   "intermediate_region": "Western Africa"
+  },
+  {
+   "iso2": "SO",
+   "m49": "706",
+   "name": "Somalia",
+   "region": "Africa",
+   "subregion": "Sub-Saharan Africa",
+   "intermediate_region": "Eastern Africa"
+  },
+  {
+   "iso2": "SR",
+   "m49": "740",
+   "name": "Suriname",
+   "region": "Americas",
+   "subregion": "Latin America and the Caribbean",
+   "intermediate_region": "South America"
+  },
+  {
+   "iso2": "SS",
+   "m49": "728",
+   "name": "South Sudan",
+   "region": "Africa",
+   "subregion": "Sub-Saharan Africa",
+   "intermediate_region": "Eastern Africa"
+  },
+  {
+   "iso2": "ST",
+   "m49": "678",
+   "name": "Sao Tome and Principe",
+   "region": "Africa",
+   "subregion": "Sub-Saharan Africa",
+   "intermediate_region": "Middle Africa"
+  },
+  {
+   "iso2": "SV",
+   "m49": "222",
+   "name": "El Salvador",
+   "region": "Americas",
+   "subregion": "Latin America and the Caribbean",
+   "intermediate_region": "Central America"
+  },
+  {
+   "iso2": "SX",
+   "m49": "534",
+   "name": "Sint Maarten (Dutch part)",
+   "region": "Americas",
+   "subregion": "Latin America and the Caribbean",
+   "intermediate_region": "Caribbean"
+  },
+  {
+   "iso2": "SY",
+   "m49": "760",
+   "name": "Syrian Arab Republic",
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "SZ",
+   "m49": "748",
+   "name": "Eswatini",
+   "region": "Africa",
+   "subregion": "Sub-Saharan Africa",
+   "intermediate_region": "Southern Africa"
+  },
+  {
+   "iso2": "TC",
+   "m49": "796",
+   "name": "Turks and Caicos Islands",
+   "region": "Americas",
+   "subregion": "Latin America and the Caribbean",
+   "intermediate_region": "Caribbean"
+  },
+  {
+   "iso2": "TD",
+   "m49": "148",
+   "name": "Chad",
+   "region": "Africa",
+   "subregion": "Sub-Saharan Africa",
+   "intermediate_region": "Middle Africa"
+  },
+  {
+   "iso2": "TF",
+   "m49": "260",
+   "name": "French Southern Territories",
+   "region": "Africa",
+   "subregion": "Sub-Saharan Africa",
+   "intermediate_region": "Eastern Africa"
+  },
+  {
+   "iso2": "TG",
+   "m49": "768",
+   "name": "Togo",
+   "region": "Africa",
+   "subregion": "Sub-Saharan Africa",
+   "intermediate_region": "Western Africa"
+  },
+  {
+   "iso2": "TH",
+   "m49": "764",
+   "name": "Thailand",
+   "region": "Asia",
+   "subregion": "South-eastern Asia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "TJ",
+   "m49": "762",
+   "name": "Tajikistan",
+   "region": "Asia",
+   "subregion": "Central Asia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "TK",
+   "m49": "772",
+   "name": "Tokelau",
+   "region": "Oceania",
+   "subregion": "Polynesia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "TL",
+   "m49": "626",
+   "name": "Timor-Leste",
+   "region": "Asia",
+   "subregion": "South-eastern Asia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "TM",
+   "m49": "795",
+   "name": "Turkmenistan",
+   "region": "Asia",
+   "subregion": "Central Asia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "TN",
+   "m49": "788",
+   "name": "Tunisia",
+   "region": "Africa",
+   "subregion": "Northern Africa",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "TO",
+   "m49": "776",
+   "name": "Tonga",
+   "region": "Oceania",
+   "subregion": "Polynesia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "TR",
+   "m49": "792",
+   "name": "Türkiye",
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "TT",
+   "m49": "780",
+   "name": "Trinidad and Tobago",
+   "region": "Americas",
+   "subregion": "Latin America and the Caribbean",
+   "intermediate_region": "Caribbean"
+  },
+  {
+   "iso2": "TV",
+   "m49": "798",
+   "name": "Tuvalu",
+   "region": "Oceania",
+   "subregion": "Polynesia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "TZ",
+   "m49": "834",
+   "name": "United Republic of Tanzania",
+   "region": "Africa",
+   "subregion": "Sub-Saharan Africa",
+   "intermediate_region": "Eastern Africa"
+  },
+  {
+   "iso2": "UA",
+   "m49": "804",
+   "name": "Ukraine",
+   "region": "Europe",
+   "subregion": "Eastern Europe",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "UG",
+   "m49": "800",
+   "name": "Uganda",
+   "region": "Africa",
+   "subregion": "Sub-Saharan Africa",
+   "intermediate_region": "Eastern Africa"
+  },
+  {
+   "iso2": "UM",
+   "m49": "581",
+   "name": "United States Minor Outlying Islands",
+   "region": "Oceania",
+   "subregion": "Micronesia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "US",
+   "m49": "840",
+   "name": "United States of America",
+   "region": "Americas",
+   "subregion": "Northern America",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "UY",
+   "m49": "858",
+   "name": "Uruguay",
+   "region": "Americas",
+   "subregion": "Latin America and the Caribbean",
+   "intermediate_region": "South America"
+  },
+  {
+   "iso2": "UZ",
+   "m49": "860",
+   "name": "Uzbekistan",
+   "region": "Asia",
+   "subregion": "Central Asia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "VA",
+   "m49": "336",
+   "name": "Holy See",
+   "region": "Europe",
+   "subregion": "Southern Europe",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "VC",
+   "m49": "670",
+   "name": "Saint Vincent and the Grenadines",
+   "region": "Americas",
+   "subregion": "Latin America and the Caribbean",
+   "intermediate_region": "Caribbean"
+  },
+  {
+   "iso2": "VE",
+   "m49": "862",
+   "name": "Venezuela (Bolivarian Republic of)",
+   "region": "Americas",
+   "subregion": "Latin America and the Caribbean",
+   "intermediate_region": "South America"
+  },
+  {
+   "iso2": "VG",
+   "m49": "092",
+   "name": "British Virgin Islands",
+   "region": "Americas",
+   "subregion": "Latin America and the Caribbean",
+   "intermediate_region": "Caribbean"
+  },
+  {
+   "iso2": "VI",
+   "m49": "850",
+   "name": "United States Virgin Islands",
+   "region": "Americas",
+   "subregion": "Latin America and the Caribbean",
+   "intermediate_region": "Caribbean"
+  },
+  {
+   "iso2": "VN",
+   "m49": "704",
+   "name": "Viet Nam",
+   "region": "Asia",
+   "subregion": "South-eastern Asia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "VU",
+   "m49": "548",
+   "name": "Vanuatu",
+   "region": "Oceania",
+   "subregion": "Melanesia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "WF",
+   "m49": "876",
+   "name": "Wallis and Futuna Islands",
+   "region": "Oceania",
+   "subregion": "Polynesia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "WS",
+   "m49": "882",
+   "name": "Samoa",
+   "region": "Oceania",
+   "subregion": "Polynesia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "YE",
+   "m49": "887",
+   "name": "Yemen",
+   "region": "Asia",
+   "subregion": "Western Asia",
+   "intermediate_region": null
+  },
+  {
+   "iso2": "YT",
+   "m49": "175",
+   "name": "Mayotte",
+   "region": "Africa",
+   "subregion": "Sub-Saharan Africa",
+   "intermediate_region": "Eastern Africa"
+  },
+  {
+   "iso2": "ZA",
+   "m49": "710",
+   "name": "South Africa",
+   "region": "Africa",
+   "subregion": "Sub-Saharan Africa",
+   "intermediate_region": "Southern Africa"
+  },
+  {
+   "iso2": "ZM",
+   "m49": "894",
+   "name": "Zambia",
+   "region": "Africa",
+   "subregion": "Sub-Saharan Africa",
+   "intermediate_region": "Eastern Africa"
+  },
+  {
+   "iso2": "ZW",
+   "m49": "716",
+   "name": "Zimbabwe",
+   "region": "Africa",
+   "subregion": "Sub-Saharan Africa",
+   "intermediate_region": "Eastern Africa"
+  }
+ ]
+}

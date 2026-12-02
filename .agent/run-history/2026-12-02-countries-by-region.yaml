@@ -1,0 +1,11 @@
+date: "2026-12-02"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  Roadmap #508, owner's decision of 2026-12-02 (group by region). New generated metadata/m49-regions.json from the UN
+  Statistics Division's M49 table (tools/m49_regions.py; 248 rows; every country anchor covered except Kosovo, which M49
+  does not list). build_graph adds un_region/un_subregion to the Country facet. The site's Country filter is grouped under
+  the five M49 regions with All/None per region, and the find box hides empty regions; Compare gains a 'Group the
+  countries by UN region' toggle with a region header row, kept in the address (byregion=1). Nine browser checks and seven
+  unit tests (tools/test_m49_regions.py, now in check_all: 19 checks). Records #954 as merged (#956, the action pinning, is separate and waits for the owner).
+prs: []
+outcome: in-progress

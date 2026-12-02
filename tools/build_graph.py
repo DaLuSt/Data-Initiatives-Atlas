@@ -171,6 +171,17 @@ def layout_fingerprint(nodes: list[dict], edges: list[dict]) -> str:
     return h.hexdigest()[:16]
 
 
+M49_FILE = REPO_ROOT / "metadata" / "m49-regions.json"
+
+
+def load_m49(path: Path = M49_FILE) -> dict[str, dict]:
+    """ISO-alpha2 code -> the M49 record; empty if the generated file is absent."""
+    if not path.exists():
+        return {}
+    data = json.loads(path.read_text(encoding="utf-8"))
+    return {r["iso2"]: r for r in data.get("countries", []) if r.get("iso2")}
+
+
 def build(strict_wikilinks: bool = True) -> tuple[dict, list[str], list[str]]:
     """Return (graph, errors, warnings). Never invents a node (brief §27)."""
     errors: list[str] = []
@@ -398,9 +409,23 @@ def build(strict_wikilinks: bool = True) -> tuple[dict, list[str], list[str]]:
     for code in domain_counts:
         domain_names.setdefault(code, code)
 
+    # The UN M49 region and sub-region of each country, from the generated
+    # metadata/m49-regions.json (tools/m49_regions.py). The site groups the
+    # Country filter and the Compare columns by region (roadmap #508); a
+    # country the table does not list (Kosovo) simply carries none.
+    m49 = load_m49()
+
+    def country_facet(c: str, n: int) -> dict:
+        row = {"code": c, "label": country_names.get(c, c), "count": n}
+        rec = m49.get(c)
+        if rec and rec.get("region"):
+            row["un_region"] = rec["region"]
+            row["un_subregion"] = rec["subregion"]
+        return row
+
     facets = {
         "countries": [
-            {"code": c, "label": country_names.get(c, c), "count": n}
+            country_facet(c, n)
             for c, n in sorted(country_counts.items(), key=lambda kv: (-kv[1], kv[0]))
         ],
         "regions": [

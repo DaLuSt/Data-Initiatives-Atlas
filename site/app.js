@@ -31,6 +31,7 @@
   // Compare: show countries with nothing recorded? Off by default, because the
   // alphabetical front of the table was a wall of dashes.
   var compareShowEmpty = false;
+  var compareByRegion = false;  // group the Compare columns by UN M49 region (#508)
   // 4 is the ceiling on purpose. Every chain the Atlas is built to show
   // completes inside it — Convention 108+ to a national data protection
   // authority is exactly 4 hops, and it is the longest of them. Past 4 the
@@ -333,10 +334,7 @@
     facetInto("f-confidence", "confidence", G.facets.confidences, "conf-count",
       { raw: true, order: CONFIDENCE_ORDER });
     facetInto("f-level", "level", G.facets.levels, "level-count", { levelOrder: true });
-    facetInto("f-country", "country",
-      (G.facets.countries || []).map(function (c) {
-        return { code: c.code, count: c.count, label: c.label };
-      }), "country-count");
+    countriesInto("f-country", G.facets.countries || [], "country-count");
     facetInto("f-region", "region", G.facets.regions, "region-count");
     facetInto("f-domain", "domain",
       (G.facets.domains || []).map(function (d) {
@@ -388,6 +386,43 @@
     if (countElId) $(countElId).textContent = "(" + items.length + ")";
   }
 
+  // ── countries by UN M49 region (roadmap #508) ──────────────────────
+  // At about 200 countries a flat list is long; the Country filter groups them
+  // under the five M49 regions, each with All/None buttons, in the order below.
+  // A country the M49 table does not list (Kosovo) goes in a last group.
+  var UN_REGION_ORDER = ["Africa", "Americas", "Asia", "Europe", "Oceania"];
+  var UN_REGION_OTHER = "Not in the UN M49 table";
+  var unRegionOf = Object.create(null);
+
+  function regionIndex(r) {
+    var i = UN_REGION_ORDER.indexOf(r);
+    return i < 0 ? UN_REGION_ORDER.length : i;
+  }
+
+  function countriesInto(elId, facet, countElId) {
+    var groups = Object.create(null);
+    facet.forEach(function (c) {
+      var r = c.un_region || UN_REGION_OTHER;
+      unRegionOf[c.code] = r;
+      (groups[r] = groups[r] || []).push(c);
+    });
+    var names = Object.keys(groups).sort(function (a, b) {
+      return regionIndex(a) - regionIndex(b) || a.localeCompare(b);
+    });
+    $(elId).innerHTML = names.map(function (r) {
+      var slug = "cg-" + r.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+      return '<div class="cgroup" role="group" aria-labelledby="' + slug + '-h" data-region="' + esc(r) + '">' +
+        '<div class="cgroup-head"><span class="cgroup-name" id="' + slug + '-h">' + esc(r) + "</span>" +
+        '<span class="cnum">' + groups[r].length + "</span>" +
+        '<button class="mini" type="button" data-all="' + slug + '" aria-label="Select all countries in ' + esc(r) + '">All</button>' +
+        '<button class="mini" type="button" data-none="' + slug + '" aria-label="Clear the countries in ' + esc(r) + '">None</button></div>' +
+        '<div class="checks" id="' + slug + '">' +
+        groups[r].map(function (c) { return check("country", c.code, c.label, c.count, false); }).join("") +
+        "</div></div>";
+    }).join("") || '<p class="hint">None in this Atlas.</p>';
+    if (countElId) $(countElId).textContent = "(" + facet.length + ")";
+  }
+
   function wireChrome() {
     document.addEventListener("change", function (ev) {
       var el = ev.target;
@@ -428,6 +463,9 @@
           row.hidden = !hit;
           if (hit) shown++;
         });
+        $("f-country").querySelectorAll(".cgroup").forEach(function (g) {
+          g.hidden = !g.querySelector(".check:not([hidden])");
+        });
         $("country-find-none").hidden = shown > 0;
       });
     }
@@ -450,6 +488,12 @@
 
     $("compare-empty").addEventListener("change", function (e) {
       compareShowEmpty = e.target.checked;
+      syncUrl();
+      if (view === "compare") renderCompare();
+    });
+
+    $("compare-byregion").addEventListener("change", function (e) {
+      compareByRegion = e.target.checked;
       syncUrl();
       if (view === "compare") renderCompare();
     });
@@ -2242,6 +2286,12 @@
     var cols = hideEmpty
       ? allCols.filter(function (c) { return colTally[c.id].implemented || colTally[c.id].applies; })
       : allCols;
+    if (compareByRegion) {
+      // Stable: within a region the columns keep the order by recorded data.
+      cols = cols.map(function (c, i) { return [c, i]; }).sort(function (a, b) {
+        return regionIndex(unRegionOf[a[0].id]) - regionIndex(unRegionOf[b[0].id]) || a[1] - b[1];
+      }).map(function (p) { return p[0]; });
+    }
     var hiddenCols = allCols.length - cols.length;
     var emptyCols = allCols.filter(function (c) {
       return !colTally[c.id].implemented && !colTally[c.id].applies;
@@ -2287,6 +2337,24 @@
     $("compare-h").textContent = "One instrument, " +
       (NUMBER[cols.length] || cols.length) + " countr" +
       (cols.length === 1 ? "y" : "ies");
+
+    var byRegionBox = $("compare-byregion");
+    if (byRegionBox) byRegionBox.checked = compareByRegion;
+    var regionRow = $("compare-regions");
+    if (regionRow) {
+      var spans = [];
+      if (compareByRegion) {
+        cols.forEach(function (c) {
+          var r = unRegionOf[c.id] || UN_REGION_OTHER;
+          if (spans.length && spans[spans.length - 1].r === r) spans[spans.length - 1].n++;
+          else spans.push({ r: r, n: 1 });
+        });
+      }
+      regionRow.hidden = !spans.length;
+      regionRow.innerHTML = spans.length ? '<td></td>' + spans.map(function (s) {
+        return '<th scope="colgroup" colspan="' + s.n + '" class="region-span">' + esc(s.r) + "</th>";
+      }).join("") : "";
+    }
 
     $("compare-head").innerHTML = '<th scope="col">Instrument</th>' +
       cols.map(function (c) {
@@ -2395,6 +2463,7 @@
     if ($("depth")) $("depth").value = String(depth);
 
     compareShowEmpty = params.get("empty") === "1";
+    compareByRegion = params.get("byregion") === "1";
     nameMode = params.get("names") === "official" ? "official" : "en";
     applyNames();
     if ($("names-mode")) $("names-mode").value = nameMode;
@@ -2434,6 +2503,7 @@
     if (view !== "atlas") p.set("view", view);
     if (depthUser !== null) p.set("depth", String(depthUser));
     if (compareShowEmpty) p.set("empty", "1");
+    if (compareByRegion) p.set("byregion", "1");
     if (layoutMode !== "grouped") p.set("layout", layoutMode);
     if (showAll) p.set("all", "1");
     if (nameMode !== "en") p.set("names", nameMode);

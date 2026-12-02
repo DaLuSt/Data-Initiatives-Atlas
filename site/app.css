@@ -236,6 +236,11 @@ a:hover { text-decoration: none; }
 }
 
 .btn-row { display: flex; gap: .35rem; padding-top: .3rem; }
+/* The Country filter, grouped by UN M49 region (roadmap #508). */
+.cgroup + .cgroup { border-top: 1px solid var(--border); margin-top: .2rem; }
+.cgroup-head { display: flex; align-items: center; gap: .35rem; padding: .3rem .25rem .1rem; }
+.cgroup-name { flex: 1 1 auto; font-size: .78rem; font-weight: 600; color: var(--text-dim); }
+.cgroup .checks { padding: .1rem 0 .25rem; }
 .mini { padding: .22rem .5rem; font-size: .76rem; min-height: 24px; }  /* WCAG 2.2 target size, 2.5.8 */
 .secondary { width: 100%; margin-top: .5rem; }
 
@@ -393,6 +398,7 @@ a:hover { text-decoration: none; }
 .matrix thead th { text-align: left; white-space: nowrap; }
 .matrix thead th:first-child { left: 0; z-index: 2; }
 .matrix td { min-width: 8.5rem; }
+.matrix thead .region-span { text-align: center; border-bottom: 1px solid var(--border); color: var(--text-dim); }
 
 /* The three cell states are distinguished by text as well as by tint —
    colour alone would make the matrix unreadable without it. */
