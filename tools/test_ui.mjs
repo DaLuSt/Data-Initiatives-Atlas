@@ -154,6 +154,32 @@ if (runs('desktop')) {
         (await page.$$eval('#f-country .check:not([hidden])', els => els.length)) === countries.length &&
         !(await page.isVisible('#country-find-none')));
 
+  // Countries grouped by UN M49 region (roadmap #508, decided 2026-12-02).
+  var groups = await page.$$eval('#f-country .cgroup', gs => gs.map(g => ({
+    name: g.querySelector('.cgroup-name').textContent,
+    n: g.querySelectorAll('.check').length })));
+  var gNames = groups.map(g => g.name);
+  check('country filter is grouped by UN region, in order',
+    gNames.slice(0, 5).join(',') === 'Africa,Americas,Asia,Europe,Oceania' &&
+    groups.reduce((a, g) => a + g.n, 0) === countries.length, JSON.stringify(groups));
+  check('Germany and the Netherlands sit under Europe',
+    await page.isVisible('.cgroup[data-region="Europe"] label:has-text("Germany")') &&
+    await page.isVisible('.cgroup[data-region="Europe"] label:has-text("Netherlands")'));
+  await page.fill('#country-find', 'GERMA');
+  var shownGroups = await page.$$eval('#f-country .cgroup:not([hidden]) .cgroup-name', e => e.map(x => x.textContent));
+  check('the country box hides regions with no match', shownGroups.join(',') === 'Europe', shownGroups.join(','));
+  await page.fill('#country-find', '');
+  await page.click('.cgroup[data-region="Oceania"] button[data-all]');
+  await page.waitForTimeout(400);
+  var oceaniaOn = await page.$$eval('.cgroup[data-region="Oceania"] input', ins => ins.every(i => i.checked));
+  var hashOceania = await page.evaluate(() => decodeURIComponent(location.hash));
+  check('a region\'s All button ticks its countries and records them in the address',
+    oceaniaOn && /country=/.test(hashOceania) && /AU/.test(hashOceania), hashOceania);
+  await page.click('.cgroup[data-region="Oceania"] button[data-none]');
+  await page.waitForTimeout(400);
+  check('a region\'s None button clears them',
+    (await page.$$eval('#f-country input:checked', ins => ins.length)) === 0);
+
   var levels = await page.$$eval('#f-level .check .cname', els => els.map(e => e.textContent));
   check('geographic levels present', levels.length >= 3, levels.join(','));
 
@@ -891,6 +917,23 @@ if (runs('desktop')) {
     new RegExp(`One instrument, (no|one|two|three|four|five|six|seven|eight|nine|ten|\\d+) countries`).test(cmpHeading)
       && cmpHeading.includes(['no','one','two','three','four','five','six','seven','eight','nine','ten'][cmpHead.length - 1] || ''),
     cmpHeading.trim());
+
+  // Group the columns by UN region (roadmap #508): a region row spans its countries.
+  check('the region header row is hidden until asked for', await page.isHidden('#compare-regions'));
+  await page.check('#compare-byregion');
+  await page.waitForTimeout(400);
+  var regionSpans = await page.$$eval('#compare-regions th', e => e.map(x => [x.textContent.trim(), +x.colSpan]));
+  var spanTotal = regionSpans.reduce((a, s) => a + s[1], 0);
+  var rNames = regionSpans.map(s => s[0]);
+  var order = ['Africa', 'Americas', 'Asia', 'Europe', 'Oceania', 'Not in the UN M49 table'];
+  check('grouping by region adds a region row spanning every country column, in order',
+    regionSpans.length >= 1 && spanTotal === cmpHead.length - 1 &&
+    rNames.every((r, i) => i === 0 || order.indexOf(rNames[i - 1]) < order.indexOf(r)), JSON.stringify(regionSpans));
+  check('grouping by region is kept in the address',
+    /byregion=1/.test(await page.evaluate(() => location.hash)));
+  await page.uncheck('#compare-byregion');
+  await page.waitForTimeout(400);
+  check('ungrouping hides the region row again', await page.isHidden('#compare-regions'));
 
   var cmpRows = await page.$$eval('#compare-body tr', r => r.length);
   check('compare view renders supra-national instruments as rows', cmpRows >= 5, `${cmpRows} rows`);

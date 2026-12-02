@@ -332,6 +332,10 @@
         <input type="checkbox" id="compare-empty">
         <span class="cname" id="compare-empty-label">Also show countries with nothing recorded</span>
       </label>
+      <label class="check compare-toggle" for="compare-byregion">
+        <input type="checkbox" id="compare-byregion">
+        <span class="cname">Group the countries by UN region</span>
+      </label>
       <ul class="matrix-legend">
         <li><span class="cell-key is-implemented"></span><span>Implemented — a national entity carries <code>implements-requirement-from</code></span></li>
         <li><span class="cell-key is-applies"></span><span>Applies — <code>applies-in</code> is recorded, but no national instrument is modelled</span></li>
@@ -344,7 +348,7 @@
             country implements the instrument, is recorded as covered by it, or
             has nothing recorded.
           </caption>
-          <thead><tr id="compare-head"></tr></thead>
+          <thead><tr id="compare-regions" hidden></tr><tr id="compare-head"></tr></thead>
           <tbody id="compare-body"></tbody>
         </table>
       </div>

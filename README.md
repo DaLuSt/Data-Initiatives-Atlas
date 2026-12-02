@@ -375,6 +375,7 @@ data-initiatives-atlas/
 │   ├── rank-basis.md
 │   ├── versioning.md
 │   ├── version.yaml
+│   ├── m49-regions.json  # generated: UN M49 region of each country (tools/m49_regions.py)
 │   └── schema.json
 ├── templates/
 ├── discovery/
