@@ -6,5 +6,5 @@ summary: >
   ls-remote from each action's own repository, the commit its major tag points at). tools/test_release.py gains a test
   that every external action is pinned that way; the Node 20 test and the version checks in five other test files now read the version comment. Workflow change, so
   opened without auto-merge. Records #954 as merged.
-prs: []
-outcome: in-progress
+prs: [956]
+outcome: merged

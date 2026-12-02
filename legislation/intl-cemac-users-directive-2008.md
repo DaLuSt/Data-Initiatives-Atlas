@@ -4,25 +4,25 @@ type: decision
 name: "CEMAC Directive on the legal framework for the protection of the rights of users of electronic communications networks and services"
 alternative_names:
   - "Directive fixant le cadre juridique de la protection des droits des utilisateurs de réseaux et de services de communications électroniques au sein de la CEMAC"
-  - "CEMAC Directive 2008 UEAC-133-CM-18 (number blank in the copy)"
+  - "Directive N°07/08-UEAC-133-CM-18"
 description: >
   The directive of the CEMAC Council of Ministers that sets a common legal framework for the rights of users of
   electronic communications: confidentiality of communications and traffic data, caller identification, unsolicited
   communications, directories, information and contracts, billing, quality and continuity of service, disputes,
-  processing of traffic and location data, and cybersecurity and cybercrime. The copy read is undated and unnumbered;
-  the reference 08-UEAC-133-CM-18 points to 2008.
+  processing of traffic and location data, and cybersecurity and cybercrime. Directive N°07/08-UEAC-133-CM-18, adopted
+  and signed in Bangui on 19 December 2008 and in force on signature (Article 23).
 
 level: regional
 country: null
 region: null
 
 status: adopted
-confidence: medium
+confidence: high
 coverage: medium
 verification: primary-source
-start_date: null
+start_date: 2008-12-19
 end_date: null
-last_verified: "2026-10-23"
+last_verified: "2026-12-02"
 previous_version: null
 successor: null
 
@@ -64,11 +64,16 @@ sources:
     url: "https://www.art.cm/sites/default/files/documents/CEMAC_protect_droits_utilisateurs.pdf"
     publisher: "CEMAC Council of Ministers (copy on the site of Cameroon's Telecommunications Regulatory Agency)"
     accessed: "2026-10-23"
+  - title: "Directive N°07/08-UEAC-133-CM-18 fixant le cadre juridique de la protection des droits des utilisateurs de réseaux et de services de communications électroniques au sein de la CEMAC (signed copy)"
+    url: "https://cemac.int/wp-content/uploads/2025/03/directive-fixant-cadre-juridique-protection-droits-utilisateurs-reseaux-et-communications-electroniques-1.pdf"
+    publisher: "Communauté Économique et Monétaire de l'Afrique Centrale (cemac.int, 'Règlements et Directives')"
+    accessed: "2026-12-02"
+    note: "Read directly (French; a scan with no text layer, read as page images): page 1 ('DIRECTIVE N° 07/08-UEAC-133-CM-18', 'EN sa séance du 19 DEC. 2008') and page 8 (Article 23, in force from the date of signature; 'BANGUI, le 19 DEC. 2008', signed by the Council's President, Emmanuel Bizot, and sealed). Listed on CEMAC's 'Règlements et Directives' page with the sibling 2008 directives N°06, 08, 09 and 10/08-UEAC-133-CM-18 on electronic communications."
 ---
 
 # CEMAC directive on the rights of users of electronic communications (2008)
 
-> **Created 2026-10-23** (roadmap #551). The text of eight pages on the site of Cameroon's telecommunications regulator, read directly in full (French). **The copy is undated and unnumbered**: the reference reads "DIRECTIVE N° ___/08-UEAC-133-CM-18", the session date and the signature date are blank ("BANGUI, le"), and it is signed in print by the Council's President, Emmanuel Bizot. So `start_date` is empty and `status: adopted` rests on the text's own words ("ADOPTE LA DIRECTIVE"). Filed as `decision`, the nearest type for a binding act of a regional body (the Atlas has no CEMAC-directive type; see #457).
+> **Created 2026-10-23** (roadmap #551). The text of eight pages on the site of Cameroon's telecommunications regulator, read directly in full (French). **The copy is undated and unnumbered**: the reference reads "DIRECTIVE N° ___/08-UEAC-133-CM-18", the session date and the signature date are blank ("BANGUI, le"), and it is signed in print by the Council's President, Emmanuel Bizot. **Settled 2026-12-02:** CEMAC's own "Règlements et Directives" page carries the signed and sealed copy, read as page images: **Directive N°07/08-UEAC-133-CM-18**, adopted at the Council's session of 19 December 2008 and signed in Bangui the same day; Article 23 puts it in force on signature, so `start_date` is 2008-12-19. Filed as `decision`, the nearest type for a binding act of a regional body (the Atlas has no CEMAC-directive type; see #457).
 
 ## What it says
 
