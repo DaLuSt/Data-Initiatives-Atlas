@@ -11,6 +11,7 @@ from __future__ import annotations
 import ast
 import io
 import json
+import re
 import sys
 import tempfile
 import unittest
@@ -317,7 +318,8 @@ class TestWorkflow(unittest.TestCase):
     def test_the_report_is_attached_even_if_a_step_fails(self):
         step = next(s for s in self.steps if s.get("uses", "").startswith("actions/upload-artifact"))
         self.assertEqual(step["if"], "always()")
-        self.assertRegex(step["uses"], r"@v[7-9]")
+        # Pinned by commit with a "# vX.Y.Z" comment (roadmap #773); YAML drops the comment.
+        self.assertRegex(self.TEXT, re.escape(step["uses"]) + r"\s+#\s+v[7-9]\.", step["uses"])
 
     def test_the_host_list_reaches_the_shell_through_an_env_variable_not_the_script_text(self):
         self.assertNotIn("${{ inputs.hosts }}", "\n".join(s.get("run", "") for s in self.steps))

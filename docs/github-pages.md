@@ -109,7 +109,7 @@ permissions:
   id-token: write
 ```
 
-`id-token: write` is required by `actions/deploy-pages@v4`, which uses OIDC
+`id-token: write` is required by `actions/deploy-pages` (v5, pinned by commit), which uses OIDC
 rather than a token.
 
 ---

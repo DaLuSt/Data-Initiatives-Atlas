@@ -119,7 +119,8 @@ class TestWorkflow(unittest.TestCase):
     def test_actions_are_current(self):
         for step in self.job["steps"]:
             if step.get("uses", "").startswith(("actions/checkout", "actions/setup-python")):
-                self.assertRegex(step["uses"], r"@v[7-9]")
+                # Pinned by commit with a "# vX.Y.Z" comment (roadmap #773); YAML drops the comment.
+                self.assertRegex(self.TEXT, re.escape(step["uses"]) + r"\s+#\s+v[7-9]\.", step["uses"])
 
     def test_node_modules_is_ignored(self):
         self.assertIn("node_modules/", (REPO_ROOT / ".gitignore").read_text(encoding="utf-8"))
