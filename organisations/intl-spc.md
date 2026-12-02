@@ -34,6 +34,7 @@ domains:
 organisations: []
 related_entities:
   - INTL-SPC-SDD
+  - INTL-SPC-STRATEGIC-PLAN-2022
   - INTL-SPC-PDH
   - INTL-SPC-PDH-STAT
   - AU
