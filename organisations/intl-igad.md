@@ -9,7 +9,10 @@ description: >
   regional strategy and implementation plan for 2021-2025 derived from the Vision 2050 and the Agreement Establishing IGAD, and
   four divisions (agriculture and environment, peace and security, economic cooperation and regional integration, health and
   social development). Its digital work, read from its own news pages, is the Horn of Africa Digital Market Integration project
-  and a planned regional AI framework. Member states are not listed on any page read.
+  and a planned regional AI framework. A new Treaty Establishing IGAD, done at Djibouti in June 2023 and signed for
+  Djibouti, Ethiopia, Eritrea, Kenya, Somalia, South Sudan, Sudan and Uganda, entered into force according to the
+  Secretariat's notice of 16 November 2026; on its entry into force the 1996 Agreement establishing IGAD ceases to have
+  legal force (Article 59).
 
 level: regional
 country: null
@@ -21,7 +24,7 @@ coverage: low
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-11-01"
+last_verified: "2026-12-02"
 previous_version: null
 successor: null
 
@@ -47,11 +50,21 @@ sources:
     url: "https://igad.int/category/economic-cooperation/digital-integration/"
     publisher: "Intergovernmental Authority on Development"
     accessed: "2026-11-01"
+  - title: "2023 IGAD Treaty enters into force (Secretariat notice, 16 November 2026)"
+    url: "https://igad.int/wp-content/uploads/2026/11/2023-IGAD-Treaty-enters-into-force.pdf"
+    publisher: "Intergovernmental Authority on Development"
+    accessed: "2026-12-02"
+  - title: "Treaty Establishing the Inter-Governmental Authority on Development (IGAD), Djibouti, June 2023 (signed scan)"
+    url: "https://igad.int/treaty/"
+    publisher: "Intergovernmental Authority on Development"
+    accessed: "2026-12-02"
 ---
 
 # Intergovernmental Authority on Development (IGAD)
 
 > **Created 2026-11-01** (roadmap #550, Eastern Africa). Three pages and two news items of IGAD's own site were read directly. `start_date` is empty: the History page names the Agreement Establishing IGAD without dating it. The Agreement, the member list, the 2021-2025 strategy's text and the strategy's successor were not read.
+
+> **Updated 2026-12-02** (roadmap #539). The Secretariat's notice of 16 November 2026 (Djibouti City), read directly, announces that the 2023 IGAD Treaty has entered into force, in IGAD's 40th-anniversary year, and urges the Member States that have not ratified it to do so; it does not give the day of entry into force. The Treaty's signed scan (29 pages, no text layer, read as page images: the cover, the title page, the contents on pages 2-4, page 19 and pages 26-27) was read in part. The contents list 63 articles; none is titled for data, statistics or information technology. Article 26 (Transport and Communications) commits Member States to co-ordinate and harmonise transport and communications policies and to improve and expand the links; Article 38 is titled Education, Science, Technology (not read). Further, Article 59 sets entry into force sixty days after two-thirds of the Member States have deposited ratifications with the Executive Secretary, and ends the legal force of the 1996 Agreement establishing IGAD; Article 63 makes the English, French and Arabic versions equally authentic; the text is done at Djibouti on the 12th day of June 2023 (the day is handwritten over a struck-out word) and carries signature blocks for the heads of state or government of Djibouti, Ethiopia, Eritrea, Kenya, Somalia, South Sudan, Sudan and Uganda. Which states have ratified, and the remaining articles, were not read. `start_date` stays empty: it would be the date of the 1996 Agreement or of IGAD's predecessor, neither read.
 
 ## Relationships
 
