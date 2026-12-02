@@ -7,5 +7,5 @@ summary: >
   with view=atlas when an entity is selected). Choosing an entity the overview draws now keeps the overview; anything
   else still ends it. Six browser checks; both shards pass locally (117/117, 68/68). With #957 this settles #508's
   decisions. Records #957 as merged.
-prs: []
-outcome: in-progress
+prs: [958]
+outcome: merged
