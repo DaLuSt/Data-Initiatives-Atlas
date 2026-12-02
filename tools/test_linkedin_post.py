@@ -394,12 +394,13 @@ class TestWorkflow(unittest.TestCase):
         self.assertIn("by hand", fail["run"])
 
     def test_actions_are_on_current_node_versions(self):
-        for step in self.job["steps"]:
-            uses = step.get("uses", "")
-            if uses.startswith("actions/checkout"):
-                self.assertRegex(uses, r"@v[7-9]")
-            if uses.startswith("actions/setup-python"):
-                self.assertRegex(uses, r"@v[7-9]")
+        # Actions are pinned by commit with a "# vX.Y.Z" comment (roadmap #773); YAML drops the
+        # comment, so the version is read from the workflow's own lines.
+        lines = [l for l in self.TEXT.splitlines()
+                 if re.search(r"uses:\s*actions/(checkout|setup-python)@", l)]
+        self.assertTrue(lines)
+        for line in lines:
+            self.assertRegex(line, r"@[0-9a-f]{40}\s+#\s+v[7-9]\.", line)
 
     def test_the_versions_input_is_validated_before_use(self):
         run = next(s["run"] for s in self.job["steps"] if s.get("name") == "Find the release and its draft issue")
@@ -611,10 +612,13 @@ class TestPageWorkflow(unittest.TestCase):
         self.assertNotIn("import yaml", self.TEXT)
 
     def test_actions_are_on_current_node_versions(self):
-        for step in self.job["steps"]:
-            uses = step.get("uses", "")
-            if uses.startswith(("actions/checkout", "actions/setup-python")):
-                self.assertRegex(uses, r"@v[7-9]")
+        # Actions are pinned by commit with a "# vX.Y.Z" comment (roadmap #773); YAML drops the
+        # comment, so the version is read from the workflow's own lines.
+        lines = [l for l in self.TEXT.splitlines()
+                 if re.search(r"uses:\s*actions/(checkout|setup-python)@", l)]
+        self.assertTrue(lines)
+        for line in lines:
+            self.assertRegex(line, r"@[0-9a-f]{40}\s+#\s+v[7-9]\.", line)
 
     def test_the_summary_shows_the_draft_and_no_secret(self):
         run = self.step("Post to the LinkedIn Page")["run"]

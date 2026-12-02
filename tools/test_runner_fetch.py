@@ -12,6 +12,7 @@ import ast
 import io
 import sys
 import tempfile
+import re
 import unittest
 from contextlib import redirect_stderr, redirect_stdout
 from pathlib import Path
@@ -294,7 +295,8 @@ class TestWorkflow(unittest.TestCase):
     def test_the_pages_are_attached_even_if_a_step_fails(self):
         step = next(s for s in self.job["steps"] if s.get("uses", "").startswith("actions/upload-artifact"))
         self.assertEqual(step["if"], "always()")
-        self.assertRegex(step["uses"], r"@v[7-9]")
+        # Pinned by commit with a "# vX.Y.Z" comment (roadmap #773); YAML drops the comment.
+        self.assertRegex(self.TEXT, re.escape(step["uses"]) + r"\s+#\s+v[7-9]\.", step["uses"])
 
     def test_the_input_is_required(self):
         self.assertIs(self.on["workflow_dispatch"]["inputs"]["urls"]["required"], True)

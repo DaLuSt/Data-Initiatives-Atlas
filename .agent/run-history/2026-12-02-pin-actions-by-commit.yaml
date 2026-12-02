@@ -1,0 +1,10 @@
+date: "2026-12-02"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  Roadmap #773, owner's decision of 2026-12-02: every third-party action in the eleven workflows and the shared checks
+  action is pinned to a full commit SHA with a '# vX.Y.Z' comment (31 references, seven actions; SHAs resolved with git
+  ls-remote from each action's own repository, the commit its major tag points at). tools/test_release.py gains a test
+  that every external action is pinned that way; the Node 20 test and the version checks in five other test files now read the version comment. Workflow change, so
+  opened without auto-merge. Records #954 as merged.
+prs: []
+outcome: in-progress

@@ -535,15 +535,33 @@ class TestWorkflows(unittest.TestCase):
         for name in tests:
             self.assertIn(name, self.CHECKS, f"{name} is not run by tools/check_all.py")
 
-    def test_no_workflow_uses_an_action_known_to_run_on_node_20(self):
-        # Warned about on 2026-10-08 (roadmap #493); these are the Node 24 majors.
-        node20 = ("actions/checkout@v4", "actions/setup-python@v5", "actions/setup-node@v4",
-                  "actions/configure-pages@v5", "actions/upload-pages-artifact@v3", "actions/deploy-pages@v4")
-        for path in sorted(self.WF.glob("*.yml")):
-            text = path.read_text(encoding="utf-8")
-            for old in node20:
-                self.assertNotIn(old, text, f"{path.name} still uses {old}")
+    USES = re.compile(r"^\s*(?:-\s*)?uses:\s*(\S+?)@(\S+)(?:\s*#\s*(\S+))?\s*$", re.M)
 
+    def external_uses(self):
+        files = sorted(self.WF.glob("*.yml")) + sorted((REPO_ROOT / ".github" / "actions").rglob("*.yml"))
+        for path in files:
+            for m in self.USES.finditer(path.read_text(encoding="utf-8")):
+                if not m.group(1).startswith("./"):
+                    yield path.name, m.group(1), m.group(2), m.group(3)
+
+    def test_every_action_is_pinned_to_a_commit_with_its_version(self):
+        # Roadmap #773, decided 2026-12-02: a full commit SHA, so a moved tag cannot change
+        # what runs, and a "# vX.Y.Z" comment, which Dependabot reads and keeps up to date.
+        found = list(self.external_uses())
+        self.assertTrue(found)
+        for name, action, ref, comment in found:
+            self.assertRegex(ref, r"^[0-9a-f]{40}$", f"{name}: {action}@{ref} is not pinned to a commit")
+            self.assertRegex(comment or "", r"^v\d+\.\d+\.\d+$", f"{name}: {action} has no '# vX.Y.Z' comment")
+
+    def test_no_workflow_uses_an_action_known_to_run_on_node_20(self):
+        # Warned about on 2026-10-08 (roadmap #493); these are the Node 24 majors. With actions
+        # pinned to commits, the major is read from the version comment.
+        node20 = {("actions/checkout", "v4"), ("actions/setup-python", "v5"), ("actions/setup-node", "v4"),
+                  ("actions/configure-pages", "v5"), ("actions/upload-pages-artifact", "v3"),
+                  ("actions/deploy-pages", "v4")}
+        for name, action, ref, comment in self.external_uses():
+            major = (comment or ref).split(".")[0]
+            self.assertNotIn((action, major), node20, f"{name} still uses {action} {major}")
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

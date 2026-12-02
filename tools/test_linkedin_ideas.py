@@ -569,7 +569,8 @@ class TestWorkflow(unittest.TestCase):
             for s in job["steps"]:
                 uses = s.get("uses", "")
                 if uses.startswith(("actions/checkout", "actions/setup-python")):
-                    self.assertRegex(uses, r"@v[7-9]")
+                    # Pinned by commit with a "# vX.Y.Z" comment (roadmap #773); YAML drops the comment.
+                    self.assertRegex(self.TEXT, re.escape(uses) + r"\s+#\s+v[7-9]\.", uses)
 
     def test_the_workflow_text_matches_the_marker_the_tool_documents(self):
         doc = li.__doc__
