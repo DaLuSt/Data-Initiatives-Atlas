@@ -23,7 +23,7 @@ coverage: medium
 verification: primary-source
 start_date: 2010-02-16
 end_date: null
-last_verified: "2026-10-23"
+last_verified: "2026-12-02"
 previous_version: null
 successor: null
 
@@ -124,6 +124,21 @@ sources:
     url: "https://www.ecowas.int/member-states-experts-validate-the-revised-supplementary-act-a-sa-1-01-10-on-personal-data-protection-within-ecowas/"
     publisher: "Economic Community of West African States (ECOWAS)"
     accessed: "2026-10-23"
+  - title: "ECOWAS convenes experts in preparation for the 20th meeting of Ministers in charge of Telecommunications, ICT and Digitalisation in Freetown (23 March 2026)"
+    url: "https://www.ecowas.int/ecowas-convenes-experts-in-preparation-for-the-20th-meeting-of-ministers-in-charge-of-telecommunications-ict-and-digitalisation-in-freetown/"
+    publisher: "ECOWAS Commission"
+    accessed: "2026-12-02"
+    note: "Read directly: the experts examine 'the revised Supplementary Act on the Protection of Personal Data in the ECOWAS region and the revised Directive on fighting cybercrime'; the ministerial meeting is on 27 March 2026."
+  - title: "ECOWAS Ministers met in Freetown to shape the future of West Africa's digital economy (29 March 2026)"
+    url: "https://www.ecowas.int/ecowas-ministers-met-in-freetown-to-shape-the-future-of-west-africas-digital-economy/"
+    publisher: "ECOWAS Commission"
+    accessed: "2026-12-02"
+    note: "Read directly: on 27 March 2026 'Ministers considered updated regional frameworks on data protection and cybersecurity'; the outcomes 'will be submitted to the relevant statutory bodies for formal adoption'."
+  - title: "The 19th Meeting of ECOWAS Ministers in charge of Telecommunications, ICT and Digitalization adopts the ECOWAS Digital Sector Development Strategy 2024-2029 (9 October 2024)"
+    url: "https://www.ecowas.int/the-19th-meeting-of-ecowas-ministers-in-charge-of-telecommunications-ict-and-digitalization-adopts-the-ecowas-digital-sector-development-strategy-for-the-period-2024-2029/"
+    publisher: "ECOWAS Commission"
+    accessed: "2026-12-02"
+    note: "Read directly: Cotonou, 4 October 2024; adopted the Digital Sector Development Strategy 2024-2029, the roaming progress report and the directive on cyber/ICT confidence-building measures; the revised data protection Act is not among them."
 ---
 
 # ECOWAS Supplementary Act A/SA.1/01/10 on Personal Data Protection (2010)
@@ -141,7 +156,15 @@ sources:
 
 ## The revision
 
-ECOWAS's release of 22 November 2024: experts from the ministries responsible for telecommunications, ICT and digitalisation and the national data protection authorities met in Accra on 18-19 November 2024 "to validate the draft revised Supplementary Act A/SA.1/01/10". It was coordinated by the Directorate of Digital Economy and Post with EU and German (BMZ) support under the Data Governance in Africa initiative, and "will be presented at the next meeting of the ECOWAS Ministers responsible for Telecommunications, ICT and Digitalisation for their approval". Whether it has been approved was not found.
+ECOWAS's release of 22 November 2024: experts from the ministries responsible for telecommunications, ICT and digitalisation and the national data protection authorities met in Accra on 18-19 November 2024 "to validate the draft revised Supplementary Act A/SA.1/01/10". It was coordinated by the Directorate of Digital Economy and Post with EU and German (BMZ) support under the Data Governance in Africa initiative, and "will be presented at the next meeting of the ECOWAS Ministers responsible for Telecommunications, ICT and Digitalisation for their approval".
+
+**Since then (read 2026-12-02 on `ecowas.int`):** the 19th meeting of those ministers (Cotonou, 4 October 2024) adopted the
+ECOWAS Digital Sector Development Strategy 2024-2029 and a directive on cyber/ICT confidence-building measures, not the
+revision. The 20th meeting's experts (Freetown, 23-25 March 2026) examined "the revised Supplementary Act on the
+Protection of Personal Data in the ECOWAS region" with a revised cybercrime directive; at the ministerial session on
+27 March 2026 "Ministers considered updated regional frameworks on data protection and cybersecurity", and the outcomes
+"will be submitted to the relevant statutory bodies for formal adoption". So the revision was not yet adopted in the
+latest release read, and the 2010 Act is still the text in force.
 
 ## Relationships
 
