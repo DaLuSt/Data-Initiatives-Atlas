@@ -23,7 +23,7 @@ coverage: low
 verification: primary-source
 start_date: 1997-06-06
 end_date: null
-last_verified: "2026-11-01"
+last_verified: "2026-12-03"
 previous_version: null
 successor: null
 
@@ -37,6 +37,10 @@ related_entities:
   - IN
   - NP
   - LK
+  - BD
+  - BT
+  - MM
+  - TH
 relationships:
   - type: governed-by
     target: INTL-BIMSTEC-CHARTER
@@ -67,6 +71,34 @@ relationships:
     valid_from: null
     valid_until: null
 
+  - type: related-to
+    target: BD
+    source: fact
+    evidence: "The BIMSTEC Charter (signed scan on bimstec.org, page 1 read 2026-12-03), preamble: 'We, the peoples of the Member States ... represented by the Heads of State or Government of the People’s Republic of Bangladesh, Kingdom of Bhutan, the Republic of India, the Republic of the Union of Myanmar, Nepal, the Democratic Socialist Republic of Sri Lanka, and the Kingdom of Thailand'. Bangladesh is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: related-to
+    target: BT
+    source: fact
+    evidence: "The BIMSTEC Charter (signed scan on bimstec.org, page 1 read 2026-12-03), preamble: 'We, the peoples of the Member States ... represented by the Heads of State or Government of the People’s Republic of Bangladesh, Kingdom of Bhutan, the Republic of India, the Republic of the Union of Myanmar, Nepal, the Democratic Socialist Republic of Sri Lanka, and the Kingdom of Thailand'. Bhutan is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: related-to
+    target: MM
+    source: fact
+    evidence: "The BIMSTEC Charter (signed scan on bimstec.org, page 1 read 2026-12-03), preamble: 'We, the peoples of the Member States ... represented by the Heads of State or Government of the People’s Republic of Bangladesh, Kingdom of Bhutan, the Republic of India, the Republic of the Union of Myanmar, Nepal, the Democratic Socialist Republic of Sri Lanka, and the Kingdom of Thailand'. Myanmar is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: related-to
+    target: TH
+    source: fact
+    evidence: "The BIMSTEC Charter (signed scan on bimstec.org, page 1 read 2026-12-03), preamble: 'We, the peoples of the Member States ... represented by the Heads of State or Government of the People’s Republic of Bangladesh, Kingdom of Bhutan, the Republic of India, the Republic of the Union of Myanmar, Nepal, the Democratic Socialist Republic of Sri Lanka, and the Kingdom of Thailand'. Thailand is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
 sources:
   - title: "History — BIMSTEC"
     url: "https://bimstec.org/history"
@@ -80,6 +112,10 @@ sources:
     url: "https://bimstec.org/agreements-conventions-mous"
     publisher: "BIMSTEC Secretariat"
     accessed: "2026-11-01"
+  - title: "BIMSTEC Charter, Colombo, 30 March 2022 (signed scan)"
+    url: "https://bimstec.org/images/content_page_pdf/1696679710_BIMSTEC%20Charter.pdf"
+    publisher: "BIMSTEC Secretariat"
+    accessed: "2026-12-03"
 ---
 
 # BIMSTEC
@@ -88,4 +124,4 @@ sources:
 
 ## Relationships
 
-Governed by [[INTL-BIMSTEC-CHARTER]]; its Data page lists [[INTL-BIMSTEC-INDICATORS-2023]]. Member States with anchors: [[IN]], [[NP]], [[LK]].
+Governed by [[INTL-BIMSTEC-CHARTER]]; its Data page lists [[INTL-BIMSTEC-INDICATORS-2023]]. Member States: [[BD]], [[BT]], [[IN]], [[MM]], [[NP]], [[LK]], [[TH]] (all seven since 2026-12-03).
