@@ -22,7 +22,7 @@ coverage: low
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-10-14"
+last_verified: "2026-12-03"
 previous_version: null
 successor: null
 
@@ -36,6 +36,7 @@ related_entities:
   - BY
   - KG
   - RU
+  - KZ
 relationships:
   - type: part-of
     target: INTL-EAEU
@@ -54,32 +55,39 @@ relationships:
   - type: related-to
     target: AM
     source: fact
-    evidence: "Armenia is a Member State of the Union whose permanent supranational regulatory body this is (eaeunion.org home page, read directly 2026-10-14). Kazakhstan, also a Member State, has no country anchor in the Atlas yet, so it has no edge."
+    evidence: "Armenia is a Member State of the Union whose permanent supranational regulatory body this is (eaeunion.org home page, read directly 2026-10-14)."
     confidence: medium
     valid_from: null
     valid_until: null
   - type: related-to
     target: BY
     source: fact
-    evidence: "Belarus is a Member State of the Union whose permanent supranational regulatory body this is (eaeunion.org home page, read directly 2026-10-14). Kazakhstan, also a Member State, has no country anchor in the Atlas yet, so it has no edge."
+    evidence: "Belarus is a Member State of the Union whose permanent supranational regulatory body this is (eaeunion.org home page, read directly 2026-10-14)."
     confidence: medium
     valid_from: null
     valid_until: null
   - type: related-to
     target: KG
     source: fact
-    evidence: "Kyrgyzstan is a Member State of the Union whose permanent supranational regulatory body this is (eaeunion.org home page, read directly 2026-10-14). Kazakhstan, also a Member State, has no country anchor in the Atlas yet, so it has no edge."
+    evidence: "Kyrgyzstan is a Member State of the Union whose permanent supranational regulatory body this is (eaeunion.org home page, read directly 2026-10-14)."
     confidence: medium
     valid_from: null
     valid_until: null
   - type: related-to
     target: RU
     source: fact
-    evidence: "Russia is a Member State of the Union whose permanent supranational regulatory body this is (eaeunion.org home page, read directly 2026-10-14). Kazakhstan, also a Member State, has no country anchor in the Atlas yet, so it has no edge."
+    evidence: "Russia is a Member State of the Union whose permanent supranational regulatory body this is (eaeunion.org home page, read directly 2026-10-14)."
     confidence: medium
     valid_from: null
     valid_until: null
 
+  - type: related-to
+    target: KZ
+    source: fact
+    evidence: "Kazakhstan is a Member State of the Union whose permanent supranational regulatory body this is (eaeunion.org home page, read directly 2026-10-14); the edge was added 2026-12-03, when Kazakhstan had a country anchor."
+    confidence: high
+    valid_from: null
+    valid_until: null
 sources:
   - title: "Eurasian Economic Union — home page"
     url: "https://eaeunion.org/?lang=en"
@@ -97,11 +105,11 @@ sources:
 
 ## Description
 
-"A permanent supranational regulatory body of the Union", whose "core tasks ... are fostering the conditions to support the operation and development of the Union, and drafting proposals in the field of economic integration within the Union." The Commission's Board approved the rules on mutual recognition of electronic digital signature in B2G interactions on 22 August 2023 ([[INTL-EEC-EDS-B2G-2023]]); the Commission's Minister in charge of Internal Markets, Informatization, Information and Communication Technologies is named in that item (the Atlas does not record people). Kazakhstan, also a Member State, has no country anchor in the Atlas yet, so it has no edge.
+"A permanent supranational regulatory body of the Union", whose "core tasks ... are fostering the conditions to support the operation and development of the Union, and drafting proposals in the field of economic integration within the Union." The Commission's Board approved the rules on mutual recognition of electronic digital signature in B2G interactions on 22 August 2023 ([[INTL-EEC-EDS-B2G-2023]]); the Commission's Minister in charge of Internal Markets, Informatization, Information and Communication Technologies is named in that item (the Atlas does not record people).
 
 ## Relationships
 
-`part-of` [[INTL-EAEU]]; `produces` [[INTL-EEC-EDS-B2G-2023]]; `related-to` the four Member States that have an anchor.
+`part-of` [[INTL-EAEU]]; `produces` [[INTL-EEC-EDS-B2G-2023]]; `related-to` all five Member States (Kazakhstan added 2026-12-03).
 
 ## Sources
 
