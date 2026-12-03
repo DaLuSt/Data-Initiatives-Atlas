@@ -20,7 +20,7 @@ coverage: low
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-10-23"
+last_verified: "2026-12-03"
 previous_version: null
 successor: null
 
@@ -64,6 +64,10 @@ sources:
     url: "https://www.apec.org/docs/default-source/publications/2017/8/apec-privacy-framework-(2015)/217_ecsg_2015-apec-privacy-framework.pdf"
     publisher: "Asia-Pacific Economic Cooperation"
     accessed: "2026-10-23"
+  - title: "Our members — APEC"
+    url: "https://www.apec.org/who-we-are/our-members"
+    publisher: "APEC Secretariat"
+    accessed: "2026-12-03"
 ---
 
 # Asia-Pacific Economic Cooperation (APEC)
@@ -77,6 +81,8 @@ The Privacy Framework ([[INTL-APEC-PRIVACY-FRAMEWORK-2015]]), the Internet and D
 ## Relationships
 
 `related-to` the three entities above.
+
+**2026-12-03** (roadmap #539). APEC's "Our members" page, read directly, lists its 21 member economies with the dates of the meetings at which they joined (1989 to 1998). The nineteen with a country anchor are `member-of` it; Hong Kong, China and Chinese Taipei have no anchor. Its three observers are the ASEAN Secretariat, the Pacific Economic Cooperation Council and the Pacific Islands Forum Secretariat (not linked).
 
 ## Sources
 
