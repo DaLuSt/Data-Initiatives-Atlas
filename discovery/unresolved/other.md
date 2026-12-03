@@ -512,6 +512,8 @@ Each is a candidate for a pass with a browser, OCR or a runner; none needs its o
 
 **2026-12-02.** The **Strategic Plan 2022-2031** read in full (PDF from SPC's digital library, 24 pages) with SPC's strategic-plan page: endorsed by the 51st CRGA in November 2021 and adopted at the Twelfth Conference in Noumea (day not given); four goals, six key focus areas, five pathways including data, statistics and knowledge and digitalisation and technology; aligned with the Pacific Islands Forum's 2050 Strategy. [[INTL-SPC-STRATEGIC-PLAN-2022]] added. **Still not read:** the Canberra Agreement (SPC's History page names it, with no link), the Strategic Framework for Pacific Statistics' full text, the 2024 independent institutional review.
 
+**2026-12-03 (later).** The members page re-read; [[INTL-SPC]] now links seventeen of its 27 members (Fiji, Kiribati, the Marshall Islands, Micronesia, Nauru, Palau, Papua New Guinea, Tonga and Tuvalu added). The Pacific Islands Forum ([[INTL-PIF]]) gets the same nine, fourteen of its eighteen.
+
 <a id="row-276"></a>
 ## Row 276 — BIMSTEC and SAARC: what is unread
 
