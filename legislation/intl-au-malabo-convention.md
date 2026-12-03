@@ -22,7 +22,7 @@ coverage: low
 verification: primary-source
 start_date: 2023-06-08
 end_date: null
-last_verified: "2026-11-09"
+last_verified: "2026-12-03"
 previous_version: null
 successor: null
 
@@ -33,6 +33,8 @@ domains:
 organisations:
   - INTL-AU
 related_entities:
+  - CD
+  - ZM
   - INTL-AU
   - INTL-AU-DPF
   - BJ
@@ -188,6 +190,20 @@ relationships:
     confidence: high
     valid_from: null
     valid_until: null
+  - type: applies-in
+    target: CD
+    source: fact
+    evidence: "The AU status list of 2 February 2026 (read directly 2026-12-03) records the Democratic Republic of the Congo (listed as 'Democratic Rep. of Congo') with no signature date, ratification or accession on 06/03/2025 and its instrument deposited on 27/06/2025, after the convention's entry into force. The convention entered into force on 8 June 2023 after the 15th deposit; the date it takes effect for this State was not read."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: applies-in
+    target: ZM
+    source: fact
+    evidence: "The AU status list of 2 February 2026 (read directly 2026-12-03) records Zambia as having signed on 29/01/2016, ratified or acceded on 15/12/2020 and deposited its instrument on 24/03/2021. The convention entered into force on 8 June 2023 after the 15th deposit; the date it takes effect for this State was not read."
+    confidence: high
+    valid_from: null
+    valid_until: null
   - type: related-to
     target: CM
     source: fact
@@ -291,7 +307,7 @@ Not read: the middle articles of each part (for example the rest of the data sub
 
 ## Relationships
 
-`applies-in` the eighteen States with an anchor that deposited; `related-to` the eight that only signed, the African Union and the Data Policy Framework.
+`applies-in` the twenty States that deposited, all of which now have an anchor (the Democratic Republic of the Congo and Zambia added 2026-12-03); `related-to` the eight that only signed, the African Union and the Data Policy Framework.
 
 ## Sources
 
