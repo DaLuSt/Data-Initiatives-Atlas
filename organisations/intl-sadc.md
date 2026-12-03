@@ -20,7 +20,7 @@ coverage: low
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-10-23"
+last_verified: "2026-12-03"
 previous_version: null
 successor: null
 
@@ -38,6 +38,15 @@ related_entities:
   - ZA
   - TZ
   - ZW
+  - AO
+  - KM
+  - CD
+  - SZ
+  - LS
+  - MG
+  - MZ
+  - NA
+  - ZM
 relationships:
   - type: related-to
     target: BW
@@ -103,6 +112,69 @@ relationships:
     valid_from: null
     valid_until: null
 
+  - type: related-to
+    target: AO
+    source: fact
+    evidence: "sadc.int's Member States page (read directly 2026-12-03): SADC 'is a Regional Economic Community comprising 16 Member States; Angola, Botswana, Comoros, Democratic Republic of Congo, Eswatini, Lesotho, Madagascar, Malawi, Mauritius, Mozambique, Namibia, Seychelles, South Africa, United Republic of Tanzania, Zambia and Zimbabwe'. Angola is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: related-to
+    target: KM
+    source: fact
+    evidence: "sadc.int's Member States page (read directly 2026-12-03): SADC 'is a Regional Economic Community comprising 16 Member States; Angola, Botswana, Comoros, Democratic Republic of Congo, Eswatini, Lesotho, Madagascar, Malawi, Mauritius, Mozambique, Namibia, Seychelles, South Africa, United Republic of Tanzania, Zambia and Zimbabwe'. Comoros is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: related-to
+    target: CD
+    source: fact
+    evidence: "sadc.int's Member States page (read directly 2026-12-03): SADC 'is a Regional Economic Community comprising 16 Member States; Angola, Botswana, Comoros, Democratic Republic of Congo, Eswatini, Lesotho, Madagascar, Malawi, Mauritius, Mozambique, Namibia, Seychelles, South Africa, United Republic of Tanzania, Zambia and Zimbabwe'. The Democratic Republic of Congo is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: related-to
+    target: SZ
+    source: fact
+    evidence: "sadc.int's Member States page (read directly 2026-12-03): SADC 'is a Regional Economic Community comprising 16 Member States; Angola, Botswana, Comoros, Democratic Republic of Congo, Eswatini, Lesotho, Madagascar, Malawi, Mauritius, Mozambique, Namibia, Seychelles, South Africa, United Republic of Tanzania, Zambia and Zimbabwe'. Eswatini is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: related-to
+    target: LS
+    source: fact
+    evidence: "sadc.int's Member States page (read directly 2026-12-03): SADC 'is a Regional Economic Community comprising 16 Member States; Angola, Botswana, Comoros, Democratic Republic of Congo, Eswatini, Lesotho, Madagascar, Malawi, Mauritius, Mozambique, Namibia, Seychelles, South Africa, United Republic of Tanzania, Zambia and Zimbabwe'. Lesotho is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: related-to
+    target: MG
+    source: fact
+    evidence: "sadc.int's Member States page (read directly 2026-12-03): SADC 'is a Regional Economic Community comprising 16 Member States; Angola, Botswana, Comoros, Democratic Republic of Congo, Eswatini, Lesotho, Madagascar, Malawi, Mauritius, Mozambique, Namibia, Seychelles, South Africa, United Republic of Tanzania, Zambia and Zimbabwe'. Madagascar is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: related-to
+    target: MZ
+    source: fact
+    evidence: "sadc.int's Member States page (read directly 2026-12-03): SADC 'is a Regional Economic Community comprising 16 Member States; Angola, Botswana, Comoros, Democratic Republic of Congo, Eswatini, Lesotho, Madagascar, Malawi, Mauritius, Mozambique, Namibia, Seychelles, South Africa, United Republic of Tanzania, Zambia and Zimbabwe'. Mozambique is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: related-to
+    target: NA
+    source: fact
+    evidence: "sadc.int's Member States page (read directly 2026-12-03): SADC 'is a Regional Economic Community comprising 16 Member States; Angola, Botswana, Comoros, Democratic Republic of Congo, Eswatini, Lesotho, Madagascar, Malawi, Mauritius, Mozambique, Namibia, Seychelles, South Africa, United Republic of Tanzania, Zambia and Zimbabwe'. Namibia is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: related-to
+    target: ZM
+    source: fact
+    evidence: "sadc.int's Member States page (read directly 2026-12-03): SADC 'is a Regional Economic Community comprising 16 Member States; Angola, Botswana, Comoros, Democratic Republic of Congo, Eswatini, Lesotho, Madagascar, Malawi, Mauritius, Mozambique, Namibia, Seychelles, South Africa, United Republic of Tanzania, Zambia and Zimbabwe'. Zambia is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
 sources:
   - title: "SADC Member States"
     url: "https://www.sadc.int/member-states"
@@ -124,11 +196,11 @@ sources:
 
 ## What is sourced
 
-Sixteen Member States, of which seven have a country anchor (Botswana, Malawi, Mauritius, Seychelles, South Africa, Tanzania, Zimbabwe); the other nine (Angola, Comoros, the Democratic Republic of the Congo, Eswatini, Lesotho, Madagascar, Mozambique, Namibia, Zambia) have none, so no edge. The ICT page records the 2001 Declaration on Information and Communication Technologies and the 2012 Regional Infrastructure Development Master Plan (priorities through 2027); neither was read.
+Sixteen Member States, of which seven have a country anchor (Botswana, Malawi, Mauritius, Seychelles, South Africa, Tanzania, Zimbabwe); the other nine (Angola, Comoros, the Democratic Republic of the Congo, Eswatini, Lesotho, Madagascar, Mozambique, Namibia, Zambia) had none in October, so no edge then (2026-12-03: all sixteen now have an anchor and a `related-to` edge). The ICT page records the 2001 Declaration on Information and Communication Technologies and the 2012 Regional Infrastructure Development Master Plan (priorities through 2027); neither was read.
 
 ## Relationships
 
-`related-to` the seven anchored Member States, the model law and the 2001 declaration.
+`related-to` all sixteen Member States (the nine without an anchor in October were added 2026-12-03, roadmap #539, from a re-read of the Member States page), the model law and the 2001 declaration.
 
 ## Sources
 

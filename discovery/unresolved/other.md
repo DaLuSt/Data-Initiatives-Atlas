@@ -348,6 +348,8 @@ Each of these is a candidate for a pass with a browser or a runner, none needs i
 
 **2026-12-02.** `ecowas.int` answers, and its WordPress search (`/wp-json/wp/v2/search?search=…`) lists its releases. Read directly: the 19th ministers' meeting (Cotonou, 4 October 2024; adopted the Digital Sector Development Strategy 2024-2029 and a cyber/ICT confidence-building directive, not the revision); the experts' meeting for the 20th (Freetown, 23-25 March 2026; examined the revised Supplementary Act on personal data and a revised cybercrime directive); and the 20th ministerial session (27 March 2026), where "Ministers considered updated regional frameworks on data protection and cybersecurity" and the outcomes "will be submitted to the relevant statutory bodies for formal adoption". **Still open:** the revision's adoption by the Council of Ministers or the Authority, its text, and the 2010 Act's Official Journal publication. The Digital Sector Development Strategy 2024-2029 is a candidate entity (its text not opened).
 
+**2026-12-03.** ECOWAS's Member States page (`ecowas.int/member-states/`, read directly) lists twelve Member States (Benin, Cabo Verde, Côte d'Ivoire, Ghana, Guinea, Guinea-Bissau, Liberia, Nigeria, Senegal, Sierra Leone, The Gambia, Togo); [[INTL-ECOWAS]] now links all twelve. Burkina Faso, Mali and Niger are not on the page; no ECOWAS page read says why, so nothing is recorded about them.
+
 <a id="row-261"></a>
 ## Row 261 — ASEAN: what is left unread
 
@@ -363,6 +365,8 @@ Each of these is a candidate for a pass with a browser or a runner, none needs i
 *Area: Regions (roadmap #552, Southern Africa).*
 
 **2026-10-23.** Read directly: `sadc.int`'s Member States, History and Treaty and ICT & Telecommunications pages, and the ITU's 2013 publication of *Data Protection: SADC Model Law* (HIPSSA), read in part. The model law was validated at a workshop in Gaborone (27 February to 3 March 2012) and "adopted by the SADC Ministers responsible for Telecommunications, Postal and ICT at their meeting in Mauritius in November 2012". **Not read:** the SADC Treaty and its amendments; the 2001 Declaration on Information and Communication Technologies (only named on the ICT page); the two companion HIPSSA model laws (computer crime and cybercrime; electronic transactions and electronic commerce); the SADC Secretariat's own copy of the model law (`sadc.int`'s document pages were not found); a revised model law (SADC's own procurement notices, read 2026-12-02, show the Secretariat tendering a "Consultancy for Revision and Modernisation of the SADC Data Protection Model Law" on 30 August 2021, 24 November 2021 and 4 February 2022; no result found), and the 2012 Regional Infrastructure Development Master Plan. Nine of the sixteen Member States (Angola, Comoros, the Democratic Republic of the Congo, Eswatini, Lesotho, Madagascar, Mozambique, Namibia, Zambia) have no country anchor. The Communication Regulators' Association of Southern Africa (CRASA), which supported the drafting, was not looked at on its own site.
+
+**2026-12-03.** SADC's Member States page re-read: the nine Member States that had no anchor in October (Angola, Comoros, DR Congo, Eswatini, Lesotho, Madagascar, Mozambique, Namibia, Zambia) now do, and [[INTL-SADC]] links all sixteen.
 
 <a id="row-263"></a>
 ## Row 263 — APEC and the Global CBPR Forum: what is left unread
