@@ -18,9 +18,9 @@ organisation_role: executive
 confidence: medium
 coverage: low
 verification: primary-source
-start_date: null
+start_date: 1967-08-08
 end_date: null
-last_verified: "2026-10-23"
+last_verified: "2026-12-03"
 previous_version: null
 successor: null
 
@@ -34,6 +34,13 @@ related_entities:
   - MY
   - PH
   - SG
+  - BN
+  - KH
+  - ID
+  - LA
+  - MM
+  - TH
+  - VN
 relationships:
   - type: related-to
     target: MY
@@ -64,6 +71,55 @@ relationships:
     valid_from: null
     valid_until: null
 
+  - type: related-to
+    target: BN
+    source: fact
+    evidence: "ASEAN Secretariat, The ASEAN Charter (publication of January 2008 on asean.org, read directly 2026-12-03), inside cover: 'The Association of Southeast Asian Nations (ASEAN) was established on 8 August 1967. The Member States of the Association are Brunei Darussalam, Cambodia, Indonesia, Lao PDR, Malaysia, Myanmar, Philippines, Singapore, Thailand and Viet Nam.' Brunei Darussalam is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: related-to
+    target: KH
+    source: fact
+    evidence: "ASEAN Secretariat, The ASEAN Charter (publication of January 2008 on asean.org, read directly 2026-12-03), inside cover: 'The Association of Southeast Asian Nations (ASEAN) was established on 8 August 1967. The Member States of the Association are Brunei Darussalam, Cambodia, Indonesia, Lao PDR, Malaysia, Myanmar, Philippines, Singapore, Thailand and Viet Nam.' Cambodia is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: related-to
+    target: ID
+    source: fact
+    evidence: "ASEAN Secretariat, The ASEAN Charter (publication of January 2008 on asean.org, read directly 2026-12-03), inside cover: 'The Association of Southeast Asian Nations (ASEAN) was established on 8 August 1967. The Member States of the Association are Brunei Darussalam, Cambodia, Indonesia, Lao PDR, Malaysia, Myanmar, Philippines, Singapore, Thailand and Viet Nam.' Indonesia is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: related-to
+    target: LA
+    source: fact
+    evidence: "ASEAN Secretariat, The ASEAN Charter (publication of January 2008 on asean.org, read directly 2026-12-03), inside cover: 'The Association of Southeast Asian Nations (ASEAN) was established on 8 August 1967. The Member States of the Association are Brunei Darussalam, Cambodia, Indonesia, Lao PDR, Malaysia, Myanmar, Philippines, Singapore, Thailand and Viet Nam.' Lao PDR is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: related-to
+    target: MM
+    source: fact
+    evidence: "ASEAN Secretariat, The ASEAN Charter (publication of January 2008 on asean.org, read directly 2026-12-03), inside cover: 'The Association of Southeast Asian Nations (ASEAN) was established on 8 August 1967. The Member States of the Association are Brunei Darussalam, Cambodia, Indonesia, Lao PDR, Malaysia, Myanmar, Philippines, Singapore, Thailand and Viet Nam.' Myanmar is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: related-to
+    target: TH
+    source: fact
+    evidence: "ASEAN Secretariat, The ASEAN Charter (publication of January 2008 on asean.org, read directly 2026-12-03), inside cover: 'The Association of Southeast Asian Nations (ASEAN) was established on 8 August 1967. The Member States of the Association are Brunei Darussalam, Cambodia, Indonesia, Lao PDR, Malaysia, Myanmar, Philippines, Singapore, Thailand and Viet Nam.' Thailand is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: related-to
+    target: VN
+    source: fact
+    evidence: "ASEAN Secretariat, The ASEAN Charter (publication of January 2008 on asean.org, read directly 2026-12-03), inside cover: 'The Association of Southeast Asian Nations (ASEAN) was established on 8 August 1967. The Member States of the Association are Brunei Darussalam, Cambodia, Indonesia, Lao PDR, Malaysia, Myanmar, Philippines, Singapore, Thailand and Viet Nam.' Viet Nam is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
 sources:
   - title: "ASEAN Telecommunications and Information Technology Ministers Meeting (TELMIN): Framework on Personal Data Protection (2016)"
     url: "https://asean.org/wp-content/uploads/2012/05/10-ASEAN-Framework-on-PDP.pdf"
@@ -73,6 +129,10 @@ sources:
     url: "https://asean.org/wp-content/uploads/2012/05/6B-ASEAN-Framework-on-Digital-Data-Governance_Endorsed.pdf"
     publisher: "ASEAN Secretariat (asean.org)"
     accessed: "2026-10-23"
+  - title: "The ASEAN Charter (ASEAN Secretariat publication, January 2008)"
+    url: "https://asean.org/wp-content/uploads/images/archive/publications/ASEAN-Charter.pdf"
+    publisher: "ASEAN Secretariat"
+    accessed: "2026-12-03"
 ---
 
 # Association of Southeast Asian Nations (ASEAN)
@@ -81,11 +141,13 @@ sources:
 
 ## What it carries in the Atlas
 
-[[INTL-ASEAN-PDP-2016]] and [[INTL-ASEAN-DDG]], through [[INTL-ASEAN-TELMIN]]. The ASEAN Digital Economy Framework Agreement, the Model Contractual Clauses for cross-border data flows and the ASEAN Data Protection and Privacy Forum are not modelled: none was read.
+[[INTL-ASEAN-PDP-2016]] and [[INTL-ASEAN-DDG]], through [[INTL-ASEAN-TELMIN]]. The ASEAN Digital Economy Framework Agreement and the ASEAN Data Protection and Privacy Forum are not modelled: neither was read. The Model Contractual Clauses ([[INTL-ASEAN-MCC-2021]]) and the Data Management Framework ([[INTL-ASEAN-DMF-2021]]) were added on 2026-12-03.
+
+**2026-12-03** (roadmap #539, row #261). The ASEAN Secretariat's 2008 publication of the Charter, read directly on asean.org, gives the establishment date (8 August 1967, now `start_date`) and the ten Member States, all of which now have a country anchor and a `related-to` edge. The publication predates any later admission; whether Timor-Leste has since become a member was not checked on an ASEAN page, so it is not linked. A 2020 reprint of the Charter on asean.org (60 pages, little extractable text) records in its imprint page that Annex 1 was updated on 13 December 2019 to add ADGMIN and ADGSOM, the digital ministers' and senior officials' meetings.
 
 ## Relationships
 
-`related-to` the three anchored members and [[INTL-ASEAN-TELMIN]].
+`related-to` the ten Member States and [[INTL-ASEAN-TELMIN]].
 
 ## Sources
 
