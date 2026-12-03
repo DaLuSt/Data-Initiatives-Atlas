@@ -537,3 +537,15 @@ specialised agencies, and the UN or not-UN call looked risky. The Atlas does not
 4. **Revisit** if the owner wants the UN family drawn as a boundary on the site: then add a `un_system` flag
    (a schema change, with a `schema_version` bump) instead of overloading the ID prefix.
 
+5. **The UN's five regional commissions** (ECA, ECE, ECLAC, ESCAP, ESCWA) belong here, not with the regional
+   blocs (decided by the owner 2026-12-03, roadmap #539 and #511). Each is a UN-system body proper (`UN-`
+   prefix, `level: international`), added one at a time when its statistics or data guidance is read from its
+   own site.
+
+### The regional layer is blocs only (decided by the owner 2026-12-03, roadmap #539)
+
+`level: regional` entities are regional blocs and the bodies and instruments they adopt (the EU, ECOWAS, SADC,
+IGAD, BIMSTEC and the like): organisations with treaties, model laws or strategies of their own. The UN M49
+regions and sub-regions are **not** entities. They group countries on the site only, from the generated
+`metadata/m49-regions.json` (decision 2 of #539, built in #957). A bloc instrument is linked to the
+countries it binds through `applies-in`, never through an M49 area.
