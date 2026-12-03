@@ -1223,7 +1223,9 @@ if (runs('rest')) {
 
   // Clicking a country in the overview opens its entities in place; clicking again closes it
   // (roadmap #508, decided 2026-12-02).
-  const tapNode = (id) => page.evaluate((id) => document.getElementById('cy')._cyreg.cy.getElementById(id).emit('tap'), id);
+  // The braces matter: emit() returns the Cytoscape collection, and returning it from page.evaluate
+  // made Playwright serialise the whole graph object (gigabytes, and the renderer crashed on CI).
+  const tapNode = (id) => page.evaluate((id) => { document.getElementById('cy')._cyreg.cy.getElementById(id).emit('tap'); }, id);
   const outsideCountries = () => page.evaluate(() => [...new Set(document.getElementById('cy')._cyreg.cy.nodes()
     .filter(n => !['international', 'regional'].includes(n.data('level')) && !['country', 'region'].includes(n.data('type')))
     .map(n => n.data('country') || '?'))]);
