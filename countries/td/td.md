@@ -58,6 +58,13 @@ relationships:
     confidence: high
     valid_from: null
     valid_until: null
+  - type: member-of
+    target: INTL-OIC
+    source: fact
+    evidence: "The OIC's Member States page (oic-oci.org/en/members, read directly 2026-12-03) lists 'Republic of CHAD' with 'Member since 1969' among its 57 Member States. The year is in the evidence only: no day is given."
+    confidence: high
+    valid_from: null
+    valid_until: null
 
 sources:
   - title: "Member States — United Nations"
