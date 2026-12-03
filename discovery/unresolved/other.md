@@ -403,6 +403,8 @@ Each of these is a candidate for a pass with a browser or a runner, none needs i
 
 **2026-10-23.** Read directly on `comesa.int`: the overview ("formed in December 1994 to replace the former Preferential Trade Area", 21 Member States), the EGEE-ICT Programme page and the *Draft Model Law on Data Protection and Privacy* (ECOSAN GROUP, 29 December 2025; client COMESA, EAC, IOC, IGAD and SADC; read in part). **Not found / not read:** any adoption of the draft by a Council of Ministers or REC decision-making organ (it is a consultancy draft limited to the Secretariat's use, so `proposed`); the COMESA Treaty and the date it entered into force; COMESA's member list (the Member States page's text did not extract, so no country edges; COMESA and the other RECs overlap with SADC and the EAC); the EGEE-ICT grant agreement, its start date, budget and other deliverables (the programme page lists model policy and regulatory frameworks on interconnection, competition, e-commerce, licensing and universal access); the EAC (`eac.int` answers 403), IGAD (`igad.int` loads, not read) and the IOC, which have no entity yet; the 2008 COMESA cyber security model law that an ITU document mentions. The draft's relationship to SADC's own 2012 model law (row #262) was not examined.
 
+**2026-12-03.** COMESA's Member States page (`comesa.int/members/`, read directly) lists the 21 Member States; all have country anchors and [[INTL-COMESA]] now has a `related-to` edge to each. The About page's text did not extract (no Treaty date). **Still not found:** any adoption of the EGEE-ICT draft model law, the COMESA Treaty's entry into force.
+
 <a id="row-268"></a>
 ## Row 268 — CEMAC (and ECCAS): the directive's reference and what else exists
 
