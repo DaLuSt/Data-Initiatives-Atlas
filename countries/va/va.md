@@ -31,6 +31,7 @@ domains: []
 organisations: []
 related_entities:
   - INTL-COE
+  - UN
 relationships:
   - type: related-to
     target: INTL-COE
@@ -39,8 +40,19 @@ relationships:
     confidence: low
     valid_from: null
     valid_until: null
+  - type: participates-in
+    target: UN
+    source: fact
+    evidence: "The UN's 'Non-Member States' page (www.un.org/en/about-us/non-member-states, read directly 2026-12-03) lists the Holy See first among the 'Non-Member States having received a standing invitation to participate as Observers in the sessions and the work of the General Assembly and maintaining Permanent Observer Missions at Headquarters' (Permanent Observer Mission of the Holy See to the United Nations). Observer status, not membership, so not member-of; the page gives no date for the Holy See."
+    confidence: high
+    valid_from: null
+    valid_until: null
 
 sources:
+  - title: "Non-Member States — United Nations"
+    url: "https://www.un.org/en/about-us/non-member-states"
+    publisher: "United Nations"
+    accessed: "2026-12-03"
   - title: "VA — Holy See (ISO 3166-1 country code)"
     url: "https://www.iso.org/obp/ui/#iso:code:3166:VA"
     publisher: "International Organization for Standardization (ISO)"
