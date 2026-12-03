@@ -503,6 +503,8 @@ Each is a candidate for a pass with a browser, OCR or a runner; none needs its o
 
 **2026-12-03 (later).** IGAD's History page re-read: six founders (Djibouti, Ethiopia, Kenya, Somalia, Sudan, Uganda), Eritrea after 1993, South Sudan in 2011; [[INTL-IGAD]] now links all eight.
 
+**2026-12-03 (ECCAS).** The Commission's page "ECCAS in brief" names the eleven Member States and dates the Constitutive Treaty (18 October 1983; revised treaty in force 28 December 2019); all eleven are now `member-of` [[INTL-ECCAS]]. The revised treaty's text is still unread.
+
 <a id="row-275"></a>
 ## Row 275 — Pacific Community, Melanesian Spearhead Group and Polynesian Leaders Group: what is unread
 
