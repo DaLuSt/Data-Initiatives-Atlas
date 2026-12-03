@@ -8,7 +8,9 @@ alternative_names:
 description: >
   The West African regional community, with an Authority of Heads of State and Government, a Council of Ministers, a
   Parliament and a Commission (including a Directorate of Digital Economy and Post). Known here only through its 2010
-  Supplementary Act on personal data protection and its revision in 2024; its treaty and membership were not read.
+  Supplementary Act on personal data protection and its revision in 2024. Its Member States page lists twelve:
+  Benin, Cabo Verde, Côte d'Ivoire, Ghana, Guinea, Guinea-Bissau, Liberia, Nigeria, Senegal, Sierra Leone, The Gambia
+  and Togo. Its treaty was not read.
 
 level: regional
 country: null
@@ -21,7 +23,7 @@ coverage: low
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-10-23"
+last_verified: "2026-12-03"
 previous_version: null
 successor: null
 
@@ -30,6 +32,18 @@ domains:
 organisations: []
 related_entities:
   - INTL-ECOWAS-PDP-ACT-2010
+  - BJ
+  - CV
+  - CI
+  - GH
+  - GN
+  - GW
+  - LR
+  - NG
+  - SN
+  - SL
+  - GM
+  - TG
 relationships:
   - type: governed-by
     target: INTL-ECOWAS-PDP-ACT-2010
@@ -39,6 +53,90 @@ relationships:
     valid_from: null
     valid_until: null
 
+  - type: related-to
+    target: BJ
+    source: fact
+    evidence: "The ECOWAS Commission's Member States page (read directly 2026-12-03) lists the ECOWAS Member States as Benin, Cabo Verde, Côte d’Ivoire, Ghana, Guinea, Guinea Bissau, Liberia, Nigeria, Senegal, Sierra Leone, The Gambia and Togo. Benin is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: related-to
+    target: CV
+    source: fact
+    evidence: "The ECOWAS Commission's Member States page (read directly 2026-12-03) lists the ECOWAS Member States as Benin, Cabo Verde, Côte d’Ivoire, Ghana, Guinea, Guinea Bissau, Liberia, Nigeria, Senegal, Sierra Leone, The Gambia and Togo. Cabo Verde is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: related-to
+    target: CI
+    source: fact
+    evidence: "The ECOWAS Commission's Member States page (read directly 2026-12-03) lists the ECOWAS Member States as Benin, Cabo Verde, Côte d’Ivoire, Ghana, Guinea, Guinea Bissau, Liberia, Nigeria, Senegal, Sierra Leone, The Gambia and Togo. Côte d’Ivoire is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: related-to
+    target: GH
+    source: fact
+    evidence: "The ECOWAS Commission's Member States page (read directly 2026-12-03) lists the ECOWAS Member States as Benin, Cabo Verde, Côte d’Ivoire, Ghana, Guinea, Guinea Bissau, Liberia, Nigeria, Senegal, Sierra Leone, The Gambia and Togo. Ghana is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: related-to
+    target: GN
+    source: fact
+    evidence: "The ECOWAS Commission's Member States page (read directly 2026-12-03) lists the ECOWAS Member States as Benin, Cabo Verde, Côte d’Ivoire, Ghana, Guinea, Guinea Bissau, Liberia, Nigeria, Senegal, Sierra Leone, The Gambia and Togo. Guinea is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: related-to
+    target: GW
+    source: fact
+    evidence: "The ECOWAS Commission's Member States page (read directly 2026-12-03) lists the ECOWAS Member States as Benin, Cabo Verde, Côte d’Ivoire, Ghana, Guinea, Guinea Bissau, Liberia, Nigeria, Senegal, Sierra Leone, The Gambia and Togo. Guinea-Bissau is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: related-to
+    target: LR
+    source: fact
+    evidence: "The ECOWAS Commission's Member States page (read directly 2026-12-03) lists the ECOWAS Member States as Benin, Cabo Verde, Côte d’Ivoire, Ghana, Guinea, Guinea Bissau, Liberia, Nigeria, Senegal, Sierra Leone, The Gambia and Togo. Liberia is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: related-to
+    target: NG
+    source: fact
+    evidence: "The ECOWAS Commission's Member States page (read directly 2026-12-03) lists the ECOWAS Member States as Benin, Cabo Verde, Côte d’Ivoire, Ghana, Guinea, Guinea Bissau, Liberia, Nigeria, Senegal, Sierra Leone, The Gambia and Togo. Nigeria is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: related-to
+    target: SN
+    source: fact
+    evidence: "The ECOWAS Commission's Member States page (read directly 2026-12-03) lists the ECOWAS Member States as Benin, Cabo Verde, Côte d’Ivoire, Ghana, Guinea, Guinea Bissau, Liberia, Nigeria, Senegal, Sierra Leone, The Gambia and Togo. Senegal is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: related-to
+    target: SL
+    source: fact
+    evidence: "The ECOWAS Commission's Member States page (read directly 2026-12-03) lists the ECOWAS Member States as Benin, Cabo Verde, Côte d’Ivoire, Ghana, Guinea, Guinea Bissau, Liberia, Nigeria, Senegal, Sierra Leone, The Gambia and Togo. Sierra Leone is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: related-to
+    target: GM
+    source: fact
+    evidence: "The ECOWAS Commission's Member States page (read directly 2026-12-03) lists the ECOWAS Member States as Benin, Cabo Verde, Côte d’Ivoire, Ghana, Guinea, Guinea Bissau, Liberia, Nigeria, Senegal, Sierra Leone, The Gambia and Togo. The Gambia is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: related-to
+    target: TG
+    source: fact
+    evidence: "The ECOWAS Commission's Member States page (read directly 2026-12-03) lists the ECOWAS Member States as Benin, Cabo Verde, Côte d’Ivoire, Ghana, Guinea, Guinea Bissau, Liberia, Nigeria, Senegal, Sierra Leone, The Gambia and Togo. Togo is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
 sources:
   - title: "Member States Experts Validate the Revised Supplementary Act A/SA.1/01/10 on Personal Data Protection Within ECOWAS (22 November 2024)"
     url: "https://www.ecowas.int/member-states-experts-validate-the-revised-supplementary-act-a-sa-1-01-10-on-personal-data-protection-within-ecowas/"
@@ -48,6 +146,10 @@ sources:
     url: "https://www.statewatch.org/news/2013/mar/ecowas-dp-act.pdf"
     publisher: "ECOWAS Authority of Heads of State and Government (copy on Statewatch)"
     accessed: "2026-10-23"
+  - title: "ECOWAS Member States — ECOWAS"
+    url: "https://www.ecowas.int/member-states/"
+    publisher: "ECOWAS Commission"
+    accessed: "2026-12-03"
 ---
 
 # Economic Community of West African States (ECOWAS)
@@ -60,7 +162,7 @@ The 2010 Act names the Authority of Heads of State and Government, the Council o
 
 ## Relationships
 
-`governed-by` [[INTL-ECOWAS-PDP-ACT-2010]] only in the sense that the Act is annexed to the Treaty and deposited with the Commission (medium confidence).
+`governed-by` [[INTL-ECOWAS-PDP-ACT-2010]] only in the sense that the Act is annexed to the Treaty and deposited with the Commission (medium confidence); `related-to` the twelve Member States its Member States page lists (added 2026-12-03, roadmap #539). The page does not list Burkina Faso, Mali or Niger; why is not stated on it, so nothing is recorded about them.
 
 ## Sources
 
