@@ -33,7 +33,7 @@ related_entities:
   - INTL-COE
   - UN
 relationships:
-  - type: part-of
+  - type: member-of
     target: INTL-COE
     source: fact
     evidence: "The EU Delegation to the Council of Europe's own news item (eeas.europa.eu, 17 March 2022), read directly 2026-11-22: 'On 16 March, the Committee of Ministers of the Council of Europe, after consultation with the Parliamentary Assembly, decided by consensus that the Russian Federation ceases to be a member immediately', 'adopted by consensus the resolution to cease Russian membership as of 16 March', and 'Russia joined the Council of Europe on 28 February 1996.' coe.int itself, where the Committee of Ministers' resolution is published, is blocked to this environment (403). The edge carries a closed validity interval: a membership that ended is a different fact from one that never existed."

@@ -54,6 +54,13 @@ relationships:
     confidence: high
     valid_from: null
     valid_until: null
+  - type: member-of
+    target: INTL-COE
+    source: fact
+    evidence: "The Council of Europe's own poster 'Council of Europe 46 Member States' (edoc.coe.int, designed by Latitude Mapping Ltd, February 2024; the PDF downloaded from the publication's page and read directly 2026-12-03) lists Latvia among the 46 member States. No accession date is on the poster."
+    confidence: high
+    valid_from: null
+    valid_until: null
 
 sources:
   - title: "Member States — United Nations"

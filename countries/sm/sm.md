@@ -35,7 +35,7 @@ related_entities:
   - INTL-COE
   - UN
 relationships:
-  - type: part-of
+  - type: member-of
     target: INTL-COE
     source: fact
     evidence: "The Council of Europe's own poster 'Map of the Council of Europe 46 member states' (edoc.coe.int, designed February 2024), read directly 2026-11-22 as a PDF, lists San Marino among the 46 member states. The accession date in `valid_from` (1988-11-16) is from an encyclopedia's accession table, read earlier, because the Council's own chart of signatures on coe.int cannot be read from here; it is not in the poster. Anchor edge under metadata/relationship-types.md §2.3: it records Council of Europe membership and asserts no more than that. Replaces encyclopedia evidence for the membership itself (roadmap #767)."
