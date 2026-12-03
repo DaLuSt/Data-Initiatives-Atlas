@@ -30,7 +30,7 @@ related_entities:
   - UN
   - GQ-LEY-7-2024
 relationships:
-  - type: participates-in
+  - type: member-of
     target: UN
     source: fact
     evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-11-30, lists 'Equatorial Guinea' with 'Date of Admission: 12-11-1968'. Anchor edge under metadata/relationship-types.md §2.3."

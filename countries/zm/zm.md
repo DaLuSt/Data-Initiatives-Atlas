@@ -31,7 +31,7 @@ related_entities:
   - ZM-STATISTICS-ACT-2018
   - UN
 relationships:
-  - type: participates-in
+  - type: member-of
     target: UN
     source: fact
     evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-11-30, lists 'Zambia' with 'Date of Admission: 01-12-1964'. Anchor edge under metadata/relationship-types.md §2.3."

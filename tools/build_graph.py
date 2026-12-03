@@ -57,8 +57,9 @@ NODE_DETAIL_FIELDS = (
 # repository records, not entries in the relationship vocabulary, so they are
 # emitted as a separate edge class rather than given an invented type name.
 ASSOCIATION_LIST_FIELDS = ("domains", "organisations", "related_entities")
-# Relationship types that, aimed at a country, region or UN anchor, only state scope.
-SCOPE_EDGE_TYPES = ("applies-in", "part-of", "related-to")
+# Relationship types that, aimed at a country, region or UN anchor, only state scope
+# (`member-of` aimed at the EU region anchor: a country's EU membership, relationship-types.md section 2.7).
+SCOPE_EDGE_TYPES = ("applies-in", "part-of", "related-to", "member-of")
 
 # Frontmatter fields holding a single entity ID (temporal lineage).
 ASSOCIATION_SCALAR_FIELDS = ("previous_version", "successor")

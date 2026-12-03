@@ -40,7 +40,7 @@ related_entities:
   - MH-DIGITAL-TRANSFORMATION-UNIT
   - MH-TELECOMMUNICATIONS-REGULATOR
 relationships:
-  - type: participates-in
+  - type: member-of
     target: UN
     source: fact
     evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-11-30, lists 'Marshall Islands' with 'Date of Admission: 17-09-1991'. Anchor edge under metadata/relationship-types.md §2.3."

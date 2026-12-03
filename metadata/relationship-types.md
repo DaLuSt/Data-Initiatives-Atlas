@@ -131,6 +131,7 @@ the scope it belongs to. Which type depends on what the entity is:
 | An instrument — `act`, `regulation`, `directive`, `decision`, `subordinate-legislation`, `agreement`, `policy`, `strategy`, `framework`, `standard`, `programme`, `data-space` | `applies-in` | its country |
 | A body or platform **of the state** — `organisation`, `platform` | `part-of` | its country |
 | A national body that is **not** part of the state (member-owned, a foundation, a private association) | `related-to` | its country |
+| A country anchor that is a member of the EU or the UN | `member-of` | `EU`, `UN` (§2.7) |
 | An EU-scoped entity | `part-of` | `EU` |
 | A UN-scoped entity | `part-of` | `UN` |
 
@@ -266,9 +267,13 @@ edge. The owner chose a dedicated type.
   the CEFTA Joint Committee), the countries an office sits in, and an organisation's
   subsidiary bodies (the Eurasian Economic Commission). Those stay `related-to` or
   `participates-in`.
-- **EU and UN, not converted:** EU membership stays `part-of` [[EU]] and UN membership
-  `participates-in` [[UN]] (§2.3 anchor edges), pending an owner decision on whether to
-  convert them too.
+- **EU and UN too** (owner decision, the same day): a country's EU membership, until then
+  `part-of` [[EU]] (27 edges), and its UN membership, until then `participates-in` [[UN]]
+  (25 edges, on the anchors created from 2026-11-29), are `member-of` as well, with the same
+  evidence and dates. On a country anchor these remain its §2.3 anchor edge; `member-of` aimed
+  at the [[EU]] region anchor is a scope edge for the site, like `part-of` was. Entities *scoped*
+  to the EU or the UN (a body, an instrument) still reach them by `part-of`: they are part of
+  the Union or the UN system, not members of it.
 
 Example: [[KE]] `member-of` [[INTL-AU]], [[INTL-COMESA]], [[INTL-IGAD]] and [[INTL-EAC]].
 The conversion of 2026-12-03 moved 239 edges from 20 organisations to 136 countries.

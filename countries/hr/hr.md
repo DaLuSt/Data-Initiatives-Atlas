@@ -34,7 +34,7 @@ related_entities:
   - HR-AZOP
   - HR-ZAKON-PROVEDBA-GDPR-2018
 relationships:
-  - type: part-of
+  - type: member-of
     target: EU
     source: fact
     evidence: "Croatia is one of the 27 member states of the European Union, having acceded on 1 July 2013; the Union's own list of EU countries records its accession date together with its Schengen and euro status (european-union.europa.eu 'EU countries'). Anchor edge under metadata/relationship-types.md §2.3: it records EU membership and asserts no more than that."

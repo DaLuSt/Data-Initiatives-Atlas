@@ -31,7 +31,7 @@ related_entities:
   - KH-LAW-STATISTICS-2015
   - UN
 relationships:
-  - type: participates-in
+  - type: member-of
     target: UN
     source: fact
     evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-11-30, lists 'Cambodia' with 'Date of Admission: 14-12-1955'. Anchor edge under metadata/relationship-types.md §2.3."

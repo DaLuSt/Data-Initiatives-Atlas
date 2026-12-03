@@ -32,7 +32,7 @@ organisations: []
 related_entities:
   - EU
 relationships:
-  - type: part-of
+  - type: member-of
     target: EU
     source: fact
     evidence: "Denmark is one of the 27 member states of the European Union, having acceded on 1 January 1973; the Union's own list of EU countries records its accession date together with its Schengen and euro status (european-union.europa.eu 'EU countries'). Anchor edge under metadata/relationship-types.md §2.3: it records EU membership and asserts no more than that."

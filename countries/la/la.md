@@ -32,7 +32,7 @@ related_entities:
   - LA-ELECTRONIC-DATA-PROTECTION-LAW-2017
   - LA-CYBERSECURITY-LAW-2025
 relationships:
-  - type: participates-in
+  - type: member-of
     target: UN
     source: fact
     evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-11-30, lists 'Lao People’s Democratic Republic' with 'Date of Admission: 14-12-1955'. Anchor edge under metadata/relationship-types.md §2.3."

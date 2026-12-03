@@ -29,7 +29,7 @@ related_entities:
   - BT-BICMA
   - BT-ICM-ACT-2018
 relationships:
-  - type: participates-in
+  - type: member-of
     target: UN
     source: fact
     evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-11-30, lists 'Bhutan' with 'Date of Admission: 21-09-1971'. Anchor edge under metadata/relationship-types.md §2.3."

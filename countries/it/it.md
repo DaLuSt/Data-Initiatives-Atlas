@@ -33,7 +33,7 @@ related_entities:
   - EU
   - INTL-COE
 relationships:
-  - type: part-of
+  - type: member-of
     target: EU
     source: fact
     evidence: "Confirmed verbatim by reading european-union.europa.eu's own 'EU countries' page directly (2026-08-25): 'Italy EU Member State since 1958, Euro area member since 1999, Schengen area member since 1997.' Corroborated independently by government.nl's own EU/EEA/EFTA/Schengen page, which lists Italy among the 27 EU member states. Anchor edge under metadata/relationship-types.md §2.3: it records EU membership and asserts no more than that."

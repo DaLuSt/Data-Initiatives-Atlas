@@ -33,7 +33,7 @@ related_entities:
   - IL-CBS
   - IL-PROTECTION-OF-PRIVACY-LAW-1981
 relationships:
-  - type: participates-in
+  - type: member-of
     target: UN
     source: fact
     evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-11-30, lists 'Israel' with 'Date of Admission: 11-05-1949'. Anchor edge under metadata/relationship-types.md §2.3."

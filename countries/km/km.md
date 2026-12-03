@@ -31,7 +31,7 @@ related_entities:
   - KM-ANRTIC
   - KM-LOI-23-024
 relationships:
-  - type: participates-in
+  - type: member-of
     target: UN
     source: fact
     evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-11-30, lists 'Comoros' with 'Date of Admission: 12-11-1975'. Anchor edge under metadata/relationship-types.md §2.3."
