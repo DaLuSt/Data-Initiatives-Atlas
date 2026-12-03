@@ -2,5 +2,5 @@ date: "2026-12-03"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   First sourced entities for Cuba (CU-ONEI) and Iran (IR-SCI): their national statistics offices from the UN Statistics Division's list, as for Israel and Libya; the offices' own sites did not answer; the DPRK has no entry on the list (#451).
-prs: []
-outcome: in-progress
+prs: [991]
+outcome: merged
