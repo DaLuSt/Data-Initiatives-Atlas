@@ -2,5 +2,5 @@ date: "2026-12-03"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   UN membership edges for the 168 country anchors that had none, from the UN's Member States page (read directly 2026-12-03) with admission dates as valid_from; all 193 UN Member States now carry member-of UN.
-prs: []
-outcome: in-progress
+prs: [989]
+outcome: merged
