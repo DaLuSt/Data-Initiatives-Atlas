@@ -30,7 +30,7 @@ organisations: []
 related_entities:
   - UN
 relationships:
-  - type: participates-in
+  - type: member-of
     target: UN
     source: fact
     evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-11-30, lists 'Iran (Islamic Republic of)' with 'Date of Admission: 24-10-1945'. Anchor edge under metadata/relationship-types.md §2.3."

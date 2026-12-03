@@ -31,7 +31,7 @@ organisations: []
 related_entities:
   - EU
 relationships:
-  - type: part-of
+  - type: member-of
     target: EU
     source: fact
     evidence: "Germany is one of the 27 member countries on the EU's own list (european-union.europa.eu, 'EU countries', read directly 2026-11-14), which gives 'EU Member State since 1958'. The earlier record said it acceded on 1 January 1958; the list gives the year only, so the day is not asserted here."

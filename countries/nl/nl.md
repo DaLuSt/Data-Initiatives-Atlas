@@ -30,7 +30,7 @@ organisations: []
 related_entities:
   - EU
 relationships:
-  - type: part-of
+  - type: member-of
     target: EU
     source: fact
     evidence: "Confirmed by reading european-union.europa.eu's own page directly (2026-08-27): 'EU Member State since 1958, Euro area member since 1999, Schengen area member since 1995.' government.nl, also read directly, describes itself as the official portal providing 'Information from the Government of the Netherlands.' ISO's OBP is confirmed genuinely bot-walled (403) elsewhere in this Atlas's re-verification work — it is a JavaScript application, not a static page. Anchor edge under metadata/relationship-types.md §2.3: it records EU membership and asserts no more than that. Added in the European country batch so that all fifty anchors carry the same membership edge."

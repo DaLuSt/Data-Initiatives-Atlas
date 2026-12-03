@@ -36,7 +36,7 @@ related_entities:
   - GR-HDPA
   - GR-LAW-4624-2019
 relationships:
-  - type: part-of
+  - type: member-of
     target: EU
     source: fact
     evidence: "Greece is one of the 27 member states of the European Union, having acceded on 1 January 1981; the Union's own list of EU countries records its accession date together with its Schengen and euro status (european-union.europa.eu 'EU countries'). Anchor edge under metadata/relationship-types.md §2.3: it records EU membership and asserts no more than that."

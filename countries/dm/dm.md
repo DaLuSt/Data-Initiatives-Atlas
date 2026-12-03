@@ -31,7 +31,7 @@ related_entities:
   - DM-NTRC
   - DM-TELECOMMUNICATIONS-ACT-2000
 relationships:
-  - type: participates-in
+  - type: member-of
     target: UN
     source: fact
     evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-11-30, lists 'Dominica' with 'Date of Admission: 18-12-1978'. Anchor edge under metadata/relationship-types.md §2.3."

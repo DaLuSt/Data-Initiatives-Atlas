@@ -403,6 +403,19 @@ class TestScopeEdges(unittest.TestCase):
             if e.get("type") == "applies-in" and self.nodes[e["target"]]["type"] in ("country", "region"):
                 self.assertTrue(e.get("anchor"), e)
 
+    def test_member_of_the_eu_is_a_scope_edge_and_member_of_a_bloc_is_not(self):
+        # metadata/relationship-types.md section 2.7: a country's EU membership is its anchor
+        # edge; membership of an organisation (the AU, ASEAN, the UN) is a substantive link.
+        eu = [e for e in self.graph["edges"] if e.get("type") == "member-of" and e["target"] == "EU"]
+        blocs = [e for e in self.graph["edges"] if e.get("type") == "member-of"
+                 and self.nodes[e["target"]]["type"] == "organisation"]
+        self.assertGreaterEqual(len(eu), 27)
+        self.assertTrue(blocs)
+        for e in eu:
+            self.assertTrue(e.get("anchor"), e)
+        for e in blocs:
+            self.assertFalse(e.get("anchor"), e)
+
     def test_a_substantive_edge_is_never_marked(self):
         for e in self.graph["edges"]:
             if e.get("type") in ("implements-requirement-from", "participates-in", "amends", "supersedes"):

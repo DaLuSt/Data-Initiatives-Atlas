@@ -32,7 +32,7 @@ related_entities:
   - TJ-STAT
   - TJ-LAW-588-2010
 relationships:
-  - type: participates-in
+  - type: member-of
     target: UN
     source: fact
     evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-11-30, lists 'Tajikistan' with 'Date of Admission: 02-03-1992'. Anchor edge under metadata/relationship-types.md §2.3."
