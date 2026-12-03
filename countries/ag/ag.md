@@ -27,7 +27,21 @@ related_entities:
   - AG-INFORMATION-COMMISSIONER
   - AG-DPA-2013
   - AG-FOIA-2004
-relationships: []
+relationships:
+  - type: member-of
+    target: INTL-CARICOM
+    source: fact
+    evidence: "caricom.org's Member States page, read directly (2026-10-23), lists as Member States Antigua and Barbuda, Bahamas, Barbados, Belize, Dominica, Grenada, Guyana, Haiti, Jamaica, Montserrat, Saint Lucia, St Kitts and Nevis, St Vincent and the Grenadines, Suriname and Trinidad and Tobago. Antigua and Barbuda is one of them. (Edge added 2026-12-03, when the country got an anchor; caricom.org did not answer that day, so the October reading is the source.)"
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: member-of
+    target: INTL-OECS
+    source: fact
+    evidence: "The OECS About page (read directly 2026-12-03): the OECS 'is now a twelve-member grouping comprising of the full Member States of Antigua and Barbuda, Commonwealth of Dominica, Grenada, Montserrat, Saint Kitts and Nevis, Saint Lucia and Saint Vincent and the Grenadines'. Antigua and Barbuda is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
 
 sources:
   - title: "Data Protection Act, 2013 (No. 10 of 2013), laws.gov.ag"

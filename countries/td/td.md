@@ -28,7 +28,21 @@ related_entities:
   - TD-LOI-007-2015
   - TD-LOI-013-2014
   - TD-ANSICE
-relationships: []
+relationships:
+  - type: member-of
+    target: INTL-AU
+    source: fact
+    evidence: "The African Union's Member States page (country profiles, read directly 2026-12-03) lists Republic of Chad (Chad) among the 55 Member States, with 'Date of joining the OAU or AU': 25 May 1963."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: member-of
+    target: INTL-CEMAC
+    source: fact
+    evidence: "CEMAC's home page (read directly 2026-12-03): 'États Membres de la CEMAC — Les six pays qui composent la Communauté Économique et Monétaire de l'Afrique Centrale: Cameroun, Centrafrique, Congo, Gabon, Guinée Equatoriale, Tchad'. Tchad is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
 
 sources:
   - title: "ARCEP Tchad, page d'accueil"

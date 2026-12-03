@@ -29,7 +29,14 @@ related_entities:
   - CO-SIC
   - CO-DECRETO-767-2022
   - CO-MINTIC
-relationships: []
+relationships:
+  - type: member-of
+    target: INTL-CAN
+    source: fact
+    evidence: "The Andean Community's Países Miembros page (read directly 2026-11-01): 'Países Miembros que conforman la Comunidad Andina (CAN). Bolivia Colombia Ecuador Perú'. Colombia is one of the four."
+    confidence: high
+    valid_from: null
+    valid_until: null
 
 sources:
   - title: "Ley Estatutaria 1581 de 2012 (Secretaría del Senado, base de datos de leyes)"

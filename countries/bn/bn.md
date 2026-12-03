@@ -28,7 +28,14 @@ related_entities:
   - BN-PDPO-2025
   - BN-AI-GOVERNANCE-GUIDE
   - BN-AITI-2030
-relationships: []
+relationships:
+  - type: member-of
+    target: INTL-ASEAN
+    source: fact
+    evidence: "ASEAN Secretariat, The ASEAN Charter (publication of January 2008 on asean.org, read directly 2026-12-03), inside cover: 'The Association of Southeast Asian Nations (ASEAN) was established on 8 August 1967. The Member States of the Association are Brunei Darussalam, Cambodia, Indonesia, Lao PDR, Malaysia, Myanmar, Philippines, Singapore, Thailand and Viet Nam.' Brunei Darussalam is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
 
 sources:
   - title: "Who We Are — Authority for Info-communications Technology Industry of Brunei Darussalam (AITI)"

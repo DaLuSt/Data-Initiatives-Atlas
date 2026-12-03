@@ -28,7 +28,14 @@ related_entities:
   - BO-AGETIC
   - BO-DS-5340
   - BO-AGENDA-DIGITAL-2030
-relationships: []
+relationships:
+  - type: member-of
+    target: INTL-CAN
+    source: fact
+    evidence: "The Andean Community's Países Miembros page (read directly 2026-11-01): 'Países Miembros que conforman la Comunidad Andina (CAN). Bolivia Colombia Ecuador Perú'. Bolivia is one of the four."
+    confidence: high
+    valid_from: null
+    valid_until: null
 
 sources:
   - title: "Normativa Nacional — AGETIC"

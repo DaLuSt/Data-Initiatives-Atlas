@@ -43,6 +43,13 @@ relationships:
     confidence: medium
     valid_from: null
     valid_until: null
+  - type: member-of
+    target: INTL-BSEC
+    source: fact
+    evidence: "bsec-organization.org's Member States page, read directly (2026-10-19), lists the Republics of Albania, Armenia, Azerbaijan, Bulgaria, Moldova, North Macedonia, Serbia and Türkiye, Georgia, the Hellenic Republic, Romania, the Russian Federation and Ukraine (13 in all). Greece is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
 
 sources:
   - title: "GR — Greece (ISO 3166-1 country code)"

@@ -49,55 +49,6 @@ related_entities:
   - ZM
 relationships:
   - type: related-to
-    target: BW
-    source: fact
-    evidence: "sadc.int's Member States page, read directly (2026-10-23), says SADC comprises 16 Member States: Angola, Botswana, Comoros, Democratic Republic of Congo, Eswatini, Lesotho, Madagascar, Malawi, Mauritius, Mozambique, Namibia, Seychelles, South Africa, United Republic of Tanzania, Zambia and Zimbabwe. Botswana is one of them."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: MW
-    source: fact
-    evidence: "sadc.int's Member States page, read directly (2026-10-23), says SADC comprises 16 Member States: Angola, Botswana, Comoros, Democratic Republic of Congo, Eswatini, Lesotho, Madagascar, Malawi, Mauritius, Mozambique, Namibia, Seychelles, South Africa, United Republic of Tanzania, Zambia and Zimbabwe. Malawi is one of them."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: MU
-    source: fact
-    evidence: "sadc.int's Member States page, read directly (2026-10-23), says SADC comprises 16 Member States: Angola, Botswana, Comoros, Democratic Republic of Congo, Eswatini, Lesotho, Madagascar, Malawi, Mauritius, Mozambique, Namibia, Seychelles, South Africa, United Republic of Tanzania, Zambia and Zimbabwe. Mauritius is one of them."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: SC
-    source: fact
-    evidence: "sadc.int's Member States page, read directly (2026-10-23), says SADC comprises 16 Member States: Angola, Botswana, Comoros, Democratic Republic of Congo, Eswatini, Lesotho, Madagascar, Malawi, Mauritius, Mozambique, Namibia, Seychelles, South Africa, United Republic of Tanzania, Zambia and Zimbabwe. Seychelles is one of them."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: ZA
-    source: fact
-    evidence: "sadc.int's Member States page, read directly (2026-10-23), says SADC comprises 16 Member States: Angola, Botswana, Comoros, Democratic Republic of Congo, Eswatini, Lesotho, Madagascar, Malawi, Mauritius, Mozambique, Namibia, Seychelles, South Africa, United Republic of Tanzania, Zambia and Zimbabwe. South Africa is one of them."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: TZ
-    source: fact
-    evidence: "sadc.int's Member States page, read directly (2026-10-23), says SADC comprises 16 Member States: Angola, Botswana, Comoros, Democratic Republic of Congo, Eswatini, Lesotho, Madagascar, Malawi, Mauritius, Mozambique, Namibia, Seychelles, South Africa, United Republic of Tanzania, Zambia and Zimbabwe. Tanzania is one of them."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: ZW
-    source: fact
-    evidence: "sadc.int's Member States page, read directly (2026-10-23), says SADC comprises 16 Member States: Angola, Botswana, Comoros, Democratic Republic of Congo, Eswatini, Lesotho, Madagascar, Malawi, Mauritius, Mozambique, Namibia, Seychelles, South Africa, United Republic of Tanzania, Zambia and Zimbabwe. Zimbabwe is one of them."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
     target: INTL-SADC-DP-MODEL-LAW-2012
     source: fact
     evidence: "The ITU's publication of the model law (read directly 2026-10-23) says it was 'adopted by the SADC Ministers responsible for Telecommunications, Postal and ICT at their meeting in Mauritius in November 2012'."
@@ -112,69 +63,6 @@ relationships:
     valid_from: null
     valid_until: null
 
-  - type: related-to
-    target: AO
-    source: fact
-    evidence: "sadc.int's Member States page (read directly 2026-12-03): SADC 'is a Regional Economic Community comprising 16 Member States; Angola, Botswana, Comoros, Democratic Republic of Congo, Eswatini, Lesotho, Madagascar, Malawi, Mauritius, Mozambique, Namibia, Seychelles, South Africa, United Republic of Tanzania, Zambia and Zimbabwe'. Angola is one of them."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: KM
-    source: fact
-    evidence: "sadc.int's Member States page (read directly 2026-12-03): SADC 'is a Regional Economic Community comprising 16 Member States; Angola, Botswana, Comoros, Democratic Republic of Congo, Eswatini, Lesotho, Madagascar, Malawi, Mauritius, Mozambique, Namibia, Seychelles, South Africa, United Republic of Tanzania, Zambia and Zimbabwe'. Comoros is one of them."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: CD
-    source: fact
-    evidence: "sadc.int's Member States page (read directly 2026-12-03): SADC 'is a Regional Economic Community comprising 16 Member States; Angola, Botswana, Comoros, Democratic Republic of Congo, Eswatini, Lesotho, Madagascar, Malawi, Mauritius, Mozambique, Namibia, Seychelles, South Africa, United Republic of Tanzania, Zambia and Zimbabwe'. The Democratic Republic of Congo is one of them."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: SZ
-    source: fact
-    evidence: "sadc.int's Member States page (read directly 2026-12-03): SADC 'is a Regional Economic Community comprising 16 Member States; Angola, Botswana, Comoros, Democratic Republic of Congo, Eswatini, Lesotho, Madagascar, Malawi, Mauritius, Mozambique, Namibia, Seychelles, South Africa, United Republic of Tanzania, Zambia and Zimbabwe'. Eswatini is one of them."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: LS
-    source: fact
-    evidence: "sadc.int's Member States page (read directly 2026-12-03): SADC 'is a Regional Economic Community comprising 16 Member States; Angola, Botswana, Comoros, Democratic Republic of Congo, Eswatini, Lesotho, Madagascar, Malawi, Mauritius, Mozambique, Namibia, Seychelles, South Africa, United Republic of Tanzania, Zambia and Zimbabwe'. Lesotho is one of them."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: MG
-    source: fact
-    evidence: "sadc.int's Member States page (read directly 2026-12-03): SADC 'is a Regional Economic Community comprising 16 Member States; Angola, Botswana, Comoros, Democratic Republic of Congo, Eswatini, Lesotho, Madagascar, Malawi, Mauritius, Mozambique, Namibia, Seychelles, South Africa, United Republic of Tanzania, Zambia and Zimbabwe'. Madagascar is one of them."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: MZ
-    source: fact
-    evidence: "sadc.int's Member States page (read directly 2026-12-03): SADC 'is a Regional Economic Community comprising 16 Member States; Angola, Botswana, Comoros, Democratic Republic of Congo, Eswatini, Lesotho, Madagascar, Malawi, Mauritius, Mozambique, Namibia, Seychelles, South Africa, United Republic of Tanzania, Zambia and Zimbabwe'. Mozambique is one of them."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: NA
-    source: fact
-    evidence: "sadc.int's Member States page (read directly 2026-12-03): SADC 'is a Regional Economic Community comprising 16 Member States; Angola, Botswana, Comoros, Democratic Republic of Congo, Eswatini, Lesotho, Madagascar, Malawi, Mauritius, Mozambique, Namibia, Seychelles, South Africa, United Republic of Tanzania, Zambia and Zimbabwe'. Namibia is one of them."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: ZM
-    source: fact
-    evidence: "sadc.int's Member States page (read directly 2026-12-03): SADC 'is a Regional Economic Community comprising 16 Member States; Angola, Botswana, Comoros, Democratic Republic of Congo, Eswatini, Lesotho, Madagascar, Malawi, Mauritius, Mozambique, Namibia, Seychelles, South Africa, United Republic of Tanzania, Zambia and Zimbabwe'. Zambia is one of them."
-    confidence: high
-    valid_from: null
-    valid_until: null
 sources:
   - title: "SADC Member States"
     url: "https://www.sadc.int/member-states"
@@ -200,7 +88,7 @@ Sixteen Member States, of which seven have a country anchor (Botswana, Malawi, M
 
 ## Relationships
 
-`related-to` all sixteen Member States (the nine without an anchor in October were added 2026-12-03, roadmap #539, from a re-read of the Member States page), the model law and the 2001 declaration.
+All sixteen Member States are `member-of` it (the nine without an anchor in October were added 2026-12-03, roadmap #539, from a re-read of the Member States page) It is `related-to` the model law and the 2001 declaration.
 
 ## Sources
 

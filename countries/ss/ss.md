@@ -26,7 +26,21 @@ organisations: []
 related_entities:
   - SS-NCA
   - SS-NATIONAL-COMMUNICATION-ACT-2012
-relationships: []
+relationships:
+  - type: member-of
+    target: INTL-AU
+    source: fact
+    evidence: "The African Union's Member States page (country profiles, read directly 2026-12-03) lists Republic of South Sudan (South Sudan) among the 55 Member States, with 'Date of joining the OAU or AU': 27 July 2011."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: member-of
+    target: INTL-IGAD
+    source: fact
+    evidence: "IGAD's About page, The History (read directly 2026-12-03): the founders 'Djibouti, Ethiopia, Kenya, Somalia, Sudan and Uganda' set up the body through the United Nations; 'Eritrea became the seventh member after attaining independence in 1993 and in 2011 South Sudan joined IGAD as the eighth'. South Sudan joined in 2011."
+    confidence: high
+    valid_from: null
+    valid_until: null
 
 sources:
   - title: "National Communication Authority — home page"

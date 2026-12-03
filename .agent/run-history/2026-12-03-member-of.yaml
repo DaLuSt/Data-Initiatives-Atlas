@@ -1,0 +1,6 @@
+date: "2026-12-03"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  New relationship type member-of (schema 1.1.0, owner decision 2026-12-03, #539): 239 country-to-bloc membership edges moved from 20 organisations' files (as related-to) to 136 country files (as member-of), with relationship-types.md section 2.7 and the README list; CEMAC's duplicate source removed.
+prs: []
+outcome: in-progress

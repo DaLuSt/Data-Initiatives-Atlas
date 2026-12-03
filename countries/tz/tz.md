@@ -27,7 +27,28 @@ organisations: []
 related_entities:
   - TZ-PDPA-2022
   - TZ-PDPC
-relationships: []
+relationships:
+  - type: member-of
+    target: INTL-AU
+    source: fact
+    evidence: "The African Union's Member States page (country profiles, read directly 2026-12-03) lists United Republic of Tanzania (Tanzania) among the 55 Member States, with 'Date of joining the OAU or AU': 25 May 1963."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: member-of
+    target: INTL-EAC
+    source: fact
+    evidence: "The EAC home page (read 2026-11-01 through the fetch tool, a summary of the page): the EAC's eight Partner States are Burundi, DR Congo, Kenya, Rwanda, Somalia, South Sudan, Uganda and Tanzania. Tanzania is one of them."
+    confidence: medium
+    valid_from: null
+    valid_until: null
+  - type: member-of
+    target: INTL-SADC
+    source: fact
+    evidence: "sadc.int's Member States page, read directly (2026-10-23), says SADC comprises 16 Member States: Angola, Botswana, Comoros, Democratic Republic of Congo, Eswatini, Lesotho, Madagascar, Malawi, Mauritius, Mozambique, Namibia, Seychelles, South Africa, United Republic of Tanzania, Zambia and Zimbabwe. Tanzania is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
 
 sources:
   - title: "The Personal Data Protection Act, Chapter 44 (Act No. 11 of 2022), Official English Version, GN 395B of 13 June 2023"

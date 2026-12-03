@@ -43,63 +43,7 @@ related_entities:
   - UG
   - ER
   - SS
-relationships:
-  - type: related-to
-    target: DJ
-    source: fact
-    evidence: "IGAD's About page, The History (read directly 2026-12-03): the founders 'Djibouti, Ethiopia, Kenya, Somalia, Sudan and Uganda' set up the body through the United Nations; 'Eritrea became the seventh member after attaining independence in 1993 and in 2011 South Sudan joined IGAD as the eighth'. Djibouti is a founding member."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: ET
-    source: fact
-    evidence: "IGAD's About page, The History (read directly 2026-12-03): the founders 'Djibouti, Ethiopia, Kenya, Somalia, Sudan and Uganda' set up the body through the United Nations; 'Eritrea became the seventh member after attaining independence in 1993 and in 2011 South Sudan joined IGAD as the eighth'. Ethiopia is a founding member."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: KE
-    source: fact
-    evidence: "IGAD's About page, The History (read directly 2026-12-03): the founders 'Djibouti, Ethiopia, Kenya, Somalia, Sudan and Uganda' set up the body through the United Nations; 'Eritrea became the seventh member after attaining independence in 1993 and in 2011 South Sudan joined IGAD as the eighth'. Kenya is a founding member."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: SO
-    source: fact
-    evidence: "IGAD's About page, The History (read directly 2026-12-03): the founders 'Djibouti, Ethiopia, Kenya, Somalia, Sudan and Uganda' set up the body through the United Nations; 'Eritrea became the seventh member after attaining independence in 1993 and in 2011 South Sudan joined IGAD as the eighth'. Somalia is a founding member."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: SD
-    source: fact
-    evidence: "IGAD's About page, The History (read directly 2026-12-03): the founders 'Djibouti, Ethiopia, Kenya, Somalia, Sudan and Uganda' set up the body through the United Nations; 'Eritrea became the seventh member after attaining independence in 1993 and in 2011 South Sudan joined IGAD as the eighth'. Sudan is a founding member."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: UG
-    source: fact
-    evidence: "IGAD's About page, The History (read directly 2026-12-03): the founders 'Djibouti, Ethiopia, Kenya, Somalia, Sudan and Uganda' set up the body through the United Nations; 'Eritrea became the seventh member after attaining independence in 1993 and in 2011 South Sudan joined IGAD as the eighth'. Uganda is a founding member."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: ER
-    source: fact
-    evidence: "IGAD's About page, The History (read directly 2026-12-03): the founders 'Djibouti, Ethiopia, Kenya, Somalia, Sudan and Uganda' set up the body through the United Nations; 'Eritrea became the seventh member after attaining independence in 1993 and in 2011 South Sudan joined IGAD as the eighth'. Eritrea joined after 1993."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: SS
-    source: fact
-    evidence: "IGAD's About page, The History (read directly 2026-12-03): the founders 'Djibouti, Ethiopia, Kenya, Somalia, Sudan and Uganda' set up the body through the United Nations; 'Eritrea became the seventh member after attaining independence in 1993 and in 2011 South Sudan joined IGAD as the eighth'. South Sudan joined in 2011."
-    confidence: high
-    valid_from: null
-    valid_until: null
+relationships: []
 
 sources:
   - title: "IGAD home page"
@@ -132,4 +76,4 @@ sources:
 
 ## Relationships
 
-Runs [[INTL-IGAD-HDMI]] and is developing [[INTL-IGAD-AI-FRAMEWORK]]. `related-to` its eight Member States (added 2026-12-03, roadmap #539, from the History page: six founders, Eritrea after independence in 1993, South Sudan in 2011).
+Runs [[INTL-IGAD-HDMI]] and is developing [[INTL-IGAD-AI-FRAMEWORK]]. Its eight Member States are `member-of` it (added 2026-12-03, roadmap #539, from the History page: six founders, Eritrea after independence in 1993, South Sudan in 2011).

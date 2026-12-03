@@ -39,6 +39,13 @@ relationships:
     confidence: high
     valid_from: 1992-03-02
     valid_until: null
+  - type: member-of
+    target: INTL-SCO
+    source: fact
+    evidence: "The SCO's 'About' page (read directly 2026-12-03): 'Today, the SCO comprises: — 10 member states – the Republic of Belarus, the Republic of India, the Islamic Republic of Iran, the Republic of Kazakhstan, the People’s Republic of China, the Kyrgyz Republic, the Islamic Republic of Pakistan, the Russian Federation, the Republic of Tajikistan, and the Republic of Uzbekistan'. Tajikistan (a founder) is a member state."
+    confidence: high
+    valid_from: null
+    valid_until: null
 
 sources:
   - title: "Member States — United Nations"

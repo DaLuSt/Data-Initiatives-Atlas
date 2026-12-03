@@ -39,6 +39,27 @@ relationships:
     confidence: high
     valid_from: 1996-02-28
     valid_until: 2022-03-16
+  - type: member-of
+    target: INTL-BSEC
+    source: fact
+    evidence: "bsec-organization.org's Member States page, read directly (2026-10-19), lists the Republics of Albania, Armenia, Azerbaijan, Bulgaria, Moldova, North Macedonia, Serbia and Türkiye, Georgia, the Hellenic Republic, Romania, the Russian Federation and Ukraine (13 in all). Russia is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: member-of
+    target: INTL-EAEU
+    source: fact
+    evidence: "eaeunion.org's home page, read directly (2026-10-14): 'The Member-States of the Eurasian Economic Union are the Republic of Armenia, the Republic of Belarus, the Republic of Kazakhstan, the Kyrgyz Republic and the Russian Federation.' Russia is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: member-of
+    target: INTL-SCO
+    source: fact
+    evidence: "The SCO's 'About' page (read directly 2026-10-23): on 15 June 2001 'the heads of the above six countries adopted a historical decision to establish the Shanghai Cooperation Organisation' (Kazakhstan, China, the Kyrgyz Republic, Russia, Tajikistan and, since 2000, Uzbekistan). Russia is one of the six founders; the page says there are now ten member states without naming them in the passage read."
+    confidence: high
+    valid_from: null
+    valid_until: null
 
 sources:
   - title: "Committee of Ministers decides Russia ceases to be a member of the Council of Europe"

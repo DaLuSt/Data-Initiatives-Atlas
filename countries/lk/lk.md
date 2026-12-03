@@ -29,7 +29,14 @@ organisations: []
 related_entities:
   - LK-DPA
   - LK-PDPA-2022
-relationships: []
+relationships:
+  - type: member-of
+    target: INTL-BIMSTEC
+    source: fact
+    evidence: "BIMSTEC's Member States page (read directly 2026-11-01) lists Bangladesh, Bhutan, India, Myanmar, Nepal, Sri Lanka and Thailand. Sri Lanka is one of the seven."
+    confidence: high
+    valid_from: null
+    valid_until: null
 
 sources:
   - title: "Data Protection Authority, Sri Lanka — home"

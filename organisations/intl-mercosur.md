@@ -40,34 +40,6 @@ related_entities:
   - BO
 relationships:
   - type: related-to
-    target: AR
-    source: fact
-    evidence: "MERCOSUR's SGT N° 13 minutes of 22 May 2026, read directly (2026-10-23), record the delegations of Argentina, Brazil, Paraguay and Uruguay as members and Bolivia taking part 'de conformidad con lo establecido en la Decisión CMC N° 20/19'. Argentina is one of the four."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: BR
-    source: fact
-    evidence: "MERCOSUR's SGT N° 13 minutes of 22 May 2026, read directly (2026-10-23), record the delegations of Argentina, Brazil, Paraguay and Uruguay as members and Bolivia taking part 'de conformidad con lo establecido en la Decisión CMC N° 20/19'. Brazil is one of the four."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: PY
-    source: fact
-    evidence: "MERCOSUR's SGT N° 13 minutes of 22 May 2026, read directly (2026-10-23), record the delegations of Argentina, Brazil, Paraguay and Uruguay as members and Bolivia taking part 'de conformidad con lo establecido en la Decisión CMC N° 20/19'. Paraguay is one of the four."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: UY
-    source: fact
-    evidence: "MERCOSUR's SGT N° 13 minutes of 22 May 2026, read directly (2026-10-23), record the delegations of Argentina, Brazil, Paraguay and Uruguay as members and Bolivia taking part 'de conformidad con lo establecido en la Decisión CMC N° 20/19'. Uruguay is one of the four."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
     target: BO
     source: fact
     evidence: "MERCOSUR's SGT N° 13 minutes of 22 May 2026, read directly (2026-10-23), record the delegations of Argentina, Brazil, Paraguay and Uruguay as members and Bolivia taking part 'de conformidad con lo establecido en la Decisión CMC N° 20/19'. Bolivia takes part under that decision; the minutes do not say what its status in MERCOSUR is."
@@ -110,7 +82,7 @@ Four States Parties sign the e-commerce agreement and send delegations to the su
 
 ## Relationships
 
-`related-to` the four States Parties and Bolivia (which has an anchor), the subgroup and the agreement.
+The four States Parties are `member-of` it; `related-to` Bolivia (taking part under a CMC decision, not listed as a full member), the subgroup and the agreement.
 
 ## Sources
 

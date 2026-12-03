@@ -50,34 +50,6 @@ relationships:
     confidence: high
     valid_from: null
     valid_until: null
-  - type: related-to
-    target: BO
-    source: fact
-    evidence: "The Andean Community's Países Miembros page (read directly 2026-11-01): 'Países Miembros que conforman la Comunidad Andina (CAN). Bolivia Colombia Ecuador Perú'. Bolivia is one of the four."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: CO
-    source: fact
-    evidence: "The Andean Community's Países Miembros page (read directly 2026-11-01): 'Países Miembros que conforman la Comunidad Andina (CAN). Bolivia Colombia Ecuador Perú'. Colombia is one of the four."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: EC
-    source: fact
-    evidence: "The Andean Community's Países Miembros page (read directly 2026-11-01): 'Países Miembros que conforman la Comunidad Andina (CAN). Bolivia Colombia Ecuador Perú'. Ecuador is one of the four."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: PE
-    source: fact
-    evidence: "The Andean Community's Países Miembros page (read directly 2026-11-01): 'Países Miembros que conforman la Comunidad Andina (CAN). Bolivia Colombia Ecuador Perú'. Peru is one of the four."
-    confidence: high
-    valid_from: null
-    valid_until: null
 
 sources:
   - title: "La Comunidad Andina"
@@ -102,4 +74,4 @@ sources:
 
 ## Relationships
 
-Governed by [[INTL-CARTAGENA-AGREEMENT]]; executive organ [[INTL-CAN-SG]]; statistics function [[INTL-CAN-STATISTICS]]. Members: [[BO]], [[CO]], [[EC]], [[PE]]. Its Commission's Decisions [[INTL-CAN-DEC-897]] and [[INTL-CAN-DEC-969]] are `related-to` it.
+Governed by [[INTL-CARTAGENA-AGREEMENT]]; executive organ [[INTL-CAN-SG]]; statistics function [[INTL-CAN-STATISTICS]]. Members ([[BO]], [[CO]], [[EC]], [[PE]]) are `member-of` it. Its Commission's Decisions [[INTL-CAN-DEC-897]] and [[INTL-CAN-DEC-969]] are `related-to` it.

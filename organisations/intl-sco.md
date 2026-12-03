@@ -48,34 +48,6 @@ related_entities:
   - UZ
 relationships:
   - type: related-to
-    target: CN
-    source: fact
-    evidence: "The SCO's 'About' page (read directly 2026-10-23): on 15 June 2001 'the heads of the above six countries adopted a historical decision to establish the Shanghai Cooperation Organisation' (Kazakhstan, China, the Kyrgyz Republic, Russia, Tajikistan and, since 2000, Uzbekistan). China is one of the six founders; the page says there are now ten member states without naming them in the passage read."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: KG
-    source: fact
-    evidence: "The SCO's 'About' page (read directly 2026-10-23): on 15 June 2001 'the heads of the above six countries adopted a historical decision to establish the Shanghai Cooperation Organisation' (Kazakhstan, China, the Kyrgyz Republic, Russia, Tajikistan and, since 2000, Uzbekistan). Kyrgyzstan is one of the six founders; the page says there are now ten member states without naming them in the passage read."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: RU
-    source: fact
-    evidence: "The SCO's 'About' page (read directly 2026-10-23): on 15 June 2001 'the heads of the above six countries adopted a historical decision to establish the Shanghai Cooperation Organisation' (Kazakhstan, China, the Kyrgyz Republic, Russia, Tajikistan and, since 2000, Uzbekistan). Russia is one of the six founders; the page says there are now ten member states without naming them in the passage read."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: UZ
-    source: fact
-    evidence: "The SCO's 'About' page (read directly 2026-10-23): on 15 June 2001 'the heads of the above six countries adopted a historical decision to establish the Shanghai Cooperation Organisation' (Kazakhstan, China, the Kyrgyz Republic, Russia, Tajikistan and, since 2000, Uzbekistan). Uzbekistan is one of the six founders; the page says there are now ten member states without naming them in the passage read."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
     target: INTL-SCO-EXPERT-GROUP-IIS
     source: fact
     evidence: "The SCO's news item of 26 January 2018 (read directly 2026-10-23): the Expert Group on International Information Security 'was created and operates in accordance with the decision of the SCO Heads of States Council dated 15 June 2006'."
@@ -90,48 +62,6 @@ relationships:
     valid_from: null
     valid_until: null
 
-  - type: related-to
-    target: BY
-    source: fact
-    evidence: "The SCO's 'About' page (read directly 2026-12-03): 'Today, the SCO comprises: — 10 member states – the Republic of Belarus, the Republic of India, the Islamic Republic of Iran, the Republic of Kazakhstan, the People’s Republic of China, the Kyrgyz Republic, the Islamic Republic of Pakistan, the Russian Federation, the Republic of Tajikistan, and the Republic of Uzbekistan'. Belarus (joined 2024) is a member state."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: IN
-    source: fact
-    evidence: "The SCO's 'About' page (read directly 2026-12-03): 'Today, the SCO comprises: — 10 member states – the Republic of Belarus, the Republic of India, the Islamic Republic of Iran, the Republic of Kazakhstan, the People’s Republic of China, the Kyrgyz Republic, the Islamic Republic of Pakistan, the Russian Federation, the Republic of Tajikistan, and the Republic of Uzbekistan'. India (full member since 2017) is a member state."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: IR
-    source: fact
-    evidence: "The SCO's 'About' page (read directly 2026-12-03): 'Today, the SCO comprises: — 10 member states – the Republic of Belarus, the Republic of India, the Islamic Republic of Iran, the Republic of Kazakhstan, the People’s Republic of China, the Kyrgyz Republic, the Islamic Republic of Pakistan, the Russian Federation, the Republic of Tajikistan, and the Republic of Uzbekistan'. Iran is a member state."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: KZ
-    source: fact
-    evidence: "The SCO's 'About' page (read directly 2026-12-03): 'Today, the SCO comprises: — 10 member states – the Republic of Belarus, the Republic of India, the Islamic Republic of Iran, the Republic of Kazakhstan, the People’s Republic of China, the Kyrgyz Republic, the Islamic Republic of Pakistan, the Russian Federation, the Republic of Tajikistan, and the Republic of Uzbekistan'. Kazakhstan (a founder) is a member state."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: PK
-    source: fact
-    evidence: "The SCO's 'About' page (read directly 2026-12-03): 'Today, the SCO comprises: — 10 member states – the Republic of Belarus, the Republic of India, the Islamic Republic of Iran, the Republic of Kazakhstan, the People’s Republic of China, the Kyrgyz Republic, the Islamic Republic of Pakistan, the Russian Federation, the Republic of Tajikistan, and the Republic of Uzbekistan'. Pakistan (full member since 2017) is a member state."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: TJ
-    source: fact
-    evidence: "The SCO's 'About' page (read directly 2026-12-03): 'Today, the SCO comprises: — 10 member states – the Republic of Belarus, the Republic of India, the Islamic Republic of Iran, the Republic of Kazakhstan, the People’s Republic of China, the Kyrgyz Republic, the Islamic Republic of Pakistan, the Russian Federation, the Republic of Tajikistan, and the Republic of Uzbekistan'. Tajikistan (a founder) is a member state."
-    confidence: high
-    valid_from: null
-    valid_until: null
 sources:
   - title: "About Shanghai Cooperation Organisation"
     url: "https://eng.sectsco.org/20170110/192193.html"
@@ -159,7 +89,7 @@ sources:
 
 ## Relationships
 
-`related-to` its ten member states, the expert group and the 2009 agreement; maintains [[INTL-SCO-DATA-CENTRES-AI-CONCEPT-2026]].
+Its ten member states are `member-of` it; `related-to` the expert group and the 2009 agreement; maintains [[INTL-SCO-DATA-CENTRES-AI-CONCEPT-2026]].
 
 ## Sources
 

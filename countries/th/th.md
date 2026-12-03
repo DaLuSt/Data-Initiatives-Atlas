@@ -26,7 +26,21 @@ organisations: []
 related_entities:
   - TH-ETDA
   - TH-ETA-2001
-relationships: []
+relationships:
+  - type: member-of
+    target: INTL-ASEAN
+    source: fact
+    evidence: "ASEAN Secretariat, The ASEAN Charter (publication of January 2008 on asean.org, read directly 2026-12-03), inside cover: 'The Association of Southeast Asian Nations (ASEAN) was established on 8 August 1967. The Member States of the Association are Brunei Darussalam, Cambodia, Indonesia, Lao PDR, Malaysia, Myanmar, Philippines, Singapore, Thailand and Viet Nam.' Thailand is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: member-of
+    target: INTL-BIMSTEC
+    source: fact
+    evidence: "The BIMSTEC Charter (signed scan on bimstec.org, page 1 read 2026-12-03), preamble: 'We, the peoples of the Member States ... represented by the Heads of State or Government of the People’s Republic of Bangladesh, Kingdom of Bhutan, the Republic of India, the Republic of the Union of Myanmar, Nepal, the Democratic Socialist Republic of Sri Lanka, and the Kingdom of Thailand'. Thailand is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
 
 sources:
   - title: "ETDA Background — Electronic Transactions Development Agency"

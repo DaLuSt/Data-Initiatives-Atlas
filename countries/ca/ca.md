@@ -29,7 +29,14 @@ related_entities:
   - CA-PIPEDA
   - CA-PRIVACY-ACT
   - CA-DIRECTIVE-OPEN-GOV
-relationships: []
+relationships:
+  - type: member-of
+    target: INTL-GLOBAL-CBPR-FORUM
+    source: fact
+    evidence: "The Forum's Members & Associates page (read directly 2026-10-23) lists Canada as a Member; its About page says it was established in 2022 by Australia, Canada, Japan, the Republic of Korea, Mexico, the Philippines, Singapore, Chinese Taipei and the United States."
+    confidence: high
+    valid_from: null
+    valid_until: null
 
 sources:
   - title: "Personal Information Protection and Electronic Documents Act (S.C. 2000, c. 5) — Justice Laws Website"

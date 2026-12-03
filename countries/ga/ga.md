@@ -30,7 +30,21 @@ organisations: []
 related_entities:
   - GA-LOI-025-2023
   - GA-APDPVP
-relationships: []
+relationships:
+  - type: member-of
+    target: INTL-AU
+    source: fact
+    evidence: "The African Union's Member States page (country profiles, read directly 2026-12-03) lists Gabonese Republic (Gabon) among the 55 Member States, with 'Date of joining the OAU or AU': 25 May 1963."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: member-of
+    target: INTL-CEMAC
+    source: fact
+    evidence: "CEMAC's home page (read directly 2026-10-23): 'Les six pays qui composent la Communauté Économique et Monétaire de l'Afrique Centrale: Cameroun, Centrafrique, Congo, Gabon, Guinée Equatoriale, Tchad'. Gabon is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
 
 sources:
   - title: "Journal officiel de la République gabonaise, n° 218 Bis du 15 juillet 2023 — loi n° 025/2023 du 12 juillet 2023 (copie hébergée par l'AFAPDP)"

@@ -25,7 +25,21 @@ domains: []
 organisations: []
 related_entities:
   - KZ-MAIDD
-relationships: []
+relationships:
+  - type: member-of
+    target: INTL-EAEU
+    source: fact
+    evidence: "eaeunion.org's home page, read directly (2026-10-14): 'The Member-States of the Eurasian Economic Union are the Republic of Armenia, the Republic of Belarus, the Republic of Kazakhstan, the Kyrgyz Republic and the Russian Federation.' Kazakhstan is one of them; the edge was added 2026-12-03, when Kazakhstan had a country anchor."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: member-of
+    target: INTL-SCO
+    source: fact
+    evidence: "The SCO's 'About' page (read directly 2026-12-03): 'Today, the SCO comprises: — 10 member states – the Republic of Belarus, the Republic of India, the Islamic Republic of Iran, the Republic of Kazakhstan, the People’s Republic of China, the Kyrgyz Republic, the Islamic Republic of Pakistan, the Russian Federation, the Republic of Tajikistan, and the Republic of Uzbekistan'. Kazakhstan (a founder) is a member state."
+    confidence: high
+    valid_from: null
+    valid_until: null
 
 sources:
   - title: "About the Ministry (Kazakh) — Ministry of Artificial Intelligence and Digital Development, gov.kz"

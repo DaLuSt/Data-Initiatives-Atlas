@@ -26,7 +26,14 @@ organisations: []
 related_entities:
   - ST-AGER
   - ST-LEI-3-2004
-relationships: []
+relationships:
+  - type: member-of
+    target: INTL-AU
+    source: fact
+    evidence: "The African Union's Member States page (country profiles, read directly 2026-12-03) lists Democratic Republic of São Tomé and Príncipe (São Tomé and Príncipe) among the 55 Member States, with 'Date of joining the OAU or AU': 18 July 1975."
+    confidence: high
+    valid_from: null
+    valid_until: null
 
 sources:
   - title: "AGER (Autoridade Geral de Regulação), São Tomé e Príncipe, página inicial"

@@ -27,7 +27,21 @@ related_entities:
   - MZ-INCM
   - MZ-TELECOM-LAW-4-2016
   - MZ-CYBERSECURITY-LAW-13-2026
-relationships: []
+relationships:
+  - type: member-of
+    target: INTL-AU
+    source: fact
+    evidence: "The African Union's Member States page (country profiles, read directly 2026-12-03) lists Republic of Mozambique (Mozambique) among the 55 Member States, with 'Date of joining the OAU or AU': 18 July 1975."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: member-of
+    target: INTL-SADC
+    source: fact
+    evidence: "sadc.int's Member States page (read directly 2026-12-03): SADC 'is a Regional Economic Community comprising 16 Member States; Angola, Botswana, Comoros, Democratic Republic of Congo, Eswatini, Lesotho, Madagascar, Malawi, Mauritius, Mozambique, Namibia, Seychelles, South Africa, United Republic of Tanzania, Zambia and Zimbabwe'. Mozambique is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
 
 sources:
   - title: "INCM - Autoridade Reguladora das Comunicações, home page"

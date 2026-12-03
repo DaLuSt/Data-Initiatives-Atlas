@@ -1,9 +1,9 @@
 # In-flight task tracker. Read alongside .agent/state.yaml at the start
-# of every session. `status: queued
+# of every session. `status: in_progress
 
 task: "Owner decisions of 2026-12-03 (roadmap #539): a member-of relationship type, and an anchor for the Sahrawi Arab Democratic Republic"
-branch: null
-started: null
+branch: "claude/member-of (step 1); step 2 not started"
+started: "2026-12-03"
 description: >
   1. Add a dedicated `member-of` relationship type (country -> bloc or organisation it is a
   Member State of): metadata/relationship-types.md, the validator's vocabulary, the site legend
@@ -18,7 +18,7 @@ description: >
   since 22 February 1982 (AU country-profiles page, read 2026-12-03), which has no ISO 3166-1
   or UN M49 code: an exception like XK for Kosovo (metadata/ontology.md, and NOT_IN_M49 in
   tools/test_m49_regions.py). Then link it to INTL-AU and drop the "not linked" note there.
-next_step: "Read metadata/relationship-types.md and metadata/versioning.md; draft the member-of definition and the schema bump."
+next_step: "Step 1 done (member-of, schema 1.1.0, 239 edges moved to 136 country files; relationship-types.md §2.7). Next: step 2, the Sahrawi Arab Democratic Republic anchor."
 
 notes: >
   Queued by the 2026-12-03 session at the end of its hour; the owner chose these options in

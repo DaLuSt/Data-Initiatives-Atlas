@@ -37,6 +37,13 @@ relationships:
     confidence: medium
     valid_from: null
     valid_until: null
+  - type: member-of
+    target: INTL-SPC
+    source: fact
+    evidence: "The Pacific Community's members page (read directly 2026-11-01) lists France among its 27 members."
+    confidence: high
+    valid_from: null
+    valid_until: null
 
 sources:
   - title: "EU countries"

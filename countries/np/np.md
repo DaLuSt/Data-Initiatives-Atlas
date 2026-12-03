@@ -28,7 +28,14 @@ domains: []
 organisations: []
 related_entities:
   - NP-PRIVACY-ACT
-relationships: []
+relationships:
+  - type: member-of
+    target: INTL-BIMSTEC
+    source: fact
+    evidence: "BIMSTEC's Member States page (read directly 2026-11-01) lists Bangladesh, Bhutan, India, Myanmar, Nepal, Sri Lanka and Thailand. Nepal is one of the seven."
+    confidence: high
+    valid_from: null
+    valid_until: null
 
 sources:
   - title: "The Privacy Act, 2075 (2018) — English text (Act Number 14 of the year 2075)"

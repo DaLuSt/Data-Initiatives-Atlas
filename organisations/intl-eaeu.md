@@ -39,34 +39,6 @@ related_entities:
   - RU
   - KZ
 relationships:
-  - type: related-to
-    target: AM
-    source: fact
-    evidence: "eaeunion.org's home page, read directly (2026-10-14): 'The Member-States of the Eurasian Economic Union are the Republic of Armenia, the Republic of Belarus, the Republic of Kazakhstan, the Kyrgyz Republic and the Russian Federation.' Armenia is one of them."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: BY
-    source: fact
-    evidence: "eaeunion.org's home page, read directly (2026-10-14): 'The Member-States of the Eurasian Economic Union are the Republic of Armenia, the Republic of Belarus, the Republic of Kazakhstan, the Kyrgyz Republic and the Russian Federation.' Belarus is one of them."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: KG
-    source: fact
-    evidence: "eaeunion.org's home page, read directly (2026-10-14): 'The Member-States of the Eurasian Economic Union are the Republic of Armenia, the Republic of Belarus, the Republic of Kazakhstan, the Kyrgyz Republic and the Russian Federation.' Kyrgyzstan is one of them."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: RU
-    source: fact
-    evidence: "eaeunion.org's home page, read directly (2026-10-14): 'The Member-States of the Eurasian Economic Union are the Republic of Armenia, the Republic of Belarus, the Republic of Kazakhstan, the Kyrgyz Republic and the Russian Federation.' Russia is one of them."
-    confidence: high
-    valid_from: null
-    valid_until: null
   - type: governed-by
     target: INTL-EAEU-TREATY
     source: fact
@@ -75,13 +47,6 @@ relationships:
     valid_from: null
     valid_until: null
 
-  - type: related-to
-    target: KZ
-    source: fact
-    evidence: "eaeunion.org's home page, read directly (2026-10-14): 'The Member-States of the Eurasian Economic Union are the Republic of Armenia, the Republic of Belarus, the Republic of Kazakhstan, the Kyrgyz Republic and the Russian Federation.' Kazakhstan is one of them; the edge was added 2026-12-03, when Kazakhstan had a country anchor."
-    confidence: high
-    valid_from: null
-    valid_until: null
 sources:
   - title: "Eurasian Economic Union — home page"
     url: "https://eaeunion.org/?lang=en"
@@ -103,7 +68,7 @@ Digital trade and e-signature rules, read through the Commission: [[INTL-EEC-EDS
 
 ## Relationships
 
-`related-to` all five Member States (Kazakhstan added 2026-12-03); `governed-by` [[INTL-EAEU-TREATY]].
+All five Member States are `member-of` it (Kazakhstan added 2026-12-03); `governed-by` [[INTL-EAEU-TREATY]].
 
 ## Sources
 

@@ -38,35 +38,7 @@ related_entities:
   - SO
   - TZ
   - UG
-relationships:
-  - type: related-to
-    target: KE
-    source: fact
-    evidence: "The EAC home page (read 2026-11-01 through the fetch tool, a summary of the page): the EAC's eight Partner States are Burundi, DR Congo, Kenya, Rwanda, Somalia, South Sudan, Uganda and Tanzania. Kenya is one of them."
-    confidence: medium
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: SO
-    source: fact
-    evidence: "The EAC home page (read 2026-11-01 through the fetch tool, a summary of the page): the EAC's eight Partner States are Burundi, DR Congo, Kenya, Rwanda, Somalia, South Sudan, Uganda and Tanzania. Somalia is one of them."
-    confidence: medium
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: TZ
-    source: fact
-    evidence: "The EAC home page (read 2026-11-01 through the fetch tool, a summary of the page): the EAC's eight Partner States are Burundi, DR Congo, Kenya, Rwanda, Somalia, South Sudan, Uganda and Tanzania. Tanzania is one of them."
-    confidence: medium
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: UG
-    source: fact
-    evidence: "The EAC home page (read 2026-11-01 through the fetch tool, a summary of the page): the EAC's eight Partner States are Burundi, DR Congo, Kenya, Rwanda, Somalia, South Sudan, Uganda and Tanzania. Uganda is one of them."
-    confidence: medium
-    valid_from: null
-    valid_until: null
+relationships: []
 
 sources:
   - title: "East African Community — home page"
@@ -82,4 +54,4 @@ sources:
 
 ## Relationships
 
-Runs [[INTL-EARDIP]] and [[INTL-EAC-OPEN-DATA]]; adopted [[INTL-EAC-AI-STRATEGY]] and [[INTL-EAC-DIGITAL-TRANSFORMATION-STRATEGY]]. Partner States with anchors: [[KE]], [[SO]], [[TZ]], [[UG]].
+Runs [[INTL-EARDIP]] and [[INTL-EAC-OPEN-DATA]]; adopted [[INTL-EAC-AI-STRATEGY]] and [[INTL-EAC-DIGITAL-TRANSFORMATION-STRATEGY]]. Partner States with anchors, each `member-of` it: [[KE]], [[SO]], [[TZ]], [[UG]].

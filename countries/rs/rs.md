@@ -41,6 +41,13 @@ relationships:
     confidence: high
     valid_from: 2003-04-03
     valid_until: null
+  - type: member-of
+    target: INTL-BSEC
+    source: fact
+    evidence: "bsec-organization.org's Member States page, read directly (2026-10-19), lists the Republics of Albania, Armenia, Azerbaijan, Bulgaria, Moldova, North Macedonia, Serbia and Türkiye, Georgia, the Hellenic Republic, Romania, the Russian Federation and Ukraine (13 in all). Serbia is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
 
 sources:
   - title: "Map of the Council of Europe 46 member states (2024)"

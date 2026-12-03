@@ -28,7 +28,21 @@ related_entities:
   - NZ-OPC
   - NZ-PRIVACY-ACT-2020
   - NZ-PRIVACY-AMENDMENT-ACT-2025
-relationships: []
+relationships:
+  - type: member-of
+    target: INTL-PIF
+    source: fact
+    evidence: "The Forum's 'About us' page (read directly 2026-10-23): 'Founded in 1971, it comprises 18 members: Australia, Cook Islands, Federated States of Micronesia, Fiji, French Polynesia, Kiribati, Naoero, New Caledonia, New Zealand, Niue, Palau, Papua New Guinea, Republic of Marshall Islands, Samoa, Solomon Islands, Tonga, Tuvalu, and Vanuatu.' New Zealand is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: member-of
+    target: INTL-SPC
+    source: fact
+    evidence: "The Pacific Community's members page (read directly 2026-11-01) lists New Zealand among its 27 members."
+    confidence: high
+    valid_from: null
+    valid_until: null
 
 sources:
   - title: "Who we are — Office of the Privacy Commissioner"
