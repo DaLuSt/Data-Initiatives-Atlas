@@ -343,6 +343,8 @@ Each of these is a candidate for a pass with a browser or a runner, none needs i
 
 **2026-12-03.** The status list of 2 February 2026, re-read on `au.int`: all twenty depositing States now have a country anchor, and the Democratic Republic of the Congo (deposited 27 June 2025) and Zambia (24 March 2021) get `applies-in` edges on [[INTL-AU-MALABO-CONVENTION]] (the convention's text was read from page images on 2026-11-09). **Still not read:** the date the convention takes effect for each State that deposited after June 2023 (Benin, São Tomé and Príncipe, the DR Congo), the Digital Transformation Strategy for Africa, the AU's constitutive act and membership, the 2018 Personal Data Protection Guidelines, the bi-ennial report on the Data Policy Framework.
 
+**2026-12-03 (later).** The AU's Member States page (country profiles) lists 55 Member States with their OAU/AU joining dates; [[INTL-AU]] now links 54 of them. The Sahrawi Arab Democratic Republic has no anchor and no M49 code, so it is not linked.
+
 <a id="row-260"></a>
 ## Row 260 — ECOWAS: the 2010 data protection Act and its revision
 
@@ -421,6 +423,8 @@ Each of these is a candidate for a pass with a browser or a runner, none needs i
 *Area: Regions (roadmap #551, Middle Africa).*
 
 **2026-10-23.** Read directly: `cemac.int`'s home page (six Member States: Cameroon, Central African Republic, Congo, Gabon, Equatorial Guinea, Chad) and an eight-page copy of the Council of Ministers' directive on the legal framework for the protection of users of electronic communications networks and services, hosted by Cameroon's Telecommunications Regulatory Agency (`art.cm`). **2026-12-02:** the number and date are settled from the signed copy on CEMAC's own "Règlements et Directives" page: Directive N°07/08-UEAC-133-CM-18 of 19 December 2008, in force on signature. The same page lists the sibling 2008 directives N°06 (universal service), 08 (interconnection and access), 09 (harmonising the legal regimes of electronic communications) and 10 (tariffs), all /08-UEAC-133-CM-18, not opened. **Not found:** the Official Bulletin publication, and any list of the Member States that transposed it; the CEMAC Treaty (16 March 1994, additions of 1996 and 2007) and its text; the sibling 2008 CEMAC directives on harmonising electronic communications regimes, and the Central African cybersecurity and cybercrime texts that the directive's Chapter 8 points to; CEMAC's cybercrime and personal data work since 2008. **ECCAS** was read on 2026-11-01 (see row #274); the ITU's HIPSSA project also produced Central African model texts, not opened. Only Cameroon and Gabon of the six Member States have a country anchor. The directive is filed as `decision`: a vocabulary question for #457.
+
+**2026-12-03 (later).** CEMAC's home page lists its six Member States; [[INTL-CEMAC]] now links all six.
 
 <a id="row-269"></a>
 ## Row 269 — SCO: the 2009 information security agreement and the membership
