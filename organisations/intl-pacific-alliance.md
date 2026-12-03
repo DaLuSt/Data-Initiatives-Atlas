@@ -21,7 +21,7 @@ coverage: low
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-10-23"
+last_verified: "2026-12-03"
 previous_version: null
 successor: null
 
@@ -36,34 +36,6 @@ related_entities:
   - MX
   - PE
 relationships:
-  - type: related-to
-    target: CL
-    source: fact
-    evidence: "The Alliance's home page (read directly 2026-10-23): 'Chile, Colombia, Mexico, and Peru participated in a beach cleanup event ... as part of the Pacific Alliance's international cooperation'; the Roadmap one-pager speaks of 'los cuatros países de la Alianza del Pacífico'. Chile is one of the four."
-    confidence: medium
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: CO
-    source: fact
-    evidence: "The Alliance's home page (read directly 2026-10-23): 'Chile, Colombia, Mexico, and Peru participated in a beach cleanup event ... as part of the Pacific Alliance's international cooperation'; the Roadmap one-pager speaks of 'los cuatros países de la Alianza del Pacífico'. Colombia is one of the four."
-    confidence: medium
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: MX
-    source: fact
-    evidence: "The Alliance's home page (read directly 2026-10-23): 'Chile, Colombia, Mexico, and Peru participated in a beach cleanup event ... as part of the Pacific Alliance's international cooperation'; the Roadmap one-pager speaks of 'los cuatros países de la Alianza del Pacífico'. Mexico is one of the four."
-    confidence: medium
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: PE
-    source: fact
-    evidence: "The Alliance's home page (read directly 2026-10-23): 'Chile, Colombia, Mexico, and Peru participated in a beach cleanup event ... as part of the Pacific Alliance's international cooperation'; the Roadmap one-pager speaks of 'los cuatros países de la Alianza del Pacífico'. Peru is one of the four."
-    confidence: medium
-    valid_from: null
-    valid_until: null
   - type: related-to
     target: INTL-PACIFIC-ALLIANCE-MDR-ROADMAP
     source: fact
@@ -81,6 +53,10 @@ sources:
     url: "https://alianzapacifico.net/wp-content/uploads/2021/07/OnePagerMDR_.pdf"
     publisher: "Pacific Alliance"
     accessed: "2026-10-23"
+  - title: "¿Qué es la Alianza del Pacífico?"
+    url: "https://alianzapacifico.net/que-es-la-alianza/"
+    publisher: "Alianza del Pacífico"
+    accessed: "2026-12-03"
 ---
 
 # Pacific Alliance
@@ -93,7 +69,7 @@ Four countries: Chile, Colombia, Mexico, Peru (all four have a country anchor). 
 
 ## Relationships
 
-`related-to` the four members and [[INTL-PACIFIC-ALLIANCE-MDR-ROADMAP]].
+`related-to` [[INTL-PACIFIC-ALLIANCE-MDR-ROADMAP]]. Its four members are `member-of` it (since 2026-12-03, from the "¿Qué es la Alianza del Pacífico?" page; the earlier `related-to` edges rested on a news item about a beach cleanup and were replaced).
 
 ## Sources
 
