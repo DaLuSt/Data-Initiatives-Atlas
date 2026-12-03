@@ -275,6 +275,11 @@ edge. The owner chose a dedicated type.
   to the EU or the UN (a body, an instrument) still reach them by `part-of`: they are part of
   the Union or the UN system, not members of it.
 
+- **Council of Europe** (the same day): the 21 country edges `part-of` [[INTL-COE]] became
+  `member-of` (Russia's keeps `valid_until`), and the other 26 member States on the Council's own
+  46-member poster (February 2024) were added, so all 46 are linked. The Holy See stays
+  `related-to` it as an observer.
+
 Example: [[KE]] `member-of` [[INTL-AU]], [[INTL-COMESA]], [[INTL-IGAD]] and [[INTL-EAC]].
 The conversion of 2026-12-03 moved 239 edges from 20 organisations to 136 countries.
 
