@@ -31,6 +31,7 @@ domains:
 organisations: []
 related_entities:
   - INTL-GLOBAL-CBPR-DECLARATION-2022
+  - INTL-GLOBAL-CBPR-FRAMEWORK-2023
   - INTL-APEC-PRIVACY-FRAMEWORK-2015
   - AU
   - CA
