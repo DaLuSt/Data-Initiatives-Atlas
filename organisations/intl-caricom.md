@@ -21,7 +21,7 @@ coverage: low
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-10-23"
+last_verified: "2026-12-03"
 previous_version: null
 successor: null
 
@@ -36,6 +36,15 @@ related_entities:
   - HT
   - JM
   - TT
+  - AG
+  - BS
+  - BZ
+  - DM
+  - GD
+  - LC
+  - KN
+  - VC
+  - SR
 relationships:
   - type: related-to
     target: BB
@@ -87,6 +96,69 @@ relationships:
     valid_from: null
     valid_until: null
 
+  - type: related-to
+    target: AG
+    source: fact
+    evidence: "caricom.org's Member States page, read directly (2026-10-23), lists as Member States Antigua and Barbuda, Bahamas, Barbados, Belize, Dominica, Grenada, Guyana, Haiti, Jamaica, Montserrat, Saint Lucia, St Kitts and Nevis, St Vincent and the Grenadines, Suriname and Trinidad and Tobago. Antigua and Barbuda is one of them. (Edge added 2026-12-03, when the country got an anchor; caricom.org did not answer that day, so the October reading is the source.)"
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: related-to
+    target: BS
+    source: fact
+    evidence: "caricom.org's Member States page, read directly (2026-10-23), lists as Member States Antigua and Barbuda, Bahamas, Barbados, Belize, Dominica, Grenada, Guyana, Haiti, Jamaica, Montserrat, Saint Lucia, St Kitts and Nevis, St Vincent and the Grenadines, Suriname and Trinidad and Tobago. The Bahamas is one of them. (Edge added 2026-12-03, when the country got an anchor; caricom.org did not answer that day, so the October reading is the source.)"
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: related-to
+    target: BZ
+    source: fact
+    evidence: "caricom.org's Member States page, read directly (2026-10-23), lists as Member States Antigua and Barbuda, Bahamas, Barbados, Belize, Dominica, Grenada, Guyana, Haiti, Jamaica, Montserrat, Saint Lucia, St Kitts and Nevis, St Vincent and the Grenadines, Suriname and Trinidad and Tobago. Belize is one of them. (Edge added 2026-12-03, when the country got an anchor; caricom.org did not answer that day, so the October reading is the source.)"
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: related-to
+    target: DM
+    source: fact
+    evidence: "caricom.org's Member States page, read directly (2026-10-23), lists as Member States Antigua and Barbuda, Bahamas, Barbados, Belize, Dominica, Grenada, Guyana, Haiti, Jamaica, Montserrat, Saint Lucia, St Kitts and Nevis, St Vincent and the Grenadines, Suriname and Trinidad and Tobago. Dominica is one of them. (Edge added 2026-12-03, when the country got an anchor; caricom.org did not answer that day, so the October reading is the source.)"
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: related-to
+    target: GD
+    source: fact
+    evidence: "caricom.org's Member States page, read directly (2026-10-23), lists as Member States Antigua and Barbuda, Bahamas, Barbados, Belize, Dominica, Grenada, Guyana, Haiti, Jamaica, Montserrat, Saint Lucia, St Kitts and Nevis, St Vincent and the Grenadines, Suriname and Trinidad and Tobago. Grenada is one of them. (Edge added 2026-12-03, when the country got an anchor; caricom.org did not answer that day, so the October reading is the source.)"
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: related-to
+    target: LC
+    source: fact
+    evidence: "caricom.org's Member States page, read directly (2026-10-23), lists as Member States Antigua and Barbuda, Bahamas, Barbados, Belize, Dominica, Grenada, Guyana, Haiti, Jamaica, Montserrat, Saint Lucia, St Kitts and Nevis, St Vincent and the Grenadines, Suriname and Trinidad and Tobago. Saint Lucia is one of them. (Edge added 2026-12-03, when the country got an anchor; caricom.org did not answer that day, so the October reading is the source.)"
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: related-to
+    target: KN
+    source: fact
+    evidence: "caricom.org's Member States page, read directly (2026-10-23), lists as Member States Antigua and Barbuda, Bahamas, Barbados, Belize, Dominica, Grenada, Guyana, Haiti, Jamaica, Montserrat, Saint Lucia, St Kitts and Nevis, St Vincent and the Grenadines, Suriname and Trinidad and Tobago. St Kitts and Nevis is one of them. (Edge added 2026-12-03, when the country got an anchor; caricom.org did not answer that day, so the October reading is the source.)"
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: related-to
+    target: VC
+    source: fact
+    evidence: "caricom.org's Member States page, read directly (2026-10-23), lists as Member States Antigua and Barbuda, Bahamas, Barbados, Belize, Dominica, Grenada, Guyana, Haiti, Jamaica, Montserrat, Saint Lucia, St Kitts and Nevis, St Vincent and the Grenadines, Suriname and Trinidad and Tobago. St Vincent and the Grenadines is one of them. (Edge added 2026-12-03, when the country got an anchor; caricom.org did not answer that day, so the October reading is the source.)"
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: related-to
+    target: SR
+    source: fact
+    evidence: "caricom.org's Member States page, read directly (2026-10-23), lists as Member States Antigua and Barbuda, Bahamas, Barbados, Belize, Dominica, Grenada, Guyana, Haiti, Jamaica, Montserrat, Saint Lucia, St Kitts and Nevis, St Vincent and the Grenadines, Suriname and Trinidad and Tobago. Suriname is one of them. (Edge added 2026-12-03, when the country got an anchor; caricom.org did not answer that day, so the October reading is the source.)"
+    confidence: high
+    valid_from: null
+    valid_until: null
 sources:
   - title: "Member States and Associate Members"
     url: "https://caricom.org/member-states-and-associate-members/"
@@ -112,7 +184,7 @@ sources:
 
 ## Relationships
 
-`related-to` the five anchored Member States, the Secretariat and the Single ICT Space.
+`related-to` fourteen of the fifteen Member States (all but Montserrat, which has no anchor; nine were added 2026-12-03 from the October reading of the Member States page), the Secretariat and the Single ICT Space.
 
 ## Sources
 
