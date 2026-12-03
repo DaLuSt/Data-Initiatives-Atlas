@@ -22,7 +22,7 @@ coverage: medium
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-10-23"
+last_verified: "2026-12-03"
 previous_version: null
 successor: null
 
@@ -32,6 +32,8 @@ domains:
 organisations:
   - INTL-ASEAN-TELMIN
 related_entities:
+  - INTL-ASEAN-DMF-2021
+  - INTL-ASEAN-MCC-2021
   - INTL-ASEAN
   - INTL-ASEAN-TELMIN
   - INTL-ASEAN-PDP-2016
@@ -67,7 +69,7 @@ sources:
 
 # ASEAN Framework on Digital Data Governance
 
-> **Created 2026-10-23** (roadmap #557). The 9-page text on `asean.org`, read in part (background, objectives, priorities, the cross-border principle and the implementation paragraphs). It ends "ADOPTED AT []" with no date, so `start_date` is empty; the adoption date and the status of the initiatives (the Model Contractual Clauses and the certification work that followed are not in this text) were not found.
+> **Created 2026-10-23** (roadmap #557). The 9-page text on `asean.org`, read in part (background, objectives, priorities, the cross-border principle and the implementation paragraphs). It ends "ADOPTED AT []" with no date, so `start_date` is empty (2026-12-03: the ASEAN Data Management Framework says it "was endorsed at the 18th ASEAN TELMIN meeting in December 2018", without a day; its first initiative became [[INTL-ASEAN-DMF-2021]], and the Model Contractual Clauses, [[INTL-ASEAN-MCC-2021]], followed in January 2021); the adoption date and the status of the initiatives (the Model Contractual Clauses and the certification work that followed are not in this text) were not found.
 
 ## What it says
 
