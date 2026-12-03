@@ -4,5 +4,5 @@ summary: >
   Browser suite: the overview test's tapNode helper returned emit()'s Cytoscape collection from page.evaluate, so
   Playwright serialised the whole graph object (2.7 GB and 15 s per tap locally; "Target crashed" on CI in #965 and
   #970). The helper now returns nothing: 181 ms and under 140 MB. Test-only; the site's own tap handling took 238 ms.
-prs: []
-outcome: in-progress
+prs: [971]
+outcome: merged
