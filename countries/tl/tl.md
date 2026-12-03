@@ -39,8 +39,19 @@ relationships:
     confidence: high
     valid_from: 2002-09-27
     valid_until: null
+  - type: member-of
+    target: INTL-ASEAN
+    source: fact
+    evidence: "APEC's 'Our members' page (apec.org/who-we-are/our-members, read directly 2026-12-03), describing the ASEAN Secretariat as an APEC observer: 'ASEAN members include Brunei Darussalam, Cambodia, Indonesia, Laos, Malaysia, Myanmar, the Philippines, Singapore, Thailand, Timor-Leste, and Viet Nam.' Medium: APEC's page, not ASEAN's own (asean.org's search answers a firewall block); the date of admission is not given."
+    confidence: medium
+    valid_from: null
+    valid_until: null
 
 sources:
+  - title: "Our members — APEC"
+    url: "https://www.apec.org/who-we-are/our-members"
+    publisher: "APEC Secretariat"
+    accessed: "2026-12-03"
   - title: "Member States — United Nations"
     url: "https://www.un.org/en/about-us/member-states"
     publisher: "United Nations"

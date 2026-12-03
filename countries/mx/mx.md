@@ -63,8 +63,19 @@ relationships:
     confidence: high
     valid_from: null
     valid_until: null
+  - type: member-of
+    target: INTL-APEC
+    source: fact
+    evidence: "APEC's 'Our members' page (apec.org/who-we-are/our-members, read directly 2026-12-03): 'APEC has 21 member economies'; the table 'APEC Members / Date of Joining' lists Mexico with '17-19 Nov 1993' (the dates of the ministerial meeting, so not in valid_from)."
+    confidence: high
+    valid_from: null
+    valid_until: null
 
 sources:
+  - title: "Our members — APEC"
+    url: "https://www.apec.org/who-we-are/our-members"
+    publisher: "APEC Secretariat"
+    accessed: "2026-12-03"
   - title: "Member States — United Nations"
     url: "https://www.un.org/en/about-us/member-states"
     publisher: "United Nations"
