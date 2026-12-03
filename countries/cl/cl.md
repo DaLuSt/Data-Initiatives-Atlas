@@ -39,6 +39,13 @@ relationships:
     confidence: high
     valid_from: 1945-10-24
     valid_until: null
+  - type: member-of
+    target: INTL-PACIFIC-ALLIANCE
+    source: fact
+    evidence: "The Pacific Alliance's page '¿Qué es la Alianza del Pacífico?' (alianzapacifico.net, read directly 2026-12-03): 'La Alianza del Pacífico nació como una iniciativa económica y de desarrollo entre cuatro naciones de América Latina: Chile, Colombia, México y Perú'; its English home page speaks of 'the four member countries'. Chile is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
 
 sources:
   - title: "Member States — United Nations"
