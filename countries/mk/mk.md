@@ -57,6 +57,13 @@ relationships:
     confidence: high
     valid_from: 1993-04-08
     valid_until: null
+  - type: member-of
+    target: INTL-UFM
+    source: fact
+    evidence: "The Union for the Mediterranean's Member States page (ufmsecretariat.org/who-we-are/member-states/, read directly 2026-12-03) lists its 43 Member States, the EU's 27 and 16 of the Southern and Eastern Mediterranean, among them 'North Macedonia'."
+    confidence: high
+    valid_from: null
+    valid_until: null
 
 sources:
   - title: "Member States — United Nations"

@@ -22,7 +22,7 @@ coverage: low
 verification: primary-source
 start_date: 2008-07-13
 end_date: null
-last_verified: "2026-10-14"
+last_verified: "2026-12-03"
 previous_version: null
 successor: null
 
@@ -55,6 +55,10 @@ sources:
     url: "https://ufmsecretariat.org/wp-content/uploads/2016/01/DEWoG-Rules-of-Proc-V1.1-clean.pdf"
     publisher: "Union for the Mediterranean Secretariat"
     accessed: "2026-10-14"
+  - title: "Member States — Union for the Mediterranean"
+    url: "https://ufmsecretariat.org/who-we-are/member-states/"
+    publisher: "Union for the Mediterranean Secretariat"
+    accessed: "2026-12-03"
 ---
 
 # Union for the Mediterranean (UfM)
@@ -72,6 +76,8 @@ Its 2014 Ministerial Declaration on the Digital Economy ([[INTL-UFM-DIGITAL-2014
 ## Relationships
 
 `related-to` [[EU]] (co-presidency).
+
+**2026-12-03** (roadmap #539). The Member States page, read directly, lists 43 Member States ("all the countries of the European Union and 16 of the Southern and Eastern Mediterranean"); "Libya has observer status". Forty-two are `member-of` it; Palestine, the 43rd, has no country anchor in the Atlas and is not linked.
 
 ## Sources
 
