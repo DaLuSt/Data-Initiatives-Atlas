@@ -29,9 +29,22 @@ related_entities:
   - PA-LEY-81-2019
   - PA-DE-285-2021
   - PA-OPEN-DATA-POLICY
-relationships: []
+  - UN
+relationships:
+  - type: member-of
+    target: UN
+    source: fact
+    evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-12-03, lists 'Panama' with 'Date of Admission: 13-11-1945'. Anchor edge under metadata/relationship-types.md §2.3 (member-of, §2.7)."
+    confidence: high
+    valid_from: 1945-11-13
+    valid_until: null
 
 sources:
+  - title: "Member States — United Nations"
+    url: "https://www.un.org/en/about-us/member-states"
+    publisher: "United Nations"
+    accessed: "2026-12-03"
+    note: "Read directly: lists 'Panama' with 'Date of Admission: 13-11-1945'."
   - title: "ANTAI — home page"
     url: "https://www.antai.gob.pa/"
     publisher: "Autoridad Nacional de Transparencia y Acceso a la Información (Panama)"

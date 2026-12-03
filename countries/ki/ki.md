@@ -29,6 +29,7 @@ related_entities:
   - KI-CYBERSECURITY-ACT-2026
   - KI-DIGITAL-GOVERNMENT-ACT-2023
   - KI-NATIONAL-ICT-POLICY-2019
+  - UN
 relationships:
   - type: member-of
     target: INTL-PIF
@@ -44,8 +45,20 @@ relationships:
     confidence: high
     valid_from: null
     valid_until: null
+  - type: member-of
+    target: UN
+    source: fact
+    evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-12-03, lists 'Kiribati' with 'Date of Admission: 14-09-1999'. Anchor edge under metadata/relationship-types.md §2.3 (member-of, §2.7)."
+    confidence: high
+    valid_from: 1999-09-14
+    valid_until: null
 
 sources:
+  - title: "Member States — United Nations"
+    url: "https://www.un.org/en/about-us/member-states"
+    publisher: "United Nations"
+    accessed: "2026-12-03"
+    note: "Read directly: lists 'Kiribati' with 'Date of Admission: 14-09-1999'."
   - title: "Publications — Ministry of Information, Communication and Transport, Kiribati"
     url: "https://www.mict.gov.ki/"
     publisher: "Ministry of Information, Communication and Transport (MICT), Kiribati"

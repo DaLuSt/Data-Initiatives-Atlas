@@ -26,9 +26,22 @@ organisations: []
 related_entities:
   - GT-LEY-ACCESO-INFO-57-2008
   - GT-LEY-GENERAL-TELECOM-94-96
-relationships: []
+  - UN
+relationships:
+  - type: member-of
+    target: UN
+    source: fact
+    evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-12-03, lists 'Guatemala' with 'Date of Admission: 21-11-1945'. Anchor edge under metadata/relationship-types.md §2.3 (member-of, §2.7)."
+    confidence: high
+    valid_from: 1945-11-21
+    valid_until: null
 
 sources:
+  - title: "Member States — United Nations"
+    url: "https://www.un.org/en/about-us/member-states"
+    publisher: "United Nations"
+    accessed: "2026-12-03"
+    note: "Read directly: lists 'Guatemala' with 'Date of Admission: 21-11-1945'."
   - title: "Decreto Número 57-2008, Ley de Acceso a la Información Pública (text on the Government's Instituto de Previsión site)"
     url: "https://idpp.gob.gt/images/Biblioteca-virtual/Leyes_y_Reglamentos/LEY%20DE%20ACCESO%20A%20LA%20INFORMACION%20PUBLICA%20DECRETO%2057-2008.pdf"
     publisher: "Congreso de la República de Guatemala (copy hosted by a government body, idpp.gob.gt)"

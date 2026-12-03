@@ -27,6 +27,7 @@ organisations: []
 related_entities:
   - TZ-PDPA-2022
   - TZ-PDPC
+  - UN
 relationships:
   - type: member-of
     target: INTL-AU
@@ -49,8 +50,20 @@ relationships:
     confidence: high
     valid_from: null
     valid_until: null
+  - type: member-of
+    target: UN
+    source: fact
+    evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-12-03, lists 'United Republic of Tanzania' with 'Date of Admission: 14-12-1961'. Anchor edge under metadata/relationship-types.md §2.3 (member-of, §2.7)."
+    confidence: high
+    valid_from: 1961-12-14
+    valid_until: null
 
 sources:
+  - title: "Member States — United Nations"
+    url: "https://www.un.org/en/about-us/member-states"
+    publisher: "United Nations"
+    accessed: "2026-12-03"
+    note: "Read directly: lists 'United Republic of Tanzania' with 'Date of Admission: 14-12-1961'."
   - title: "The Personal Data Protection Act, Chapter 44 (Act No. 11 of 2022), Official English Version, GN 395B of 13 June 2023"
     url: "https://media.tanzlii.org/media/legislation/376041/source_file/b6ac2610a78cbbe3/tz-act-gn-2023-395b-1-publication-document.pdf"
     publisher: "Government Printer, Dodoma, as published on TanzLII"

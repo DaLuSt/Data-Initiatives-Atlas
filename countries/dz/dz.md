@@ -26,6 +26,7 @@ organisations: []
 related_entities:
   - DZ-ARPCE
   - DZ-LOI-18-04
+  - UN
 relationships:
   - type: member-of
     target: INTL-AU
@@ -34,8 +35,20 @@ relationships:
     confidence: high
     valid_from: null
     valid_until: null
+  - type: member-of
+    target: UN
+    source: fact
+    evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-12-03, lists 'Algeria' with 'Date of Admission: 08-10-1962'. Anchor edge under metadata/relationship-types.md §2.3 (member-of, §2.7)."
+    confidence: high
+    valid_from: 1962-10-08
+    valid_until: null
 
 sources:
+  - title: "Member States — United Nations"
+    url: "https://www.un.org/en/about-us/member-states"
+    publisher: "United Nations"
+    accessed: "2026-12-03"
+    note: "Read directly: lists 'Algeria' with 'Date of Admission: 08-10-1962'."
   - title: "ARPCE (Autorité de Régulation de la Poste et des Communications Électroniques), site"
     url: "https://www.arpce.dz/fr"
     publisher: "ARPCE, Algeria"

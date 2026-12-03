@@ -29,6 +29,7 @@ organisations: []
 related_entities:
   - KG-LAW-58-2008
   - KG-DPA
+  - UN
 relationships:
   - type: member-of
     target: INTL-EAEU
@@ -44,8 +45,20 @@ relationships:
     confidence: high
     valid_from: null
     valid_until: null
+  - type: member-of
+    target: UN
+    source: fact
+    evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-12-03, lists 'Kyrgyzstan' with 'Date of Admission: 02-03-1992'. Anchor edge under metadata/relationship-types.md §2.3 (member-of, §2.7)."
+    confidence: high
+    valid_from: 1992-03-02
+    valid_until: null
 
 sources:
+  - title: "Member States — United Nations"
+    url: "https://www.un.org/en/about-us/member-states"
+    publisher: "United Nations"
+    accessed: "2026-12-03"
+    note: "Read directly: lists 'Kyrgyzstan' with 'Date of Admission: 02-03-1992'."
   - title: "Law of the Kyrgyz Republic No. 58 of April 14, 2008 'On personal data' (as amended by Laws No. 129 of 2017 and No. 142 of 2021) — register of normative acts"
     url: "https://reestr.dpa.gov.kg/en/npa/4"
     publisher: "State Agency for Personal Data Protection (Kyrgyz Republic), reestr.dpa.gov.kg"

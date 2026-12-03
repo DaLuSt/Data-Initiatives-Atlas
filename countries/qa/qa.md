@@ -26,9 +26,22 @@ organisations: []
 related_entities:
   - QA-CRA
   - QA-CSP-REGULATION
-relationships: []
+  - UN
+relationships:
+  - type: member-of
+    target: UN
+    source: fact
+    evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-12-03, lists 'Qatar' with 'Date of Admission: 21-09-1971'. Anchor edge under metadata/relationship-types.md §2.3 (member-of, §2.7)."
+    confidence: high
+    valid_from: 1971-09-21
+    valid_until: null
 
 sources:
+  - title: "Member States — United Nations"
+    url: "https://www.un.org/en/about-us/member-states"
+    publisher: "United Nations"
+    accessed: "2026-12-03"
+    note: "Read directly: lists 'Qatar' with 'Date of Admission: 21-09-1971'."
   - title: "About CRA — Communications Regulatory Authority, State of Qatar"
     url: "https://cra.gov.qa/en/about-us"
     publisher: "Communications Regulatory Authority (CRA), State of Qatar"

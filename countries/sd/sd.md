@@ -26,6 +26,7 @@ organisations: []
 related_entities:
   - SD-TPRA
   - SD-TELECOM-POST-ACT-2018
+  - UN
 relationships:
   - type: member-of
     target: INTL-AU
@@ -48,8 +49,20 @@ relationships:
     confidence: high
     valid_from: null
     valid_until: null
+  - type: member-of
+    target: UN
+    source: fact
+    evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-12-03, lists 'Sudan' with 'Date of Admission: 12-11-1956'. Anchor edge under metadata/relationship-types.md §2.3 (member-of, §2.7)."
+    confidence: high
+    valid_from: 1956-11-12
+    valid_until: null
 
 sources:
+  - title: "Member States — United Nations"
+    url: "https://www.un.org/en/about-us/member-states"
+    publisher: "United Nations"
+    accessed: "2026-12-03"
+    note: "Read directly: lists 'Sudan' with 'Date of Admission: 12-11-1956'."
   - title: "Telecommunications and Post Regulatory Authority (TPRA) - Ministry of Telecommunications and Digital Transformation"
     url: "https://mtdt.gov.sd/en/node/7"
     publisher: "Ministry of Telecommunications and Digital Transformation, Sudan"

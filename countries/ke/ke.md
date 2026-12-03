@@ -29,6 +29,7 @@ organisations: []
 related_entities:
   - KE-DPA
   - KE-ODPC
+  - UN
 relationships:
   - type: member-of
     target: INTL-AU
@@ -58,8 +59,20 @@ relationships:
     confidence: high
     valid_from: null
     valid_until: null
+  - type: member-of
+    target: UN
+    source: fact
+    evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-12-03, lists 'Kenya' with 'Date of Admission: 16-12-1963'. Anchor edge under metadata/relationship-types.md §2.3 (member-of, §2.7)."
+    confidence: high
+    valid_from: 1963-12-16
+    valid_until: null
 
 sources:
+  - title: "Member States — United Nations"
+    url: "https://www.un.org/en/about-us/member-states"
+    publisher: "United Nations"
+    accessed: "2026-12-03"
+    note: "Read directly: lists 'Kenya' with 'Date of Admission: 16-12-1963'."
   - title: "Data Protection Act, Cap. 411C (Act No. 24 of 2019), revised to 31 December 2022"
     url: "https://new.kenyalaw.org/akn/ke/act/2019/24/eng@2022-12-31"
     publisher: "Kenya Law (National Council for Law Reporting)"

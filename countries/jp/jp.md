@@ -30,6 +30,7 @@ related_entities:
   - JP-APPI-TRIENNIAL-REVIEW-2026
   - JP-DIGITAL-AGENCY
   - JP-MYNUMBER-ACT
+  - UN
 relationships:
   - type: member-of
     target: INTL-GLOBAL-CBPR-FORUM
@@ -38,8 +39,20 @@ relationships:
     confidence: high
     valid_from: null
     valid_until: null
+  - type: member-of
+    target: UN
+    source: fact
+    evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-12-03, lists 'Japan' with 'Date of Admission: 18-12-1956'. Anchor edge under metadata/relationship-types.md §2.3 (member-of, §2.7)."
+    confidence: high
+    valid_from: 1956-12-18
+    valid_until: null
 
 sources:
+  - title: "Member States — United Nations"
+    url: "https://www.un.org/en/about-us/member-states"
+    publisher: "United Nations"
+    accessed: "2026-12-03"
+    note: "Read directly: lists 'Japan' with 'Date of Admission: 18-12-1956'."
   - title: "Roles and Responsibilities — Personal Information Protection Commission"
     url: "https://www.ppc.go.jp/en/aboutus/roles/"
     publisher: "Personal Information Protection Commission (Japan)"

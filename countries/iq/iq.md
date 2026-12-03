@@ -28,9 +28,22 @@ domains: []
 organisations: []
 related_entities:
   - IQ-ESIGN-LAW-78-2012
-relationships: []
+  - UN
+relationships:
+  - type: member-of
+    target: UN
+    source: fact
+    evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-12-03, lists 'Iraq' with 'Date of Admission: 21-12-1945'. Anchor edge under metadata/relationship-types.md §2.3 (member-of, §2.7)."
+    confidence: high
+    valid_from: 1945-12-21
+    valid_until: null
 
 sources:
+  - title: "Member States — United Nations"
+    url: "https://www.un.org/en/about-us/member-states"
+    publisher: "United Nations"
+    accessed: "2026-12-03"
+    note: "Read directly: lists 'Iraq' with 'Date of Admission: 21-12-1945'."
   - title: "Law of Electronic Signatures and Transactions No. (78) of 2012 — English translation, Ministry of Justice, Iraqi Gazette Office (2019)"
     url: "https://moj.gov.iq/upload/pdf/%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%A7%D9%84%D8%AA%D9%88%D9%82%D9%8A%D8%B9%20%D9%88%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%A7%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9.pdf"
     publisher: "Ministry of Justice of Iraq, Iraqi Gazette Office"

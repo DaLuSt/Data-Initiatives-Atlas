@@ -32,6 +32,7 @@ related_entities:
   - EU
   - RO-ANSPDCP
   - RO-LEGE-102-2005
+  - UN
 relationships:
   - type: member-of
     target: EU
@@ -47,8 +48,20 @@ relationships:
     confidence: high
     valid_from: null
     valid_until: null
+  - type: member-of
+    target: UN
+    source: fact
+    evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-12-03, lists 'Romania' with 'Date of Admission: 14-12-1955'. Anchor edge under metadata/relationship-types.md §2.3 (member-of, §2.7)."
+    confidence: high
+    valid_from: 1955-12-14
+    valid_until: null
 
 sources:
+  - title: "Member States — United Nations"
+    url: "https://www.un.org/en/about-us/member-states"
+    publisher: "United Nations"
+    accessed: "2026-12-03"
+    note: "Read directly: lists 'Romania' with 'Date of Admission: 14-12-1955'."
   - title: "RO — Romania (ISO 3166-1 country code)"
     url: "https://www.iso.org/obp/ui/#iso:code:3166:RO"
     publisher: "International Organization for Standardization (ISO)"

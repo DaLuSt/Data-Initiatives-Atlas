@@ -26,9 +26,22 @@ organisations: []
 related_entities:
   - OM-TRA
   - OM-TELECOM-LAW-2002
-relationships: []
+  - UN
+relationships:
+  - type: member-of
+    target: UN
+    source: fact
+    evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-12-03, lists 'Oman' with 'Date of Admission: 07-10-1971'. Anchor edge under metadata/relationship-types.md §2.3 (member-of, §2.7)."
+    confidence: high
+    valid_from: 1971-10-07
+    valid_until: null
 
 sources:
+  - title: "Member States — United Nations"
+    url: "https://www.un.org/en/about-us/member-states"
+    publisher: "United Nations"
+    accessed: "2026-12-03"
+    note: "Read directly: lists 'Oman' with 'Date of Admission: 07-10-1971'."
   - title: "About the Authority (Arabic) — Telecommunications Regulatory Authority, Oman"
     url: "https://www.tra.gov.om/about"
     publisher: "Telecommunications Regulatory Authority (TRA), Oman"

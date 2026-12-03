@@ -26,6 +26,7 @@ organisations: []
 related_entities:
   - FM-FSMTC
   - FM-FSMTC-ACT-1981
+  - UN
 relationships:
   - type: member-of
     target: INTL-PIF
@@ -41,8 +42,20 @@ relationships:
     confidence: high
     valid_from: null
     valid_until: null
+  - type: member-of
+    target: UN
+    source: fact
+    evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-12-03, lists 'Micronesia (Federated States of)' with 'Date of Admission: 17-09-1991'. Anchor edge under metadata/relationship-types.md §2.3 (member-of, §2.7)."
+    confidence: high
+    valid_from: 1991-09-17
+    valid_until: null
 
 sources:
+  - title: "Member States — United Nations"
+    url: "https://www.un.org/en/about-us/member-states"
+    publisher: "United Nations"
+    accessed: "2026-12-03"
+    note: "Read directly: lists 'Micronesia (Federated States of)' with 'Date of Admission: 17-09-1991'."
   - title: "FSM Code, Title 21, Chapter 2: FSM Telecommunications Corporation (fsmlaw.org)"
     url: "https://fsmlaw.org/fsm/code/title21/T21_Ch2_2014.html"
     publisher: "FSM Law (fsmlaw.org), Federated States of Micronesia"

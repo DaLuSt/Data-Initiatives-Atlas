@@ -28,6 +28,7 @@ related_entities:
   - ZW-POTRAZ
   - ZW-CDPA-2021
   - ZW-SI-155-2024
+  - UN
 relationships:
   - type: member-of
     target: INTL-AU
@@ -50,8 +51,20 @@ relationships:
     confidence: high
     valid_from: null
     valid_until: null
+  - type: member-of
+    target: UN
+    source: fact
+    evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-12-03, lists 'Zimbabwe' with 'Date of Admission: 25-08-1980'. Anchor edge under metadata/relationship-types.md §2.3 (member-of, §2.7)."
+    confidence: high
+    valid_from: 1980-08-25
+    valid_until: null
 
 sources:
+  - title: "Member States — United Nations"
+    url: "https://www.un.org/en/about-us/member-states"
+    publisher: "United Nations"
+    accessed: "2026-12-03"
+    note: "Read directly: lists 'Zimbabwe' with 'Date of Admission: 25-08-1980'."
   - title: "Potraz in brief"
     url: "https://www.potraz.gov.zw/?page_id=365"
     publisher: "Postal and Telecommunications Regulatory Authority of Zimbabwe (POTRAZ)"

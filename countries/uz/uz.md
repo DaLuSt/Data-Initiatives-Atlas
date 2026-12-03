@@ -29,6 +29,7 @@ organisations: []
 related_entities:
   - UZ-ZRU-547
   - UZ-SPC
+  - UN
 relationships:
   - type: member-of
     target: INTL-SCO
@@ -37,8 +38,20 @@ relationships:
     confidence: high
     valid_from: null
     valid_until: null
+  - type: member-of
+    target: UN
+    source: fact
+    evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-12-03, lists 'Uzbekistan' with 'Date of Admission: 02-03-1992'. Anchor edge under metadata/relationship-types.md §2.3 (member-of, §2.7)."
+    confidence: high
+    valid_from: 1992-03-02
+    valid_until: null
 
 sources:
+  - title: "Member States — United Nations"
+    url: "https://www.un.org/en/about-us/member-states"
+    publisher: "United Nations"
+    accessed: "2026-12-03"
+    note: "Read directly: lists 'Uzbekistan' with 'Date of Admission: 02-03-1992'."
   - title: "Шахсга доир маълумотлар тўғрисида (Law of the Republic of Uzbekistan No. ЎРҚ-547 of 2 July 2019, On personal data)"
     url: "https://lex.uz/docs/4396419"
     publisher: "Lex.uz (National Database of Legislation of the Republic of Uzbekistan)"

@@ -29,6 +29,7 @@ organisations: []
 related_entities:
   - UG-NITA-U
   - UG-PDPO
+  - UN
 relationships:
   - type: member-of
     target: INTL-AU
@@ -58,8 +59,20 @@ relationships:
     confidence: high
     valid_from: null
     valid_until: null
+  - type: member-of
+    target: UN
+    source: fact
+    evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-12-03, lists 'Uganda' with 'Date of Admission: 25-10-1962'. Anchor edge under metadata/relationship-types.md §2.3 (member-of, §2.7)."
+    confidence: high
+    valid_from: 1962-10-25
+    valid_until: null
 
 sources:
+  - title: "Member States — United Nations"
+    url: "https://www.un.org/en/about-us/member-states"
+    publisher: "United Nations"
+    accessed: "2026-12-03"
+    note: "Read directly: lists 'Uganda' with 'Date of Admission: 25-10-1962'."
   - title: "National Information Technology Authority – Uganda (NITA-U) — home"
     url: "https://www.nita.go.ug/"
     publisher: "NITA-U"

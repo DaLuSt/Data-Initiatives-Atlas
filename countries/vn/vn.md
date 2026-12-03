@@ -25,6 +25,7 @@ domains: []
 organisations: []
 related_entities:
   - VN-LAW-91-2025
+  - UN
 relationships:
   - type: member-of
     target: INTL-ASEAN
@@ -33,8 +34,20 @@ relationships:
     confidence: high
     valid_from: null
     valid_until: null
+  - type: member-of
+    target: UN
+    source: fact
+    evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-12-03, lists 'Viet Nam' with 'Date of Admission: 20-09-1977'. Anchor edge under metadata/relationship-types.md §2.3 (member-of, §2.7)."
+    confidence: high
+    valid_from: 1977-09-20
+    valid_until: null
 
 sources:
+  - title: "Member States — United Nations"
+    url: "https://www.un.org/en/about-us/member-states"
+    publisher: "United Nations"
+    accessed: "2026-12-03"
+    note: "Read directly: lists 'Viet Nam' with 'Date of Admission: 20-09-1977'."
   - title: "Triển khai thi hành Luật Bảo vệ dữ liệu cá nhân (State Bank of Viet Nam)"
     url: "https://sbv.gov.vn/en/w/tri%E1%BB%83n-khai-thi-h%C3%A0nh-lu%E1%BA%ADt-b%E1%BA%A3o-v%E1%BB%87-d%E1%BB%AF-li%E1%BB%87u-c%C3%A1-nh%C3%A2n-1"
     publisher: "State Bank of Viet Nam"

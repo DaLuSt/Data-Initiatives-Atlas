@@ -31,6 +31,7 @@ domains: []
 organisations: []
 related_entities:
   - EU
+  - UN
 relationships:
   - type: member-of
     target: EU
@@ -39,8 +40,20 @@ relationships:
     confidence: medium
     valid_from: null
     valid_until: null
+  - type: member-of
+    target: UN
+    source: fact
+    evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-12-03, lists 'Denmark' with 'Date of Admission: 24-10-1945'. Anchor edge under metadata/relationship-types.md §2.3 (member-of, §2.7)."
+    confidence: high
+    valid_from: 1945-10-24
+    valid_until: null
 
 sources:
+  - title: "Member States — United Nations"
+    url: "https://www.un.org/en/about-us/member-states"
+    publisher: "United Nations"
+    accessed: "2026-12-03"
+    note: "Read directly: lists 'Denmark' with 'Date of Admission: 24-10-1945'."
   - title: "DK — Denmark (ISO 3166-1 country code)"
     url: "https://www.iso.org/obp/ui/#iso:code:3166:DK"
     publisher: "International Organization for Standardization (ISO)"

@@ -34,6 +34,7 @@ related_entities:
   - SI-IP
   - SI-ZINFP
   - SI-ZVOP-2
+  - UN
 relationships:
   - type: member-of
     target: EU
@@ -42,8 +43,20 @@ relationships:
     confidence: medium
     valid_from: null
     valid_until: null
+  - type: member-of
+    target: UN
+    source: fact
+    evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-12-03, lists 'Slovenia' with 'Date of Admission: 22-05-1992'. Anchor edge under metadata/relationship-types.md §2.3 (member-of, §2.7)."
+    confidence: high
+    valid_from: 1992-05-22
+    valid_until: null
 
 sources:
+  - title: "Member States — United Nations"
+    url: "https://www.un.org/en/about-us/member-states"
+    publisher: "United Nations"
+    accessed: "2026-12-03"
+    note: "Read directly: lists 'Slovenia' with 'Date of Admission: 22-05-1992'."
   - title: "SI — Slovenia (ISO 3166-1 country code)"
     url: "https://www.iso.org/obp/ui/#iso:code:3166:SI"
     publisher: "International Organization for Standardization (ISO)"

@@ -26,9 +26,22 @@ organisations: []
 related_entities:
   - LB-TRA
   - LB-LAW-431-2002
-relationships: []
+  - UN
+relationships:
+  - type: member-of
+    target: UN
+    source: fact
+    evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-12-03, lists 'Lebanon' with 'Date of Admission: 24-10-1945'. Anchor edge under metadata/relationship-types.md §2.3 (member-of, §2.7)."
+    confidence: high
+    valid_from: 1945-10-24
+    valid_until: null
 
 sources:
+  - title: "Member States — United Nations"
+    url: "https://www.un.org/en/about-us/member-states"
+    publisher: "United Nations"
+    accessed: "2026-12-03"
+    note: "Read directly: lists 'Lebanon' with 'Date of Admission: 24-10-1945'."
   - title: "Duties & regulatory principles — Telecommunications Regulatory Authority, Lebanon"
     url: "https://www.tra.gov.lb/Duties-and-regulatory-principles"
     publisher: "Telecommunications Regulatory Authority (TRA), Lebanon"

@@ -33,6 +33,7 @@ organisations: []
 related_entities:
   - RS-POVERENIK
   - INTL-COE
+  - UN
 relationships:
   - type: part-of
     target: INTL-COE
@@ -48,8 +49,20 @@ relationships:
     confidence: high
     valid_from: null
     valid_until: null
+  - type: member-of
+    target: UN
+    source: fact
+    evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-12-03, lists 'Serbia' with 'Date of Admission: 01-11-2000'. Anchor edge under metadata/relationship-types.md §2.3 (member-of, §2.7)."
+    confidence: high
+    valid_from: 2000-11-01
+    valid_until: null
 
 sources:
+  - title: "Member States — United Nations"
+    url: "https://www.un.org/en/about-us/member-states"
+    publisher: "United Nations"
+    accessed: "2026-12-03"
+    note: "Read directly: lists 'Serbia' with 'Date of Admission: 01-11-2000'."
   - title: "Map of the Council of Europe 46 member states (2024)"
     url: "https://edoc.coe.int/en/map-of-the-member-states/5332-map-of-the-council-of-europe-46-member-states.html"
     publisher: "Council of Europe (edoc.coe.int)"

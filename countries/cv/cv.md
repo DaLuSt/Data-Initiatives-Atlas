@@ -34,6 +34,7 @@ related_entities:
   - CV-INE
   - CV-LEI-48-IX-2019
   - INTL-CONVENTION-108
+  - UN
 relationships:
   - type: related-to
     target: INTL-CONVENTION-108
@@ -56,8 +57,20 @@ relationships:
     confidence: high
     valid_from: null
     valid_until: null
+  - type: member-of
+    target: UN
+    source: fact
+    evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-12-03, lists 'Cabo Verde' with 'Date of Admission: 16-09-1975'. Anchor edge under metadata/relationship-types.md §2.3 (member-of, §2.7)."
+    confidence: high
+    valid_from: 1975-09-16
+    valid_until: null
 
 sources:
+  - title: "Member States — United Nations"
+    url: "https://www.un.org/en/about-us/member-states"
+    publisher: "United Nations"
+    accessed: "2026-12-03"
+    note: "Read directly: lists 'Cabo Verde' with 'Date of Admission: 16-09-1975'."
   - title: "CV — Cabo Verde (ISO 3166-1 country code)"
     url: "https://www.iso.org/obp/ui/#iso:code:3166:CV"
     publisher: "International Organization for Standardization (ISO)"

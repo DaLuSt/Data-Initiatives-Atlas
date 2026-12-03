@@ -25,6 +25,7 @@ domains: []
 organisations: []
 related_entities:
   - CG-LAW-29-2019
+  - UN
 relationships:
   - type: member-of
     target: INTL-AU
@@ -40,8 +41,20 @@ relationships:
     confidence: high
     valid_from: null
     valid_until: null
+  - type: member-of
+    target: UN
+    source: fact
+    evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-12-03, lists 'Congo' with 'Date of Admission: 20-09-1960'. Anchor edge under metadata/relationship-types.md §2.3 (member-of, §2.7)."
+    confidence: high
+    valid_from: 1960-09-20
+    valid_until: null
 
 sources:
+  - title: "Member States — United Nations"
+    url: "https://www.un.org/en/about-us/member-states"
+    publisher: "United Nations"
+    accessed: "2026-12-03"
+    note: "Read directly: lists 'Congo' with 'Date of Admission: 20-09-1960'."
   - title: "Journal officiel de la République du Congo, n° 45 du jeudi 7 novembre 2019 (Loi n° 29-2019)"
     url: "https://www.sgg.cg/JO/2019/congo-jo-2019-45.pdf"
     publisher: "Secrétariat général du Gouvernement, République du Congo"

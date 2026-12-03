@@ -29,6 +29,7 @@ related_entities:
   - CO-SIC
   - CO-DECRETO-767-2022
   - CO-MINTIC
+  - UN
 relationships:
   - type: member-of
     target: INTL-CAN
@@ -37,8 +38,20 @@ relationships:
     confidence: high
     valid_from: null
     valid_until: null
+  - type: member-of
+    target: UN
+    source: fact
+    evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-12-03, lists 'Colombia' with 'Date of Admission: 05-11-1945'. Anchor edge under metadata/relationship-types.md §2.3 (member-of, §2.7)."
+    confidence: high
+    valid_from: 1945-11-05
+    valid_until: null
 
 sources:
+  - title: "Member States — United Nations"
+    url: "https://www.un.org/en/about-us/member-states"
+    publisher: "United Nations"
+    accessed: "2026-12-03"
+    note: "Read directly: lists 'Colombia' with 'Date of Admission: 05-11-1945'."
   - title: "Ley Estatutaria 1581 de 2012 (Secretaría del Senado, base de datos de leyes)"
     url: "http://www.secretariasenado.gov.co/senado/basedoc/ley_1581_2012.html"
     publisher: "Secretaría del Senado de la República (Colombia)"

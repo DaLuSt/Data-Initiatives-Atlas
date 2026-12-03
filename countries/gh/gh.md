@@ -29,6 +29,7 @@ related_entities:
   - GH-ACT-771
   - GH-DPI
   - GH-GOVCERT
+  - UN
 relationships:
   - type: member-of
     target: INTL-AU
@@ -44,8 +45,20 @@ relationships:
     confidence: high
     valid_from: null
     valid_until: null
+  - type: member-of
+    target: UN
+    source: fact
+    evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-12-03, lists 'Ghana' with 'Date of Admission: 08-03-1957'. Anchor edge under metadata/relationship-types.md §2.3 (member-of, §2.7)."
+    confidence: high
+    valid_from: 1957-03-08
+    valid_until: null
 
 sources:
+  - title: "Member States — United Nations"
+    url: "https://www.un.org/en/about-us/member-states"
+    publisher: "United Nations"
+    accessed: "2026-12-03"
+    note: "Read directly: lists 'Ghana' with 'Date of Admission: 08-03-1957'."
   - title: "About NITA"
     url: "https://www.nita.gov.gh/about"
     publisher: "National Information Technology Agency (Ghana)"

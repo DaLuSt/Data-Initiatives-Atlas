@@ -33,6 +33,7 @@ related_entities:
   - BY-NCPDP
   - BY-LAW-99-Z-2021
   - INTL-COE
+  - UN
 relationships:
   - type: related-to
     target: INTL-COE
@@ -55,8 +56,20 @@ relationships:
     confidence: high
     valid_from: null
     valid_until: null
+  - type: member-of
+    target: UN
+    source: fact
+    evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-12-03, lists 'Belarus' with 'Date of Admission: 24-10-1945'. Anchor edge under metadata/relationship-types.md §2.3 (member-of, §2.7)."
+    confidence: high
+    valid_from: 1945-10-24
+    valid_until: null
 
 sources:
+  - title: "Member States — United Nations"
+    url: "https://www.un.org/en/about-us/member-states"
+    publisher: "United Nations"
+    accessed: "2026-12-03"
+    note: "Read directly: lists 'Belarus' with 'Date of Admission: 24-10-1945'."
   - title: "Council of Europe — Multilateral cooperation"
     url: "https://mfa.gov.by/en/mulateral/organization/list/bceb2bae0fb895c5.html"
     publisher: "Ministry of Foreign Affairs of the Republic of Belarus"

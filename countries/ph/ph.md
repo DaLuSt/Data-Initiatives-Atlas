@@ -29,6 +29,7 @@ organisations: []
 related_entities:
   - PH-DPA
   - PH-NPC
+  - UN
 relationships:
   - type: member-of
     target: INTL-ASEAN
@@ -44,8 +45,20 @@ relationships:
     confidence: high
     valid_from: null
     valid_until: null
+  - type: member-of
+    target: UN
+    source: fact
+    evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-12-03, lists 'Philippines' with 'Date of Admission: 24-10-1945'. Anchor edge under metadata/relationship-types.md §2.3 (member-of, §2.7)."
+    confidence: high
+    valid_from: 1945-10-24
+    valid_until: null
 
 sources:
+  - title: "Member States — United Nations"
+    url: "https://www.un.org/en/about-us/member-states"
+    publisher: "United Nations"
+    accessed: "2026-12-03"
+    note: "Read directly: lists 'Philippines' with 'Date of Admission: 24-10-1945'."
   - title: "Republic Act No. 10173, the Data Privacy Act of 2012"
     url: "https://lawphil.net/statutes/repacts/ra2012/ra_10173_2012.html"
     publisher: "The Lawphil Project (Arellano Law Foundation)"

@@ -27,9 +27,22 @@ related_entities:
   - SV-ACE
   - SV-LEY-PDP-2024
   - SV-LEY-CIBERSEGURIDAD-2024
-relationships: []
+  - UN
+relationships:
+  - type: member-of
+    target: UN
+    source: fact
+    evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-12-03, lists 'El Salvador' with 'Date of Admission: 24-10-1945'. Anchor edge under metadata/relationship-types.md §2.3 (member-of, §2.7)."
+    confidence: high
+    valid_from: 1945-10-24
+    valid_until: null
 
 sources:
+  - title: "Member States — United Nations"
+    url: "https://www.un.org/en/about-us/member-states"
+    publisher: "United Nations"
+    accessed: "2026-12-03"
+    note: "Read directly: lists 'El Salvador' with 'Date of Admission: 24-10-1945'."
   - title: "Diario Oficial, Tomo 445, núm. 219, 15 de noviembre de 2024: Decreto No. 144, Ley para la Protección de Datos Personales (copy of the issue held by the Ministry of Finance transparency portal)"
     url: "https://transparencia.mh.gob.sv/downloads/pdf/700-UAIP-LY-2024-14993.pdf"
     publisher: "Diario Oficial (Imprenta Nacional), El Salvador; copy on the Ministry of Finance transparency portal"

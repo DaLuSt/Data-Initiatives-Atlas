@@ -26,6 +26,7 @@ domains: []
 organisations: []
 related_entities:
   - TT-DPA-2011
+  - UN
 relationships:
   - type: member-of
     target: INTL-CARICOM
@@ -34,8 +35,20 @@ relationships:
     confidence: high
     valid_from: null
     valid_until: null
+  - type: member-of
+    target: UN
+    source: fact
+    evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-12-03, lists 'Trinidad and Tobago' with 'Date of Admission: 18-09-1962'. Anchor edge under metadata/relationship-types.md §2.3 (member-of, §2.7)."
+    confidence: high
+    valid_from: 1962-09-18
+    valid_until: null
 
 sources:
+  - title: "Member States — United Nations"
+    url: "https://www.un.org/en/about-us/member-states"
+    publisher: "United Nations"
+    accessed: "2026-12-03"
+    note: "Read directly: lists 'Trinidad and Tobago' with 'Date of Admission: 18-09-1962'."
   - title: "Data Protection Act, No. 13 of 2011 (copy hosted by the Central Bank of Trinidad and Tobago)"
     url: "https://www.central-bank.org.tt/cbtt_storage/pdf/Data-Protection-Act-No-13-2011.pdf"
     publisher: "Parliament of Trinidad and Tobago, copy hosted by the Central Bank of Trinidad and Tobago"
