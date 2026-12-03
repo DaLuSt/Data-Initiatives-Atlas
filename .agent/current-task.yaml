@@ -10,6 +10,7 @@ next_step: null
 notes: >
   Idle. The last queued task (owner decisions of 2026-12-03, roadmap #539) is done: the member-of
   relationship type (#986, schema 1.1.0) and the XS anchor for the Sahrawi Arab Democratic Republic.
-  Open for the owner: whether EU (part-of EU) and UN (participates-in UN) memberships should also
-  become member-of (metadata/relationship-types.md section 2.7). The log of what each session did is
+  EU and UN memberships became member-of too the same day (#988). Not yet done: most
+  countries (about 170) still have no UN membership edge at all; only the 25 anchors created from
+  2026-11-29 carry one. The log of what each session did is
   one dated file per session in .agent/run-history/.
