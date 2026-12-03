@@ -7,7 +7,7 @@ as an open, connected knowledge graph.**
 
 ### [**→ Open the Interactive Atlas**](https://dalust.github.io/Data-Initiatives-Atlas/)
 
-*Search, filter and explore 1,462 entities and 16,087 connections across one hundred and ninety-seven
+*Search, filter and explore 1,462 entities and 16,091 connections across one hundred and ninety-seven
 countries — no install, no account.*
 
 [![Validation](https://github.com/DaLuSt/Data-Initiatives-Atlas/actions/workflows/validate.yml/badge.svg)](https://github.com/DaLuSt/Data-Initiatives-Atlas/actions/workflows/validate.yml)
@@ -34,7 +34,7 @@ hand-maintained.
 | | |
 |---|---|
 | **Entities** | 1,462 |
-| **Connections** | 16,087 — of which **3,321** are typed relationships, each with its provenance |
+| **Connections** | 16,091 — of which **3,325** are typed relationships, each with its provenance |
 | **Country scopes** | **197** — 190 with national entities beyond the anchor itself, the rest base anchors |
 | **Layers** | UN · Council of Europe · EU · national · subnational (sector is carried by `domains`) |
 | **Source of truth** | Git + Markdown/YAML — no database |
