@@ -343,7 +343,7 @@ Each of these is a candidate for a pass with a browser or a runner, none needs i
 
 **2026-12-03.** The status list of 2 February 2026, re-read on `au.int`: all twenty depositing States now have a country anchor, and the Democratic Republic of the Congo (deposited 27 June 2025) and Zambia (24 March 2021) get `applies-in` edges on [[INTL-AU-MALABO-CONVENTION]] (the convention's text was read from page images on 2026-11-09). **Still not read:** the date the convention takes effect for each State that deposited after June 2023 (Benin, São Tomé and Príncipe, the DR Congo), the Digital Transformation Strategy for Africa, the AU's constitutive act and membership, the 2018 Personal Data Protection Guidelines, the bi-ennial report on the Data Policy Framework.
 
-**2026-12-03 (later).** The AU's Member States page (country profiles) lists 55 Member States with their OAU/AU joining dates; [[INTL-AU]] now links 54 of them. The Sahrawi Arab Democratic Republic has no anchor and no M49 code, so it is not linked.
+**2026-12-03 (later).** The AU's Member States page (country profiles) lists 55 Member States with their OAU/AU joining dates; [[INTL-AU]] now links 54 of them. The Sahrawi Arab Democratic Republic had no anchor and no M49 code; by the owner's decision it got one the same day, [[XS]], so all 55 are linked.
 
 <a id="row-260"></a>
 ## Row 260 — ECOWAS: the 2010 data protection Act and its revision

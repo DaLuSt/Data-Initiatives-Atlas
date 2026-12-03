@@ -136,7 +136,7 @@ An Assembly (which adopted the Malabo Convention in 2014), an Executive Council 
 
 `related-to` [[INTL-AU-MALABO-CONVENTION]], [[INTL-AU-DPF]] and [[INTL-AU-DTS]].
 
-**2026-12-03** (roadmap #539). The Member States page (country profiles), read directly, lists 55 Member States by region with the date each joined the OAU or the AU (most on 25 May 1963; Morocco "1963/31 January 2017"; South Sudan 27 July 2011). Fifty-four are linked (since the same day as `member-of` edges on the countries' files, metadata/relationship-types.md §2.7), with the joining date in the evidence rather than in `valid_from`, because the date is of joining the OAU, the AU's predecessor. The Sahrawi Arab Democratic Republic (joined 22 February 1982) is not linked: it has no country anchor and no code in the UN M49 table the Atlas uses.
+**2026-12-03** (roadmap #539). The Member States page (country profiles), read directly, lists 55 Member States by region with the date each joined the OAU or the AU (most on 25 May 1963; Morocco "1963/31 January 2017"; South Sudan 27 July 2011). Fifty-four were linked first (since the same day as `member-of` edges on the countries' files, metadata/relationship-types.md §2.7), with the joining date in the evidence rather than in `valid_from`, because the date is of joining the OAU, the AU's predecessor. The Sahrawi Arab Democratic Republic (joined 22 February 1982), which has no ISO or UN M49 code, was linked the same day through an anchor of its own, [[XS]] (owner decision; `metadata/ontology.md` §2.1), so all 55 are linked.
 
 ## Sources
 
