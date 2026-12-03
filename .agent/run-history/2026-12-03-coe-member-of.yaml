@@ -2,5 +2,5 @@ date: "2026-12-03"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   Council of Europe: 21 country part-of INTL-COE edges retyped member-of (Russia keeps its end date) and the 26 other member States on the Council's own 46-member poster (read directly) added, so all 46 are linked (#539, relationship-types section 2.7).
-prs: []
-outcome: in-progress
+prs: [996]
+outcome: merged

@@ -49,8 +49,19 @@ relationships:
     confidence: high
     valid_from: 2002-09-10
     valid_until: null
+  - type: member-of
+    target: INTL-EFTA
+    source: fact
+    evidence: "The Government of the Netherlands' page 'EU, EEA, EFTA and Schengen Area countries' (government.nl, read directly 2026-12-03): 'The 4 EFTA countries ... It has 4 Member States: Iceland Liechtenstein Norway Switzerland'. Switzerland is one of them. Medium: an EU member state's government, not EFTA's own page (efta.int answered 403 on 2026-12-03)."
+    confidence: medium
+    valid_from: null
+    valid_until: null
 
 sources:
+  - title: "EU, EEA, EFTA and Schengen Area countries"
+    url: "https://www.government.nl/themes/international-cooperation/european-union/eu-eea-efta-and-schengen-area-countries"
+    publisher: "Government of the Netherlands"
+    accessed: "2026-12-03"
   - title: "Member States — United Nations"
     url: "https://www.un.org/en/about-us/member-states"
     publisher: "United Nations"
