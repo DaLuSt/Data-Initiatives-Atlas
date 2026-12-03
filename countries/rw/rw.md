@@ -58,6 +58,13 @@ relationships:
     confidence: high
     valid_from: null
     valid_until: null
+  - type: member-of
+    target: INTL-EAC
+    source: fact
+    evidence: "The African Union's page on the EAC (au.int/en/recs/eac, read directly 2026-12-03): 'The Republic of Rwanda and the Republic of Burundi acceded to the EAC Treaty on 18th June 2007 and became full Members of the Community with effect from 1st July 2007.' The EAC home page (read 2026-11-01 through the fetch tool, a summary of the page): the EAC's eight Partner States are Burundi, DR Congo, Kenya, Rwanda, Somalia, South Sudan, Uganda and Tanzania. Rwanda is one of them."
+    confidence: high
+    valid_from: 2007-07-01
+    valid_until: null
 
 sources:
   - title: "Member States — United Nations"

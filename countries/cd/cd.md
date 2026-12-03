@@ -65,6 +65,13 @@ relationships:
     confidence: high
     valid_from: null
     valid_until: null
+  - type: member-of
+    target: INTL-EAC
+    source: fact
+    evidence: "The EAC home page (read 2026-11-01 through the fetch tool, a summary of the page): the EAC's eight Partner States are Burundi, DR Congo, Kenya, Rwanda, Somalia, South Sudan, Uganda and Tanzania. DR Congo is one of them. Medium: a model's summary of eac.int (which answers 403 to the agent); the African Union's EAC page, read 2026-12-03, is out of date and names only the first five Partner States. The accession date was not read."
+    confidence: medium
+    valid_from: null
+    valid_until: null
 
 sources:
   - title: "Member States — United Nations"

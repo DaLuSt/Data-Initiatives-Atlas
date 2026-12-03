@@ -21,7 +21,7 @@ coverage: low
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-11-01"
+last_verified: "2026-12-03"
 previous_version: null
 successor: null
 
@@ -46,6 +46,10 @@ sources:
     publisher: "East African Community"
     accessed: "2026-11-01"
     note: "Read through the fetch tool, which returns a model's summary of the page, because eac.int refuses the agent's direct requests; names and dates are as that summary reported them."
+  - title: "East African Community (EAC) — African Union"
+    url: "https://au.int/en/recs/eac"
+    publisher: "African Union"
+    accessed: "2026-12-03"
 ---
 
 # East African Community (EAC)
@@ -54,4 +58,4 @@ sources:
 
 ## Relationships
 
-Runs [[INTL-EARDIP]] and [[INTL-EAC-OPEN-DATA]]; adopted [[INTL-EAC-AI-STRATEGY]] and [[INTL-EAC-DIGITAL-TRANSFORMATION-STRATEGY]]. Partner States with anchors, each `member-of` it: [[KE]], [[SO]], [[TZ]], [[UG]].
+Runs [[INTL-EARDIP]] and [[INTL-EAC-OPEN-DATA]]; adopted [[INTL-EAC-AI-STRATEGY]] and [[INTL-EAC-DIGITAL-TRANSFORMATION-STRATEGY]]. Partner States, each `member-of` it: [[BI]], [[CD]], [[KE]], [[RW]], [[SO]], [[SS]], [[TZ]], [[UG]] (the four not linked in November added 2026-12-03; Burundi and Rwanda with their accession date, 1 July 2007, from the African Union's EAC page, which also gives the Treaty's entry into force on 7 July 2000 for Kenya, Uganda and Tanzania, but is out of date on membership).
