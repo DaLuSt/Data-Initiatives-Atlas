@@ -77,7 +77,7 @@ Its 2014 Ministerial Declaration on the Digital Economy ([[INTL-UFM-DIGITAL-2014
 
 `related-to` [[EU]] (co-presidency).
 
-**2026-12-03** (roadmap #539). The Member States page, read directly, lists 43 Member States ("all the countries of the European Union and 16 of the Southern and Eastern Mediterranean"); "Libya has observer status". Forty-two are `member-of` it; Palestine, the 43rd, has no country anchor in the Atlas and is not linked.
+**2026-12-03** (roadmap #539). The Member States page, read directly, lists 43 Member States ("all the countries of the European Union and 16 of the Southern and Eastern Mediterranean"); "Libya has observer status". All 43 are `member-of` it; Palestine through an anchor created the same day, [[PS]].
 
 ## Sources
 
