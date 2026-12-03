@@ -2,5 +2,5 @@ date: "2026-12-03"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   UN regional commissions (#511): UN-ESCAP and its five-pillar data governance framework (with profiles for 20 countries) and UN-ECA added from their own sites; unece.org, cepal.org and unescwa.org answer 403.
-prs: []
-outcome: in-progress
+prs: [990]
+outcome: merged
