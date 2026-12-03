@@ -1,26 +1,15 @@
 # In-flight task tracker. Read alongside .agent/state.yaml at the start
-# of every session. `status: in_progress
+# of every session. `status: idle
 
-task: "Owner decisions of 2026-12-03 (roadmap #539): a member-of relationship type, and an anchor for the Sahrawi Arab Democratic Republic"
-branch: "claude/member-of (step 1); step 2 not started"
-started: "2026-12-03"
-description: >
-  1. Add a dedicated `member-of` relationship type (country -> bloc or organisation it is a
-  Member State of): metadata/relationship-types.md, the validator's vocabulary, the site legend
-  and filters, tests, and a schema_version bump per metadata/versioning.md. Then convert every
-  country-to-bloc membership edge now recorded as `related-to` (about 170, added 2026-10 to
-  2026-12-03: INTL-AU, -COMESA, -ECOWAS incl. BF/ML/NE with valid_until 2025-01-29, -SADC,
-  -IGAD, -OECS, -BIMSTEC, -ASEAN, -CARICOM, -PIF, -SPC, -CEMAC, -EAEU, -EEC, -SCO, -CAN,
-  -MERCOSUR, -PACIFIC-ALLIANCE, -EAC, -GCC, -BSEC and others; find them by evidence text naming
-  Member States). Direction and placement (on the bloc's file or the country's) to be settled
-  in the first step and written into metadata/relationship-types.md.
-  2. Add a country-style anchor for the Sahrawi Arab Democratic Republic, an AU Member State
-  since 22 February 1982 (AU country-profiles page, read 2026-12-03), which has no ISO 3166-1
-  or UN M49 code: an exception like XK for Kosovo (metadata/ontology.md, and NOT_IN_M49 in
-  tools/test_m49_regions.py). Then link it to INTL-AU and drop the "not linked" note there.
-next_step: "Step 1 done (member-of, schema 1.1.0, 239 edges moved to 136 country files; relationship-types.md §2.7). Next: step 2, the Sahrawi Arab Democratic Republic anchor."
+task: null
+branch: null
+started: null
+description: null
+next_step: null
 
 notes: >
-  Queued by the 2026-12-03 session at the end of its hour; the owner chose these options in
-  chat ("New member-of type"; "Add an anchor for it"). The log of what each session did is one
-  dated file per session in .agent/run-history/.
+  Idle. The last queued task (owner decisions of 2026-12-03, roadmap #539) is done: the member-of
+  relationship type (#986, schema 1.1.0) and the XS anchor for the Sahrawi Arab Democratic Republic.
+  Open for the owner: whether EU (part-of EU) and UN (participates-in UN) memberships should also
+  become member-of (metadata/relationship-types.md section 2.7). The log of what each session did is
+  one dated file per session in .agent/run-history/.

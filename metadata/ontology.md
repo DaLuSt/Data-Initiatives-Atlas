@@ -209,6 +209,12 @@ EEA Joint Committee Decisions and the UK GDPR stay unset (see
     exception is named here rather than left as an undocumented break in the rule;
     creating the entity records what the sources describe and takes no position on
     recognition. See `countries/README.md`.
+    **A second exception (owner decision of 2026-12-03, roadmap #539):** `XS` for the
+    Sahrawi Arab Democratic Republic, a Member State of the African Union with no ISO 3166-1
+    or UN M49 code. `XS` is also from ISO's user-assigned range; unlike `XK` it is the Atlas's
+    own choice and no standards body uses it for this entity. ISO's `EH` (the territory of
+    Western Sahara) is a different thing and is not used for it. The anchor exists to record the
+    AU membership and takes no position on recognition or on the territory's status.
   - `INTL` — international/global entities that are not UN-system (e.g. ISO, W3C, IETF, OECD)
   - `DOMAIN` — subject-matter domain entities (`metadata/taxonomy.md` §1),
     which are cross-cutting classification nodes rather than entities

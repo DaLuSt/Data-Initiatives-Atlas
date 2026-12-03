@@ -74,7 +74,8 @@ class TestParse(unittest.TestCase):
 class TestGeneratedFile(unittest.TestCase):
     DOC = json.loads((REPO_ROOT / "metadata" / "m49-regions.json").read_text(encoding="utf-8"))
     # Country anchors that the M49 table does not list; each needs a reason here.
-    NOT_IN_M49 = {"XK": "Kosovo has no M49 code or ISO-alpha2 code in the UN table"}
+    NOT_IN_M49 = {"XK": "Kosovo has no M49 code or ISO-alpha2 code in the UN table",
+                  "XS": "the Sahrawi Arab Democratic Republic (an AU member) has none either; owner decision 2026-12-03"}
 
     def test_it_names_its_source(self):
         self.assertEqual(self.DOC["url"], m49.URL)

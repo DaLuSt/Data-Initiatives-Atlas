@@ -75,6 +75,7 @@ separately below.
 | Ukraine | `UA` | [`ua/`](ua/) |
 | Holy See | `VA` | [`va/`](va/) |
 | Kosovo | `XK` | [`xk/`](xk/) |
+| Sahrawi Arab Democratic Republic | `XS` | [`xs/`](xs/) |
 
 ### Countries outside Europe that are parties to Convention 108
 
@@ -175,13 +176,18 @@ Council of Europe membership. Each of those four entities says so on its own
 page rather than leaving the reader to wonder. Drawing a tighter line was
 possible; drawing it silently was not.
 
-### One code is not an ISO code
+### Two codes are not ISO codes
 
-[[XK]] is the single exception to `metadata/ontology.md` §3.1's rule that a
+[[XK]] is the first exception to `metadata/ontology.md` §3.1's rule that a
 national scope segment is the ISO 3166-1 alpha-2 code. Kosovo has no ISO
 code; `XK` is a user-assigned code used operationally by the European
 Commission, the IMF and the World Bank. §3.1 now names the exception rather
 than being quietly broken by it.
+
+[[XS]], the Sahrawi Arab Democratic Republic, is the second (owner decision of 2026-12-03): a
+Member State of the African Union with no ISO or UN M49 code, given the user-assigned code `XS`
+by the Atlas itself so that its AU membership can be recorded. Neither anchor takes a position on
+recognition.
 
 Adding a new country means creating its sub-folder with an anchor entity and
 an index — the ontology requires no other change (README
