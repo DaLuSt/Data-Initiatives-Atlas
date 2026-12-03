@@ -24,7 +24,7 @@ coverage: low
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-12-02"
+last_verified: "2026-12-03"
 previous_version: null
 successor: null
 
@@ -35,7 +35,71 @@ organisations: []
 related_entities:
   - INTL-IGAD-HDMI
   - INTL-IGAD-AI-FRAMEWORK
-relationships: []
+  - DJ
+  - ET
+  - KE
+  - SO
+  - SD
+  - UG
+  - ER
+  - SS
+relationships:
+  - type: related-to
+    target: DJ
+    source: fact
+    evidence: "IGAD's About page, The History (read directly 2026-12-03): the founders 'Djibouti, Ethiopia, Kenya, Somalia, Sudan and Uganda' set up the body through the United Nations; 'Eritrea became the seventh member after attaining independence in 1993 and in 2011 South Sudan joined IGAD as the eighth'. Djibouti is a founding member."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: related-to
+    target: ET
+    source: fact
+    evidence: "IGAD's About page, The History (read directly 2026-12-03): the founders 'Djibouti, Ethiopia, Kenya, Somalia, Sudan and Uganda' set up the body through the United Nations; 'Eritrea became the seventh member after attaining independence in 1993 and in 2011 South Sudan joined IGAD as the eighth'. Ethiopia is a founding member."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: related-to
+    target: KE
+    source: fact
+    evidence: "IGAD's About page, The History (read directly 2026-12-03): the founders 'Djibouti, Ethiopia, Kenya, Somalia, Sudan and Uganda' set up the body through the United Nations; 'Eritrea became the seventh member after attaining independence in 1993 and in 2011 South Sudan joined IGAD as the eighth'. Kenya is a founding member."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: related-to
+    target: SO
+    source: fact
+    evidence: "IGAD's About page, The History (read directly 2026-12-03): the founders 'Djibouti, Ethiopia, Kenya, Somalia, Sudan and Uganda' set up the body through the United Nations; 'Eritrea became the seventh member after attaining independence in 1993 and in 2011 South Sudan joined IGAD as the eighth'. Somalia is a founding member."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: related-to
+    target: SD
+    source: fact
+    evidence: "IGAD's About page, The History (read directly 2026-12-03): the founders 'Djibouti, Ethiopia, Kenya, Somalia, Sudan and Uganda' set up the body through the United Nations; 'Eritrea became the seventh member after attaining independence in 1993 and in 2011 South Sudan joined IGAD as the eighth'. Sudan is a founding member."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: related-to
+    target: UG
+    source: fact
+    evidence: "IGAD's About page, The History (read directly 2026-12-03): the founders 'Djibouti, Ethiopia, Kenya, Somalia, Sudan and Uganda' set up the body through the United Nations; 'Eritrea became the seventh member after attaining independence in 1993 and in 2011 South Sudan joined IGAD as the eighth'. Uganda is a founding member."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: related-to
+    target: ER
+    source: fact
+    evidence: "IGAD's About page, The History (read directly 2026-12-03): the founders 'Djibouti, Ethiopia, Kenya, Somalia, Sudan and Uganda' set up the body through the United Nations; 'Eritrea became the seventh member after attaining independence in 1993 and in 2011 South Sudan joined IGAD as the eighth'. Eritrea joined after 1993."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: related-to
+    target: SS
+    source: fact
+    evidence: "IGAD's About page, The History (read directly 2026-12-03): the founders 'Djibouti, Ethiopia, Kenya, Somalia, Sudan and Uganda' set up the body through the United Nations; 'Eritrea became the seventh member after attaining independence in 1993 and in 2011 South Sudan joined IGAD as the eighth'. South Sudan joined in 2011."
+    confidence: high
+    valid_from: null
+    valid_until: null
 
 sources:
   - title: "IGAD home page"
@@ -62,10 +126,10 @@ sources:
 
 # Intergovernmental Authority on Development (IGAD)
 
-> **Created 2026-11-01** (roadmap #550, Eastern Africa). Three pages and two news items of IGAD's own site were read directly. `start_date` is empty: the History page names the Agreement Establishing IGAD without dating it. The Agreement, the member list, the 2021-2025 strategy's text and the strategy's successor were not read.
+> **Created 2026-11-01** (roadmap #550, Eastern Africa). Three pages and two news items of IGAD's own site were read directly. `start_date` is empty: the History page names the Agreement Establishing IGAD without dating it. The Agreement, the member list (read 2026-12-03, below), the 2021-2025 strategy's text and the strategy's successor were not read.
 
 > **Updated 2026-12-02** (roadmap #539). The Secretariat's notice of 16 November 2026 (Djibouti City), read directly, announces that the 2023 IGAD Treaty has entered into force, in IGAD's 40th-anniversary year, and urges the Member States that have not ratified it to do so; it does not give the day of entry into force. The Treaty's signed scan (29 pages, no text layer, read as page images: the cover, the title page, the contents on pages 2-4, page 19 and pages 26-27) was read in part. The contents list 63 articles; none is titled for data, statistics or information technology. Article 26 (Transport and Communications) commits Member States to co-ordinate and harmonise transport and communications policies and to improve and expand the links; Article 38 is titled Education, Science, Technology (not read). Further, Article 59 sets entry into force sixty days after two-thirds of the Member States have deposited ratifications with the Executive Secretary, and ends the legal force of the 1996 Agreement establishing IGAD; Article 63 makes the English, French and Arabic versions equally authentic; the text is done at Djibouti on the 12th day of June 2023 (the day is handwritten over a struck-out word) and carries signature blocks for the heads of state or government of Djibouti, Ethiopia, Eritrea, Kenya, Somalia, South Sudan, Sudan and Uganda. Which states have ratified, and the remaining articles, were not read. `start_date` stays empty: it would be the date of the 1996 Agreement or of IGAD's predecessor, neither read.
 
 ## Relationships
 
-Runs [[INTL-IGAD-HDMI]] and is developing [[INTL-IGAD-AI-FRAMEWORK]].
+Runs [[INTL-IGAD-HDMI]] and is developing [[INTL-IGAD-AI-FRAMEWORK]]. `related-to` its eight Member States (added 2026-12-03, roadmap #539, from the History page: six founders, Eritrea after independence in 1993, South Sudan in 2011).

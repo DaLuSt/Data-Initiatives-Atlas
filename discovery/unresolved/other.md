@@ -332,6 +332,8 @@ Each of these is a candidate for a pass with a browser or a runner, none needs i
 
 **2026-12-03.** The Revised Treaty of Basseterre's text (OECS library, 43 pages) and the OECS History page, read directly: in force 21 January 2011 (Article 26: on the fourth ratification by an independent Member State); Article 4.2 lists telecommunications and statistics among the fields of co-ordination. [[INTL-OECS-REVISED-TREATY]] dated and linked to the six full Member States that now have anchors (Montserrat has none). `pressroom.oecs.int` now answers a Cloudflare challenge. **Still not read:** the Regional Data Governance Charter, the statistics strategy, ECTEL.
 
+**2026-12-03 (later).** [[INTL-OECS]] now links the six full Member States with anchors, from the About page.
+
 <a id="row-259"></a>
 ## Row 259 — African Union: what is left unread
 
@@ -495,6 +497,8 @@ Each is a candidate for a pass with a browser, OCR or a runner; none needs its o
 
 **2026-12-02.** **IGAD's 2023 Treaty** (`igad.int`, read directly): the Secretariat's notice of 16 November 2026 says the Treaty has entered into force (no day given); the signed scan's contents (pages 2-4) list 63 articles, none titled for data, statistics or information technology; Article 26 (Transport and Communications, page 19) commits Member States to harmonise communications policies; pages 26-27 give the entry-into-force rule (Article 59: sixty days after two-thirds of Member States ratify; the 1996 Agreement then lapses), done at Djibouti, 12 June 2023 (handwritten day), and signature blocks for Djibouti, Ethiopia, Eritrea, Kenya, Somalia, South Sudan, Sudan and Uganda. [[INTL-IGAD]] updated. **Still not read:** the Treaty's other articles (Article 38, Education, Science, Technology, among them), the ratifications, the 1996 Agreement itself.
 
+**2026-12-03 (later).** IGAD's History page re-read: six founders (Djibouti, Ethiopia, Kenya, Somalia, Sudan, Uganda), Eritrea after 1993, South Sudan in 2011; [[INTL-IGAD]] now links all eight.
+
 <a id="row-275"></a>
 ## Row 275 — Pacific Community, Melanesian Spearhead Group and Polynesian Leaders Group: what is unread
 
@@ -512,6 +516,8 @@ Each is a candidate for a pass with a browser, OCR or a runner; none needs its o
 **2026-11-01.** **BIMSTEC** (`bimstec.org`, read directly): the History page (Bangkok Declaration of 6 June 1997; seven Member States; Secretariat in Dhaka since 2014), the Member States page, the Agreements, Conventions, MoUs page (the Charter of 30 March 2022 and earlier instruments, none of them data instruments by title) and the Data page (one item: *Major Socio-Economic Indicators of BIMSTEC Member States*, 15 November 2023). [[INTL-BIMSTEC]], [[INTL-BIMSTEC-CHARTER]] and [[INTL-BIMSTEC-INDICATORS-2023]] added. **Not read:** the Charter's text and entry into force, the indicators publication itself, the Science, Technology and Innovation sector and the BIMSTEC Technology Transfer Facility and Centre for Weather and Climate pages. Bangladesh, Bhutan, Myanmar and Thailand have no country anchor. **SAARC:** `saarc-sec.org` is a JavaScript application whose HTML holds only the title; the fetch tool returned nothing from it, so SAARC is not modelled.
 
 **2026-12-02.** The Charter's signed scan (parts, as page images) and the Sixth BIMSTEC Summit Declaration (Bangkok, 4 April 2025, in full) read on `bimstec.org`: Article 25(4) sets entry into force thirty days after the seventh ratification, and the Declaration records the Charter in force on 20 May 2024. [[INTL-BIMSTEC-CHARTER]] dated, set active and linked to all seven Member States (Bangladesh, Bhutan, Myanmar and Thailand now have anchors). The Declaration mentions digital cross-border payments, closing digital divides and cyber security but no data instrument. **Still not read:** the Charter's areas of cooperation (pages 2-8, 13-16), the indicators publication, the Science, Technology and Innovation pages.
+
+**2026-12-03 (later).** [[INTL-BIMSTEC]] now links all seven Member States, from the Charter's preamble.
 
 <a id="row-277"></a>
 ## Row 277 — Organisation of Islamic Cooperation and League of Arab States: what is unread

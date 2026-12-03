@@ -21,7 +21,7 @@ coverage: low
 verification: primary-source
 start_date: 1981-06-18
 end_date: null
-last_verified: "2026-10-23"
+last_verified: "2026-12-03"
 previous_version: null
 successor: null
 
@@ -32,6 +32,12 @@ related_entities:
   - INTL-OECS-REVISED-TREATY
   - INTL-OECS-RDGC
   - INTL-OECS-RSDS
+  - AG
+  - DM
+  - GD
+  - KN
+  - LC
+  - VC
 relationships:
   - type: governed-by
     target: INTL-OECS-REVISED-TREATY
@@ -55,6 +61,48 @@ relationships:
     valid_from: null
     valid_until: null
 
+  - type: related-to
+    target: AG
+    source: fact
+    evidence: "The OECS About page (read directly 2026-12-03): the OECS 'is now a twelve-member grouping comprising of the full Member States of Antigua and Barbuda, Commonwealth of Dominica, Grenada, Montserrat, Saint Kitts and Nevis, Saint Lucia and Saint Vincent and the Grenadines'. Antigua and Barbuda is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: related-to
+    target: DM
+    source: fact
+    evidence: "The OECS About page (read directly 2026-12-03): the OECS 'is now a twelve-member grouping comprising of the full Member States of Antigua and Barbuda, Commonwealth of Dominica, Grenada, Montserrat, Saint Kitts and Nevis, Saint Lucia and Saint Vincent and the Grenadines'. Dominica is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: related-to
+    target: GD
+    source: fact
+    evidence: "The OECS About page (read directly 2026-12-03): the OECS 'is now a twelve-member grouping comprising of the full Member States of Antigua and Barbuda, Commonwealth of Dominica, Grenada, Montserrat, Saint Kitts and Nevis, Saint Lucia and Saint Vincent and the Grenadines'. Grenada is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: related-to
+    target: KN
+    source: fact
+    evidence: "The OECS About page (read directly 2026-12-03): the OECS 'is now a twelve-member grouping comprising of the full Member States of Antigua and Barbuda, Commonwealth of Dominica, Grenada, Montserrat, Saint Kitts and Nevis, Saint Lucia and Saint Vincent and the Grenadines'. Saint Kitts and Nevis is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: related-to
+    target: LC
+    source: fact
+    evidence: "The OECS About page (read directly 2026-12-03): the OECS 'is now a twelve-member grouping comprising of the full Member States of Antigua and Barbuda, Commonwealth of Dominica, Grenada, Montserrat, Saint Kitts and Nevis, Saint Lucia and Saint Vincent and the Grenadines'. Saint Lucia is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: related-to
+    target: VC
+    source: fact
+    evidence: "The OECS About page (read directly 2026-12-03): the OECS 'is now a twelve-member grouping comprising of the full Member States of Antigua and Barbuda, Commonwealth of Dominica, Grenada, Montserrat, Saint Kitts and Nevis, Saint Lucia and Saint Vincent and the Grenadines'. Saint Vincent and the Grenadines is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
 sources:
   - title: "About the OECS"
     url: "https://www.oecs.int/en/who-we-are/about-us"
@@ -72,11 +120,11 @@ sources:
 
 ## Description
 
-"The Organisation of Eastern Caribbean States came into being on June 18th 1981, when seven Eastern Caribbean countries signed a treaty" (the Treaty of Basseterre), replaced on 18 June 2010 by the Revised Treaty of Basseterre. Full Member States: Antigua and Barbuda, Dominica, Grenada, Montserrat, Saint Kitts and Nevis, Saint Lucia and Saint Vincent and the Grenadines; associate members: the British Virgin Islands, Anguilla, Martinique, Guadeloupe and Saint Martin. **None of these has a country anchor in the Atlas**, so the OECS has no country edges. Its Director General (Dr Didacus Jules in 2023 and 2026) opened the data governance council meetings.
+"The Organisation of Eastern Caribbean States came into being on June 18th 1981, when seven Eastern Caribbean countries signed a treaty" (the Treaty of Basseterre), replaced on 18 June 2010 by the Revised Treaty of Basseterre. Full Member States: Antigua and Barbuda, Dominica, Grenada, Montserrat, Saint Kitts and Nevis, Saint Lucia and Saint Vincent and the Grenadines; associate members: the British Virgin Islands, Anguilla, Martinique, Guadeloupe and Saint Martin. None of these had a country anchor in October; since 2026-12-03 the six full Member States other than Montserrat have one and a `related-to` edge (associate members are not linked). Its Director General (Dr Didacus Jules in 2023 and 2026) opened the data governance council meetings.
 
 ## Relationships
 
-`governed-by` [[INTL-OECS-REVISED-TREATY]]; `related-to` [[INTL-OECS-RDGC]] and [[INTL-OECS-RSDS]].
+`governed-by` [[INTL-OECS-REVISED-TREATY]]; `related-to` [[INTL-OECS-RDGC]], [[INTL-OECS-RSDS]] and six full Member States.
 
 ## Sources
 
