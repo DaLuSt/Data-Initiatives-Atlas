@@ -29,7 +29,21 @@ organisations: []
 related_entities:
   - KG-LAW-58-2008
   - KG-DPA
-relationships: []
+relationships:
+  - type: member-of
+    target: INTL-EAEU
+    source: fact
+    evidence: "eaeunion.org's home page, read directly (2026-10-14): 'The Member-States of the Eurasian Economic Union are the Republic of Armenia, the Republic of Belarus, the Republic of Kazakhstan, the Kyrgyz Republic and the Russian Federation.' Kyrgyzstan is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: member-of
+    target: INTL-SCO
+    source: fact
+    evidence: "The SCO's 'About' page (read directly 2026-10-23): on 15 June 2001 'the heads of the above six countries adopted a historical decision to establish the Shanghai Cooperation Organisation' (Kazakhstan, China, the Kyrgyz Republic, Russia, Tajikistan and, since 2000, Uzbekistan). Kyrgyzstan is one of the six founders; the page says there are now ten member states without naming them in the passage read."
+    confidence: high
+    valid_from: null
+    valid_until: null
 
 sources:
   - title: "Law of the Kyrgyz Republic No. 58 of April 14, 2008 'On personal data' (as amended by Laws No. 129 of 2017 and No. 142 of 2021) — register of normative acts"

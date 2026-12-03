@@ -26,7 +26,21 @@ organisations: []
 related_entities:
   - AO-INACOM
   - AO-LEI-23-11
-relationships: []
+relationships:
+  - type: member-of
+    target: INTL-AU
+    source: fact
+    evidence: "The African Union's Member States page (country profiles, read directly 2026-12-03) lists Republic of Angola (Angola) among the 55 Member States, with 'Date of joining the OAU or AU': 11 February 1975."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: member-of
+    target: INTL-SADC
+    source: fact
+    evidence: "sadc.int's Member States page (read directly 2026-12-03): SADC 'is a Regional Economic Community comprising 16 Member States; Angola, Botswana, Comoros, Democratic Republic of Congo, Eswatini, Lesotho, Madagascar, Malawi, Mauritius, Mozambique, Namibia, Seychelles, South Africa, United Republic of Tanzania, Zambia and Zimbabwe'. Angola is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
 
 sources:
   - title: "INACOM (Instituto Angolano das Comunicações), página inicial"

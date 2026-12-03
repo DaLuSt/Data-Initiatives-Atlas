@@ -61,48 +61,6 @@ relationships:
     valid_from: null
     valid_until: null
 
-  - type: related-to
-    target: AG
-    source: fact
-    evidence: "The OECS About page (read directly 2026-12-03): the OECS 'is now a twelve-member grouping comprising of the full Member States of Antigua and Barbuda, Commonwealth of Dominica, Grenada, Montserrat, Saint Kitts and Nevis, Saint Lucia and Saint Vincent and the Grenadines'. Antigua and Barbuda is one of them."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: DM
-    source: fact
-    evidence: "The OECS About page (read directly 2026-12-03): the OECS 'is now a twelve-member grouping comprising of the full Member States of Antigua and Barbuda, Commonwealth of Dominica, Grenada, Montserrat, Saint Kitts and Nevis, Saint Lucia and Saint Vincent and the Grenadines'. Dominica is one of them."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: GD
-    source: fact
-    evidence: "The OECS About page (read directly 2026-12-03): the OECS 'is now a twelve-member grouping comprising of the full Member States of Antigua and Barbuda, Commonwealth of Dominica, Grenada, Montserrat, Saint Kitts and Nevis, Saint Lucia and Saint Vincent and the Grenadines'. Grenada is one of them."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: KN
-    source: fact
-    evidence: "The OECS About page (read directly 2026-12-03): the OECS 'is now a twelve-member grouping comprising of the full Member States of Antigua and Barbuda, Commonwealth of Dominica, Grenada, Montserrat, Saint Kitts and Nevis, Saint Lucia and Saint Vincent and the Grenadines'. Saint Kitts and Nevis is one of them."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: LC
-    source: fact
-    evidence: "The OECS About page (read directly 2026-12-03): the OECS 'is now a twelve-member grouping comprising of the full Member States of Antigua and Barbuda, Commonwealth of Dominica, Grenada, Montserrat, Saint Kitts and Nevis, Saint Lucia and Saint Vincent and the Grenadines'. Saint Lucia is one of them."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: VC
-    source: fact
-    evidence: "The OECS About page (read directly 2026-12-03): the OECS 'is now a twelve-member grouping comprising of the full Member States of Antigua and Barbuda, Commonwealth of Dominica, Grenada, Montserrat, Saint Kitts and Nevis, Saint Lucia and Saint Vincent and the Grenadines'. Saint Vincent and the Grenadines is one of them."
-    confidence: high
-    valid_from: null
-    valid_until: null
 sources:
   - title: "About the OECS"
     url: "https://www.oecs.int/en/who-we-are/about-us"
@@ -124,7 +82,7 @@ sources:
 
 ## Relationships
 
-`governed-by` [[INTL-OECS-REVISED-TREATY]]; `related-to` [[INTL-OECS-RDGC]], [[INTL-OECS-RSDS]] and six full Member States.
+`governed-by` [[INTL-OECS-REVISED-TREATY]]; `related-to` [[INTL-OECS-RDGC]] and [[INTL-OECS-RSDS]]; six full Member States are `member-of` it.
 
 ## Sources
 

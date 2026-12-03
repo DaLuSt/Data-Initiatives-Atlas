@@ -36,6 +36,13 @@ relationships:
     confidence: high
     valid_from: 1971-09-21
     valid_until: null
+  - type: member-of
+    target: INTL-BIMSTEC
+    source: fact
+    evidence: "The BIMSTEC Charter (signed scan on bimstec.org, page 1 read 2026-12-03), preamble: 'We, the peoples of the Member States ... represented by the Heads of State or Government of the People’s Republic of Bangladesh, Kingdom of Bhutan, the Republic of India, the Republic of the Union of Myanmar, Nepal, the Democratic Socialist Republic of Sri Lanka, and the Kingdom of Thailand'. Bhutan is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
 
 sources:
   - title: "Member States — United Nations"

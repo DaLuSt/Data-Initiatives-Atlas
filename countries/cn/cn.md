@@ -27,7 +27,14 @@ organisations: []
 related_entities:
   - CN-DSL-2021
   - CN-PIPL-2021
-relationships: []
+relationships:
+  - type: member-of
+    target: INTL-SCO
+    source: fact
+    evidence: "The SCO's 'About' page (read directly 2026-10-23): on 15 June 2001 'the heads of the above six countries adopted a historical decision to establish the Shanghai Cooperation Organisation' (Kazakhstan, China, the Kyrgyz Republic, Russia, Tajikistan and, since 2000, Uzbekistan). China is one of the six founders; the page says there are now ten member states without naming them in the passage read."
+    confidence: high
+    valid_from: null
+    valid_until: null
 
 sources:
   - title: "Data Security Law of the People's Republic of China (English translation)"

@@ -26,7 +26,14 @@ organisations: []
 related_entities:
   - MR-ARE
   - MR-LOI-2013-025
-relationships: []
+relationships:
+  - type: member-of
+    target: INTL-AU
+    source: fact
+    evidence: "The African Union's Member States page (country profiles, read directly 2026-12-03) lists Islamic Republic of Mauritania (Mauritania) among the 55 Member States, with 'Date of joining the OAU or AU': 25 May 1963."
+    confidence: high
+    valid_from: null
+    valid_until: null
 
 sources:
   - title: "Autorité de Régulation (ARE), Mauritanie, page d'accueil"

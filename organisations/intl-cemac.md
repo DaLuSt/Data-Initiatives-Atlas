@@ -39,20 +39,6 @@ related_entities:
   - TD
 relationships:
   - type: related-to
-    target: CM
-    source: fact
-    evidence: "CEMAC's home page (read directly 2026-10-23): 'Les six pays qui composent la Communauté Économique et Monétaire de l'Afrique Centrale: Cameroun, Centrafrique, Congo, Gabon, Guinée Equatoriale, Tchad'. Cameroon is one of them."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: GA
-    source: fact
-    evidence: "CEMAC's home page (read directly 2026-10-23): 'Les six pays qui composent la Communauté Économique et Monétaire de l'Afrique Centrale: Cameroun, Centrafrique, Congo, Gabon, Guinée Equatoriale, Tchad'. Gabon is one of them."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
     target: INTL-CEMAC-USERS-DIRECTIVE-2008
     source: fact
     evidence: "The Council of Ministers' directive text (read directly 2026-10-23) 'fixant le cadre juridique de la protection des droits des utilisateurs de réseaux et de services de communications électroniques au sein de la CEMAC' is adopted under the CEMAC Treaty of 16 March 1994."
@@ -60,34 +46,6 @@ relationships:
     valid_from: null
     valid_until: null
 
-  - type: related-to
-    target: CF
-    source: fact
-    evidence: "CEMAC's home page (read directly 2026-12-03): 'États Membres de la CEMAC — Les six pays qui composent la Communauté Économique et Monétaire de l'Afrique Centrale: Cameroun, Centrafrique, Congo, Gabon, Guinée Equatoriale, Tchad'. Centrafrique is one of them."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: CG
-    source: fact
-    evidence: "CEMAC's home page (read directly 2026-12-03): 'États Membres de la CEMAC — Les six pays qui composent la Communauté Économique et Monétaire de l'Afrique Centrale: Cameroun, Centrafrique, Congo, Gabon, Guinée Equatoriale, Tchad'. Congo is one of them."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: GQ
-    source: fact
-    evidence: "CEMAC's home page (read directly 2026-12-03): 'États Membres de la CEMAC — Les six pays qui composent la Communauté Économique et Monétaire de l'Afrique Centrale: Cameroun, Centrafrique, Congo, Gabon, Guinée Equatoriale, Tchad'. Guinée Equatoriale is one of them."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: TD
-    source: fact
-    evidence: "CEMAC's home page (read directly 2026-12-03): 'États Membres de la CEMAC — Les six pays qui composent la Communauté Économique et Monétaire de l'Afrique Centrale: Cameroun, Centrafrique, Congo, Gabon, Guinée Equatoriale, Tchad'. Tchad is one of them."
-    confidence: high
-    valid_from: null
-    valid_until: null
 sources:
   - title: "CEMAC — site officiel (home page)"
     url: "https://www.cemac.int/"
@@ -97,10 +55,6 @@ sources:
     url: "https://www.art.cm/sites/default/files/documents/CEMAC_protect_droits_utilisateurs.pdf"
     publisher: "CEMAC Council of Ministers (copy on the site of Cameroon's Telecommunications Regulatory Agency)"
     accessed: "2026-10-23"
-  - title: "Site officiel de la CEMAC (home page: États Membres)"
-    url: "https://www.cemac.int/"
-    publisher: "Commission de la CEMAC"
-    accessed: "2026-12-03"
 ---
 
 # Economic and Monetary Community of Central Africa (CEMAC)
@@ -113,7 +67,7 @@ sources:
 
 ## Relationships
 
-`related-to` its six Member States (Cameroon and Gabon since October; the Central African Republic, Congo, Equatorial Guinea and Chad added 2026-12-03 from the home page) and [[INTL-CEMAC-USERS-DIRECTIVE-2008]].
+Its six Member States are `member-of` it (Cameroon and Gabon since October; the Central African Republic, Congo, Equatorial Guinea and Chad added 2026-12-03 from the home page); `related-to` [[INTL-CEMAC-USERS-DIRECTIVE-2008]].
 
 ## Sources
 

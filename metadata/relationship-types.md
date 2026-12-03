@@ -104,6 +104,7 @@ type from §2.2.
 | `uses-data-from` | An organisation is an authorised consumer ("afnemer") of another entity's data for its own operational purpose, without holding, maintaining or governing that entity. Distinct from `depends-on`, which would overstate operational necessity, and from `applies-to`, which would invert the direction. Added 2026-09-20 for the Dutch stelsel van basisregistraties, whose own documentation describes "provider, holder and user" as three distinct roles an organisation can occupy toward the same register — the Atlas could record only the first two (via `maintained-by`) until this type existed. First examples: [[NL-BELASTINGDIENST]] (uses [[NL-WOZ]] property values for several national taxes) and [[NL-RDW]] (uses [[NL-BRP]] data, per the stelsel's own worked example of an organisation being provider, holder and user of the vehicle register at once) |
 | `carries-identifier-of` | This entity's own records incorporate another entity's identifier as a shared key, coupling the two datasets without either governing, maintaining or depending operationally on the other. Distinct from `derived-from`, which would imply the whole record was produced by adapting the other, and from `references`, which suggests a document citation rather than a data-level key. Added 2026-09-20 for the Dutch stelsel van basisregistraties. First examples: [[NL-BRK]] (its own products increasingly carry the KvK number, [[NL-NHR]]'s identifier, for organisations) and [[NL-BRP]] (since January 2024, every current residential/postal address must carry a BAG identification code from [[NL-BAG]] and match its values exactly) |
 | `referred-to-court-over` | A subject (typically a member state's national transposing instrument) was referred by an enforcement authority to a court, for failure to comply with or transpose the target instrument. Deliberately generic on **which** court: the specific court is named in `evidence` and cross-referenced via `related_entities`, the same way `governed-by`'s specific governing body or `maintained-by`'s specific maintainer is named in `target`/`evidence` rather than folded into the type — a type name should describe the kind of relationship, not the specific party on the other end of it. All current examples are Court of Justice of the EU referrals (TFEU Articles 258/260 infringement procedure) via [[EU-CJEU]], but the type is written to also cover, without renaming, a future case involving a different court (a constitutional court, the ECtHR). Distinct from `implements-requirement-from`, which records the transposition obligation itself, from `applies-in`, which records mere applicability, and from a plain `related-to`, which would lose the "this is specifically a judicial referral" content — one procedural stage short of a judgment. Recorded on the national instrument rather than on the court entity, matching the phrasing "referred to the Court over [instrument]" this gap was originally flagged under on [[EU-OPEN-DATA-DIRECTIVE]] and [[EU-CJEU]]'s own entities. Where no national transposing instrument exists as an Atlas entity (e.g. Bulgaria and Latvia's Open Data Directive referral), the fact is recorded in the directive's own prose instead — a scoping gap, not a vocabulary one. Added 2026-09-20 (originally as the CJEU-specific `referred-to-cjeu-over`, renamed the same day before any release for consistency with the rest of this vocabulary — see git history). First examples: [[IE-NCS-BILL]], [[ES-LCGC]], [[FR-NIS2-LOI]] and [[NL-CBW]] (all referred to [[EU-CJEU]] over [[EU-NIS2]] on 8 July 2026) and [[BE-HERGEBRUIK-WET-2023]] and [[NL-WHO]] (referred to [[EU-CJEU]] over [[EU-OPEN-DATA-DIRECTIVE]] on 15 February 2023). This does **not** close the separate, larger ontology gap of having no entity type for an individual infringement procedure (the stages before and after the referral, and any resulting judgment, remain unmodelled) |
+| `member-of` | A country (or an organisation) is a Member State or member of the target organisation, by that organisation's own list of members. The member carries the edge; `valid_from` and `valid_until` hold the joining and leaving dates where the organisation's own pages give them. Not for associates, observers, parties to one treaty, or bodies a country only takes part in (`participates-in`). See §2.7 |
 
 ### 2.2 Natural inverse pairs
 
@@ -243,6 +244,34 @@ backlog's count of it.
    cut-over date of its own.
 
 ---
+
+### 2.7 `member-of` (decided by the owner 2026-12-03, roadmap #539)
+
+Regional blocs and other membership organisations list their Member States. Until 2026-12-03
+those memberships were recorded on the bloc's file as `related-to` the country, which the
+graph could not tell apart from any other association and which the build marked as a scope
+edge. The owner chose a dedicated type.
+
+- **Direction and placement:** `country member-of organisation`, on the country's file
+  (`countries/<cc>/<cc>.md`), as the UN membership edge already is. The evidence quotes the
+  organisation's own list of members.
+- **Dates:** `valid_from` is the joining date and `valid_until` the leaving date, only where
+  the organisation's own pages give a full date. ECOWAS's three former members carry
+  `valid_until: 2025-01-29` from the Commission's release of 30 January 2025. Where a page
+  gives a joining date that is not membership of this body (the AU's page gives the date of
+  joining the OAU, its predecessor), the date stays in the evidence.
+- **Not membership:** associates and observers (the Global CBPR Forum's Associates), a
+  state in accession (Bolivia in MERCOSUR), national parliaments in an inter-parliamentary
+  assembly, the parties represented on a treaty's commission (USMCA's Free Trade Commission,
+  the CEFTA Joint Committee), the countries an office sits in, and an organisation's
+  subsidiary bodies (the Eurasian Economic Commission). Those stay `related-to` or
+  `participates-in`.
+- **EU and UN, not converted:** EU membership stays `part-of` [[EU]] and UN membership
+  `participates-in` [[UN]] (§2.3 anchor edges), pending an owner decision on whether to
+  convert them too.
+
+Example: [[KE]] `member-of` [[INTL-AU]], [[INTL-COMESA]], [[INTL-IGAD]] and [[INTL-EAC]].
+The conversion of 2026-12-03 moved 239 edges from 20 organisations to 136 countries.
 
 ## 3. Facts vs. Atlas interpretation
 

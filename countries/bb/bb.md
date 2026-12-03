@@ -27,7 +27,14 @@ organisations: []
 related_entities:
   - BB-DPC
   - BB-DPA-2019
-relationships: []
+relationships:
+  - type: member-of
+    target: INTL-CARICOM
+    source: fact
+    evidence: "caricom.org's Member States page, read directly (2026-10-23), lists as Member States Antigua and Barbuda, Bahamas, Barbados, Belize, Dominica, Grenada, Guyana, Haiti, Jamaica, Montserrat, Saint Lucia, St Kitts and Nevis, St Vincent and the Grenadines, Suriname and Trinidad and Tobago. Barbados is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
 
 sources:
   - title: "Data Protection Commission — Government of Barbados"

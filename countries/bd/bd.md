@@ -29,7 +29,14 @@ related_entities:
   - BD-NDMA-2026
   - BD-CPA-2026
   - BD-CPA-AMENDMENT-2026
-relationships: []
+relationships:
+  - type: member-of
+    target: INTL-BIMSTEC
+    source: fact
+    evidence: "The BIMSTEC Charter (signed scan on bimstec.org, page 1 read 2026-12-03), preamble: 'We, the peoples of the Member States ... represented by the Heads of State or Government of the People’s Republic of Bangladesh, Kingdom of Bhutan, the Republic of India, the Republic of the Union of Myanmar, Nepal, the Democratic Socialist Republic of Sri Lanka, and the Kingdom of Thailand'. Bangladesh is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
 
 sources:
   - title: "আইন ও বিধি (Laws and Rules) — ICT Division, Government of Bangladesh"

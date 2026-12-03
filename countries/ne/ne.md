@@ -26,7 +26,21 @@ organisations: []
 related_entities:
   - NE-ARCEP
   - NE-LOI-2018-47
-relationships: []
+relationships:
+  - type: member-of
+    target: INTL-AU
+    source: fact
+    evidence: "The African Union's Member States page (country profiles, read directly 2026-12-03) lists Republic of Niger (Niger) among the 55 Member States, with 'Date of joining the OAU or AU': 25 May 1963."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: member-of
+    target: INTL-ECOWAS
+    source: fact
+    evidence: "ECOWAS release 'Burkina Faso, Mali And Niger’s Withdrawal from ECOWAS is now a reality' (30 January 2025, read directly 2026-12-03): 'Burkina Faso, Mali and Niger will no longer be members of the Economic Community of West African States (ECOWAS) as of Wednesday January 29, 2025.' Niger was a member until then; the date it joined was not read."
+    confidence: high
+    valid_from: null
+    valid_until: 2025-01-29
 
 sources:
   - title: "Présentation — ARCEP Niger"

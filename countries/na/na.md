@@ -28,7 +28,21 @@ related_entities:
   - NA-COMMUNICATIONS-ACT-2009
   - NA-COMMUNICATIONS-AMENDMENT-ACT-2020
   - NA-CRAN-DATA-PORTAL
-relationships: []
+relationships:
+  - type: member-of
+    target: INTL-AU
+    source: fact
+    evidence: "The African Union's Member States page (country profiles, read directly 2026-12-03) lists Republic of Namibia (Namibia) among the 55 Member States, with 'Date of joining the OAU or AU': June 1990."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: member-of
+    target: INTL-SADC
+    source: fact
+    evidence: "sadc.int's Member States page (read directly 2026-12-03): SADC 'is a Regional Economic Community comprising 16 Member States; Angola, Botswana, Comoros, Democratic Republic of Congo, Eswatini, Lesotho, Madagascar, Malawi, Mauritius, Mozambique, Namibia, Seychelles, South Africa, United Republic of Tanzania, Zambia and Zimbabwe'. Namibia is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
 
 sources:
   - title: "About Us — Communications Regulatory Authority of Namibia (CRAN)"

@@ -30,7 +30,21 @@ organisations: []
 related_entities:
   - TG-LOI-2019-014
   - TG-IPDCP
-relationships: []
+relationships:
+  - type: member-of
+    target: INTL-AU
+    source: fact
+    evidence: "The African Union's Member States page (country profiles, read directly 2026-12-03) lists Togolese Republic (Togo) among the 55 Member States, with 'Date of joining the OAU or AU': 25 May 1963."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: member-of
+    target: INTL-ECOWAS
+    source: fact
+    evidence: "The ECOWAS Commission's Member States page (read directly 2026-12-03) lists the ECOWAS Member States as Benin, Cabo Verde, Côte d’Ivoire, Ghana, Guinea, Guinea Bissau, Liberia, Nigeria, Senegal, Sierra Leone, The Gambia and Togo. Togo is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
 
 sources:
   - title: "Journal officiel de la République togolaise, 64e année, n° 26 ter (numéro spécial) du 29 octobre 2019 — loi n° 2019-014 (copie hébergée par l'AFAPDP)"

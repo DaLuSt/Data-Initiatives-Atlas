@@ -29,7 +29,21 @@ domains: []
 organisations: []
 related_entities:
   - GM-PDPP-BILL-2024
-relationships: []
+relationships:
+  - type: member-of
+    target: INTL-AU
+    source: fact
+    evidence: "The African Union's Member States page (country profiles, read directly 2026-12-03) lists Republic of the Gambia (Gambia) among the 55 Member States, with 'Date of joining the OAU or AU': 9 March 1965."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: member-of
+    target: INTL-ECOWAS
+    source: fact
+    evidence: "The ECOWAS Commission's Member States page (read directly 2026-12-03) lists the ECOWAS Member States as Benin, Cabo Verde, Côte d’Ivoire, Ghana, Guinea, Guinea Bissau, Liberia, Nigeria, Senegal, Sierra Leone, The Gambia and Togo. The Gambia is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
 
 sources:
   - title: "Data Protection and Privacy Bill, 2024 (Personal Data Protection and Privacy Bill, 2024) — National Assembly of The Gambia"

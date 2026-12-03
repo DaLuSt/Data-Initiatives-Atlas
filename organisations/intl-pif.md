@@ -50,41 +50,6 @@ related_entities:
   - TV
 relationships:
   - type: related-to
-    target: AU
-    source: fact
-    evidence: "The Forum's 'About us' page (read directly 2026-10-23): 'Founded in 1971, it comprises 18 members: Australia, Cook Islands, Federated States of Micronesia, Fiji, French Polynesia, Kiribati, Naoero, New Caledonia, New Zealand, Niue, Palau, Papua New Guinea, Republic of Marshall Islands, Samoa, Solomon Islands, Tonga, Tuvalu, and Vanuatu.' Australia is one of them."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: NZ
-    source: fact
-    evidence: "The Forum's 'About us' page (read directly 2026-10-23): 'Founded in 1971, it comprises 18 members: Australia, Cook Islands, Federated States of Micronesia, Fiji, French Polynesia, Kiribati, Naoero, New Caledonia, New Zealand, Niue, Palau, Papua New Guinea, Republic of Marshall Islands, Samoa, Solomon Islands, Tonga, Tuvalu, and Vanuatu.' New Zealand is one of them."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: WS
-    source: fact
-    evidence: "The Forum's 'About us' page (read directly 2026-10-23): 'Founded in 1971, it comprises 18 members: Australia, Cook Islands, Federated States of Micronesia, Fiji, French Polynesia, Kiribati, Naoero, New Caledonia, New Zealand, Niue, Palau, Papua New Guinea, Republic of Marshall Islands, Samoa, Solomon Islands, Tonga, Tuvalu, and Vanuatu.' Samoa is one of them."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: SB
-    source: fact
-    evidence: "The Forum's 'About us' page (read directly 2026-10-23): 'Founded in 1971, it comprises 18 members: Australia, Cook Islands, Federated States of Micronesia, Fiji, French Polynesia, Kiribati, Naoero, New Caledonia, New Zealand, Niue, Palau, Papua New Guinea, Republic of Marshall Islands, Samoa, Solomon Islands, Tonga, Tuvalu, and Vanuatu.' The Solomon Islands is one of them."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: VU
-    source: fact
-    evidence: "The Forum's 'About us' page (read directly 2026-10-23): 'Founded in 1971, it comprises 18 members: Australia, Cook Islands, Federated States of Micronesia, Fiji, French Polynesia, Kiribati, Naoero, New Caledonia, New Zealand, Niue, Palau, Papua New Guinea, Republic of Marshall Islands, Samoa, Solomon Islands, Tonga, Tuvalu, and Vanuatu.' Vanuatu is one of them."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
     target: INTL-PIF-2050-STRATEGY
     source: fact
     evidence: "The 'About us' page lists the 2050 Strategy for the Blue Pacific Continent and its Implementation Plan (2023-2030) (read directly 2026-10-23)."
@@ -106,69 +71,6 @@ relationships:
     valid_from: null
     valid_until: null
 
-  - type: related-to
-    target: FM
-    source: fact
-    evidence: "The Forum's 'About us' page (read directly 2026-10-23): 'Founded in 1971, it comprises 18 members: Australia, Cook Islands, Federated States of Micronesia, Fiji, French Polynesia, Kiribati, Naoero, New Caledonia, New Zealand, Niue, Palau, Papua New Guinea, Republic of Marshall Islands, Samoa, Solomon Islands, Tonga, Tuvalu, and Vanuatu.' Federated States of Micronesia is one of them. (Edge added 2026-12-03, when the country had an anchor; the page, re-read that day, still says '18 members'.)"
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: FJ
-    source: fact
-    evidence: "The Forum's 'About us' page (read directly 2026-10-23): 'Founded in 1971, it comprises 18 members: Australia, Cook Islands, Federated States of Micronesia, Fiji, French Polynesia, Kiribati, Naoero, New Caledonia, New Zealand, Niue, Palau, Papua New Guinea, Republic of Marshall Islands, Samoa, Solomon Islands, Tonga, Tuvalu, and Vanuatu.' Fiji is one of them. (Edge added 2026-12-03, when the country had an anchor; the page, re-read that day, still says '18 members'.)"
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: KI
-    source: fact
-    evidence: "The Forum's 'About us' page (read directly 2026-10-23): 'Founded in 1971, it comprises 18 members: Australia, Cook Islands, Federated States of Micronesia, Fiji, French Polynesia, Kiribati, Naoero, New Caledonia, New Zealand, Niue, Palau, Papua New Guinea, Republic of Marshall Islands, Samoa, Solomon Islands, Tonga, Tuvalu, and Vanuatu.' Kiribati is one of them. (Edge added 2026-12-03, when the country had an anchor; the page, re-read that day, still says '18 members'.)"
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: NR
-    source: fact
-    evidence: "The Forum's 'About us' page (read directly 2026-10-23): 'Founded in 1971, it comprises 18 members: Australia, Cook Islands, Federated States of Micronesia, Fiji, French Polynesia, Kiribati, Naoero, New Caledonia, New Zealand, Niue, Palau, Papua New Guinea, Republic of Marshall Islands, Samoa, Solomon Islands, Tonga, Tuvalu, and Vanuatu.' Nauru (Naoero) is one of them. (Edge added 2026-12-03, when the country had an anchor; the page, re-read that day, still says '18 members'.)"
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: PW
-    source: fact
-    evidence: "The Forum's 'About us' page (read directly 2026-10-23): 'Founded in 1971, it comprises 18 members: Australia, Cook Islands, Federated States of Micronesia, Fiji, French Polynesia, Kiribati, Naoero, New Caledonia, New Zealand, Niue, Palau, Papua New Guinea, Republic of Marshall Islands, Samoa, Solomon Islands, Tonga, Tuvalu, and Vanuatu.' Palau is one of them. (Edge added 2026-12-03, when the country had an anchor; the page, re-read that day, still says '18 members'.)"
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: PG
-    source: fact
-    evidence: "The Forum's 'About us' page (read directly 2026-10-23): 'Founded in 1971, it comprises 18 members: Australia, Cook Islands, Federated States of Micronesia, Fiji, French Polynesia, Kiribati, Naoero, New Caledonia, New Zealand, Niue, Palau, Papua New Guinea, Republic of Marshall Islands, Samoa, Solomon Islands, Tonga, Tuvalu, and Vanuatu.' Papua New Guinea is one of them. (Edge added 2026-12-03, when the country had an anchor; the page, re-read that day, still says '18 members'.)"
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: MH
-    source: fact
-    evidence: "The Forum's 'About us' page (read directly 2026-10-23): 'Founded in 1971, it comprises 18 members: Australia, Cook Islands, Federated States of Micronesia, Fiji, French Polynesia, Kiribati, Naoero, New Caledonia, New Zealand, Niue, Palau, Papua New Guinea, Republic of Marshall Islands, Samoa, Solomon Islands, Tonga, Tuvalu, and Vanuatu.' the Marshall Islands is one of them. (Edge added 2026-12-03, when the country had an anchor; the page, re-read that day, still says '18 members'.)"
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: TO
-    source: fact
-    evidence: "The Forum's 'About us' page (read directly 2026-10-23): 'Founded in 1971, it comprises 18 members: Australia, Cook Islands, Federated States of Micronesia, Fiji, French Polynesia, Kiribati, Naoero, New Caledonia, New Zealand, Niue, Palau, Papua New Guinea, Republic of Marshall Islands, Samoa, Solomon Islands, Tonga, Tuvalu, and Vanuatu.' Tonga is one of them. (Edge added 2026-12-03, when the country had an anchor; the page, re-read that day, still says '18 members'.)"
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: TV
-    source: fact
-    evidence: "The Forum's 'About us' page (read directly 2026-10-23): 'Founded in 1971, it comprises 18 members: Australia, Cook Islands, Federated States of Micronesia, Fiji, French Polynesia, Kiribati, Naoero, New Caledonia, New Zealand, Niue, Palau, Papua New Guinea, Republic of Marshall Islands, Samoa, Solomon Islands, Tonga, Tuvalu, and Vanuatu.' Tuvalu is one of them. (Edge added 2026-12-03, when the country had an anchor; the page, re-read that day, still says '18 members'.)"
-    confidence: high
-    valid_from: null
-    valid_until: null
 sources:
   - title: "Pacific Islands Forum — About us"
     url: "https://www.forumsec.org/pacific-islands-forum"
@@ -190,7 +92,7 @@ sources:
 
 ## Relationships
 
-`related-to` fourteen of the eighteen members (nine added 2026-12-03; the Cook Islands, French Polynesia, New Caledonia and Niue have no anchor), the 2050 Strategy, the Lagatoi Declaration and the Secretariat's policy.
+Fourteen of the eighteen members are `member-of` it (nine added 2026-12-03; the Cook Islands, French Polynesia, New Caledonia and Niue have no anchor). `related-to` the 2050 Strategy, the Lagatoi Declaration and the Secretariat's policy.
 
 ## Sources
 

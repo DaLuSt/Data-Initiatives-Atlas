@@ -26,7 +26,21 @@ organisations: []
 related_entities:
   - GW-ARN-TIC
   - GW-LEI-5-2010
-relationships: []
+relationships:
+  - type: member-of
+    target: INTL-AU
+    source: fact
+    evidence: "The African Union's Member States page (country profiles, read directly 2026-12-03) lists Republic of Guinea-Bissau (Guinea-Bissau) among the 55 Member States, with 'Date of joining the OAU or AU': 19 November 1973."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: member-of
+    target: INTL-ECOWAS
+    source: fact
+    evidence: "The ECOWAS Commission's Member States page (read directly 2026-12-03) lists the ECOWAS Member States as Benin, Cabo Verde, Côte d’Ivoire, Ghana, Guinea, Guinea Bissau, Liberia, Nigeria, Senegal, Sierra Leone, The Gambia and Togo. Guinea-Bissau is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
 
 sources:
   - title: "ARN-TIC (Autoridade Reguladora Nacional das Tecnologias de Informação e Comunicações da Guiné-Bissau), página inicial"

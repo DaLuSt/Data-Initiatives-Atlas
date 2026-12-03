@@ -26,7 +26,14 @@ organisations: []
 related_entities:
   - DZ-ARPCE
   - DZ-LOI-18-04
-relationships: []
+relationships:
+  - type: member-of
+    target: INTL-AU
+    source: fact
+    evidence: "The African Union's Member States page (country profiles, read directly 2026-12-03) lists People’s Democratic Republic of Algeria (Algeria) among the 55 Member States, with 'Date of joining the OAU or AU': 25 May 1963."
+    confidence: high
+    valid_from: null
+    valid_until: null
 
 sources:
   - title: "ARPCE (Autorité de Régulation de la Poste et des Communications Électroniques), site"

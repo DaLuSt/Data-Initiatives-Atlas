@@ -27,7 +27,14 @@ organisations: []
 related_entities:
   - JM-DPA-2020
   - JM-OIC
-relationships: []
+relationships:
+  - type: member-of
+    target: INTL-CARICOM
+    source: fact
+    evidence: "caricom.org's Member States page, read directly (2026-10-23), lists as Member States Antigua and Barbuda, Bahamas, Barbados, Belize, Dominica, Grenada, Guyana, Haiti, Jamaica, Montserrat, Saint Lucia, St Kitts and Nevis, St Vincent and the Grenadines, Suriname and Trinidad and Tobago. Jamaica is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
 
 sources:
   - title: "The Office of the Information Commissioner — Office of the Prime Minister (Jamaica)"

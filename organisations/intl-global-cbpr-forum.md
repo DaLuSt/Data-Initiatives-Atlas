@@ -46,62 +46,6 @@ related_entities:
   - GB
 relationships:
   - type: related-to
-    target: AU
-    source: fact
-    evidence: "The Forum's Members & Associates page (read directly 2026-10-23) lists Australia as a Member; its About page says it was established in 2022 by Australia, Canada, Japan, the Republic of Korea, Mexico, the Philippines, Singapore, Chinese Taipei and the United States."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: CA
-    source: fact
-    evidence: "The Forum's Members & Associates page (read directly 2026-10-23) lists Canada as a Member; its About page says it was established in 2022 by Australia, Canada, Japan, the Republic of Korea, Mexico, the Philippines, Singapore, Chinese Taipei and the United States."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: JP
-    source: fact
-    evidence: "The Forum's Members & Associates page (read directly 2026-10-23) lists Japan as a Member; its About page says it was established in 2022 by Australia, Canada, Japan, the Republic of Korea, Mexico, the Philippines, Singapore, Chinese Taipei and the United States."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: KR
-    source: fact
-    evidence: "The Forum's Members & Associates page (read directly 2026-10-23) lists the Republic of Korea as a Member; its About page says it was established in 2022 by Australia, Canada, Japan, the Republic of Korea, Mexico, the Philippines, Singapore, Chinese Taipei and the United States."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: MX
-    source: fact
-    evidence: "The Forum's Members & Associates page (read directly 2026-10-23) lists Mexico as a Member; its About page says it was established in 2022 by Australia, Canada, Japan, the Republic of Korea, Mexico, the Philippines, Singapore, Chinese Taipei and the United States."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: PH
-    source: fact
-    evidence: "The Forum's Members & Associates page (read directly 2026-10-23) lists the Philippines as a Member; its About page says it was established in 2022 by Australia, Canada, Japan, the Republic of Korea, Mexico, the Philippines, Singapore, Chinese Taipei and the United States."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: SG
-    source: fact
-    evidence: "The Forum's Members & Associates page (read directly 2026-10-23) lists Singapore as a Member; its About page says it was established in 2022 by Australia, Canada, Japan, the Republic of Korea, Mexico, the Philippines, Singapore, Chinese Taipei and the United States."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: US
-    source: fact
-    evidence: "The Forum's Members & Associates page (read directly 2026-10-23) lists the United States as a Member; its About page says it was established in 2022 by Australia, Canada, Japan, the Republic of Korea, Mexico, the Philippines, Singapore, Chinese Taipei and the United States."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
     target: NG
     source: fact
     evidence: "The Forum's Members & Associates page (read directly 2026-10-23) lists Nigeria as an Associate (with a Letter of Intent and a Membership Committee Recommendation)."
@@ -168,7 +112,7 @@ The Declaration of 21 April 2022 names seven economies as signatories (Canada, J
 
 ## Relationships
 
-`related-to` the eight anchored members, the three anchored associates, [[INTL-GLOBAL-CBPR-DECLARATION-2022]] and [[INTL-APEC-PRIVACY-FRAMEWORK-2015]].
+The eight anchored Members are `member-of` it; `related-to` the three anchored Associates, [[INTL-GLOBAL-CBPR-DECLARATION-2022]] and [[INTL-APEC-PRIVACY-FRAMEWORK-2015]].
 
 ## Sources
 

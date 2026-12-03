@@ -40,6 +40,13 @@ relationships:
     confidence: high
     valid_from: 2012-12-23
     valid_until: null
+  - type: member-of
+    target: INTL-MERCOSUR
+    source: fact
+    evidence: "MERCOSUR's SGT N° 13 minutes of 22 May 2026, read directly (2026-10-23), record the delegations of Argentina, Brazil, Paraguay and Uruguay as members and Bolivia taking part 'de conformidad con lo establecido en la Decisión CMC N° 20/19'. Uruguay is one of the four."
+    confidence: high
+    valid_from: null
+    valid_until: null
 
 sources:
   - title: "Ley 19.030 (Uruguay), approving Convention 108 and its Additional Protocol (IMPO)"

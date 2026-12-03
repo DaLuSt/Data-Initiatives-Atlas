@@ -27,7 +27,14 @@ organisations: []
 related_entities:
   - MY-JPDP
   - MY-PDPA-2010
-relationships: []
+relationships:
+  - type: member-of
+    target: INTL-ASEAN
+    source: fact
+    evidence: "The 2016 Framework's preamble (read directly 2026-10-23) names Malaysia among the ten ASEAN Member States that participate."
+    confidence: medium
+    valid_from: null
+    valid_until: null
 
 sources:
   - title: "Jabatan Perlindungan Data Peribadi (PDP), Malaysia — home page"

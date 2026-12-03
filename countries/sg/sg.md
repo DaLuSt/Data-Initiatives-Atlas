@@ -28,7 +28,21 @@ domains: []
 organisations: []
 related_entities:
   - SG-PDPC
-relationships: []
+relationships:
+  - type: member-of
+    target: INTL-ASEAN
+    source: fact
+    evidence: "The ASEAN Framework on Personal Data Protection's preamble (2016, read directly 2026-10-23) names Singapore among the ten ASEAN Member States that participate."
+    confidence: medium
+    valid_from: null
+    valid_until: null
+  - type: member-of
+    target: INTL-GLOBAL-CBPR-FORUM
+    source: fact
+    evidence: "The Forum's Members & Associates page (read directly 2026-10-23) lists Singapore as a Member; its About page says it was established in 2022 by Australia, Canada, Japan, the Republic of Korea, Mexico, the Philippines, Singapore, Chinese Taipei and the United States."
+    confidence: high
+    valid_from: null
+    valid_until: null
 
 sources:
   - title: "About PDPC — Personal Data Protection Commission"

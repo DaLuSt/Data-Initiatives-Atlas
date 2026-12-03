@@ -30,7 +30,21 @@ related_entities:
   - CI-LOI-2013-451
   - CI-LOI-2017-803
   - CI-LOI-2024-352
-relationships: []
+relationships:
+  - type: member-of
+    target: INTL-AU
+    source: fact
+    evidence: "The African Union's Member States page (country profiles, read directly 2026-12-03) lists Republic of Côte d’Ivoire (Côte d’Ivoire) among the 55 Member States, with 'Date of joining the OAU or AU': 25 May 1963."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: member-of
+    target: INTL-ECOWAS
+    source: fact
+    evidence: "The ECOWAS Commission's Member States page (read directly 2026-12-03) lists the ECOWAS Member States as Benin, Cabo Verde, Côte d’Ivoire, Ghana, Guinea, Guinea Bissau, Liberia, Nigeria, Senegal, Sierra Leone, The Gambia and Togo. Côte d’Ivoire is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
 
 sources:
   - title: "A propos de l'ARTCI"

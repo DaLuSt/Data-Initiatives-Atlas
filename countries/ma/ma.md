@@ -42,6 +42,13 @@ relationships:
     confidence: medium
     valid_from: null
     valid_until: null
+  - type: member-of
+    target: INTL-AU
+    source: fact
+    evidence: "The African Union's Member States page (country profiles, read directly 2026-12-03) lists Kingdom of Morocco (Morocco) among the 55 Member States, with 'Date of joining the OAU or AU': 1963/31 January 2017."
+    confidence: high
+    valid_from: null
+    valid_until: null
 
 sources:
   - title: "MA — Morocco (ISO 3166-1 country code)"

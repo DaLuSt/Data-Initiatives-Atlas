@@ -29,7 +29,14 @@ domains: []
 organisations: []
 related_entities:
   - PY-MITIC
-relationships: []
+relationships:
+  - type: member-of
+    target: INTL-MERCOSUR
+    source: fact
+    evidence: "MERCOSUR's SGT N° 13 minutes of 22 May 2026, read directly (2026-10-23), record the delegations of Argentina, Brazil, Paraguay and Uruguay as members and Bolivia taking part 'de conformidad con lo establecido en la Decisión CMC N° 20/19'. Paraguay is one of the four."
+    confidence: high
+    valid_from: null
+    valid_until: null
 
 sources:
   - title: "Ministerio de Tecnologías de la Información y Comunicación — inicio"

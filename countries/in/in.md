@@ -28,7 +28,21 @@ related_entities:
   - IN-DPDP-RULES-2025
   - IN-DPB
   - IN-MEITY
-relationships: []
+relationships:
+  - type: member-of
+    target: INTL-BIMSTEC
+    source: fact
+    evidence: "BIMSTEC's Member States page (read directly 2026-11-01) lists Bangladesh, Bhutan, India, Myanmar, Nepal, Sri Lanka and Thailand. India is one of the seven."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: member-of
+    target: INTL-SCO
+    source: fact
+    evidence: "The SCO's 'About' page (read directly 2026-12-03): 'Today, the SCO comprises: — 10 member states – the Republic of Belarus, the Republic of India, the Islamic Republic of Iran, the Republic of Kazakhstan, the People’s Republic of China, the Kyrgyz Republic, the Islamic Republic of Pakistan, the Russian Federation, the Republic of Tajikistan, and the Republic of Uzbekistan'. India (full member since 2017) is a member state."
+    confidence: high
+    valid_from: null
+    valid_until: null
 
 sources:
   - title: "DPDP Rules, 2025 Notified: A Citizen-Centric Framework for Privacy Protection and Responsible Data Use (17 November 2025)"

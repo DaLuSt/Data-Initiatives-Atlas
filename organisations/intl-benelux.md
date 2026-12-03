@@ -36,27 +36,6 @@ related_entities:
   - LU
   - INTL-BENELUX-DIGITAL-2016
 relationships:
-  - type: related-to
-    target: BE
-    source: fact
-    evidence: "A member state of the Benelux Union: the 2016 Digital Benelux declaration, read directly on the Union's site (2026-10-10), is signed by the Prime Ministers of Belgium, the Netherlands and Luxembourg, and the site names its General Secretariat in Brussels. This is an anchor edge: the Union is not part of any one of the three states."
-    confidence: medium
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: NL
-    source: fact
-    evidence: "A member state of the Benelux Union: the 2016 Digital Benelux declaration, read directly on the Union's site (2026-10-10), is signed by the Prime Ministers of Belgium, the Netherlands and Luxembourg, and the site names its General Secretariat in Brussels. This is an anchor edge: the Union is not part of any one of the three states."
-    confidence: medium
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: LU
-    source: fact
-    evidence: "A member state of the Benelux Union: the 2016 Digital Benelux declaration, read directly on the Union's site (2026-10-10), is signed by the Prime Ministers of Belgium, the Netherlands and Luxembourg, and the site names its General Secretariat in Brussels. This is an anchor edge: the Union is not part of any one of the three states."
-    confidence: medium
-    valid_from: null
-    valid_until: null
   - type: produces
     target: INTL-BENELUX-DIGITAL-2016
     source: fact

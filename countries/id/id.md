@@ -26,7 +26,14 @@ organisations: []
 related_entities:
   - ID-KOMDIGI
   - ID-PERMEN-KOMINFO-20-2016
-relationships: []
+relationships:
+  - type: member-of
+    target: INTL-ASEAN
+    source: fact
+    evidence: "ASEAN Secretariat, The ASEAN Charter (publication of January 2008 on asean.org, read directly 2026-12-03), inside cover: 'The Association of Southeast Asian Nations (ASEAN) was established on 8 August 1967. The Member States of the Association are Brunei Darussalam, Cambodia, Indonesia, Lao PDR, Malaysia, Myanmar, Philippines, Singapore, Thailand and Viet Nam.' Indonesia is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
 
 sources:
   - title: "Peraturan Menteri Komunikasi dan Informatika Nomor 20 Tahun 2016 — JDIH Kementerian Komunikasi dan Digital"

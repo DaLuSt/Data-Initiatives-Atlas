@@ -43,27 +43,6 @@ related_entities:
   - VN
 relationships:
   - type: related-to
-    target: MY
-    source: fact
-    evidence: "The 2016 Framework's preamble (read directly 2026-10-23) names Malaysia among the ten ASEAN Member States that participate."
-    confidence: medium
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: PH
-    source: fact
-    evidence: "The same preamble names the Philippines among the ten."
-    confidence: medium
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: SG
-    source: fact
-    evidence: "The same preamble names Singapore among the ten."
-    confidence: medium
-    valid_from: null
-    valid_until: null
-  - type: related-to
     target: INTL-ASEAN-TELMIN
     source: fact
     evidence: "ASEAN's data frameworks are those of its TELMIN (read directly 2026-10-23)."
@@ -71,55 +50,6 @@ relationships:
     valid_from: null
     valid_until: null
 
-  - type: related-to
-    target: BN
-    source: fact
-    evidence: "ASEAN Secretariat, The ASEAN Charter (publication of January 2008 on asean.org, read directly 2026-12-03), inside cover: 'The Association of Southeast Asian Nations (ASEAN) was established on 8 August 1967. The Member States of the Association are Brunei Darussalam, Cambodia, Indonesia, Lao PDR, Malaysia, Myanmar, Philippines, Singapore, Thailand and Viet Nam.' Brunei Darussalam is one of them."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: KH
-    source: fact
-    evidence: "ASEAN Secretariat, The ASEAN Charter (publication of January 2008 on asean.org, read directly 2026-12-03), inside cover: 'The Association of Southeast Asian Nations (ASEAN) was established on 8 August 1967. The Member States of the Association are Brunei Darussalam, Cambodia, Indonesia, Lao PDR, Malaysia, Myanmar, Philippines, Singapore, Thailand and Viet Nam.' Cambodia is one of them."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: ID
-    source: fact
-    evidence: "ASEAN Secretariat, The ASEAN Charter (publication of January 2008 on asean.org, read directly 2026-12-03), inside cover: 'The Association of Southeast Asian Nations (ASEAN) was established on 8 August 1967. The Member States of the Association are Brunei Darussalam, Cambodia, Indonesia, Lao PDR, Malaysia, Myanmar, Philippines, Singapore, Thailand and Viet Nam.' Indonesia is one of them."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: LA
-    source: fact
-    evidence: "ASEAN Secretariat, The ASEAN Charter (publication of January 2008 on asean.org, read directly 2026-12-03), inside cover: 'The Association of Southeast Asian Nations (ASEAN) was established on 8 August 1967. The Member States of the Association are Brunei Darussalam, Cambodia, Indonesia, Lao PDR, Malaysia, Myanmar, Philippines, Singapore, Thailand and Viet Nam.' Lao PDR is one of them."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: MM
-    source: fact
-    evidence: "ASEAN Secretariat, The ASEAN Charter (publication of January 2008 on asean.org, read directly 2026-12-03), inside cover: 'The Association of Southeast Asian Nations (ASEAN) was established on 8 August 1967. The Member States of the Association are Brunei Darussalam, Cambodia, Indonesia, Lao PDR, Malaysia, Myanmar, Philippines, Singapore, Thailand and Viet Nam.' Myanmar is one of them."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: TH
-    source: fact
-    evidence: "ASEAN Secretariat, The ASEAN Charter (publication of January 2008 on asean.org, read directly 2026-12-03), inside cover: 'The Association of Southeast Asian Nations (ASEAN) was established on 8 August 1967. The Member States of the Association are Brunei Darussalam, Cambodia, Indonesia, Lao PDR, Malaysia, Myanmar, Philippines, Singapore, Thailand and Viet Nam.' Thailand is one of them."
-    confidence: high
-    valid_from: null
-    valid_until: null
-  - type: related-to
-    target: VN
-    source: fact
-    evidence: "ASEAN Secretariat, The ASEAN Charter (publication of January 2008 on asean.org, read directly 2026-12-03), inside cover: 'The Association of Southeast Asian Nations (ASEAN) was established on 8 August 1967. The Member States of the Association are Brunei Darussalam, Cambodia, Indonesia, Lao PDR, Malaysia, Myanmar, Philippines, Singapore, Thailand and Viet Nam.' Viet Nam is one of them."
-    confidence: high
-    valid_from: null
-    valid_until: null
 sources:
   - title: "ASEAN Telecommunications and Information Technology Ministers Meeting (TELMIN): Framework on Personal Data Protection (2016)"
     url: "https://asean.org/wp-content/uploads/2012/05/10-ASEAN-Framework-on-PDP.pdf"
@@ -147,7 +77,7 @@ sources:
 
 ## Relationships
 
-`related-to` the ten Member States and [[INTL-ASEAN-TELMIN]].
+The ten Member States are `member-of` it; `related-to` [[INTL-ASEAN-TELMIN]].
 
 ## Sources
 

@@ -38,6 +38,13 @@ relationships:
     confidence: high
     valid_from: 1949-05-05
     valid_until: null
+  - type: member-of
+    target: INTL-SPC
+    source: fact
+    evidence: "The Pacific Community's members page (read directly 2026-11-01) lists the United Kingdom among its 27 members."
+    confidence: high
+    valid_from: null
+    valid_until: null
 
 sources:
   - title: "Map of the Council of Europe 46 member states (2024)"
