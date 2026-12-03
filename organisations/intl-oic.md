@@ -65,4 +65,4 @@ sources:
 
 Its subsidiary body-to-be is [[INTL-OIC-CYBERSECURITY-COUNCIL]].
 
-**2026-12-03** (roadmap #539). The Member States page, read directly, lists 57 Member States, each with the year it joined ("Member since", from 1969). Fifty-six are `member-of` it; the State of Palestine (member since 1969) has no country anchor in the Atlas and is not linked.
+**2026-12-03** (roadmap #539). The Member States page, read directly, lists 57 Member States, each with the year it joined ("Member since", from 1969). All 57 are `member-of` it; the State of Palestine (member since 1969) through an anchor created the same day, [[PS]].
