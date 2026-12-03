@@ -24,7 +24,7 @@ coverage: low
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-11-01"
+last_verified: "2026-12-03"
 previous_version: null
 successor: null
 
@@ -45,6 +45,15 @@ related_entities:
   - GB
   - US
   - VU
+  - FM
+  - FJ
+  - KI
+  - NR
+  - PW
+  - PG
+  - MH
+  - TO
+  - TV
 relationships:
   - type: related-to
     target: AU
@@ -103,6 +112,69 @@ relationships:
     valid_from: null
     valid_until: null
 
+  - type: related-to
+    target: FM
+    source: fact
+    evidence: "The Pacific Community's members page (read directly 2026-12-03) lists its 27 members: American Samoa, Australia, Cook Islands, Federated States of Micronesia, Fiji, France, French Polynesia, Guam, Kiribati, Marshall Islands, Naoero, New Caledonia, New Zealand, Niue, Northern Mariana Islands, Palau, Papua New Guinea, Pitcairn Islands, Samoa, Solomon Islands, Tokelau, Tonga, Tuvalu, United Kingdom, United States of America, Vanuatu and Wallis and Futuna. Federated States of Micronesia is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: related-to
+    target: FJ
+    source: fact
+    evidence: "The Pacific Community's members page (read directly 2026-12-03) lists its 27 members: American Samoa, Australia, Cook Islands, Federated States of Micronesia, Fiji, France, French Polynesia, Guam, Kiribati, Marshall Islands, Naoero, New Caledonia, New Zealand, Niue, Northern Mariana Islands, Palau, Papua New Guinea, Pitcairn Islands, Samoa, Solomon Islands, Tokelau, Tonga, Tuvalu, United Kingdom, United States of America, Vanuatu and Wallis and Futuna. Fiji is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: related-to
+    target: KI
+    source: fact
+    evidence: "The Pacific Community's members page (read directly 2026-12-03) lists its 27 members: American Samoa, Australia, Cook Islands, Federated States of Micronesia, Fiji, France, French Polynesia, Guam, Kiribati, Marshall Islands, Naoero, New Caledonia, New Zealand, Niue, Northern Mariana Islands, Palau, Papua New Guinea, Pitcairn Islands, Samoa, Solomon Islands, Tokelau, Tonga, Tuvalu, United Kingdom, United States of America, Vanuatu and Wallis and Futuna. Kiribati is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: related-to
+    target: NR
+    source: fact
+    evidence: "The Pacific Community's members page (read directly 2026-12-03) lists its 27 members: American Samoa, Australia, Cook Islands, Federated States of Micronesia, Fiji, France, French Polynesia, Guam, Kiribati, Marshall Islands, Naoero, New Caledonia, New Zealand, Niue, Northern Mariana Islands, Palau, Papua New Guinea, Pitcairn Islands, Samoa, Solomon Islands, Tokelau, Tonga, Tuvalu, United Kingdom, United States of America, Vanuatu and Wallis and Futuna. Nauru (Naoero) is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: related-to
+    target: PW
+    source: fact
+    evidence: "The Pacific Community's members page (read directly 2026-12-03) lists its 27 members: American Samoa, Australia, Cook Islands, Federated States of Micronesia, Fiji, France, French Polynesia, Guam, Kiribati, Marshall Islands, Naoero, New Caledonia, New Zealand, Niue, Northern Mariana Islands, Palau, Papua New Guinea, Pitcairn Islands, Samoa, Solomon Islands, Tokelau, Tonga, Tuvalu, United Kingdom, United States of America, Vanuatu and Wallis and Futuna. Palau is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: related-to
+    target: PG
+    source: fact
+    evidence: "The Pacific Community's members page (read directly 2026-12-03) lists its 27 members: American Samoa, Australia, Cook Islands, Federated States of Micronesia, Fiji, France, French Polynesia, Guam, Kiribati, Marshall Islands, Naoero, New Caledonia, New Zealand, Niue, Northern Mariana Islands, Palau, Papua New Guinea, Pitcairn Islands, Samoa, Solomon Islands, Tokelau, Tonga, Tuvalu, United Kingdom, United States of America, Vanuatu and Wallis and Futuna. Papua New Guinea is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: related-to
+    target: MH
+    source: fact
+    evidence: "The Pacific Community's members page (read directly 2026-12-03) lists its 27 members: American Samoa, Australia, Cook Islands, Federated States of Micronesia, Fiji, France, French Polynesia, Guam, Kiribati, Marshall Islands, Naoero, New Caledonia, New Zealand, Niue, Northern Mariana Islands, Palau, Papua New Guinea, Pitcairn Islands, Samoa, Solomon Islands, Tokelau, Tonga, Tuvalu, United Kingdom, United States of America, Vanuatu and Wallis and Futuna. the Marshall Islands is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: related-to
+    target: TO
+    source: fact
+    evidence: "The Pacific Community's members page (read directly 2026-12-03) lists its 27 members: American Samoa, Australia, Cook Islands, Federated States of Micronesia, Fiji, France, French Polynesia, Guam, Kiribati, Marshall Islands, Naoero, New Caledonia, New Zealand, Niue, Northern Mariana Islands, Palau, Papua New Guinea, Pitcairn Islands, Samoa, Solomon Islands, Tokelau, Tonga, Tuvalu, United Kingdom, United States of America, Vanuatu and Wallis and Futuna. Tonga is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: related-to
+    target: TV
+    source: fact
+    evidence: "The Pacific Community's members page (read directly 2026-12-03) lists its 27 members: American Samoa, Australia, Cook Islands, Federated States of Micronesia, Fiji, France, French Polynesia, Guam, Kiribati, Marshall Islands, Naoero, New Caledonia, New Zealand, Niue, Northern Mariana Islands, Palau, Papua New Guinea, Pitcairn Islands, Samoa, Solomon Islands, Tokelau, Tonga, Tuvalu, United Kingdom, United States of America, Vanuatu and Wallis and Futuna. Tuvalu is one of them."
+    confidence: high
+    valid_from: null
+    valid_until: null
 sources:
   - title: "History — The Pacific Community"
     url: "https://www.spc.int/about-us/history"
@@ -124,4 +196,4 @@ sources:
 
 ## Relationships
 
-Includes [[INTL-SPC-SDD]]; lists [[INTL-SPC-PDH]] and [[INTL-SPC-PDH-STAT]].
+Includes [[INTL-SPC-SDD]]; lists [[INTL-SPC-PDH]] and [[INTL-SPC-PDH-STAT]]. `related-to` seventeen of its 27 members (nine added 2026-12-03 from the members page; the others have no country anchor).
