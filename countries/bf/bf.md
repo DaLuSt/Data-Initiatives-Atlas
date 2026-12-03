@@ -30,6 +30,7 @@ related_entities:
   - BF-LOI-037-2026
   - BF-LOI-ORG-038-2026
   - BF-ARCOD
+  - UN
 relationships:
   - type: member-of
     target: INTL-AU
@@ -45,8 +46,20 @@ relationships:
     confidence: high
     valid_from: null
     valid_until: 2025-01-29
+  - type: member-of
+    target: UN
+    source: fact
+    evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-12-03, lists 'Burkina Faso' with 'Date of Admission: 20-09-1960'. Anchor edge under metadata/relationship-types.md §2.3 (member-of, §2.7)."
+    confidence: high
+    valid_from: 1960-09-20
+    valid_until: null
 
 sources:
+  - title: "Member States — United Nations"
+    url: "https://www.un.org/en/about-us/member-states"
+    publisher: "United Nations"
+    accessed: "2026-12-03"
+    note: "Read directly: lists 'Burkina Faso' with 'Date of Admission: 20-09-1960'."
   - title: "Lois — CIL Burkina Faso"
     url: "https://cil.bf/?page_id=1017"
     publisher: "Commission de l'Informatique et des Libertés (Burkina Faso)"

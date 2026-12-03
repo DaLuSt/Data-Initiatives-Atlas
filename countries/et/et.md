@@ -28,6 +28,7 @@ domains: []
 organisations: []
 related_entities:
   - ET-ECA
+  - UN
 relationships:
   - type: member-of
     target: INTL-AU
@@ -50,8 +51,20 @@ relationships:
     confidence: high
     valid_from: null
     valid_until: null
+  - type: member-of
+    target: UN
+    source: fact
+    evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-12-03, lists 'Ethiopia' with 'Date of Admission: 13-11-1945'. Anchor edge under metadata/relationship-types.md §2.3 (member-of, §2.7)."
+    confidence: high
+    valid_from: 1945-11-13
+    valid_until: null
 
 sources:
+  - title: "Member States — United Nations"
+    url: "https://www.un.org/en/about-us/member-states"
+    publisher: "United Nations"
+    accessed: "2026-12-03"
+    note: "Read directly: lists 'Ethiopia' with 'Date of Admission: 13-11-1945'."
   - title: "Ethiopian Communications Authority — home"
     url: "https://eca.et/"
     publisher: "Ethiopian Communications Authority"

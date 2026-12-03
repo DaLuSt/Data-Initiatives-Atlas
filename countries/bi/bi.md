@@ -26,6 +26,7 @@ organisations: []
 related_entities:
   - BI-ARCT
   - BI-DECRET-LOI-1-011-1997
+  - UN
 relationships:
   - type: member-of
     target: INTL-AU
@@ -41,8 +42,20 @@ relationships:
     confidence: high
     valid_from: null
     valid_until: null
+  - type: member-of
+    target: UN
+    source: fact
+    evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-12-03, lists 'Burundi' with 'Date of Admission: 18-09-1962'. Anchor edge under metadata/relationship-types.md §2.3 (member-of, §2.7)."
+    confidence: high
+    valid_from: 1962-09-18
+    valid_until: null
 
 sources:
+  - title: "Member States — United Nations"
+    url: "https://www.un.org/en/about-us/member-states"
+    publisher: "United Nations"
+    accessed: "2026-12-03"
+    note: "Read directly: lists 'Burundi' with 'Date of Admission: 18-09-1962'."
   - title: "ARCT (Agence de Régulation et de Contrôle des Télécommunications), Burundi, page d'accueil"
     url: "https://www.arct.gov.bi"
     publisher: "ARCT, Burundi"

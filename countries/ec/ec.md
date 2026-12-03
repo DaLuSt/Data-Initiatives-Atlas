@@ -27,6 +27,7 @@ organisations: []
 related_entities:
   - EC-SPDP
   - EC-LOPDP
+  - UN
 relationships:
   - type: member-of
     target: INTL-CAN
@@ -35,8 +36,20 @@ relationships:
     confidence: high
     valid_from: null
     valid_until: null
+  - type: member-of
+    target: UN
+    source: fact
+    evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-12-03, lists 'Ecuador' with 'Date of Admission: 21-12-1945'. Anchor edge under metadata/relationship-types.md §2.3 (member-of, §2.7)."
+    confidence: high
+    valid_from: 1945-12-21
+    valid_until: null
 
 sources:
+  - title: "Member States — United Nations"
+    url: "https://www.un.org/en/about-us/member-states"
+    publisher: "United Nations"
+    accessed: "2026-12-03"
+    note: "Read directly: lists 'Ecuador' with 'Date of Admission: 21-12-1945'."
   - title: "Superintendencia de Protección de Datos Personales — inicio"
     url: "https://spdp.gob.ec/"
     publisher: "Superintendencia de Protección de Datos Personales (Ecuador)"

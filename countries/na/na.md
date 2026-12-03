@@ -28,6 +28,7 @@ related_entities:
   - NA-COMMUNICATIONS-ACT-2009
   - NA-COMMUNICATIONS-AMENDMENT-ACT-2020
   - NA-CRAN-DATA-PORTAL
+  - UN
 relationships:
   - type: member-of
     target: INTL-AU
@@ -43,8 +44,20 @@ relationships:
     confidence: high
     valid_from: null
     valid_until: null
+  - type: member-of
+    target: UN
+    source: fact
+    evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-12-03, lists 'Namibia' with 'Date of Admission: 23-04-1990'. Anchor edge under metadata/relationship-types.md §2.3 (member-of, §2.7)."
+    confidence: high
+    valid_from: 1990-04-23
+    valid_until: null
 
 sources:
+  - title: "Member States — United Nations"
+    url: "https://www.un.org/en/about-us/member-states"
+    publisher: "United Nations"
+    accessed: "2026-12-03"
+    note: "Read directly: lists 'Namibia' with 'Date of Admission: 23-04-1990'."
   - title: "About Us — Communications Regulatory Authority of Namibia (CRAN)"
     url: "https://www.cran.na/about-us/"
     publisher: "Communications Regulatory Authority of Namibia (CRAN)"

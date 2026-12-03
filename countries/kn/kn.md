@@ -26,6 +26,7 @@ organisations: []
 related_entities:
   - KN-INFORMATION-COMMISSIONER
   - KN-DPA-2018
+  - UN
 relationships:
   - type: member-of
     target: INTL-CARICOM
@@ -41,8 +42,20 @@ relationships:
     confidence: high
     valid_from: null
     valid_until: null
+  - type: member-of
+    target: UN
+    source: fact
+    evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-12-03, lists 'Saint Kitts and Nevis' with 'Date of Admission: 23-09-1983'. Anchor edge under metadata/relationship-types.md §2.3 (member-of, §2.7)."
+    confidence: high
+    valid_from: 1983-09-23
+    valid_until: null
 
 sources:
+  - title: "Member States — United Nations"
+    url: "https://www.un.org/en/about-us/member-states"
+    publisher: "United Nations"
+    accessed: "2026-12-03"
+    note: "Read directly: lists 'Saint Kitts and Nevis' with 'Date of Admission: 23-09-1983'."
   - title: "Data Protection Act, 2018 (No. 5 of 2018), text as hosted by Morrison Foerster"
     url: "https://assets.contentstack.io/v3/assets/blt5775cc69c999c255/blt276be72a2b8694e4/saint-kitts-nevis-data-protection-act-5-2018.pdf"
     publisher: "Morrison Foerster (copy of the Act; not an official host)"

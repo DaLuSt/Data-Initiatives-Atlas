@@ -27,6 +27,7 @@ related_entities:
   - MZ-INCM
   - MZ-TELECOM-LAW-4-2016
   - MZ-CYBERSECURITY-LAW-13-2026
+  - UN
 relationships:
   - type: member-of
     target: INTL-AU
@@ -42,8 +43,20 @@ relationships:
     confidence: high
     valid_from: null
     valid_until: null
+  - type: member-of
+    target: UN
+    source: fact
+    evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-12-03, lists 'Mozambique' with 'Date of Admission: 16-09-1975'. Anchor edge under metadata/relationship-types.md §2.3 (member-of, §2.7)."
+    confidence: high
+    valid_from: 1975-09-16
+    valid_until: null
 
 sources:
+  - title: "Member States — United Nations"
+    url: "https://www.un.org/en/about-us/member-states"
+    publisher: "United Nations"
+    accessed: "2026-12-03"
+    note: "Read directly: lists 'Mozambique' with 'Date of Admission: 16-09-1975'."
   - title: "INCM - Autoridade Reguladora das Comunicações, home page"
     url: "https://www.incm.gov.mz"
     publisher: "INCM (Instituto Nacional das Comunicações de Moçambique)"

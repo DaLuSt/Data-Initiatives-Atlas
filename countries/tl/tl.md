@@ -30,9 +30,22 @@ organisations: []
 related_entities:
   - TL-TIC
   - TL-PDHJ
-relationships: []
+  - UN
+relationships:
+  - type: member-of
+    target: UN
+    source: fact
+    evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-12-03, lists 'Timor-Leste' with 'Date of Admission: 27-09-2002'. Anchor edge under metadata/relationship-types.md §2.3 (member-of, §2.7)."
+    confidence: high
+    valid_from: 2002-09-27
+    valid_until: null
 
 sources:
+  - title: "Member States — United Nations"
+    url: "https://www.un.org/en/about-us/member-states"
+    publisher: "United Nations"
+    accessed: "2026-12-03"
+    note: "Read directly: lists 'Timor-Leste' with 'Date of Admission: 27-09-2002'."
   - title: "TIC TIMOR news: seminar on digital transformation (20 March 2025)"
     url: "https://www.tic.gov.tl/en/tic/shownotisia/144/"
     publisher: "TIC TIMOR, IP"

@@ -34,6 +34,7 @@ domains: []
 organisations: []
 related_entities:
   - INTL-COE
+  - UN
 relationships:
   - type: part-of
     target: INTL-COE
@@ -42,8 +43,20 @@ relationships:
     confidence: high
     valid_from: 1978-11-23
     valid_until: null
+  - type: member-of
+    target: UN
+    source: fact
+    evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-12-03, lists 'Liechtenstein' with 'Date of Admission: 18-09-1990'. Anchor edge under metadata/relationship-types.md §2.3 (member-of, §2.7)."
+    confidence: high
+    valid_from: 1990-09-18
+    valid_until: null
 
 sources:
+  - title: "Member States — United Nations"
+    url: "https://www.un.org/en/about-us/member-states"
+    publisher: "United Nations"
+    accessed: "2026-12-03"
+    note: "Read directly: lists 'Liechtenstein' with 'Date of Admission: 18-09-1990'."
   - title: "Map of the Council of Europe 46 member states (2024)"
     url: "https://edoc.coe.int/en/map-of-the-member-states/5332-map-of-the-council-of-europe-46-member-states.html"
     publisher: "Council of Europe (edoc.coe.int)"

@@ -25,6 +25,7 @@ domains: []
 organisations: []
 related_entities:
   - KZ-MAIDD
+  - UN
 relationships:
   - type: member-of
     target: INTL-EAEU
@@ -40,8 +41,20 @@ relationships:
     confidence: high
     valid_from: null
     valid_until: null
+  - type: member-of
+    target: UN
+    source: fact
+    evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-12-03, lists 'Kazakhstan' with 'Date of Admission: 02-03-1992'. Anchor edge under metadata/relationship-types.md §2.3 (member-of, §2.7)."
+    confidence: high
+    valid_from: 1992-03-02
+    valid_until: null
 
 sources:
+  - title: "Member States — United Nations"
+    url: "https://www.un.org/en/about-us/member-states"
+    publisher: "United Nations"
+    accessed: "2026-12-03"
+    note: "Read directly: lists 'Kazakhstan' with 'Date of Admission: 02-03-1992'."
   - title: "About the Ministry (Kazakh) — Ministry of Artificial Intelligence and Digital Development, gov.kz"
     url: "https://www.gov.kz/memleket/entities/mdai/about?lang=en"
     publisher: "Government of the Republic of Kazakhstan (gov.kz)"

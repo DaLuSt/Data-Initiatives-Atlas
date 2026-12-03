@@ -33,9 +33,22 @@ related_entities:
   - AE-TDRA
   - AE-TELECOM-LAW-3-2003
   - AE-TDRA-OPEN-DATA-POLICY
-relationships: []
+  - UN
+relationships:
+  - type: member-of
+    target: UN
+    source: fact
+    evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-12-03, lists 'United Arab Emirates' with 'Date of Admission: 09-12-1971'. Anchor edge under metadata/relationship-types.md §2.3 (member-of, §2.7)."
+    confidence: high
+    valid_from: 1971-12-09
+    valid_until: null
 
 sources:
+  - title: "Member States — United Nations"
+    url: "https://www.un.org/en/about-us/member-states"
+    publisher: "United Nations"
+    accessed: "2026-12-03"
+    note: "Read directly: lists 'United Arab Emirates' with 'Date of Admission: 09-12-1971'."
   - title: "Data protection laws — The Official Portal of the UAE Government"
     url: "https://u.ae/en/about-the-uae/digital-uae/data/data-protection-laws"
     publisher: "UAE Government (u.ae)"

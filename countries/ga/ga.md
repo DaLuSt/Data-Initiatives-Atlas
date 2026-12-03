@@ -30,6 +30,7 @@ organisations: []
 related_entities:
   - GA-LOI-025-2023
   - GA-APDPVP
+  - UN
 relationships:
   - type: member-of
     target: INTL-AU
@@ -45,8 +46,20 @@ relationships:
     confidence: high
     valid_from: null
     valid_until: null
+  - type: member-of
+    target: UN
+    source: fact
+    evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-12-03, lists 'Gabon' with 'Date of Admission: 20-09-1960'. Anchor edge under metadata/relationship-types.md §2.3 (member-of, §2.7)."
+    confidence: high
+    valid_from: 1960-09-20
+    valid_until: null
 
 sources:
+  - title: "Member States — United Nations"
+    url: "https://www.un.org/en/about-us/member-states"
+    publisher: "United Nations"
+    accessed: "2026-12-03"
+    note: "Read directly: lists 'Gabon' with 'Date of Admission: 20-09-1960'."
   - title: "Journal officiel de la République gabonaise, n° 218 Bis du 15 juillet 2023 — loi n° 025/2023 du 12 juillet 2023 (copie hébergée par l'AFAPDP)"
     url: "https://www.afapdp.org/wp-content/uploads/2023/12/Gabon-Loi-025-2023-du-12-juillet-2023-portant-modification-de-la-loi-001-2011-du-25-septembre-relative-a-la-protection-des-donnees-a-caractere-personnel.pdf"
     publisher: "République gabonaise (copy hosted by the Association francophone des autorités de protection des données personnelles)"

@@ -26,6 +26,7 @@ organisations: []
 related_entities:
   - GW-ARN-TIC
   - GW-LEI-5-2010
+  - UN
 relationships:
   - type: member-of
     target: INTL-AU
@@ -41,8 +42,20 @@ relationships:
     confidence: high
     valid_from: null
     valid_until: null
+  - type: member-of
+    target: UN
+    source: fact
+    evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-12-03, lists 'Guinea Bissau' with 'Date of Admission: 17-09-1974'. Anchor edge under metadata/relationship-types.md §2.3 (member-of, §2.7)."
+    confidence: high
+    valid_from: 1974-09-17
+    valid_until: null
 
 sources:
+  - title: "Member States — United Nations"
+    url: "https://www.un.org/en/about-us/member-states"
+    publisher: "United Nations"
+    accessed: "2026-12-03"
+    note: "Read directly: lists 'Guinea Bissau' with 'Date of Admission: 17-09-1974'."
   - title: "ARN-TIC (Autoridade Reguladora Nacional das Tecnologias de Informação e Comunicações da Guiné-Bissau), página inicial"
     url: "https://arn.gw"
     publisher: "ARN-TIC, Guinea-Bissau"

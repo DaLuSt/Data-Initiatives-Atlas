@@ -26,9 +26,22 @@ organisations: []
 related_entities:
   - KW-CITRA
   - KW-CITRA-RES-42-2021
-relationships: []
+  - UN
+relationships:
+  - type: member-of
+    target: UN
+    source: fact
+    evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-12-03, lists 'Kuwait' with 'Date of Admission: 14-05-1963'. Anchor edge under metadata/relationship-types.md §2.3 (member-of, §2.7)."
+    confidence: high
+    valid_from: 1963-05-14
+    valid_until: null
 
 sources:
+  - title: "Member States — United Nations"
+    url: "https://www.un.org/en/about-us/member-states"
+    publisher: "United Nations"
+    accessed: "2026-12-03"
+    note: "Read directly: lists 'Kuwait' with 'Date of Admission: 14-05-1963'."
   - title: "Who Are We — Communication and Information Technology Regulatory Authority"
     url: "https://citra.gov.kw/sites/en/Pages/AboutUs.aspx"
     publisher: "Communication and Information Technology Regulatory Authority (CITRA), Kuwait"

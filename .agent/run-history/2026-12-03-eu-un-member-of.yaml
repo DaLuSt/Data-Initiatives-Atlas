@@ -2,5 +2,5 @@ date: "2026-12-03"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   EU and UN memberships become member-of too (owner decision 2026-12-03): 27 part-of EU and 25 participates-in UN edges on country anchors retyped in place; member-of aimed at the EU region stays a scope edge; relationship-types.md sections 2.3 and 2.7 and a build test updated (#539).
-prs: []
-outcome: in-progress
+prs: [988]
+outcome: merged

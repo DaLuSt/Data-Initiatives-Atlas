@@ -28,9 +28,22 @@ related_entities:
   - DO-LEY-153-98
   - DO-LEY-172-13
   - DO-LEY-53-07
-relationships: []
+  - UN
+relationships:
+  - type: member-of
+    target: UN
+    source: fact
+    evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-12-03, lists 'Dominican Republic' with 'Date of Admission: 24-10-1945'. Anchor edge under metadata/relationship-types.md §2.3 (member-of, §2.7)."
+    confidence: high
+    valid_from: 1945-10-24
+    valid_until: null
 
 sources:
+  - title: "Member States — United Nations"
+    url: "https://www.un.org/en/about-us/member-states"
+    publisher: "United Nations"
+    accessed: "2026-12-03"
+    note: "Read directly: lists 'Dominican Republic' with 'Date of Admission: 24-10-1945'."
   - title: "Marco Legal — Instituto Dominicano de las Telecomunicaciones (INDOTEL)"
     url: "https://indotel.gob.do/sobre-nosotros/marco-legal/"
     publisher: "Instituto Dominicano de las Telecomunicaciones (INDOTEL)"

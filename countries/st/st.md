@@ -26,6 +26,7 @@ organisations: []
 related_entities:
   - ST-AGER
   - ST-LEI-3-2004
+  - UN
 relationships:
   - type: member-of
     target: INTL-AU
@@ -34,8 +35,20 @@ relationships:
     confidence: high
     valid_from: null
     valid_until: null
+  - type: member-of
+    target: UN
+    source: fact
+    evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-12-03, lists 'Sao Tome and Principe' with 'Date of Admission: 16-09-1975'. Anchor edge under metadata/relationship-types.md §2.3 (member-of, §2.7)."
+    confidence: high
+    valid_from: 1975-09-16
+    valid_until: null
 
 sources:
+  - title: "Member States — United Nations"
+    url: "https://www.un.org/en/about-us/member-states"
+    publisher: "United Nations"
+    accessed: "2026-12-03"
+    note: "Read directly: lists 'Sao Tome and Principe' with 'Date of Admission: 16-09-1975'."
   - title: "AGER (Autoridade Geral de Regulação), São Tomé e Príncipe, página inicial"
     url: "https://www.ager.st"
     publisher: "AGER, São Tomé e Príncipe"

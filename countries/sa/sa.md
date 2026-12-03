@@ -29,9 +29,22 @@ related_entities:
   - SA-NCA-ECC
   - SA-NCA-DCC
   - SA-NCSS
-relationships: []
+  - UN
+relationships:
+  - type: member-of
+    target: UN
+    source: fact
+    evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-12-03, lists 'Saudi Arabia' with 'Date of Admission: 24-10-1945'. Anchor edge under metadata/relationship-types.md §2.3 (member-of, §2.7)."
+    confidence: high
+    valid_from: 1945-10-24
+    valid_until: null
 
 sources:
+  - title: "Member States — United Nations"
+    url: "https://www.un.org/en/about-us/member-states"
+    publisher: "United Nations"
+    accessed: "2026-12-03"
+    note: "Read directly: lists 'Saudi Arabia' with 'Date of Admission: 24-10-1945'."
   - title: "Laws and Regulations — National Cybersecurity Authority"
     url: "https://nca.gov.sa/en/laws-and-regulations/"
     publisher: "National Cybersecurity Authority (NCA), Saudi Arabia"

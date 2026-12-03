@@ -27,6 +27,7 @@ organisations: []
 related_entities:
   - MY-JPDP
   - MY-PDPA-2010
+  - UN
 relationships:
   - type: member-of
     target: INTL-ASEAN
@@ -35,8 +36,20 @@ relationships:
     confidence: medium
     valid_from: null
     valid_until: null
+  - type: member-of
+    target: UN
+    source: fact
+    evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-12-03, lists 'Malaysia' with 'Date of Admission: 17-09-1957'. Anchor edge under metadata/relationship-types.md §2.3 (member-of, §2.7)."
+    confidence: high
+    valid_from: 1957-09-17
+    valid_until: null
 
 sources:
+  - title: "Member States — United Nations"
+    url: "https://www.un.org/en/about-us/member-states"
+    publisher: "United Nations"
+    accessed: "2026-12-03"
+    note: "Read directly: lists 'Malaysia' with 'Date of Admission: 17-09-1957'."
   - title: "Jabatan Perlindungan Data Peribadi (PDP), Malaysia — home page"
     url: "https://www.pdp.gov.my/"
     publisher: "Jabatan Perlindungan Data Peribadi (Malaysia)"

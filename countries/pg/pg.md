@@ -29,6 +29,7 @@ related_entities:
   - PG-DATA-GOVERNANCE-POLICY
   - PG-DIGITAL-GOVERNMENT-PLAN-2023-2027
   - PG-DIGITAL-TRANSFORMATION-POLICY
+  - UN
 relationships:
   - type: member-of
     target: INTL-PIF
@@ -44,8 +45,20 @@ relationships:
     confidence: high
     valid_from: null
     valid_until: null
+  - type: member-of
+    target: UN
+    source: fact
+    evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-12-03, lists 'Papua New Guinea' with 'Date of Admission: 10-10-1975'. Anchor edge under metadata/relationship-types.md §2.3 (member-of, §2.7)."
+    confidence: high
+    valid_from: 1975-10-10
+    valid_until: null
 
 sources:
+  - title: "Member States — United Nations"
+    url: "https://www.un.org/en/about-us/member-states"
+    publisher: "United Nations"
+    accessed: "2026-12-03"
+    note: "Read directly: lists 'Papua New Guinea' with 'Date of Admission: 10-10-1975'."
   - title: "About Us — Digital Government, Department of Information and Communications Technology"
     url: "https://www.digital.gov.pg/index.php/about/"
     publisher: "Department of Information and Communications Technology (DICT), Papua New Guinea"

@@ -27,6 +27,7 @@ related_entities:
   - LC-DPA-2011
   - LC-DPA-AMENDMENT-2015
   - LC-DATA-PROTECTION-COMMISSIONER
+  - UN
 relationships:
   - type: member-of
     target: INTL-CARICOM
@@ -42,8 +43,20 @@ relationships:
     confidence: high
     valid_from: null
     valid_until: null
+  - type: member-of
+    target: UN
+    source: fact
+    evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-12-03, lists 'Saint Lucia' with 'Date of Admission: 18-09-1979'. Anchor edge under metadata/relationship-types.md §2.3 (member-of, §2.7)."
+    confidence: high
+    valid_from: 1979-09-18
+    valid_until: null
 
 sources:
+  - title: "Member States — United Nations"
+    url: "https://www.un.org/en/about-us/member-states"
+    publisher: "United Nations"
+    accessed: "2026-12-03"
+    note: "Read directly: lists 'Saint Lucia' with 'Date of Admission: 18-09-1979'."
   - title: "Data Protection Act (Revised Laws of Saint Lucia 2023) — Attorney General Chambers"
     url: "https://attorneygeneralchambers.com/laws-of-saint-lucia/data-protection-act/act"
     publisher: "Attorney General Chambers, Government of Saint Lucia"

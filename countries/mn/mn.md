@@ -28,9 +28,22 @@ related_entities:
   - MN-LAW-PERSONAL-INFORMATION-2021
   - MN-LAW-ELECTRONIC-SIGNATURES-2011
   - MN-LAW-COMMUNICATIONS-2001
-relationships: []
+  - UN
+relationships:
+  - type: member-of
+    target: UN
+    source: fact
+    evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-12-03, lists 'Mongolia' with 'Date of Admission: 27-10-1961'. Anchor edge under metadata/relationship-types.md §2.3 (member-of, §2.7)."
+    confidence: high
+    valid_from: 1961-10-27
+    valid_until: null
 
 sources:
+  - title: "Member States — United Nations"
+    url: "https://www.un.org/en/about-us/member-states"
+    publisher: "United Nations"
+    accessed: "2026-12-03"
+    note: "Read directly: lists 'Mongolia' with 'Date of Admission: 27-10-1961'."
   - title: "Laws of Mongolia — Communications Regulatory Commission (English)"
     url: "https://crc.gov.mn/en/documents/mongol-ulsyn-xuuliud"
     publisher: "Communications Regulatory Commission of Mongolia"

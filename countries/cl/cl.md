@@ -30,9 +30,22 @@ organisations: []
 related_entities:
   - CL-LEY-21719
   - CL-AGENCIA-PDP
-relationships: []
+  - UN
+relationships:
+  - type: member-of
+    target: UN
+    source: fact
+    evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-12-03, lists 'Chile' with 'Date of Admission: 24-10-1945'. Anchor edge under metadata/relationship-types.md §2.3 (member-of, §2.7)."
+    confidence: high
+    valid_from: 1945-10-24
+    valid_until: null
 
 sources:
+  - title: "Member States — United Nations"
+    url: "https://www.un.org/en/about-us/member-states"
+    publisher: "United Nations"
+    accessed: "2026-12-03"
+    note: "Read directly: lists 'Chile' with 'Date of Admission: 24-10-1945'."
   - title: "Diario Oficial de la República de Chile, n° 44.176, 17 de junio de 2025 — decreto n° 12 que crea la Comisión Asesora Ministerial para la implementación de la ley n° 21.719"
     url: "https://www.diariooficial.interior.gob.cl/publicaciones/2025/06/17/44176/01/2660255.pdf"
     publisher: "Diario Oficial de la República de Chile (Ministerio del Interior)"

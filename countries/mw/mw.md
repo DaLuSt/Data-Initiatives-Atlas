@@ -28,6 +28,7 @@ domains: []
 organisations: []
 related_entities:
   - MW-MACRA
+  - UN
 relationships:
   - type: member-of
     target: INTL-AU
@@ -50,8 +51,20 @@ relationships:
     confidence: high
     valid_from: null
     valid_until: null
+  - type: member-of
+    target: UN
+    source: fact
+    evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-12-03, lists 'Malawi' with 'Date of Admission: 01-12-1964'. Anchor edge under metadata/relationship-types.md §2.3 (member-of, §2.7)."
+    confidence: high
+    valid_from: 1964-12-01
+    valid_until: null
 
 sources:
+  - title: "Member States — United Nations"
+    url: "https://www.un.org/en/about-us/member-states"
+    publisher: "United Nations"
+    accessed: "2026-12-03"
+    note: "Read directly: lists 'Malawi' with 'Date of Admission: 01-12-1964'."
   - title: "Malawi Communications Regulatory Authority (MACRA) — home"
     url: "https://macra.mw/"
     publisher: "Malawi Communications Regulatory Authority"

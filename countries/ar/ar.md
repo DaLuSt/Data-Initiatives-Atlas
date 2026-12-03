@@ -34,6 +34,7 @@ related_entities:
   - AR-LEY-25326
   - AR-LEY-27275
   - INTL-CONVENTION-108
+  - UN
 relationships:
   - type: related-to
     target: INTL-CONVENTION-108
@@ -49,8 +50,20 @@ relationships:
     confidence: high
     valid_from: null
     valid_until: null
+  - type: member-of
+    target: UN
+    source: fact
+    evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-12-03, lists 'Argentina' with 'Date of Admission: 24-10-1945'. Anchor edge under metadata/relationship-types.md §2.3 (member-of, §2.7)."
+    confidence: high
+    valid_from: 1945-10-24
+    valid_until: null
 
 sources:
+  - title: "Member States — United Nations"
+    url: "https://www.un.org/en/about-us/member-states"
+    publisher: "United Nations"
+    accessed: "2026-12-03"
+    note: "Read directly: lists 'Argentina' with 'Date of Admission: 24-10-1945'."
   - title: "Ley 27.483 (Argentina), approving Convention 108 and its Additional Protocol (InfoLEG)"
     url: "https://servicios.infoleg.gob.ar/infolegInternet/anexos/315000-319999/318245/norma.htm"
     publisher: "InfoLEG, Ministerio de Justicia y Derechos Humanos (Argentina)"

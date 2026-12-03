@@ -26,9 +26,22 @@ organisations: []
 related_entities:
   - VE-CONATEL
   - VE-LOTEL
-relationships: []
+  - UN
+relationships:
+  - type: member-of
+    target: UN
+    source: fact
+    evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-12-03, lists 'Venezuela, Bolivarian Republic of' with 'Date of Admission: 15-11-1945'. Anchor edge under metadata/relationship-types.md §2.3 (member-of, §2.7)."
+    confidence: high
+    valid_from: 1945-11-15
+    valid_until: null
 
 sources:
+  - title: "Member States — United Nations"
+    url: "https://www.un.org/en/about-us/member-states"
+    publisher: "United Nations"
+    accessed: "2026-12-03"
+    note: "Read directly: lists 'Venezuela, Bolivarian Republic of' with 'Date of Admission: 15-11-1945'."
   - title: "CONATEL (Comisión Nacional de Telecomunicaciones), home page"
     url: "https://conatel.gob.ve/"
     publisher: "CONATEL, Venezuela"

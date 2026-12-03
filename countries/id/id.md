@@ -26,6 +26,7 @@ organisations: []
 related_entities:
   - ID-KOMDIGI
   - ID-PERMEN-KOMINFO-20-2016
+  - UN
 relationships:
   - type: member-of
     target: INTL-ASEAN
@@ -34,8 +35,20 @@ relationships:
     confidence: high
     valid_from: null
     valid_until: null
+  - type: member-of
+    target: UN
+    source: fact
+    evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-12-03, lists 'Indonesia' with 'Date of Admission: 28-09-1950'. Anchor edge under metadata/relationship-types.md §2.3 (member-of, §2.7)."
+    confidence: high
+    valid_from: 1950-09-28
+    valid_until: null
 
 sources:
+  - title: "Member States — United Nations"
+    url: "https://www.un.org/en/about-us/member-states"
+    publisher: "United Nations"
+    accessed: "2026-12-03"
+    note: "Read directly: lists 'Indonesia' with 'Date of Admission: 28-09-1950'."
   - title: "Peraturan Menteri Komunikasi dan Informatika Nomor 20 Tahun 2016 — JDIH Kementerian Komunikasi dan Digital"
     url: "https://jdih.komdigi.go.id/produk_hukum/view/id/553/t/peraturan+menteri+komunikasi+dan+informatika+nomor+20+tahun+2016"
     publisher: "Kementerian Komunikasi dan Digital (Komdigi), Indonesia"

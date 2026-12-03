@@ -26,6 +26,7 @@ organisations: []
 related_entities:
   - SL-NATCA
   - SL-NATCA-ACT-2022
+  - UN
 relationships:
   - type: member-of
     target: INTL-AU
@@ -41,8 +42,20 @@ relationships:
     confidence: high
     valid_from: null
     valid_until: null
+  - type: member-of
+    target: UN
+    source: fact
+    evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-12-03, lists 'Sierra Leone' with 'Date of Admission: 27-09-1961'. Anchor edge under metadata/relationship-types.md §2.3 (member-of, §2.7)."
+    confidence: high
+    valid_from: 1961-09-27
+    valid_until: null
 
 sources:
+  - title: "Member States — United Nations"
+    url: "https://www.un.org/en/about-us/member-states"
+    publisher: "United Nations"
+    accessed: "2026-12-03"
+    note: "Read directly: lists 'Sierra Leone' with 'Date of Admission: 27-09-1961'."
   - title: "Our Mandate — NatCA"
     url: "https://natca.gov.sl/mandate/"
     publisher: "National Communications Authority (NatCA), Sierra Leone"

@@ -26,6 +26,7 @@ organisations: []
 related_entities:
   - ML-AMRTP
   - ML-ORD-2011-024
+  - UN
 relationships:
   - type: member-of
     target: INTL-AU
@@ -41,8 +42,20 @@ relationships:
     confidence: high
     valid_from: null
     valid_until: 2025-01-29
+  - type: member-of
+    target: UN
+    source: fact
+    evidence: "The UN's 'Member States' page (www.un.org/en/about-us/member-states), read directly 2026-12-03, lists 'Mali' with 'Date of Admission: 28-09-1960'. Anchor edge under metadata/relationship-types.md §2.3 (member-of, §2.7)."
+    confidence: high
+    valid_from: 1960-09-28
+    valid_until: null
 
 sources:
+  - title: "Member States — United Nations"
+    url: "https://www.un.org/en/about-us/member-states"
+    publisher: "United Nations"
+    accessed: "2026-12-03"
+    note: "Read directly: lists 'Mali' with 'Date of Admission: 28-09-1960'."
   - title: "Création et statut — AMRTP"
     url: "https://amrtp.ml/creation-et-statut/"
     publisher: "Autorité Malienne de Régulation des Télécommunications/TIC et Postes (AMRTP)"
