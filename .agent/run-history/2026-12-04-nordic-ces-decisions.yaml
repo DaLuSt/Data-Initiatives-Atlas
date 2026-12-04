@@ -7,5 +7,5 @@ summary: >
   Helsinki Treaty unread). UK seat in the Conference of European Statisticians: the
   ONS's participates-in edge removed, the participation kept on GB-UKSA only; row 280
   closed.
-prs: []
-outcome: in-progress
+prs: [1022]
+outcome: merged
