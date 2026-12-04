@@ -8,5 +8,5 @@ summary: >
   in 2027; modelled as INTL-PIF-DIGITAL-AI-PRINCIPLES-2026 (text unread). Row 244:
   cefta.int's search shows a 2026 tender on recognising electronic trust services; no
   new decision. Row 246 checked: the UfM platform question is already in the DEWoG file.
-prs: []
-outcome: in-progress
+prs: [1029]
+outcome: merged

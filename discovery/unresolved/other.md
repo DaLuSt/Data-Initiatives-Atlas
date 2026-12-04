@@ -383,6 +383,8 @@ Each of these is a candidate for a pass with a browser or a runner, none needs i
 
 **2026-12-03.** Read directly on `globalcbpr.org`: the Documents page (29 documents), the Global CBPR Framework (2023), the head of the Program Requirements with the updates in force from 1 April 2027, the annual report for 2025-2026, the news item on the updates and the Accountability Agents page. [[INTL-GLOBAL-CBPR-FRAMEWORK-2023]] added. Launch of the Global CBPR and PRP Systems on 9 June 2025; DIFC a Member, Nigeria an Associate. **Still not read:** the Forum's Terms of Reference (2023) and Global CAPE text (both on the Documents page), the Framework's adoption date, `apec.org`'s about pages and member economies, AIDER, `cbprs.org`; the seven-versus-nine founders question.
 
+**2026-12-04: the 2026 Digital and AI Ministerial Statement read** on apec.org (Chengdu, 23 July 2026; commits to "facilitating the flow of data" and names the AIDER and an APEC AI Initiative 2026-2030); modelled as [[INTL-APEC-CHENGDU-STATEMENT-2026]].
+
 <a id="row-264"></a>
 ## Row 264 — HIPCAR: adoption and the other model texts
 
