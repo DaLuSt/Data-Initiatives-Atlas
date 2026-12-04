@@ -7,5 +7,5 @@ summary: >
   ES-ENS; the BOE's analysis of Real Decreto 4/2010 gives its origin in Ley 11/2007
   (repealed in full, 2 April 2021). Row 273 marked declined: each of its leads is
   declined with a reason or tracked in its own row.
-prs: []
-outcome: in-progress
+prs: [1017]
+outcome: merged
