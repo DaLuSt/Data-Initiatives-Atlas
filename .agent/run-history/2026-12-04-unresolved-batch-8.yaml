@@ -1,0 +1,11 @@
+date: "2026-12-04"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  Unresolved rows, batch 8. Australia's DAT Act 2022: section 143 (sunset) read in
+  the as-made text, and the register's API still lists "Ceased" on 2027-04-01, so
+  AU-DATA-ACT-2022 carries end_date 2027-04-01 under the 2026-12-04 status rule.
+  Row 247 notes that Bhutan was added on 2026-11-29. The titles of the twelve other
+  country-group rows (237-242, 248-253) are refreshed: every country they listed as
+  missing now has entities, except the DPRK; each row names them.
+prs: []
+outcome: in-progress

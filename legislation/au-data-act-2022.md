@@ -9,8 +9,8 @@ description: >
   Australian Government act (No. 11 of 2022), made on 31 March 2022, that
   sets a scheme for sharing Australian Government data. Administered by the
   Department of Finance. The Federal Register's record shows it as in force
-  now but with a scheduled status change: it is marked to cease on 1 April
-  2027 as "Self Ceasing".
+  now; under its own sunset clause (section 143) it ceases to have effect at the end of
+  1 April 2027, five years after that section commenced.
 
 level: national
 country: AU
@@ -21,8 +21,8 @@ confidence: high
 coverage: low
 verification: primary-source
 start_date: 2022-04-01
-end_date: null
-last_verified: "2026-11-28"
+end_date: 2027-04-01
+last_verified: "2026-12-04"
 previous_version: null
 successor: null
 
@@ -64,7 +64,7 @@ sources:
     url: "https://www.legislation.gov.au/C2022A00011/asmade/2022-03-31/text/original/pdf"
     publisher: "Federal Register of Legislation (Australian Government)"
     accessed: "2026-11-28"
-    note: "Read directly: '[Assented to 31 March 2022]' and section 2, whose commencement table gives 'The whole of this Act — The day after this Act receives the Royal Assent — 1 April 2022'."
+    note: "Read directly: '[Assented to 31 March 2022]' and section 2, whose commencement table gives 'The whole of this Act — The day after this Act receives the Royal Assent — 1 April 2022'. Section 143 (sunset) read 2026-12-04."
 ---
 
 # Data Availability and Transparency Act 2022 (Australia)
@@ -77,7 +77,17 @@ sources:
 
 ## The scheduled cessation
 
-The register's API record for the title lists a future status **Ceased on 2027-04-01**, reason "Self Ceasing", and the current version (C2024C00820, compilation 4, 11 December 2024) runs to 2027-04-01. Secondary sources in search (law-firm notes, a South Australian law handbook; none read here) say this is the Act's sunset clause, with a statutory review due by 1 April 2026 on whether to extend it. **The review's outcome and any extension were not found**: finance.gov.au, which hosts the review page, answered with a 403. The status therefore stays `active`, with no end date (a date in the future is not recorded as `end_date`), and the next re-check belongs in the roadmap's "waiting on events" items (#502 and its successors).
+**Section 143 ("Sunset of the data sharing scheme")**, read on 2026-12-04 in the as-made text (the register's PDF):
+"(1) Subject to this section, this Act ceases to have effect at the end of the day (the sunset day) that is the fifth
+anniversary of the commencement of this section." Regulations may carry provisions past the sunset day for
+transitional purposes, for example to "continue in existence the Commissioner and the Council" (s. 143(2) to (5)).
+
+The register's API record, re-read on 2026-12-04, still lists a future status **Ceased on 2027-04-01** (23:59),
+reason "Self Ceasing", and no amending Act: the current version (C2024C00820, compilation 4, 11 December 2024) runs to
+that date. Under the rule decided on 2026-12-04 (`metadata/metadata-schema.md`, `status`: an instrument in force with
+a known future lapse stays `active` and carries the lapse in `end_date`), `end_date` is now 2027-04-01. If an
+amendment extends the scheme, `end_date` moves with it. The statutory review due by 1 April 2026 was not read
+(finance.gov.au answered 403 on 2026-11-28).
 
 ## What is sourced
 

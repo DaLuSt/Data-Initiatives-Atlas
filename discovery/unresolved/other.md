@@ -182,6 +182,8 @@ Alternate subdomains/sources exist and closed most entities to a majority (see K
 
 **2026-11-07 (Congo added).** Loi n° 29-2019 of 10 October 2019 on personal data protection, read from the text layer of the Journal officiel n° 45 of 7 November 2019 on the Government's Secretariat-General site (sgg.cg), the first pages only, not in full. The Law refers to a data protection commission 'créée par une loi de la République du Congo'; search results mention a Loi n° 5-2025 of 29 March 2025 creating it (unread, so no authority is modelled) and give 30 July 2019 for the Law in one tribune (the Journal gives 10 October). The regulator ARPCE: arpce.cg returns only a page title; Loi 11-2009 on electronic communications was not found. Still without an anchor in this group: Bhutan.
 
+**2026-12-04: Bhutan was already added on 2026-11-29 (#888: [[BT-BICMA]] and [[BT-ICM-ACT-2018]]), so every country in the group has entities; the row title is kept for its open points.** Australia's DAT Act: section 143 (sunset, read in the as-made text) ends the Act at the end of the fifth anniversary of its commencement; the register's API still lists "Ceased" on 2027-04-01 with no amendment, so [[AU-DATA-ACT-2022]] now carries `end_date: 2027-04-01` under the 2026-12-04 status rule. The 2026 review is still unread.
+
 <a id="row-248"></a>
 ## Row 248 — Country group 9 (roadmap #478): Antigua and Barbuda, Eswatini, Mozambique, Saint Kitts and Nevis, Sudan
 
