@@ -7,5 +7,5 @@ summary: >
   Row 247 notes that Bhutan was added on 2026-11-29. The titles of the twelve other
   country-group rows (237-242, 248-253) are refreshed: every country they listed as
   missing now has entities, except the DPRK; each row names them.
-prs: []
-outcome: in-progress
+prs: [1019]
+outcome: merged

@@ -387,6 +387,8 @@ Each of these is a candidate for a pass with a browser or a runner, none needs i
 
 **2026-10-23.** Read directly on `itu.int`: the HIPCAR project page and the *Privacy and Data Protection: Model Policy Guidelines & Legislative Texts* PDF (Geneva 2013; read in part). **Not found:** whether CARICOM or the CTU endorsed the model (the document says it was intended to be validated or endorsed by them); which countries transposed it (the Atlas's anchored Caribbean countries each have their own laws, which are modelled or noted under their own rows); whether the project has formally ended. **Not read:** the model texts for e-transactions, e-evidence, access to public information, cybercrimes and interception of communications; the assessment reports (the privacy assessment PDF is reachable, 2 MB, not opened); the ICT-sector texts (licensing, interconnection, universal service); the Pacific sibling project ICB4PAC and the African sibling HIPSSA (its SADC model law is modelled under row #262). The page's link to the Caribbean ICT Ministers' Forum was not opened.
 
+**2026-12-04: two adopted acts searched, neither names HIPCAR.** The full texts of Antigua and Barbuda's Data Protection Act 2013 ([[AG-DPA-2013]], laws.gov.ag) and Saint Kitts and Nevis's Data Protection Act 2018 ([[KN-DPA-2018]]) were searched: neither mentions HIPCAR, the ITU or a model law. Textual likeness would be an Atlas interpretation, not a sourced adoption, so no edge is added; the question needs a source that says so (an ITU or CARICOM report, or a ministry statement).
+
 <a id="row-265"></a>
 ## Row 265 — Pacific Alliance, the Andean Community, UNASUR and the OAS: what is left unread
 
