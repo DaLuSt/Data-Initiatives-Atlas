@@ -51,6 +51,12 @@
       "name": "The details: descriptions, evidence and sources",
       "encodingFormat": "application/json",
       "contentUrl": "https://dalust.github.io/Data-Initiatives-Atlas/details.json"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "The whole Atlas as linked data (JSON-LD)",
+      "encodingFormat": "application/ld+json",
+      "contentUrl": "https://dalust.github.io/Data-Initiatives-Atlas/atlas.jsonld"
     }
   ]
 }
@@ -379,7 +385,8 @@
     <button id="copy-link" type="button" class="linkbtn">Copy link to this view</button>
     · Data:
     <a href="graph.json" download>graph (JSON)</a>,
-    <a href="details.json" download>entity details (JSON)</a>
+    <a href="details.json" download>entity details (JSON)</a>,
+    <a href="atlas.jsonld" download>linked data (JSON-LD)</a>
     <span id="copy-status" class="sr-only" role="status" aria-live="polite"></span>
   </p>
   <p class="footer-version" id="release-info" hidden></p>

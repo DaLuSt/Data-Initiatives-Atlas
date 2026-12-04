@@ -628,6 +628,10 @@ def main() -> int:
             f.write("\n")
         print(f"build_graph: wrote {path.relative_to(REPO_ROOT)} "
               f"({path.stat().st_size / 1024:.0f} KB)")
+    # The same data as JSON-LD, for linked-data use (roadmap #512).
+    import build_jsonld
+    ld = build_jsonld.write(graph, detail_payload, args.out.with_name("atlas.jsonld"))
+    print(f"build_graph: wrote {ld.relative_to(REPO_ROOT)} ({ld.stat().st_size / 1024:.0f} KB)")
     return 0
 
 

@@ -1217,7 +1217,7 @@ class TestLinkPreview(unittest.TestCase):
         self.assertIn("CC0", (REPO_ROOT / "LICENSE").read_text(encoding="utf-8")[:200])
         for d in doc["distribution"]:
             self.assertTrue(d["contentUrl"].startswith(self.URL))
-            self.assertIn(d["contentUrl"][len(self.URL):], ("graph.json", "details.json"))
+            self.assertIn(d["contentUrl"][len(self.URL):], ("graph.json", "details.json", "atlas.jsonld"))
 
     def test_no_counts_are_frozen_into_the_preview(self):
         # A preview is cached by the site that shows it; a number of entities in it would go stale.
