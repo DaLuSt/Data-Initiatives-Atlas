@@ -94,6 +94,8 @@ only third-party code (Cytoscape.js) from the same address.
   scrolling at 320 px or at 200 % zoom. It also **measured the graph's lines and highlights for the first time**
   (see Known limitations, 3). Details in
   [`docs/accessibility-audit-2026-12.md`](docs/accessibility-audit-2026-12.md).
+- **In CI since 2026-12-04:** the browser suite runs axe-core (WCAG A and AA rules) on five views in light and
+  dark on every pull request, so a new violation fails the check instead of waiting for the next audit.
 - **Not done:** a manual WCAG 2.2 audit; testing with NVDA, JAWS, VoiceOver or
   TalkBack; testing in Firefox or Safari; sessions with disabled users.
 

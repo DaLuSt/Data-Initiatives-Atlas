@@ -61,13 +61,15 @@ jobs:
           python tools/build_graph.py
           node tools/build_layout.mjs
 
-      # Only the client library: the browser is the Chrome that GitHub's runners ship with.
+      # Only the client library (the browser is the Chrome that GitHub's runners ship with), and
+      # axe-core for the accessibility rules section (roadmap #497).
       - name: Install Playwright's client
-        run: npm install --no-save --no-audit --no-fund playwright-core@1.63.0
+        run: npm install --no-save --no-audit --no-fund playwright-core@1.63.0 axe-core@4.14.0
 
       - name: Serve the site and run the browser tests
         run: |
           export CHROME_PATH="$(command -v google-chrome)"
+          export REQUIRE_AXE=1   # the axe section fails, rather than skips, if axe-core is missing
           echo "Browser: $CHROME_PATH ($("$CHROME_PATH" --version))"
           python -m http.server 8765 --directory site > server.log 2>&1 &
           for i in $(seq 1 20); do
