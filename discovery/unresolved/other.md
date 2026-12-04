@@ -42,6 +42,8 @@ Alternate subdomains/sources exist and closed most entities to a majority (see K
 
 **Closed as a sourcing question, 2026-09-04**: the Ministry of Digital Affairs' own gov.pl press release describes a separate, purpose-built wallet planned for end-2026 rather than mObywatel failing to comply; `confidence` raised to `medium`. Still open as a modelling question — no type expresses "an obligation not yet met" (see ontology item #13).  **Searched 2026-10-10 (secondary sources only)**: Polish sources point to a separate eIDAS-compliant wallet, branded mObywatel Europa, planned for December 2026 against the EU deadline of 24 December 2026, with a test environment open to businesses; the Ministry's own announcement was not found. No change to the entity.
 
+**Re-checked 2026-12-04 in the Sejm's ELI database:** the consolidated text of the Act on the mObywatel application (Dz.U. 2026 poz. 1232, announced 17 September 2026), read in full, never mentions a digital identity wallet, eIDAS or Regulation (EU) 2024/1183; a title search for acts since 2025 finds no wallet law, only the Minister of Digital Affairs' notices on new mObywatel functions. So no legal basis for an EU wallet in mObywatel was in force at that date; whether "mObywatel Europa" has launched is still unread (gov.pl's guessed pages redirect to the portal home).
+
 <a id="row-200"></a>
 ## Row 200 — [[NL-NEN]]
 
