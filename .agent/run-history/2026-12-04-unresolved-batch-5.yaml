@@ -1,0 +1,12 @@
+date: "2026-12-04"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  Unresolved row 272 (health-data bodies), legal bases. Spain: Real Decreto
+  718/2024, read in the BOE's consolidated text, names an "Oficina del Dato
+  Sanitario" as the technical unit of the General Secretariat for Digital Health;
+  recorded on ES-ODSNS without merging the two names. Poland: the 2011 Act on the
+  information system in health care, read in its 2026 consolidated text through the
+  Sejm's ELI API, is now PL-USTAWA-SIOZ-2011; P1 is governed-by it and maintained-by
+  the Centrum e-Zdrowia, whose own page gives its form and start (1 August 2000).
+prs: []
+outcome: in-progress
