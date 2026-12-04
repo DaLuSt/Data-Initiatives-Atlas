@@ -55,6 +55,8 @@ Anchor entity: [[PL]]
   the consolidated-text Dz.U. citation is asserted)_
 - [[PL-USTAWA-STATYSTYCE-1995]] — Ustawa o statystyce publicznej, 1995
   _(legal basis for [[PL-GUS]]; added 2026-09-04)_
+- [[PL-USTAWA-SIOZ-2011]] — Ustawa o systemie informacji w ochronie zdrowia, 2011
+  _(legal basis for the platform behind [[PL-E-ZDROWIE-P1]]; added 2026-12-04)_
 
 ## Platforms
 

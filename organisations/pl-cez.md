@@ -10,7 +10,8 @@ alternative_names:
 description: >
   Poland's centre for e-health: it runs the e-zdrowie (P1) system, which it calls the basis of the digital ecosystem of medical services,
   together with medical registers, business analytics and cybersecurity services (including a CSIRT, which detected nearly 1,400 incidents
-  up to September 2026). Known only from its own home page, in Polish.
+  up to September 2026). A state budgetary unit set up by the Minister of Health, active since 1 August 2000, which says
+  it manages more than 50 central IT systems.
 
 level: national
 country: PL
@@ -21,9 +22,9 @@ organisation_role: executive
 confidence: medium
 coverage: low
 verification: primary-source
-start_date: null
+start_date: 2000-08-01
 end_date: null
-last_verified: "2026-11-01"
+last_verified: "2026-12-04"
 previous_version: null
 successor: null
 
@@ -51,6 +52,11 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "O nas — Centrum e-Zdrowia"
+    url: "https://cez.gov.pl/pl/page/o-nas"
+    publisher: "Centrum e-Zdrowia"
+    accessed: "2026-12-04"
+    note: "Read directly: 'Centrum e-Zdrowia jest państwową jednostką budżetową, powołaną przez Ministra Zdrowia. Działalność rozpoczęliśmy 1 sierpnia 2000 roku. Zarządzamy ponad 50 centralnymi systemami IT, w tym systemem e-zdrowie (P1)'."
   - title: "Centrum e-Zdrowia — home page"
     url: "https://www.cez.gov.pl/en"
     publisher: "Centrum e-Zdrowia"
@@ -59,7 +65,7 @@ sources:
 
 # Centrum e-Zdrowia (CeZ)
 
-> **Created 2026-11-01** (roadmap #460, health data). Known **only** from the Centre's home page, read directly (in Polish; the English address shows the Polish text). Its legal form, founding date and supervising ministry were not read, so none is recorded and the `part-of` edge to Poland is medium confidence.
+> **Created 2026-11-01** (roadmap #460, health data). Known **only** from the Centre's home page, read directly (in Polish; the English address shows the Polish text). **Re-checked 2026-12-04** on its "O nas" page: "Centrum e-Zdrowia jest państwową jednostką budżetową, powołaną przez Ministra Zdrowia. Działalność rozpoczęliśmy 1 sierpnia 2000 roku" (a state budgetary unit set up by the Minister of Health; it began work on 1 August 2000), which gives `start_date`. The act or order that set it up was not read.
 
 ## What the page says
 
@@ -67,7 +73,10 @@ sources:
 
 ## Relationships
 
-`part-of` Poland (medium); `related-to` [[PL-E-ZDROWIE-P1]].
+`part-of` Poland (medium); `related-to` [[PL-E-ZDROWIE-P1]], which in turn is `maintained-by` the Centre. The Act on the
+information system in health care ([[PL-USTAWA-SIOZ-2011]]) makes "the unit subordinate to the minister responsible
+for health, competent for health information systems" the administrator of P1's platform; the Centre fits that
+description, but the Act does not name it.
 
 ## Sources
 
