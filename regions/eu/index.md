@@ -57,7 +57,10 @@ Anchor entity: [[EU]]
   [[EU-BR-ADEQUACY]] (2026), and the pre-GDPR decisions [[EU-CA-ADEQUACY]]
   (2001, commercial organisations), [[EU-AR-ADEQUACY]] (2003),
   [[EU-AD-ADEQUACY]] (2010), [[EU-UY-ADEQUACY]] (2012) and
-  [[EU-NZ-ADEQUACY]] (2012)
+  [[EU-NZ-ADEQUACY]] (2012); [[EU-IL-ADEQUACY]] (2011) added 2026-11-30
+- [[EU-EPO-ADEQUACY]] — 2025, the one decision about an international
+  organisation, [[INTL-EPO]] _(Implementing Decision (EU) 2025/1382; added
+  2026-12-04)_
 - [[EU-ADEQUACY-REVIEW-2024]] — the Commission's 15 January 2024 report finding that the
   eleven pre-GDPR decisions still hold _(COM(2024) 7)_
 
