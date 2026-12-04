@@ -10,7 +10,7 @@ section, and keep the excerpt in the table in step with it. Row numbers are neve
 
 *Area: EU core.*
 
-**Narrowed 2026-09-05**: the EU-level half is sourced — transport.ec.europa.eu's own page states the EMDS "will take account of" the ITS Directive's NAP mechanism, recorded as `references` → [[EU-ITS-DIRECTIVE]]. No source names NL-NTM or any specific national NAP; the country-level link stays association-only. **Strengthened to a documented negative, 2026-09-25**: deployEMDS's own site, read directly, names nine participating countries in its first deployment project, and the Netherlands is not among them — despite having one of Europe's best-documented national access points. Silence from a source that would plausibly mention NL-NTM if any connection existed.
+**Narrowed 2026-09-05**: the EU-level half is sourced — transport.ec.europa.eu's own page states the EMDS "will take account of" the ITS Directive's NAP mechanism, recorded as `references` → [[EU-ITS-DIRECTIVE]]. No source names NL-NTM or any specific national NAP; the country-level link stays association-only. **Strengthened to a documented negative, 2026-09-25**: deployEMDS's own site, read directly, names nine participating countries in its first deployment project, and the Netherlands is not among them — despite having one of Europe's best-documented national access points. Silence from a source that would plausibly mention NL-NTM if any connection existed. **Re-checked 2026-12-04:** deployEMDS's home page still gives "16 use cases from nine EU countries", and the Commission's page still names the ITS Directive's National Access Points only in general; neither names [[NL-NTM]].
 
 <a id="row-44"></a>
 ## Row 44 — [[EU-OPEN-DATA-DIRECTIVE]]

@@ -9,5 +9,5 @@ summary: >
   2026-12-04 decisions (relationship-types.md section 2.8). Row 168 narrowed: ADB and
   EIB are modelled; AIIB and EBRD answer but show no data programme on their home
   pages. Row 124 re-checked: the Commission's page still names no other data space.
-prs: []
-outcome: in-progress
+prs: [1012]
+outcome: merged

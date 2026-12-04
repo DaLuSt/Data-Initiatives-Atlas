@@ -2,9 +2,11 @@
 id: NL-BRO
 type: platform
 name: Basisregistratie Ondergrond
+name_en: "National Key Registry of the Subsurface"
 alternative_names:
   - BRO
   - Base Registry of the Subsurface
+  - National Key Registry of the Subsurface
   - Key Register of the Subsurface
 description: >
   The Dutch base registry of the subsurface: a national facility holding
@@ -31,7 +33,7 @@ verification: primary-source
 
 start_date: 2018-01-01
 end_date: null
-last_verified: "2026-09-18"
+last_verified: "2026-12-04"
 previous_version: null
 successor: null
 
@@ -70,6 +72,10 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "Home | BRO English"
+    url: "https://www.basisregistratieondergrond.nl/english/"
+    publisher: "Basisregistratie Ondergrond (Ministry of Housing and Spatial Planning)"
+    accessed: "2026-12-04"
   - title: "Basisregistratie Ondergrond (BRO) — Stelsel van basisregistraties"
     url: "https://www.digitaleoverheid.nl/overzicht-van-alle-onderwerpen/stelsel-van-basisregistraties/10-basisregistraties/bro/"
     publisher: "Digitale Overheid (Ministerie van BZK)"
@@ -174,7 +180,9 @@ status question the row asked is answered in prose.
 
 `status: active` is correct — the Act is in force and the register operates
 — but the sources are equally clear that implementation is **in phases** and
-therefore incomplete.
+therefore incomplete. The programme's own English pages, read directly on
+2026-12-04, call it the "National Key Registry of the Subsurface (BRO)" and say
+that "in managed stages, more and more subsurface data is being compiled".
 
 The `status` vocabulary has no value for "in force and partially
 implemented", and none will be added: on 2026-12-04 the owner declined
