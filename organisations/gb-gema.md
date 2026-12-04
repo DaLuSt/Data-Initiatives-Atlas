@@ -11,7 +11,8 @@ description: >
   Network and Information Systems Regulations 2018 names it, acting jointly
   with the Secretary of State for Energy Security and Net Zero, as competent
   authority for the electricity subsector and for gas other than the essential
-  services listed in Schedule 2 paragraph 3(5)-(8).
+  services listed in Schedule 2 paragraph 3(5)-(8). Ofgem says its board is
+  known as the Gas and Electricity Markets Authority.
 
 level: national
 country: GB
@@ -23,7 +24,7 @@ coverage: low
 verification: primary-source
 start_date: 2000-11-01
 end_date: null
-last_verified: "2026-10-08"
+last_verified: "2026-12-04"
 previous_version: null
 successor: null
 
@@ -58,13 +59,19 @@ sources:
     url: "https://www.ofgem.gov.uk/about-us"
     publisher: "Ofgem"
     accessed: "2026-10-08"
+  - title: "Our leadership - Ofgem"
+    url: "https://www.ofgem.gov.uk/about-us/who-we-are/our-leadership"
+    publisher: "Ofgem"
+    accessed: "2026-12-04"
 ---
 
 # Gas and Electricity Markets Authority (GEMA)
 
 > **Verified 2026-10-08.** Schedule 1 to the NIS Regulations 2018 and section 1
 > of the Utilities Act 2000 were read directly at legislation.gov.uk. Ofgem's
-> About page was read directly.
+> About page was read directly. **Re-checked 2026-12-04:** Ofgem's "Our
+> leadership" page was read directly and states how the Authority and Ofgem
+> relate (below).
 
 ## Description
 
@@ -78,15 +85,23 @@ with the Secretary of State for Energy Security and Net Zero, for electricity
 and (apart from some essential services) gas. In Northern Ireland the Schedule
 names the Department of Finance (Northern Ireland) instead.
 
+## Its relationship to Ofgem
+
+Ofgem's "Our leadership" page, read directly on 2026-12-04, says: "Our board is
+known as the Gas and Electricity Markets Authority (GEMA)." It lists the board's
+responsibilities as "setting our strategy", "overseeing our regulation of the
+energy industry", "deciding policy priorities", "dealing with management and
+enforcement matters" and "providing advice to Ofgem's departments". Its members
+are chosen by the Secretary of State for Energy Security and Net Zero for a fixed
+term of up to five years. Ofgem's About page says "Ofgem stands for the Office of
+Gas and Electricity Markets" and "We are a non-ministerial government department".
+
+So the Authority is Ofgem's governing board, and Ofgem is not recorded as an
+alias of it. Ofgem has no entity of its own: no source read names Ofgem, rather
+than the Authority, in a data-governance role.
+
 ## Not asserted
 
-- **Its relationship to Ofgem.** Ofgem's own About page, read directly, says
-  "Ofgem stands for the Office of Gas and Electricity Markets", "We regulate the
-  energy markets" and "We are a non-ministerial government department". It does
-  not mention the Authority, and no source read states how the two relate, so
-  Ofgem is not recorded as an alias or a separate entity. A search summary
-  describes the Authority as Ofgem's governing board; that was not read on a
-  primary page.
 - The Secretary of State's own role, which is a ministerial office, not a body.
 
 ## Relationships

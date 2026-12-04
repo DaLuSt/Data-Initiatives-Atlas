@@ -170,16 +170,19 @@ not-superseded relationship already established for DINO. No entity or
 edge is added for WENR or the bodemdata.nl portal; the operator and
 status question the row asked is answered in prose.
 
-## It is phased, and the Atlas cannot say so
+## It is phased, and the status says only "active"
 
 `status: active` is correct — the Act is in force and the register operates
 — but the sources are equally clear that implementation is **in phases** and
 therefore incomplete.
 
-The Atlas's `status` vocabulary has no value for "in force and partially
-implemented". `planned` would be wrong, `active` is what is recorded, and
-the phasing appears only in this prose. It is a smaller instance of the same
-problem [[ES-LCGC]] raised from the other end.
+The `status` vocabulary has no value for "in force and partially
+implemented", and none will be added: on 2026-12-04 the owner declined
+vocabulary for partial implementation (`metadata/relationship-types.md` §2.8)
+and settled the open status cases without new values
+(`metadata/metadata-schema.md`, `status`). So `active` stays, and the phasing
+is told in this text. It is a smaller instance of the same question
+[[ES-LCGC]] raised from the other end.
 
 ## Relationships
 

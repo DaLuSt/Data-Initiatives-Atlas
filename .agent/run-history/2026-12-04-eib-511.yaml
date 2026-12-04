@@ -2,5 +2,5 @@ date: "2026-12-04"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   European Investment Bank (EU-EIB, part-of EU) and its EIB open data programme (EU-EIB-OPEN-DATA) added from eib.org, the second development bank under the ontology's default (#511).
-prs: []
-outcome: in-progress
+prs: [1011]
+outcome: merged
