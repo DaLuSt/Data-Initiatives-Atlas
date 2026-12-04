@@ -10,8 +10,8 @@ description: >
   duties on electronic transmissions, electronic authentication and advanced electronic signatures, online consumer
   protection, personal data protection, cross-border transfer of information, location of computing facilities and
   cooperation including cybersecurity. In force for Argentina from January 2026; Paraguay and Uruguay report it
-  incorporated; Brazil's Congress approved it by Legislative Decree 265/2025 (published 3 December 2025), and its
-  promulgation was pending in May 2026.
+  incorporated; Brazil's Congress approved it by Legislative Decree 265/2025, Brazil deposited on 13 May 2026, and it
+  entered into force for Brazil on 12 June 2026 (promulgated by Decreto 13.104 of 21 August 2026).
 
 level: regional
 country: null
@@ -23,7 +23,7 @@ coverage: medium
 verification: primary-source
 start_date: 2021-04-29
 end_date: null
-last_verified: "2026-12-03"
+last_verified: "2026-12-04"
 previous_version: null
 successor: null
 
@@ -62,12 +62,12 @@ relationships:
     confidence: medium
     valid_from: null
     valid_until: null
-  - type: related-to
+  - type: applies-in
     target: BR
     source: fact
-    evidence: "The same minutes: 'La delegación de Brasil informó sobre los avances en la aprobación del Acuerdo, indicando que ya cuenta con aprobación parlamentaria y se encuentra en fase de promulgación.' Brazil signed the text on 29 April 2021 (Uruguay's official copy). The Chamber of Deputies' open-data record of PDL 395/2024 (read 2026-12-03) shows it approved by the Chamber on 28 August 2025 and 'Transformado no Decreto Legislativo 265/2025. DOU 03/12/2025'. No deposit or promulgation decree was found, so Brazil is not recorded as bound and this is not an applicability edge."
-    confidence: medium
-    valid_from: null
+    evidence: "Decreto nº 13.104 of 21 August 2026 (Câmara dos Deputados' Legislação Informatizada, publicação original, read directly 2026-12-04; DOU Seção 1, 24 August 2026, p. 4), preamble: 'o Governo brasileiro depositou, junto ao Governo da República do Paraguai, em 13 de maio de 2026, o instrumento de ratificação do Acordo, e que este entrou em vigor para a República Federativa do Brasil, no plano jurídico externo, em 12 de junho de 2026, nos termos de seu Artigo 14'; Art. 1º: 'Fica promulgado o Acordo sobre Comércio Eletrônico do Mercosul'."
+    confidence: high
+    valid_from: 2026-06-12
     valid_until: null
   - type: related-to
     target: INTL-MERCOSUR
@@ -85,6 +85,15 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "Decreto nº 13.104, de 21 de agosto de 2026 — Promulga o Acordo sobre Comércio Eletrônico do Mercosul (publicação original)"
+    url: "https://www2.camara.leg.br/legin/fed/decret/2026/decreto-13104-21-agosto-2026-799805-publicacaooriginal-180985-pe.html"
+    publisher: "Câmara dos Deputados (Legislação Informatizada), from the Diário Oficial da União, Seção 1, 24/08/2026, p. 4"
+    accessed: "2026-12-04"
+  - title: "Acordo sobre Comércio Eletrônico do Mercosul — Legislação Federal"
+    url: "https://legis.senado.leg.br/norma/41800556"
+    publisher: "Senado Federal"
+    accessed: "2026-12-04"
+    note: "Read directly: Decreto Legislativo nº 265 de 01/12/2025 (DOU 03/12/2025) and Decreto nº 13.104 de 21/08/2026, 'Declaração de Promulgação de Texto' (DOU 24/08/2026, p. 4)."
   - title: "Acuerdo sobre Comercio Electrónico del MERCOSUR (29 April 2021), Uruguay's official copy with the approving law"
     url: "https://medios.presidencia.gub.uy/legal/2022/leyes/09/mrree_504.pdf"
     publisher: "Presidency of Uruguay, Registro Nacional de Leyes y Decretos"
@@ -115,11 +124,11 @@ sources:
 
 ## Where it stands (22 May 2026, per the subgroup's minutes)
 
-Argentina: approved by Law 27768, instrument deposited with Paraguay in December 2025, in force for Argentina from January 2026. Paraguay and Uruguay: "incorporado". Brazil: parliamentary approval done, in the promulgation phase. (2026-12-03: the Chamber of Deputies' open data shows the approving bill, PDL 395/2024, passed by the Chamber on 28 August 2025 and enacted as Legislative Decree 265/2025, published in the *Diário Oficial da União* of 3 December 2025. Brazil's executive promulgation decree and deposit were not found: `planalto.gov.br` did not answer and the Senate's and LexML's pages put up a bot check.) The decision number (a law-firm page says CMC 15/2021) was not found in the text read.
+Argentina: approved by Law 27768, instrument deposited with Paraguay in December 2025, in force for Argentina from January 2026. Paraguay and Uruguay: "incorporado". Brazil: parliamentary approval done, in the promulgation phase. (2026-12-03: the Chamber of Deputies' open data shows the approving bill, PDL 395/2024, passed by the Chamber on 28 August 2025 and enacted as Legislative Decree 265/2025, published in the *Diário Oficial da União* of 3 December 2025. **Found 2026-12-04:** Brazil's promulgation decree, Decreto nº 13.104 of 21 August 2026, read on the Câmara's Legislação Informatizada (DOU Seção 1, 24 August 2026, p. 4; the Senate's legislation record lists the same decree). Its preamble: Brazil deposited its instrument of ratification with Paraguay on 13 May 2026, and the Agreement "entrou em vigor para a República Federativa do Brasil, no plano jurídico externo, em 12 de junho de 2026, nos termos de seu Artigo 14". Brazil is now `applies-in` from 12 June 2026.) The decision number (a law-firm page says CMC 15/2021) was not found in the text read.
 
 ## Relationships
 
-`applies-in` Argentina (high), Paraguay and Uruguay (medium); `related-to` Brazil (signed, not recorded as bound), [[INTL-MERCOSUR]] and [[INTL-MERCOSUR-SGT13]].
+`applies-in` Argentina (high), Paraguay and Uruguay (medium); `applies-in` Brazil from 12 June 2026 (high), [[INTL-MERCOSUR]] and [[INTL-MERCOSUR-SGT13]].
 
 ## Sources
 
