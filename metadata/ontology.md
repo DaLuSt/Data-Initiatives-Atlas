@@ -521,7 +521,7 @@ its governing body is established, and where it operates. [[NL-ISHARE]] had alre
 2. **Operation elsewhere is not a second `country`.** `region` carries the wider reach (`EU` for both), and an
    `applies-in` edge to another country's anchor records operation there once a source states it and the anchor
    exists. Catena-X's Shanghai hub and its agreement with the China Association of Automobile Manufacturers
-   are told in its text; the edge to China waits for the anchor (roadmap #481, #482).
+   are told in its text; the edge to China waited for the anchor and was added on 2026-12-04 from Catena-X's own release of 22 July 2026 (roadmap #500).
 3. **A body with no single seat has `country: null`** and the level it really has (`international` or
    `regional`), as the EU's and the UN's bodies do. Nothing in the Atlas needs that for an industry data
    space today.
