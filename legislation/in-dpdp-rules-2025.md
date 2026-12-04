@@ -6,24 +6,25 @@ alternative_names:
   - "DPDP Rules"
   - "DPDP Rules, 2025"
 description: >
-  The rules that give effect to India's Digital Personal Data Protection Act 2023, notified on 14 November 2025 after
+  The rules that give effect to India's Digital Personal Data Protection Act 2023, G.S.R. 846(E) of 13 November 2025, made after
   consultations in seven cities and 6,915 inputs. They set an eighteen-month phased compliance period; require a
   separate, clear consent notice; set breach notification to affected individuals; require contact details for data
   queries and, for Significant Data Fiduciaries, independent audits and impact assessments; give data principals
   access, correction, update and erasure rights with a 90-day response; and establish a digital Data Protection Board
-  of four members. Their text was not read.
+  of four members. Rules 1, 2 and 17 to 21 apply from publication, rule 4 a year later and the rest eighteen months
+  later.
 
 level: national
 country: IN
 region: null
 
-status: adopted
+status: active
 confidence: medium
 coverage: low
 verification: primary-source
-start_date: 2025-11-14
+start_date: 2025-11-13
 end_date: null
-last_verified: "2026-11-01"
+last_verified: "2026-12-04"
 previous_version: null
 successor: null
 
@@ -40,15 +41,15 @@ relationships:
   - type: applies-in
     target: IN
     source: fact
-    evidence: "The Press Information Bureau's explainer of 17 November 2025 (read directly 2026-11-01): 'The Government of India notified the Digital Personal Data Protection (DPDP) Rules, 2025 on 14 November 2025.' It describes an eighteen-month period for phased compliance; the commencement of individual rules was not read."
+    evidence: "The Press Information Bureau's explainer of 17 November 2025 (read directly 2026-11-01): 'The Government of India notified the Digital Personal Data Protection (DPDP) Rules, 2025 on 14 November 2025.' It describes an eighteen-month period for phased compliance; rule 1 (read 2026-12-04 in the gazette text) gives the commencement of each rule."
     confidence: medium
-    valid_from: 2025-11-14
+    valid_from: 2025-11-13
     valid_until: null
-  - type: related-to
+  - type: implements
     target: IN-DPDP-ACT-2023
     source: fact
-    evidence: "The Press Information Bureau's explainer of 17 November 2025 (read directly 2026-11-01): 'The Rules give full effect to the Digital Personal Data Protection Act, 2023.' (The relationship type `implements` is not used: the Rules were not read against the Act.)"
-    confidence: medium
+    evidence: "G.S.R. 846(E) (Gazette of India, Extraordinary, No. 760, 13 November 2025, read directly 2026-12-04 through India Code): 'Now, therefore in exercise of powers conferred by sub-sections (1) and (2) of section 40 of the Digital Personal Data Protection Act, 2023 (22 of 2023), the Central Government hereby makes the following rules'. The PIB explainer (2026-11-01): 'The Rules give full effect to the Digital Personal Data Protection Act, 2023.'"
+    confidence: high
     valid_from: null
     valid_until: null
   - type: references
@@ -67,6 +68,11 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "Digital Personal Data Protection Rules, 2025, G.S.R. 846(E) of 13 November 2025 (Gazette of India, Extraordinary, No. 760)"
+    url: "https://indiacode.gov.in/server/api/core/bitstreams/618cd8f9-822a-42db-9e02-281753a56aa9/content"
+    publisher: "India Code (text of the Gazette of India notification)"
+    accessed: "2026-12-04"
+    note: "Read directly: the preamble and rule 1 (commencement); the remaining rules were not read in full."
   - title: "DPDP Rules, 2025 Notified: A Citizen-Centric Framework for Privacy Protection and Responsible Data Use (17 November 2025)"
     url: "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251117695301.pdf"
     publisher: "Press Information Bureau, Government of India"
@@ -75,7 +81,23 @@ sources:
 
 # The Digital Personal Data Protection Rules, 2025
 
-> **Created 2026-11-01** (roadmap #470). Known **only** from the Press Information Bureau's explainer of 17 November 2025; **the Rules' text and the gazette notification were not read**. `status: adopted`: the Rules were notified on 14 November 2025 but, per the PIB, compliance is phased over eighteen months, and which rules came into force on which date was not read. Secondary sources (law-firm pages seen in a search, not recorded) give 13 November as the notification date and a gazette number; the PIB's date is used.
+> **Created 2026-11-01** (roadmap #470) from the Press Information Bureau's explainer of 17 November 2025. **Re-checked
+> 2026-12-04:** the gazette notification was read through India Code. The PIB gave 14 November; the gazette issue
+> (Extraordinary, No. 760) is dated Thursday 13 November 2025 and the notification is dated the same day, so
+> `start_date` is 13 November. (The issue's e-gazette number, CG-DL-E-14112025-267650, carries 14 November, probably
+> the upload date.)
+
+## The notification and commencement (read 2026-12-04)
+
+G.S.R. 846(E), made under section 40(1) and (2) of [[IN-DPDP-ACT-2023]] after the draft rules of 3 January 2025
+(G.S.R. 02(E)) were published for comment. Rule 1:
+
+- (2) "Rules 1, 2 and 17 to 21 shall come into force on the date of their publication in the Official Gazette."
+- (3) "Rule 4 shall come into force one year after the date of publication of this Gazette."
+- (4) "Rules 3, 5 to 16, 22 and 23 shall come into force eighteen months after the date of publication of this Gazette."
+
+So `status: active` from 13 November 2025, with the rest phased in as the text says. The rules other than rule 1 were
+not read in full; what follows is still the PIB's summary.
 
 ## What is sourced
 
@@ -83,7 +105,7 @@ Consent: "Every Data Fiduciary must issue a separate consent notice that is clea
 
 ## Relationships
 
-`applies-in` India (medium); `related-to` [[IN-DPDP-ACT-2023]]; `references` [[IN-DPB]] and [[IN-MEITY]].
+`applies-in` India (medium); `implements` [[IN-DPDP-ACT-2023]]; `references` [[IN-DPB]] and [[IN-MEITY]].
 
 ## Sources
 

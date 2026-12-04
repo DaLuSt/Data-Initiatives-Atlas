@@ -25,7 +25,7 @@ verification: primary-source
 organisation_role: regulatory
 start_date: 2007-12-01
 end_date: null
-last_verified: "2026-11-23"
+last_verified: "2026-12-04"
 previous_version: null
 successor: null
 
@@ -41,12 +41,16 @@ relationships:
   - type: participates-in
     target: UN-CES
     source: fact
-    evidence: "NOT independently re-confirmed 2026-08-22: unece.org returns a bot-defense challenge (403), and the UKSA 'Multilateral Engagement' URL has moved — its replacement (uksa.statisticsauthority.gov.uk/about-the-authority/working-internationally/), read directly, lists UNECE among the bodies UKSA works with but does not name the Conference of European Statisticians or its Bureau specifically. The original claim is retained rather than removed. CAVEAT: the original sources establish that the UNITED KINGDOM is a CES and Bureau member; they do not settle whether the seat is held by the Authority or by the Office for National Statistics, so the same participation is recorded on both and neither claim is exclusive."
-    confidence: low
+    evidence: "Re-read 2026-12-04 at the page's new address (uksa.statisticsauthority.gov.uk/about-the-authority/working-internationally/multilateral-engagement/), read directly: 'Some of the main bodies which we work with include: ... United Nations Economic Commission for Europe (UNECE) ... The Conference of European Statisticians (CES) and its Bureau, of which the UK is a member, drives statistical work within the region.' The page is the Authority's own and lists the CES among the bodies 'we work with', so the Authority's participation is sourced; it does not say whether the seat is held in the name of the Authority or of the ONS, its executive office. unece.org still answers 403."
+    confidence: medium
     valid_from: null
     valid_until: null
 
 sources:
+  - title: "Multilateral Engagement — UK Statistics Authority"
+    url: "https://uksa.statisticsauthority.gov.uk/about-the-authority/working-internationally/multilateral-engagement/"
+    publisher: "UK Statistics Authority"
+    accessed: "2026-12-04"
   - title: "Statistics and Registration Service Act 2007, section 1"
     url: "https://www.legislation.gov.uk/ukpga/2007/18/section/1"
     publisher: "legislation.gov.uk (The National Archives)"
@@ -142,8 +146,10 @@ edge pointing here).
 
 ## Relationships
 
-- `participates-in` [[UN-CES]] at `confidence: low`, with the ambiguity in
-  the evidence.
+- `participates-in` [[UN-CES]] at `confidence: medium` (raised 2026-12-04, when the
+  Authority's own "Multilateral Engagement" page was found again at its new address and
+  read: it lists the CES among the bodies "we work with" and says the UK is a member of
+  the CES and its Bureau). Which UK body holds the seat is still not stated.
 
 [[GB-ONS]] carries the `part-of` edge pointing here.
 

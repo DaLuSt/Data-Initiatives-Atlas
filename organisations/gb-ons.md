@@ -26,7 +26,7 @@ verification: primary-source
 organisation_role: executive
 start_date: null
 end_date: null
-last_verified: "2026-08-22"
+last_verified: "2026-12-04"
 previous_version: null
 successor: null
 
@@ -53,12 +53,16 @@ relationships:
   - type: participates-in
     target: UN-CES
     source: fact
-    evidence: "NOT independently re-confirmed 2026-08-22: unece.org returns a bot-defense challenge (403) on both cited pages, and the UKSA 'Multilateral Engagement' URL has moved — its replacement (uksa.statisticsauthority.gov.uk/about-the-authority/working-internationally/) lists UNECE among the bodies UKSA works with but does not name the Conference of European Statisticians or its Bureau specifically. The original claim is retained rather than removed, since a page move and a bot-wall are not evidence the claim is wrong — but it is not re-verified. CAVEAT: the original sources establish UK membership of the CES and its Bureau; whether the member is the ONS or the UK Statistics Authority is not distinguished."
-    confidence: medium
+    evidence: "Re-read 2026-12-04 at the page's new address (uksa.statisticsauthority.gov.uk/about-the-authority/working-internationally/multilateral-engagement/), read directly: 'Some of the main bodies which we work with include: ... United Nations Economic Commission for Europe (UNECE) ... The Conference of European Statisticians (CES) and its Bureau, of which the UK is a member, drives statistical work within the region.' The page is the UK Statistics Authority's, not the ONS's, and does not name the ONS; no page read says the ONS holds the seat, so this edge is low confidence until one does. unece.org still answers 403."
+    confidence: low
     valid_from: null
     valid_until: null
 
 sources:
+  - title: "Multilateral Engagement — UK Statistics Authority"
+    url: "https://uksa.statisticsauthority.gov.uk/about-the-authority/working-internationally/multilateral-engagement/"
+    publisher: "UK Statistics Authority"
+    accessed: "2026-12-04"
   - title: "About us — Office for National Statistics"
     url: "https://www.ons.gov.uk/aboutus"
     publisher: "Office for National Statistics (UK)"
@@ -85,7 +89,11 @@ sources:
 > directly and confirmed the claims below verbatim. The UN-CES/Bureau
 > claim could not be re-confirmed this pass — see that relationship's
 > evidence — because `unece.org` is bot-walled and the UKSA page that
-> originally supported it has moved to one that no longer states it. The
+> originally supported it has moved to one that no longer states it. **Re-checked
+> 2026-12-04:** that page was found at its new address and does state that the UK
+> is a member of the CES and its Bureau, but it is the Authority's page and names
+> no body as holding the seat, so this entity's edge is now `confidence: low` and
+> [[GB-UKSA]]'s `medium`. The
 > claim is retained, not removed, since neither obstacle is evidence it is
 > wrong.
 
@@ -155,7 +163,7 @@ than a confident guess.
 
 - `part-of` [[GB-UKSA]] — the ONS is the Authority's executive office. This
   is the best-founded edge on this entity.
-- `participates-in` [[UN-CES]] — with the caveat above.
+- `participates-in` [[UN-CES]] at `confidence: low` (lowered 2026-12-04) — with the caveat above.
 
 ## Sources
 

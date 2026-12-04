@@ -11,19 +11,21 @@ description: >
   principles (consent and transparency, purpose limitation, data minimisation, accuracy, storage limitation, security
   safeguards, accountability), calls those who decide the purpose and means of processing Data Fiduciaries and the
   individuals concerned Data Principals, creates the Data Protection Board of India, and sets penalties of up to
-  250 crore rupees for failing to keep reasonable security safeguards. Its text was not read.
+  250 crore rupees for failing to keep reasonable security safeguards. It came into force in stages from 13 November
+  2025 (notification G.S.R. 843(E)): the definitions, the Board's provisions and the closing sections at once, two
+  provisions a year later, and the main obligations eighteen months later.
 
 level: national
 country: IN
 region: null
 
-status: adopted
+status: active
 confidence: medium
 coverage: low
 verification: primary-source
-start_date: 2023-08-11
+start_date: 2025-11-13
 end_date: null
-last_verified: "2026-11-01"
+last_verified: "2026-12-04"
 previous_version: null
 successor: null
 
@@ -39,9 +41,9 @@ relationships:
   - type: applies-in
     target: IN
     source: fact
-    evidence: "The Press Information Bureau's explainer of 17 November 2025 (read directly 2026-11-01): 'Parliament enacted the Digital Personal Data Protection Act on 11 August 2023. The law creates a full framework for the protection of digital personal data in India.' Whether each provision is in force was not read: the Rules give an eighteen-month period for phased compliance."
-    confidence: medium
-    valid_from: null
+    evidence: "The Press Information Bureau's explainer of 17 November 2025 (read directly 2026-11-01): 'Parliament enacted the Digital Personal Data Protection Act on 11 August 2023. The law creates a full framework for the protection of digital personal data in India.' India Code's record of section 1 (read directly 2026-12-04), footnote: '13th November, 2025--- Ss. 2, 18 to 26, 35 to 43 and sub-section (1) and (3) of s. 44; One year from 13th November, 2025--- Sub-section (9) of s. 6 and clause (d) of sub-section (1) of s. 27; Eighteen Months from 13th November, 2025--- Ss. 3 to 5, sub-sections (1) to (8) and (10) of s. 6, ss. 7 to 17, s. 27 except clause (d) of sub-section (1) ..., ss. 28 to 34, 36, 37 and sub-section (2) of s. 44, vide notifn. No. G.S.R. 843(E), dated 13th November, 2025'."
+    confidence: high
+    valid_from: 2025-11-13
     valid_until: null
   - type: references
     target: IN-DPB
@@ -59,6 +61,11 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "The Digital Personal Data Protection Act, 2023 — India Code record and section 1 (Short title and commencement)"
+    url: "https://indiacode.gov.in/server/api/core/items/36286f63-f23d-42e0-abbc-096783609884"
+    publisher: "India Code (Legislative Department, Ministry of Law and Justice), DSpace REST API"
+    accessed: "2026-12-04"
+    note: "Read directly: section 1(2) and its footnote giving the commencement dates under notification G.S.R. 843(E) of 13 November 2025; the Act's record gives Act No. 22 of 2023, enacted 11 August 2023, not repealed."
   - title: "DPDP Rules, 2025 Notified: A Citizen-Centric Framework for Privacy Protection and Responsible Data Use (17 November 2025)"
     url: "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251117695301.pdf"
     publisher: "Press Information Bureau, Government of India"
@@ -67,7 +74,28 @@ sources:
 
 # The Digital Personal Data Protection Act, 2023
 
-> **Created 2026-11-01** (roadmap #470, country group 1). Known **only** from the Press Information Bureau's explainer of the Rules; **the Act's text was not read** (`meity.gov.in` is a JavaScript page, the Act's copy on its old address returns 404, and `indiacode.nic.in` and `egazette.gov.in` did not answer). `status: adopted` because the Rules give "an eighteen-month period for phased compliance" and commencement of each provision was not read; `start_date` is the enactment date the PIB gives, not a commencement date.
+> **Created 2026-11-01** (roadmap #470, country group 1) from the Press Information Bureau's explainer. **Re-checked
+> 2026-12-04 on India Code** (`indiacode.gov.in`, the Legislative Department's database, through its public REST API;
+> the old `indiacode.nic.in` address now redirects there): section 1 and its commencement footnote and section 18
+> were read. The rest of the text was not.
+
+## Commencement (read 2026-12-04)
+
+Section 1(2): the Act comes into force "on such date as the Central Government may, by notification in the Official
+Gazette, appoint and different dates may be appointed for different provisions". India Code's footnote gives the
+notification, G.S.R. 843(E) of 13 November 2025, and three stages:
+
+| From | Provisions |
+|---|---|
+| 13 November 2025 | ss. 2 (definitions), 18 to 26 (the Board), 35 to 43, and s. 44(1) and (3) |
+| one year later (13 November 2026) | s. 6(9) and s. 27(1)(d) |
+| eighteen months later (13 May 2027) | ss. 3 to 5, s. 6(1) to (8) and (10), ss. 7 to 17, s. 27 (except (1)(d)), ss. 28 to 34, 36, 37 and s. 44(2) |
+
+So `status: active` with `start_date` 13 November 2025, the first commencement; the obligations on Data Fiduciaries
+and the rights of Data Principals (ss. 3 to 17) are not in force until the third stage, which this text says rather
+than a status value (`metadata/relationship-types.md` §2.8). The dates in brackets are the stated periods counted
+from 13 November 2025. India Code's editorial "legislative history" gives an "Enforcement Date" of 11 August 2023,
+which is the date of assent; the footnote's notification is followed.
 
 ## What is sourced
 
