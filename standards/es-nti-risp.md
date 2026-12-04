@@ -30,7 +30,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-26"
+last_verified: "2026-12-04"
 previous_version: null
 successor: null
 
@@ -61,6 +61,10 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "Resolución de 19 de febrero de 2013 (NTI-RISP), BOE-A-2013-2380: metadata and analysis, BOE open-data API"
+    url: "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2013-2380/analisis"
+    publisher: "Boletín Oficial del Estado (BOE)"
+    accessed: "2026-12-04"
   - title: "Real Decreto 4/2010, de 8 de enero, por el que se regula el Esquema Nacional de Interoperabilidad en el ámbito de la Administración Electrónica"
     url: "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331"
     publisher: "Boletín Oficial del Estado (BOE)"
@@ -164,6 +168,12 @@ February 2026**, marked "Period of validity: **Pending publication**" and
 still describing itself as undergoing administrative processing. No source
 found states a later BOE publication date, so the edge remains unchanged at
 `confidence: low`.
+
+**Re-checked 2026-12-04 in the BOE itself**: the BOE's open-data API, read
+directly, gives the 2013 Resolución (BOE-A-2013-2380) as not repealed, with
+its consolidation finished; the only later act its analysis lists is the 2013
+correction of errors. No resolution amending or replacing the norm had been
+published, so the edge stays at `confidence: low`.
 
 This is a different situation from [[ES-LCGC]], which is `status: proposed`
 because the whole instrument is a draft. The NTI-RISP is in force; it is the

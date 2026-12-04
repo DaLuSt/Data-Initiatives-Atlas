@@ -1,0 +1,14 @@
+date: "2026-12-04"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  Unresolved rows, batch 2. Row 90 narrowed: the BOE's own open-data API, read
+  directly, gives the 2013 NTI-RISP resolution as not repealed with no amending act,
+  so DCAT-AP-ES had not been published in the BOE; ES-NTI-RISP cites it. Row 233:
+  NL-BRO gets its English name, "National Key Registry of the Subsurface", from the
+  programme's own English page, which also confirms the phasing ("in managed
+  stages"). Row 43 re-checked (deployEMDS and the Commission still name no national
+  access point). Row 291 tried for Romania: legislatie.just.ro does not answer and
+  the republished text on dataprotection.ro gives no publication date for Law
+  102/2005, so the row is unchanged.
+prs: []
+outcome: in-progress
