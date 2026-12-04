@@ -503,6 +503,8 @@ Each is a candidate for a pass with a browser, OCR or a runner; none needs its o
 
 **2026-12-03 (ECCAS).** The Commission's page "ECCAS in brief" names the eleven Member States and dates the Constitutive Treaty (18 October 1983; revised treaty in force 28 December 2019); all eleven are now `member-of` [[INTL-ECCAS]]. The revised treaty's text is still unread.
 
+**2026-12-04: IGAD's health-data framework added.** IGAD's site answers its WordPress search API. The IGAD Regional Health Data Sharing and Protection Policy Framework (October 2021; endorsed by Member States in Mombasa, March 2022; being domesticated with GIZ support since February 2023) is now [[INTL-IGAD-HEALTH-DATA-FRAMEWORK-2021]], read in part from its PDF. Searches of `comesa.int`, `ceeac-eccas.org` and `cemac.int` the same day found no data protection instrument beyond what is modelled.
+
 <a id="row-275"></a>
 ## Row 275 — Pacific Community, Melanesian Spearhead Group and Polynesian Leaders Group: what is unread
 

@@ -34,6 +34,7 @@ domains:
 organisations: []
 related_entities:
   - INTL-IGAD-HDMI
+  - INTL-IGAD-HEALTH-DATA-FRAMEWORK-2021
   - INTL-IGAD-AI-FRAMEWORK
   - DJ
   - ET
@@ -76,4 +77,4 @@ sources:
 
 ## Relationships
 
-Runs [[INTL-IGAD-HDMI]] and is developing [[INTL-IGAD-AI-FRAMEWORK]]. Its eight Member States are `member-of` it (added 2026-12-03, roadmap #539, from the History page: six founders, Eritrea after independence in 1993, South Sudan in 2011).
+Runs [[INTL-IGAD-HDMI]], owns the [[INTL-IGAD-HEALTH-DATA-FRAMEWORK-2021]] (added 2026-12-04) and is developing [[INTL-IGAD-AI-FRAMEWORK]]. Its eight Member States are `member-of` it (added 2026-12-03, roadmap #539, from the History page: six founders, Eritrea after independence in 1993, South Sudan in 2011).
