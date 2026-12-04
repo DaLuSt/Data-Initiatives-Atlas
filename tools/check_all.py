@@ -29,6 +29,8 @@ CHECKS: list[tuple[str, list[str], str]] = [
     ("Test the validators", ["python", "validation/test_validators.py"], "."),
     # Parsing, node/edge generation, direction preservation, refusal behaviour, the size budget.
     ("Test the graph generator", ["python", "tools/test_build_graph.py"], "."),
+    # The JSON-LD export (tools/build_jsonld.py, roadmap #512): one node per entity, every relationship.
+    ("Test the JSON-LD export", ["python", "tools/test_jsonld.py"], "."),
     # The re-verification runner. Pure functions, no network.
     ("Test the re-verification runner", ["python", "tools/test_reverify.py"], "."),
     # The release tooling: version arithmetic, change classification, the CHANGELOG entry, the

@@ -464,6 +464,26 @@ clone (nothing to commit afterwards):
 python tools/build_graph.py
 ```
 
+### Linked data (JSON-LD)
+
+The same build writes **`site/atlas.jsonld`**, published at
+<https://dalust.github.io/Data-Initiatives-Atlas/atlas.jsonld> and linked in the site's footer
+(roadmap #512, decided 2026-12-04). It is the whole Atlas as JSON-LD, generated from the same data
+as `graph.json` and `details.json`, so the two never disagree:
+
+- **Stable URIs.** Every entity's `@id` is `https://dalust.github.io/Data-Initiatives-Atlas/#<ID>`,
+  which is also the site's deep link to it. IDs are never reused.
+- **Vocabulary.** schema.org where a term fits (`name`, `alternateName`, `description`,
+  `startDate`, `endDate`, `citation`, and a schema.org class such as `Legislation`, `Organization`
+  or `Country`), and the Atlas's own `atlas:` terms
+  (`https://dalust.github.io/Data-Initiatives-Atlas/vocab#`) for its types, statuses and the
+  relationship types, which are defined in
+  [`metadata/relationship-types.md`](metadata/relationship-types.md).
+- **Relationships twice.** As plain links (`atlas:member-of`, `atlas:implements`, …) and as
+  qualified `atlas:relationship` statements that keep provenance, confidence, evidence and dates.
+- **No `sameAs`** to Wikidata or other identifiers yet: a match is added only when a source states
+  it, in the entity file first.
+
 The graph must always be reproducible from the repository.
 The generated files are not committed; `tools/test_build_graph.py` asserts
 that two builds of the same data are identical, and the deployment workflow

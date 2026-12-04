@@ -1,0 +1,6 @@
+date: "2026-12-04"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  JSON-LD export (#512, owner decision): build_graph.py also writes site/atlas.jsonld (stable URIs = the site's deep links, schema.org terms plus atlas: terms, every relationship as a link and as a qualified statement with provenance and evidence; no sameAs without a source); footer and structured-data links, README section, tools/test_jsonld.py in check_all.
+prs: []
+outcome: in-progress
