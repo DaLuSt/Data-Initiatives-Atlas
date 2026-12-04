@@ -63,6 +63,8 @@ Anchor entity: [[EU]]
   2026-12-04)_
 - [[EU-ADEQUACY-REVIEW-2024]] — the Commission's 15 January 2024 report finding that the
   eleven pre-GDPR decisions still hold _(COM(2024) 7)_
+- [[EU-JP-ADEQUACY-REVIEW-2023]] and [[EU-US-DPF-REVIEW-2024]] — the first reviews of the
+  Japan decision _(COM(2023) 275)_ and of the Data Privacy Framework _(COM(2024) 451)_
 
 ### Transport and trade
 
