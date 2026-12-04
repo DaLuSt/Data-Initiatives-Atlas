@@ -10,5 +10,5 @@ summary: >
   Authority's Multilateral Engagement page, found at a new address, says the UK is a
   CES and Bureau member; GB-UKSA's edge rose to medium, GB-ONS's fell to low. Row 125
   re-checked. Source-host allowlist regenerated.
-prs: []
-outcome: in-progress
+prs: [1018]
+outcome: merged
