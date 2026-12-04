@@ -31,7 +31,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-10-01"
+last_verified: "2026-12-04"
 previous_version: null
 successor: null
 
@@ -178,6 +178,12 @@ proving age, opening a bank account, electronic signatures, registering in
 the organ and tissue donation register, subscribing to a mobile plan,
 using the nationwide government login, ordering a criminal-record extract
 and founding a company. They are expectations, not live services.
+
+**Re-checked 2026-12-04** (roadmap #502, ahead of the Q1 2027 pass): `eid.admin.ch`, read directly, still
+describes the e-ID's uses as "expected from the introduction of the e-ID onwards" and gives no launch date. One new
+item: on 15 September 2026 the Federal Office of Justice published a WTO tender for the launch communication
+campaign for the e-ID and the swiyu ecosystem, with an agency to run it "from 2027 onwards". `status: planned`
+stands.
 
 ## The AGOV link
 
