@@ -13,7 +13,8 @@ description: >
   reporting through the Authority to Parliament and the devolved
   governments rather than to ministers, and its outputs are regulated by the
   Office for Statistics Regulation. The UK is a member of the Conference of
-  European Statisticians and of its Bureau.
+  European Statisticians and of its Bureau, a participation the Atlas records
+  on the UK Statistics Authority, not on the ONS.
 
 level: national
 country: GB
@@ -35,7 +36,6 @@ domains:
 organisations: []
 related_entities:
   - GB-UKSA
-  - UN-CES
   - UN-UNECE
   - NL-CBS
   - DE-DESTATIS
@@ -48,13 +48,6 @@ relationships:
     source: fact
     evidence: "Confirmed verbatim by reading ons.gov.uk's own 'About us' page (2026-08-22): 'We are independent of ministers and instead report through the UK Statistics Authority to Parliament and the devolved governments of Scotland, Wales and Northern Ireland. We are the executive office of the UK Statistics Authority.'"
     confidence: medium
-    valid_from: null
-    valid_until: null
-  - type: participates-in
-    target: UN-CES
-    source: fact
-    evidence: "Re-read 2026-12-04 at the page's new address (uksa.statisticsauthority.gov.uk/about-the-authority/working-internationally/multilateral-engagement/), read directly: 'Some of the main bodies which we work with include: ... United Nations Economic Commission for Europe (UNECE) ... The Conference of European Statisticians (CES) and its Bureau, of which the UK is a member, drives statistical work within the region.' The page is the UK Statistics Authority's, not the ONS's, and does not name the ONS; no page read says the ONS holds the seat, so this edge is low confidence until one does. unece.org still answers 403."
-    confidence: low
     valid_from: null
     valid_until: null
 
@@ -86,16 +79,12 @@ sources:
 # Office for National Statistics
 
 > **Verified 2026-08-22.** ons.gov.uk's own "About us" page was read
-> directly and confirmed the claims below verbatim. The UN-CES/Bureau
-> claim could not be re-confirmed this pass — see that relationship's
-> evidence — because `unece.org` is bot-walled and the UKSA page that
-> originally supported it has moved to one that no longer states it. **Re-checked
-> 2026-12-04:** that page was found at its new address and does state that the UK
-> is a member of the CES and its Bureau, but it is the Authority's page and names
-> no body as holding the seat, so this entity's edge is now `confidence: low` and
-> [[GB-UKSA]]'s `medium`. The
-> claim is retained, not removed, since neither obstacle is evidence it is
-> wrong.
+> directly and confirmed the claims below verbatim. **Changed 2026-12-04
+> (owner's decision):** the `participates-in` [[UN-CES]] edge was removed from
+> this entity. The UK Statistics Authority's "Multilateral Engagement" page,
+> read that day, says the UK is a member of the CES and its Bureau but names no
+> body; no source read names the ONS, so the participation is recorded only on
+> [[GB-UKSA]], whose own page lists the CES among the bodies "we work with".
 
 ## Description
 
@@ -121,7 +110,7 @@ This is the finding the UK batch exists to produce.
 | Belgium | [[BE-STATBEL]] | [[EU-ESS]] |
 | Spain | [[ES-INE]] | [[EU-ESS]] |
 | Poland | [[PL-GUS]] | [[EU-ESS]] |
-| **United Kingdom** | **this entity** | **[[UN-CES]] — the UN layer, directly** |
+| **United Kingdom** | **this entity** | **[[UN-CES]], through [[GB-UKSA]] (this office is `part-of` it)** |
 | France | — | *no statistical office modelled* |
 
 Five member states reach the international statistical system **through**
@@ -130,14 +119,9 @@ and the statistical authorities of the member states, and the UK is not one.
 
 It reaches it **directly instead**, through the Conference of European
 Statisticians — a UNECE body whose ~65 members are not limited to the EU,
-and on whose **Bureau the UK sits**. The ONS has hosted that Bureau in
-Cardiff.
-
-**This edge is only possible because the UN batch created [[UN-CES]].** At
-the time it was written, the CES looked like completeness work on the
-statistics chain. It turns out to have been the connector for a country that
-did not yet exist in the Atlas — and without it, the UK's statistical office
-would have had no upward link of any kind.
+and on whose **Bureau the UK sits**. Since 2026-12-04 that participation is
+recorded on [[GB-UKSA]], the Authority whose executive office this is, because
+the Authority's own page is the only source read that states it.
 
 ## What is refused
 
@@ -150,20 +134,18 @@ the previous five share, and the absence is the informative part.
 2026-10-09) — the regulator that sets the code of practice for UK official
 statistics, and the Authority's regulatory arm alongside this office.
 
-⚠ **[[GB-UKSA]] is now modelled, and it did not resolve the caveat.** The
-sources establish that **the UK** is a CES and Bureau member; they do not
-say whether the seat belongs to the ONS or to the Authority. Researching the
-Authority was the obvious way to settle it and produced no answer, so the
-participation is recorded on **both** entities — here at `confidence: medium`
-and on [[GB-UKSA]] at `low` — with the ambiguity written into both evidence
-strings. Two edges where one belongs is worse than a clean answer and better
-than a confident guess.
+**Which body holds the CES seat (settled 2026-12-04 by the owner's decision).**
+The sources establish that **the UK** is a CES and Bureau member and do not say
+whether the seat belongs to the ONS or to the Authority. Until 2026-12-04 the
+participation was recorded on both entities; the ONS edge was then removed,
+because no source read names the ONS, and the Authority's edge kept, because
+its own page lists the CES among the bodies it works with.
 
 ## Relationships
 
 - `part-of` [[GB-UKSA]] — the ONS is the Authority's executive office. This
   is the best-founded edge on this entity.
-- `participates-in` [[UN-CES]] at `confidence: low` (lowered 2026-12-04) — with the caveat above.
+- No `participates-in` [[UN-CES]]: removed 2026-12-04; see [[GB-UKSA]].
 
 ## Sources
 

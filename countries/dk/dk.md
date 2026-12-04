@@ -69,6 +69,13 @@ relationships:
     valid_from: null
     valid_until: null
 
+  - type: member-of
+    target: INTL-NORDIC-COUNCIL
+    source: fact
+    evidence: "The Nordic Council's International Strategy (PolitikNord 2023:718, read directly 2026-12-04), back page: 'Nordic co-operation is one of the world's most extensive forms of regional collaboration, involving Denmark, Finland, Iceland, Norway, Sweden, the Faroe Islands, Greenland, and Åland.' The sentence names the countries of Nordic co-operation, not the Council's members as such, and the Helsinki Treaty was not read (norden.org answers 403); added on the owner's decision of 2026-12-04, so medium confidence."
+    confidence: medium
+    valid_from: null
+    valid_until: null
 sources:
   - title: "Member States — United Nations"
     url: "https://www.un.org/en/about-us/member-states"

@@ -8,5 +8,5 @@ summary: >
   Estonia; no member-of edges, as its membership was not read. Row 12 declined: the
   authentiek gegeven status is a field-level property, recorded in a registry's text,
   not in the schema.
-prs: []
-outcome: in-progress
+prs: [1021]
+outcome: merged
