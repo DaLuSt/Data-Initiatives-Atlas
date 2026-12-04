@@ -21,7 +21,7 @@ coverage: low
 verification: primary-source
 start_date: 2018-05-28
 end_date: null
-last_verified: "2026-11-30"
+last_verified: "2026-12-04"
 previous_version: null
 successor: null
 
@@ -50,6 +50,11 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "XX of 2018 – Data Protection Act, 2018 (Legislation Malta record)"
+    url: "https://legislation.mt/eli/act/2018/20/eng"
+    publisher: "Legislation Malta (Office of the State Advocate)"
+    accessed: "2026-12-04"
+    note: "Read directly: 'Gazzetta tal-Gvern ta' Malta Nru. 19,997 – 28.05.2018'; publication date 2018-05-28; basic act of eli/cap/586."
   - title: "Data Protection Act, Chapter 586 (consolidated PDF)"
     url: "https://legislation.mt/getpdf/651a79f58a3ed60ca89ae68f"
     publisher: "Legislation Malta (Office of the State Advocate / Government of Malta)"
@@ -95,9 +100,10 @@ sources:
   28 May 2018, the date under the long title, is the date of the President's assent ("I assent ... 28th May, 2018";
   passed by the House at Sitting No. 117 of 24 May 2018). Under the Constitution, article 72(4), an assented law "shall
   without delay be published in the Gazette and shall not come into operation until it has been so published"; the
-  Interpretation Act (Cap. 249, article 5) sets no default date. The Gazette date was not read (the Department of
-  Information's gazette pages returned HTTP 403), so `start_date` stays the assent date, 28 May 2018 (roadmap #775;
-  discovery/unresolved.md row #291).
+  Interpretation Act (Cap. 249, article 5) sets no default date. **The Gazette date, read 2026-12-04:** Legislation
+  Malta's record of the Act (`legislation.mt/eli/act/2018/20`, read directly) gives "Gazzetta tal-Gvern ta' Malta Nru.
+  19,997 – 28.05.2018" and a publication date of 2018-05-28. Assented and published the same day, it came into
+  operation on 28 May 2018, which `start_date` already holds (roadmap #775; discovery/unresolved.md row #291).
 
 ## Which body (roadmap #770)
 
