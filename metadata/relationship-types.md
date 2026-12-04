@@ -105,6 +105,7 @@ type from §2.2.
 | `carries-identifier-of` | This entity's own records incorporate another entity's identifier as a shared key, coupling the two datasets without either governing, maintaining or depending operationally on the other. Distinct from `derived-from`, which would imply the whole record was produced by adapting the other, and from `references`, which suggests a document citation rather than a data-level key. Added 2026-09-20 for the Dutch stelsel van basisregistraties. First examples: [[NL-BRK]] (its own products increasingly carry the KvK number, [[NL-NHR]]'s identifier, for organisations) and [[NL-BRP]] (since January 2024, every current residential/postal address must carry a BAG identification code from [[NL-BAG]] and match its values exactly) |
 | `referred-to-court-over` | A subject (typically a member state's national transposing instrument) was referred by an enforcement authority to a court, for failure to comply with or transpose the target instrument. Deliberately generic on **which** court: the specific court is named in `evidence` and cross-referenced via `related_entities`, the same way `governed-by`'s specific governing body or `maintained-by`'s specific maintainer is named in `target`/`evidence` rather than folded into the type — a type name should describe the kind of relationship, not the specific party on the other end of it. All current examples are Court of Justice of the EU referrals (TFEU Articles 258/260 infringement procedure) via [[EU-CJEU]], but the type is written to also cover, without renaming, a future case involving a different court (a constitutional court, the ECtHR). Distinct from `implements-requirement-from`, which records the transposition obligation itself, from `applies-in`, which records mere applicability, and from a plain `related-to`, which would lose the "this is specifically a judicial referral" content — one procedural stage short of a judgment. Recorded on the national instrument rather than on the court entity, matching the phrasing "referred to the Court over [instrument]" this gap was originally flagged under on [[EU-OPEN-DATA-DIRECTIVE]] and [[EU-CJEU]]'s own entities. Where no national transposing instrument exists as an Atlas entity (e.g. Bulgaria and Latvia's Open Data Directive referral), the fact is recorded in the directive's own prose instead — a scoping gap, not a vocabulary one. Added 2026-09-20 (originally as the CJEU-specific `referred-to-cjeu-over`, renamed the same day before any release for consistency with the rest of this vocabulary — see git history). First examples: [[IE-NCS-BILL]], [[ES-LCGC]], [[FR-NIS2-LOI]] and [[NL-CBW]] (all referred to [[EU-CJEU]] over [[EU-NIS2]] on 8 July 2026) and [[BE-HERGEBRUIK-WET-2023]] and [[NL-WHO]] (referred to [[EU-CJEU]] over [[EU-OPEN-DATA-DIRECTIVE]] on 15 February 2023). This does **not** close the separate, larger ontology gap of having no entity type for an individual infringement procedure (the stages before and after the referral, and any resulting judgment, remain unmodelled) |
 | `member-of` | A country (or an organisation) is a Member State or member of the target organisation, by that organisation's own list of members. The member carries the edge; `valid_from` and `valid_until` hold the joining and leaving dates where the organisation's own pages give them. Not for associates, observers, parties to one treaty, or bodies a country only takes part in (`participates-in`). See §2.7 |
+| `subject-to` | The source entity is bound by obligations in the target instrument, whether or not it meets them yet. Compliance, partial or not, is said in the evidence. Use it where the binding is the fact to record and `implements`, `implements-requirement-from` or `applies-in` would claim too much or point the wrong way (an app or a body under an EU regulation). See §2.8 |
 
 ### 2.2 Natural inverse pairs
 
@@ -282,6 +283,22 @@ edge. The owner chose a dedicated type.
 
 Example: [[KE]] `member-of` [[INTL-AU]], [[INTL-COMESA]], [[INTL-IGAD]] and [[INTL-EAC]].
 The conversion of 2026-12-03 moved 239 edges from 20 organisations to 136 countries.
+
+### 2.8 Decisions of 2026-12-04 (owner, roadmap #457)
+
+The vocabulary gaps listed in roadmap #457, decided one by one:
+
+- **`subject-to` added** (schema 1.2.0). Example: [[PL-MOBYWATEL]] `subject-to` [[EU-EIDAS2]]. The app is bound by
+  the regulation's wallet requirements and, per its sources, does not yet meet them; that stays in the evidence.
+  Until now this was `related-to`.
+- **Partial implementation: declined.** An instrument that implements only part of another ([[ES-LOPDGDD]] and the
+  GDPR) keeps the ordinary edge, and the evidence names the articles or parts covered. One example does not
+  justify a type (§2.4).
+- **Infringement stages: declined.** `referred-to-court-over` records the referral; a letter of formal notice, a
+  reasoned opinion or a judgment is told in the entity's text and the evidence, with its date.
+- **Succession that fans out** and **statuses for uncommenced or expiring instruments**: rules in
+  `metadata/metadata-schema.md` (`successor`, `status`), no new vocabulary.
+- **What `country` means for a data space** was already settled in `metadata/ontology.md` (2026-10-13).
 
 ## 3. Facts vs. Atlas interpretation
 

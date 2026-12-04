@@ -98,6 +98,13 @@ Three data releases were made in the first week and a half: 2026.10.1 (6 October
 | Is "Roadmap items completed" complete? | Every roadmap issue closed since the previous release is listed in all three entries (16 in 2026.10.3, checked against the issue list). A pull request or issue closed between the preparation of an entry and the merge of its release pull request would have been listed in no release; none was lost yet, but nothing prevented it. | Fixed: releases count from the commit and the moment the previous entry was prepared, not from its tag. |
 | Do schema versions need their own cadence? | The schema stayed at 1.0.0 through all three releases; a model change already bumps it in its own pull request and CI checks that. | No separate cadence. |
 
+## No schema 2.0 for now (decided 2026-12-04, roadmap #513)
+
+Every model change since versioning began has been an addition: `member-of` (1.1.0, 2026-12-03) and `subject-to`
+(1.2.0, 2026-12-04). The vocabulary questions of roadmap #457 and the multilingual-names question (#506) were
+decided without removing or renaming anything. So the schema stays on 1.x. A MAJOR version is cut only when a
+change actually removes or renames a value or field, with a migration note at that time.
+
 ## Schema history before versioning
 
 The schema was not numbered before 2026-10-06, so these changes have no version.

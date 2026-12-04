@@ -1,6 +1,6 @@
 {
   "$comment": "Machine-readable companion to metadata/metadata-schema.md, metadata/ontology.md and metadata/relationship-types.md. Consumed by validation/*.py. Keep in sync with those documents.",
-  "schema_version": "1.1.0",
+  "schema_version": "1.2.0",
   "types": [
     "initiative", "organisation", "country", "region", "policy", "soft-law", "act",
     "regulation", "directive", "decision", "subordinate-legislation", "agreement",
@@ -57,7 +57,7 @@
     "owned-by", "participates-in", "aligned-with",
     "implements-requirement-from", "cooperates-with", "measures", "supplements",
     "uses-data-from", "carries-identifier-of", "referred-to-court-over",
-    "member-of"
+    "member-of", "subject-to"
   ],
   "required_fields": [
     "id", "type", "name", "description", "level", "country",
