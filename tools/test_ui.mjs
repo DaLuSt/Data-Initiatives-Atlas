@@ -1354,6 +1354,40 @@ if (runs('rest')) {
   await ctx.close();
 }
 
+// ──────────────── faint connection lines (roadmap #497) ────────────────
+// "Shared context" and "Mentions" lines are faint beside the typed relationships, but shown on
+// their own they must reach 3:1 against the page (WCAG 1.4.11; owner decision 2026-12-04).
+if (runs('rest')) {
+  try {
+    for (const scheme of ['light', 'dark']) {
+      const ctx = await browser.newContext({ viewport: { width: 1400, height: 900 }, colorScheme: scheme });
+      const page = await ctx.newPage();
+      await page.goto(BASE + '/index.html#country=NL&edgeClass=association,wikilink', { waitUntil: 'networkidle' });
+      await page.waitForFunction(() => document.getElementById('loading').hidden, null, { timeout: 20000 });
+      await page.waitForTimeout(500);
+      const r = await page.evaluate(() => {
+        const cy = document.getElementById('cy')._cyreg.cy;
+        const parse = c => c.match(/[\d.]+/g).map(Number).slice(0, 3);
+        const lum = ([r, g, b]) => { const f = x => { x /= 255; return x <= 0.03928 ? x / 12.92 : Math.pow((x + 0.055) / 1.055, 2.4); }; return 0.2126 * f(r) + 0.7152 * f(g) + 0.0722 * f(b); };
+        const bg = parse(getComputedStyle(document.body).backgroundColor);
+        const es = cy.edges();
+        if (!es.length) return { n: 0 };
+        let worst = 99;
+        es.forEach(e => {
+          const c = parse(e.style('line-color')); const a = Number(e.style('opacity'));
+          const mix = c.map((x, i) => x * a + bg[i] * (1 - a));
+          const L1 = lum(mix), L2 = lum(bg);
+          worst = Math.min(worst, (Math.max(L1, L2) + 0.05) / (Math.min(L1, L2) + 0.05));
+        });
+        return { n: es.length, solo: es.filter('.solo').length, worst };
+      });
+      check(`${scheme}: shared-context and mention lines shown alone reach 3:1`,
+        r.n > 0 && r.solo === r.n && r.worst >= 3, JSON.stringify(r));
+      await ctx.close();
+    }
+  } catch (e) { crash('faint connection lines', e); }
+}
+
 // ──────────────── hover card (roadmap #640) ────────────────
 // The core information of an entity where the pointer rests or keyboard focus sits: in the
 // graph, the List view and the Compare matrix. WCAG 2.2 1.4.13: Escape dismisses it, the pointer

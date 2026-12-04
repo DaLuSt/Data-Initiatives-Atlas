@@ -1,0 +1,6 @@
+date: "2026-12-04"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  Accessibility audit, second scripted pass (#497): axe-core 4.14 on 17 view/setup combinations; fixed a label-in-name failure on the region "None" buttons and, by owner decision, the faint shared-context and mention lines now reach 3:1 when shown alone (browser test added); graph contrast measured for the first time; ACCESSIBILITY.md and docs/accessibility-audit-2026-12.md updated.
+prs: []
+outcome: in-progress

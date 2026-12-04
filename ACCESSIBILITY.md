@@ -4,7 +4,7 @@ This is what the Data Initiatives Atlas does about accessibility, what has
 and has not been checked, what is known to be hard, and how to tell us about a
 barrier. It describes the interactive site at
 <https://dalust.github.io/Data-Initiatives-Atlas/> and, more briefly, the
-Markdown files in this repository. Last reviewed **2026-10-09**.
+Markdown files in this repository. Last reviewed **2026-12-04**.
 
 ## Our commitment
 
@@ -87,6 +87,13 @@ only third-party code (Cytoscape.js) from the same address.
   suite checks these and the card's text contrast in both themes. axe-core (2026-10-15, light and dark, graph and List view,
   with the card showing, and with the Country filter box in use) reported no violations; it first reported one, that the card
   sat outside any landmark, now fixed. A screen-reader pass has not been done.
+- **Second scripted pass, 2026-12-04**, after the overview with countries that open on click, the Country filter
+  grouped by region and the Compare view by region: axe-core 4.14 on 17 combinations of view and setup found one
+  problem (a "None" button whose spoken name did not contain its visible word), now fixed, and **no violations**
+  after; the keyboard reaches and opens a country in the overview; every Tab stop shows focus; no horizontal
+  scrolling at 320 px or at 200 % zoom. It also **measured the graph's lines and highlights for the first time**
+  (see Known limitations, 3). Details in
+  [`docs/accessibility-audit-2026-12.md`](docs/accessibility-audit-2026-12.md).
 - **Not done:** a manual WCAG 2.2 audit; testing with NVDA, JAWS, VoiceOver or
   TalkBack; testing in Firefox or Safari; sessions with disabled users.
 
@@ -101,10 +108,13 @@ only third-party code (Cytoscape.js) from the same address.
    the sidebar come first (about 150 controls). Use "Skip to content", which
    moves focus to the main area of the view you are in.
 3. **Colour on the graph carries meaning** (level, type, selection). The five
-   level colours were measured on 2026-10-09 and are at least 3:1 against the
-   page in both themes; the contrast of the selection and focus highlights, of
-   text over the canvas and of the faint "Shared context" and "Mentions" lines
-   has **not** been measured.
+   level colours (2026-10-09), and the focus and selection ring, highlighted and
+   relationship lines and edge labels (2026-12-04) are at least 3:1 against the
+   page in both themes. The "Shared context" and "Mentions" lines are drawn faintly
+   (about 1.2:1 to 1.5:1) **when shown together with the typed relationships**, on
+   purpose, to keep the graph readable; shown on their own they are drawn at
+   least 3:1. The same links are listed as text in each entity's detail panel.
+   Text drawn over the canvas has not been measured.
 4. **Names in many languages.** The page language is English, but entity
    names, and some quotations in the detail panel, are in the languages of the
    sources (Dutch, German, French, Spanish and others) and are not marked with a

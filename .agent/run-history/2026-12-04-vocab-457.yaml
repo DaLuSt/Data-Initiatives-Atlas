@@ -2,5 +2,5 @@ date: "2026-12-04"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   Owner decisions on #457, #506 and #513: new relationship type subject-to (schema 1.2.0; PL-MOBYWATEL subject-to EU-EIDAS2); partial implementation and infringement stages declined; rules for fan-out succession, uncommenced/expiring statuses and multilingual names; no schema 2.0. unresolved rows #9 and #13 closed, #93 and #153 declined, #154 narrowed to research.
-prs: []
-outcome: in-progress
+prs: [1003]
+outcome: merged
