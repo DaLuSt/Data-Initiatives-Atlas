@@ -10,8 +10,8 @@ Anchor entity: [[GB]]
 > **Re-verified 2026-08-22.** Every UK entity below, and [[EU-UK-ADEQUACY]],
 > has now been re-verified against primary sources read directly and
 > carries `verification: primary-source`. A handful of individual claims
-> could not be independently re-confirmed this pass — the [[GB-UKSA]]/
-> [[GB-ONS]] UN-CES seat-holder ambiguity, and [[GB]]'s own Council of
+> could not be independently re-confirmed this pass — the UN-CES
+> seat-holder (settled 2026-12-04: recorded on [[GB-UKSA]] only), and [[GB]]'s own Council of
 > Europe membership (`coe.int` is bot-walled) — and are recorded as such
 > in their evidence rather than silently dropped or re-asserted.
 
@@ -29,9 +29,9 @@ Kingdom. See [[GB]].
     Atlas's first entity to stop existing)_
 - [[GB-ICO]] — Information Commissioner's Office _(⚠ [[GB-DUAA]] s.117
   replaces it with an **Information Commission**; completion unverified)_
-- [[GB-ONS]] — Office for National Statistics _(`participates-in`
-  [[UN-CES]] — the **only** statistical office in the Atlas that reaches
-  the international layer without [[EU-ESS]])_
+- [[GB-ONS]] — Office for National Statistics _(reaches the international
+  layer without [[EU-ESS]], through [[GB-UKSA]], which `participates-in`
+  [[UN-CES]]; the ONS's own edge was removed 2026-12-04)_
 - [[GB-NCSC]] — National Cyber Security Centre _(technical authority,
   explicitly **not** the NIS competent authority; `produces` [[GB-CAF]])_
 - [[GB-UKSA]] — UK Statistics Authority _([[GB-ONS]] is its executive

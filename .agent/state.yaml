@@ -18,15 +18,15 @@ updated_by_session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 
 graph:
   entity_count: 1475
-  relationship_edges: 3437
-  association_edges: 6556
-  wikilink_edges: 6294
-  edges_total: 16287
+  relationship_edges: 3441
+  association_edges: 6555
+  wikilink_edges: 6299
+  edges_total: 16295
   countries: 199
   regions: 1
 
 discovery:
-  unresolved_rows_open: 92
+  unresolved_rows_open: 91
   candidates_queued: 2
   research_queue_items: 2
   needs_human_open: 0

@@ -149,7 +149,8 @@ edge pointing here).
 - `participates-in` [[UN-CES]] at `confidence: medium` (raised 2026-12-04, when the
   Authority's own "Multilateral Engagement" page was found again at its new address and
   read: it lists the CES among the bodies "we work with" and says the UK is a member of
-  the CES and its Bureau). Which UK body holds the seat is still not stated.
+  the CES and its Bureau). No source names the seat-holder; by the owner's decision of
+  2026-12-04 the UK's participation is recorded here only, and [[GB-ONS]]'s edge was removed.
 
 [[GB-ONS]] carries the `part-of` edge pointing here.
 

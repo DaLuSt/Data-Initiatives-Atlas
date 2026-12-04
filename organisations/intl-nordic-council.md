@@ -59,8 +59,9 @@ sources:
 
 > **Created 2026-12-04** (discovery/unresolved.md row #230, reversed by the owner's decision of that day to add it).
 > `norden.org`, its own site, answers 403 to the agent, so it is known from its own International Strategy (a PDF on
-> `pub.norden.org`) and a news item of the Nordic Council of Ministers' Office in Estonia. Its founding (1952), its
-> membership and the Helsinki Treaty's provisions on it were **not read**, so none is recorded.
+> `pub.norden.org`) and a news item of the Nordic Council of Ministers' Office in Estonia. Its founding date and the
+> Helsinki Treaty's provisions on it were **not read**, so no `start_date` is recorded; its membership edges rest on
+> the strategy and the owner's decision (below).
 
 ## What is sourced
 
@@ -77,11 +78,14 @@ sources:
 
 ## Not modelled
 
-- No `member-of` edges: its members (parliamentarians of the Nordic countries and the autonomous areas) and the
-  Helsinki Treaty were not read.
+- **Membership (owner's decision, 2026-12-04):** Denmark, Finland, Iceland, Norway and Sweden carry `member-of` this
+  body at medium confidence, from the strategy's list of the countries "involving" Nordic co-operation. That list is
+  not a membership clause, and the Helsinki Treaty was not read. The Faroe Islands, Greenland and Åland, also named,
+  have no anchors (`countries/README.md`), so they have no edge.
 - The 2013 recommendation has no entity of its own: only the news item was read, not its text or number.
 
 ## Relationships
 
 - `related-to` [[INTL-NORDIC-COUNCIL-OF-MINISTERS]] (its strategy addresses recommendations to it).
+- [[DK]], [[FI]], [[IS]], [[NO]] and [[SE]] are `member-of` this body (medium).
 - [[INTL-NORDIC-COUNCIL-INTL-STRATEGY-2023]] is `owned-by` this body.
