@@ -31,6 +31,7 @@ organisations: []
 related_entities:
   - INTL-APEC-PRIVACY-FRAMEWORK-2015
   - INTL-APEC-AIDER
+  - INTL-APEC-CHENGDU-STATEMENT-2026
   - INTL-GLOBAL-CBPR-FORUM
 relationships:
   - type: related-to
