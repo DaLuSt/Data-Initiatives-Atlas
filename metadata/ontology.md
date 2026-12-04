@@ -539,7 +539,8 @@ specialised agencies, and the UN or not-UN call looked risky. The Atlas does not
 3. **UN DESA stays declined** (row #229); the World Bank Group is the first addition under this rule
    ([[INTL-WBG]], its two data platforms and its World Development Report on data). The regional development
    banks (ADB, AIIB, EBRD, EIB; AfDB, IDB and the IMF refuse the agent) are candidates, one at a time, when
-   a data programme of theirs is read.
+   a data programme of theirs is read. The first was the Asian Development Bank ([[INTL-ADB]], 2026-12-04), for its
+   Key Indicators for Asia and the Pacific ([[INTL-ADB-KEY-INDICATORS]]).
 4. **Revisit** if the owner wants the UN family drawn as a boundary on the site: then add a `un_system` flag
    (a schema change, with a `schema_version` bump) instead of overloading the ID prefix.
 
