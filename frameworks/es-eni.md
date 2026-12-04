@@ -30,7 +30,7 @@ verification: primary-source
 
 start_date: 2010-01-08
 end_date: null
-last_verified: "2026-09-18"
+last_verified: "2026-12-04"
 previous_version: null
 successor: null
 
@@ -70,6 +70,11 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "Real Decreto 4/2010 (BOE-A-2010-1331): analysis, BOE open-data API"
+    url: "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2010-1331/analisis"
+    publisher: "Boletín Oficial del Estado (BOE)"
+    accessed: "2026-12-04"
+    note: "Read directly: 'DE CONFORMIDAD con el art. 42.1 y 3, las disposiciones adicional 8ª y final 1ª de la Ley 11/2007'; later amendments by Real Decreto 1495/2011, 203/2021 and 1125/2024."
   - title: "BOE-A-2010-1331 Real Decreto 4/2010, de 8 de enero, por el que se regula el Esquema Nacional de Interoperabilidad en el ámbito de la Administración Electrónica"
     url: "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331"
     publisher: "Boletín Oficial del Estado (BOE)"
@@ -217,6 +222,15 @@ read distinguishes "is contemplated by" from "is derived from" cleanly
 enough to assert a typed relationship — the fact is recorded here in
 prose instead, now with a real entity to link to rather than a bare
 citation.
+
+**Settled 2026-12-04 (row #92).** Article 156(1) of [[ES-LEY-40-2015]],
+read directly in the BOE's consolidated text, defines the ENI by name, so
+the law now carries a `references` edge to this entity: it records that
+the law names and defines the scheme, and no more. The BOE's own analysis
+of Real Decreto 4/2010 (open-data API, read directly) gives its origin:
+it was adopted "de conformidad con" Article 42 and the eighth additional
+and first final provisions of Ley 11/2007, which the BOE records as
+repealed in full on 2 April 2021. No edge to the repealed law is added.
 
 ## Relationships
 

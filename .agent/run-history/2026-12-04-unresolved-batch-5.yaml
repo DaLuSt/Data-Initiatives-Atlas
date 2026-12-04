@@ -8,5 +8,5 @@ summary: >
   information system in health care, read in its 2026 consolidated text through the
   Sejm's ELI API, is now PL-USTAWA-SIOZ-2011; P1 is governed-by it and maintained-by
   the Centrum e-Zdrowia, whose own page gives its form and start (1 August 2000).
-prs: []
-outcome: in-progress
+prs: [1016]
+outcome: merged
