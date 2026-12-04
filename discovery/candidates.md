@@ -45,7 +45,7 @@ How the table works:
 |---|---|
 | C1 [[EU-INSPIRE]] ↔ [[UN-GGIM]] | `unresolved.md` #227 (open, deliberate non-assertion) |
 | C2 UN DESA | `unresolved.md` #229 (declined) |
-| C3 Nordic Council and Benelux | `unresolved.md` #230 (declined) |
+| C3 Nordic Council and Benelux | `unresolved.md` #230, closed 2026-12-04: [[INTL-BENELUX]], [[INTL-NORDIC-COUNCIL-OF-MINISTERS]] and [[INTL-NORDIC-COUNCIL]] are entities |
 | C4 `level: local` | `unresolved.md` #231 (declined, level kept unused) |
 | C5 `level: sectoral` | retired 2026-10-03, recorded in `metadata/ontology.md` §4 |
 | C6 "Modelled on" | `unresolved.md` #232 (declined) |

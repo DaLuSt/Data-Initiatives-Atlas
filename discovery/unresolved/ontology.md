@@ -19,6 +19,8 @@ section, and keep the excerpt in the table in step with it. Row numbers are neve
 
 **Narrowed 2026-09-20**: the authorised-use ("afnemer") and key-sharing identifier-coupling gaps are now closed — two new types, `uses-data-from` and `carries-identifier-of` (metadata/relationship-types.md §2.1), applied to all four named sourced connections ([[NL-BELASTINGDIENST]]→[[NL-WOZ]], [[NL-RDW]]→[[NL-BRP]], [[NL-BRK]]→[[NL-NHR]], [[NL-BRP]]→[[NL-BAG]]) plus the UN batch's two (already closed earlier via `cooperates-with` and the `publication` entity type). Only the `authentiek gegeven` question remains: a specific legal status — a datum government bodies are obliged to use and may not independently re-determine — that distinguishes a base registry field from an ordinary one, and that is a field/schema question rather than a relationship-type gap.
 
+**Declined 2026-12-04 (owner's decision).** The `authentiek gegeven` status belongs to individual fields of a base registry; the Atlas models registries, not fields, so no schema field or relationship type is added. Where a source names a registry's authentic data, the registry's own file says so in its text, citing the law.
+
 <a id="row-231"></a>
 ## Row 231 — `level: local`
 
