@@ -53,7 +53,12 @@ sources:               # required for any entity making factual claims
 
 - **id**: stable, unique, never reused. Format in `ontology.md` §2.
 - **type**: one value from the entity type table in `ontology.md` §1.
-- **name**: the name used in prose and in wikilinks' display text.
+- **name**: the name used in prose and in wikilinks' display text. **Where a
+  body or instrument has several equally official names** (Belgium's three
+  languages: `FOD BOSA` / `SPF BOSA`; decided 2026-12-04, roadmap #506), `name` is
+  the official name in the language of the source read first, and the note says
+  so; the names in the other official languages go in `alternative_names`, where
+  search finds them. There is no per-language name field.
 - **name_en**: a short English name for readers who cannot read `name`, shown
   by the site (and switchable there) in the graph, list, search and detail panel.
   It is the Atlas's label, **not necessarily an official translation**: the site
@@ -77,6 +82,11 @@ sources:               # required for any entity making factual claims
   `unknown`. Use `adopted` for an instrument that has been formally adopted
   but has **not entered into force**; it is a real instrument that binds
   nobody yet, which neither `proposed` nor `active` can say.
+  **Two cases decided 2026-12-04 (roadmap #457):** a body or office created by law
+  whose commencement has not been read is `planned`, with the commencement
+  question in the text (it becomes `active` once a source gives the date); an
+  instrument in force with a known future lapse stays `active` and carries the
+  lapse in `end_date`, which already says it ends then. No `expiring` status.
 - **confidence**: how much the Atlas trusts its *own representation* of the
   entity — not the entity's real-world status. `status: unknown` +
   `confidence: low` is a normal, honest combination.
@@ -125,7 +135,12 @@ sources:               # required for any entity making factual claims
   support the current field values. Required once an entity is anything
   other than a stub.
 - **previous_version / successor**: chain superseded entities together
-  without ever deleting or reusing an ID.
+  without ever deleting or reusing an ID. Each holds one ID. **When functions
+  fan out to several successors** (decided 2026-12-04, roadmap #457; the UK's
+  DSIT went three ways), leave `successor` empty and give each successor that
+  the Atlas models a `supersedes` or `replaces` edge to the predecessor, with the
+  functions it took over in the evidence; the predecessor's text names all of
+  them.
 - **rank**: where an instrument sits in its legal order. Optional; omit it
   rather than guess, because unset means "not assessed", not "ordinary". Valid
   only on `act`, `regulation`, `directive`, `decision` and

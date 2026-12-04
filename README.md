@@ -299,7 +299,7 @@ levels.
 `proposes-to-supersede` · `amends` · `supplements` · `part-of` · `governed-by` ·
 `produces` · `maintained-by` · `owned-by` · `participates-in` · `aligned-with` ·
 `cooperates-with` · `measures` · `uses-data-from` · `carries-identifier-of` ·
-`referred-to-court-over` · `member-of` — each defined, with when to use it, in
+`referred-to-court-over` · `member-of` · `subject-to` — each defined, with when to use it, in
 [`metadata/relationship-types.md`](metadata/relationship-types.md)
 
 Every relationship records whether it is a **sourced fact** or an **Atlas

@@ -58,7 +58,7 @@ relationships:
     confidence: medium
     valid_from: 2023-07-14
     valid_until: null
-  - type: related-to
+  - type: subject-to
     target: EU-EIDAS2
     source: fact
     evidence: "Originally sourced to biznesinfo.pl alone (2026-08-26): 'Architektura mObywatela opiera się na rozwiązaniach, które są zasadniczo różne od technicznych wymagań UE' (mObywatel's architecture relies on solutions fundamentally different from the EU's technical requirements). A research-queue pickup (2026-09-04) closed the 'ministry or Commission source' gap this evidence string previously flagged: reading gov.pl's own Ministry of Digital Affairs press release directly, titled 'Rozwijamy mObywatela, a nie wygaszamy' (We are developing mObywatel, not shutting it down), the ministry states in its own words 'pracujemy nad europejskim portfelem tożsamości cyfrowej, zgodnym z rozporządzeniem eIDAS 2.0' (we are working on a European digital identity wallet, compliant with the eIDAS 2.0 regulation) as a SEPARATE application from mObywatel — 'obie aplikacje będą działały równolegle' (both applications will operate in parallel) — rather than an upgrade of mObywatel itself, with 'udostępnienie nowych rozwiązań przewidziano na koniec 2026 roku' (the new solutions are planned for release by the end of 2026). This corrects the previous framing: mObywatel is not being replaced or forced to comply: a distinct, purpose-built wallet application is being built alongside it. Independently, the issue was also raised at EU institutional level — European Parliament question E-000763/2026, tabled by MEP Kosma Złotowski on 24 February 2026, exists on this exact topic, though its full text could not be fetched this pass (europarl.europa.eu returned empty content)."
@@ -144,6 +144,10 @@ application is being added alongside it instead.
 
 ## The Atlas cannot say that, and this is the sixth time
 
+> **Resolved 2026-12-04** (owner decision, roadmap #457): the vocabulary now has `subject-to`, for an entity bound by
+> obligations in an instrument whether or not it meets them, and the edge to [[EU-EIDAS2]] uses it. The text below is
+> kept as the record of why the type was added.
+
 The relationship recorded is `related-to` at `confidence: low` — the weakest
 type available — with the substance written into the `evidence` string.
 
@@ -212,8 +216,8 @@ zaufany is becoming "a function within mObywatel" is recorded only in
 ## Relationships
 
 - `maintained-by` [[PL-MC]] — confirmed this pass.
-- `related-to` [[EU-EIDAS2]] — see above. **Read the evidence string, not
-  the type.**
+- `subject-to` [[EU-EIDAS2]] (until 2026-12-04 `related-to`): bound by its
+  requirements; whether it meets them is in the evidence string.
 
 ## Sources
 
