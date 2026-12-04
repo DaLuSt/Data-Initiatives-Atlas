@@ -19,7 +19,7 @@ organisation_role: executive
 confidence: high
 coverage: low
 verification: primary-source
-start_date: null
+start_date: 1966-12-19
 end_date: null
 last_verified: "2026-12-04"
 previous_version: null
@@ -54,7 +54,9 @@ sources:
 
 # Asian Development Bank (ADB)
 
-> **Created 2026-12-04** (roadmap #511; under `metadata/ontology.md`'s default of 2026-11-01, a regional development bank is added once a data programme of its own is read, as an `organisation` at `level: international`). Read directly on `adb.org`: the About page and the Data and Statistics page. `start_date` is empty: the page gives the year (1966), not the day. Its 69 members are not linked (the members page was not read), and the ADB Data Library (`data.adb.org`) answers 403.
+> **Created 2026-12-04** (roadmap #511; under `metadata/ontology.md`'s default of 2026-11-01, a regional development bank is added once a data programme of its own is read, as an `organisation` at `level: international`). Read directly on `adb.org`: the About page and the Data and Statistics page. The ADB Data Library (`data.adb.org`) answers 403.
+
+**Updated the same day.** The About page's history says ADB "opened on 19 December 1966, with 31 members", which is now `start_date`. Its Members section says ADB "has grown to encompass 69 members—of which 50 are from within Asia and the Pacific and 19 outside", and lists them with their year of membership; the table read lists 68 (50 regional, 18 non-regional), one fewer than the text, which is recorded rather than resolved. Sixty-six are `member-of` it; Hong Kong, China and Taipei,China have no anchor.
 
 ## What is sourced
 
@@ -62,7 +64,7 @@ sources:
 
 ## Relationships
 
-`related-to` [[INTL-ADB-KEY-INDICATORS]], its statistical series. [[INTL-WBG]] is the other development bank in the Atlas; no relationship between them is asserted.
+`related-to` [[INTL-ADB-KEY-INDICATORS]], its statistical series; 66 members are `member-of` it. [[INTL-WBG]] is the other development bank in the Atlas; no relationship between them is asserted.
 
 ## Sources
 
