@@ -19,7 +19,7 @@ coverage: medium
 verification: primary-source
 start_date: 2026-01-26
 end_date: null
-last_verified: "2026-11-29"
+last_verified: "2026-12-04"
 previous_version: null
 successor: null
 
@@ -74,6 +74,10 @@ sources:
 > **Checked 2026-11-29** (roadmap #775). The Publications Office's CELLAR metadata for CELEX 32026D0179 gives the date of
 > entry into force as 26 January 2026, the same day as the decision, so `start_date` already follows the rule for Commission
 > decisions (`metadata/metadata-schema.md`).
+
+> **Checked 2026-12-04** (row #282). CELLAR's record for CELEX 32026D0179 gives its publication in the Official Journal: L
+> series 2026/179, published 28 January 2026 (`official-journal-act_date_publication`), notified 26 January 2026 and in force.
+> ELI: http://data.europa.eu/eli/dec_impl/2026/179/oj.
 
 ## What it says
 

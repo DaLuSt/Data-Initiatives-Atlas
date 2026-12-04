@@ -10,5 +10,5 @@ summary: >
   access point). Row 291 tried for Romania: legislatie.just.ro does not answer and
   the republished text on dataprotection.ro gives no publication date for Law
   102/2005, so the row is unchanged.
-prs: []
-outcome: in-progress
+prs: [1013]
+outcome: merged
