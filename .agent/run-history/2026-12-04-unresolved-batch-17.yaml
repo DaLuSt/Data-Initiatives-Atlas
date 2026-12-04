@@ -8,5 +8,5 @@ summary: >
   USMCA's 2026 joint review read in USTR's own statement (the US did not agree to
   renew; it remains in force) and Canada's (in force until 2036); INTL-USMCA carries
   end_date 2036-07-01.
-prs: []
-outcome: in-progress
+prs: [1028]
+outcome: merged
