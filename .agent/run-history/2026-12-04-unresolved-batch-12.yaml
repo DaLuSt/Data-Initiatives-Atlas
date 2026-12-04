@@ -8,5 +8,5 @@ summary: >
   Ordinary Session (Lungi, 19 July 2026), read in the final communique; modelled as
   INTL-ECOWAS-PDP-ACT-REVISED-2026 (adopted, text unread), related-to the 2010 Act,
   with no successor link because supersession was not read.
-prs: []
-outcome: in-progress
+prs: [1023]
+outcome: merged
