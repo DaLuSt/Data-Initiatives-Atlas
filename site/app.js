@@ -417,7 +417,7 @@
         '<div class="cgroup-head"><span class="cgroup-name" id="' + slug + '-h">' + esc(r) + "</span>" +
         '<span class="cnum">' + groups[r].length + "</span>" +
         '<button class="mini" type="button" data-all="' + slug + '" aria-label="Select all countries in ' + esc(r) + '">All</button>' +
-        '<button class="mini" type="button" data-none="' + slug + '" aria-label="Clear the countries in ' + esc(r) + '">None</button></div>' +
+        '<button class="mini" type="button" data-none="' + slug + '" aria-label="None: clear the countries in ' + esc(r) + '">None</button></div>' +
         '<div class="checks" id="' + slug + '">' +
         groups[r].map(function (c) { return check("country", c.code, c.label, c.count, false); }).join("") +
         "</div></div>";
@@ -663,6 +663,10 @@
         },
         { selector: 'edge[cls = "association"]', style: { "line-style": "dashed", "target-arrow-shape": "none" } },
         { selector: 'edge[cls = "wikilink"]', style: { "line-style": "dotted", "target-arrow-shape": "none", "opacity": 0.3 } },
+        // Shared-context and mention lines are faint on purpose when drawn with the typed
+        // relationships. Shown on their own they are the content, so they get at least 3:1
+        // against the page (WCAG 1.4.11; owner decision 2026-12-04, roadmap #497).
+        { selector: "edge.solo", style: { "opacity": 0.9, "line-color": function () { return css("--text-dim"); }, "target-arrow-color": function () { return css("--text-dim"); } } },
         { selector: 'edge[provenance = "interpretation"]', style: { "line-style": "dashed", "line-color": function () { return css("--focus"); }, "target-arrow-color": function () { return css("--focus"); } } },
         { selector: "edge.dim", style: { "opacity": 0.04 } },
         {
@@ -1486,6 +1490,7 @@
     var els = currentElements();
     cy.elements().remove();
     cy.add(els);
+    cy.edges().toggleClass("solo", !filters.edgeClass.has("relationship"));
     applyLOD();
     runLayout(false);
     updateKbOrder();
