@@ -8,5 +8,5 @@ summary: >
   and CELLAR dates, each measured by the 2024 review. All 17 adequacy decisions on the
   Commission's list are now modelled; row 282 closed.
   The README's spelled-out country count needed tools/update_counts.py's words() to cover numbers above 199 (now 0 to 999, tested).
-prs: []
-outcome: in-progress
+prs: [1025]
+outcome: merged

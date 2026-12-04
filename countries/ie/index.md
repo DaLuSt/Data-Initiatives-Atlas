@@ -29,6 +29,8 @@ Anchor entity: [[IE]]
   [[EU-CEN]] and [[EU-CENELEC]])_
 - [[IE-NSB]] — National Statistics Board
 - [[IE-INFORMATION-COMMISSIONER]] — Information Commissioner _(also the Commissioner for Environmental Information and the appeal body for re-use of public sector information)_
+- [[IE-OIFIG-IS]] — Oifig IS na hÉireann _(the AI Act's single point of contact and coordinator of the competent
+  authorities; established 31 July 2026)_
 
 ## Legislation
 
@@ -39,6 +41,8 @@ Anchor entity: [[IE]]
 - [[IE-NCS-BILL]] — National Cyber Security Bill _(`proposed`; the NIS2
   transposition is **overdue**, deadline 17 October 2024 missed)_
 - [[IE-PSI-REGULATIONS-2021]] — European Union (Open Data and Re-use of Public Sector Information) Regulations 2021
+- [[IE-AI-ACT-2026]] — Regulation of Artificial Intelligence Act 2026 _(`implements-requirement-from` [[EU-AI-ACT]]; in
+  operation 31 July 2026)_
 
 ## Platforms
 
