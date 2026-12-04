@@ -158,7 +158,7 @@ from official sites; the country-group roadmap issues record the rest.
 Anchors that are not UN member states, created by the owner's decisions so that their memberships of regional bodies
 can be recorded (`member-of`, `metadata/relationship-types.md` §2.7): the Sahrawi Arab Democratic Republic, an African
 Union member with no ISO or M49 code (hence `XS`, see below), and the State of Palestine, a UN non-Member Observer State
-in the M49 table, a member of the OIC and the Union for the Mediterranean. The Cook Islands and Niue (in ISO and M49) were added the same day for their full membership of the Pacific Islands Forum and the Pacific Community; dependent territories that some bodies list (Montserrat, French Polynesia, New Caledonia, Hong Kong) were deliberately not anchored.
+in the M49 table, a member of the OIC and the Union for the Mediterranean. The Cook Islands and Niue (in ISO and M49) were added the same day for their full membership of the Pacific Islands Forum and the Pacific Community; dependent territories that some bodies list (Montserrat, French Polynesia, New Caledonia, Hong Kong) were deliberately not anchored. **Exception, 2026-12-04 (owner's decision):** the Faroe Islands, Guernsey, the Isle of Man and Jersey (all in ISO and M49) were anchored so that the European Commission's adequacy decision for each can carry `applies-in`; no other dependent territory is anchored.
 
 | Country | Code | Folder |
 |---|---|---|
@@ -166,6 +166,10 @@ in the M49 table, a member of the OIC and the Union for the Mediterranean. The C
 | State of Palestine | `PS` | [`ps/`](ps/) |
 | Cook Islands | `CK` | [`ck/`](ck/) |
 | Niue | `NU` | [`nu/`](nu/) |
+| Faroe Islands | `FO` | [`fo/`](fo/) |
+| Guernsey | `GG` | [`gg/`](gg/) |
+| Isle of Man | `IM` | [`im/`](im/) |
+| Jersey | `JE` | [`je/`](je/) |
 
 ### Which states count as European
 

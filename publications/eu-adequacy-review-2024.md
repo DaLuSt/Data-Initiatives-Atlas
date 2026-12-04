@@ -23,7 +23,7 @@ verification: primary-source
 
 start_date: 2024-01-15
 end_date: null
-last_verified: "2026-11-17"
+last_verified: "2026-12-04"
 previous_version: null
 successor: null
 
@@ -39,6 +39,10 @@ related_entities:
   - EU-UY-ADEQUACY
   - EU-CH-ADEQUACY
   - EU-IL-ADEQUACY
+  - EU-FO-ADEQUACY
+  - EU-GG-ADEQUACY
+  - EU-IM-ADEQUACY
+  - EU-JE-ADEQUACY
 relationships:
   - type: measures
     target: EU-AD-ADEQUACY
@@ -90,6 +94,34 @@ relationships:
     valid_from: 2024-01-15
     valid_until: null
 
+  - type: measures
+    target: EU-FO-ADEQUACY
+    source: fact
+    evidence: "COM(2024) 7 final (CELEX 52024DC0007, re-read directly 2026-12-04 from the Publications Office): 'The Faroe Islands continue to provide an adequate level of protection for personal data transferred from the EU.' Edge added 2026-12-04, when the decision was modelled."
+    confidence: high
+    valid_from: 2024-01-15
+    valid_until: null
+  - type: measures
+    target: EU-GG-ADEQUACY
+    source: fact
+    evidence: "COM(2024) 7 final (CELEX 52024DC0007, re-read directly 2026-12-04 from the Publications Office): 'Guernsey continues to provide an adequate level of protection for personal data transferred from the EU.' Edge added 2026-12-04, when the decision was modelled."
+    confidence: high
+    valid_from: 2024-01-15
+    valid_until: null
+  - type: measures
+    target: EU-IM-ADEQUACY
+    source: fact
+    evidence: "COM(2024) 7 final (CELEX 52024DC0007, re-read directly 2026-12-04 from the Publications Office): 'The Isle of Man continues to provide an adequate level of protection for personal data transferred from the EU.' Edge added 2026-12-04, when the decision was modelled."
+    confidence: high
+    valid_from: 2024-01-15
+    valid_until: null
+  - type: measures
+    target: EU-JE-ADEQUACY
+    source: fact
+    evidence: "COM(2024) 7 final (CELEX 52024DC0007, re-read directly 2026-12-04 from the Publications Office): 'Jersey continues to provide an adequate level of protection for personal data transferred from the EU.' Edge added 2026-12-04, when the decision was modelled."
+    confidence: high
+    valid_from: 2024-01-15
+    valid_until: null
 sources:
   - title: "Report on the first review of the functioning of the adequacy decisions adopted pursuant to Article 25(6) of Directive 95/46/EC, COM(2024) 7 final"
     url: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52024DC0007"
@@ -115,4 +147,4 @@ It reviews the eleven adequacy decisions that predate the GDPR and finds that al
 
 ## Relationships
 
-`measures` the five decisions the Atlas holds for [[EU-AD-ADEQUACY]], [[EU-AR-ADEQUACY]], [[EU-CA-ADEQUACY]], [[EU-NZ-ADEQUACY]] and [[EU-UY-ADEQUACY]], and [[EU-CH-ADEQUACY]]. Since 2026-11-30 it also `measures` [[EU-IL-ADEQUACY]]; the decisions for the Faroe Islands, Guernsey, the Isle of Man and Jersey are not modelled (row #282).
+`measures` the five decisions the Atlas holds for [[EU-AD-ADEQUACY]], [[EU-AR-ADEQUACY]], [[EU-CA-ADEQUACY]], [[EU-NZ-ADEQUACY]] and [[EU-UY-ADEQUACY]], and [[EU-CH-ADEQUACY]]. Since 2026-11-30 it also `measures` [[EU-IL-ADEQUACY]]; since 2026-12-04, when those four territories were anchored, it also `measures` [[EU-FO-ADEQUACY]], [[EU-GG-ADEQUACY]], [[EU-IM-ADEQUACY]] and [[EU-JE-ADEQUACY]], so all eleven decisions it reviews are modelled.
