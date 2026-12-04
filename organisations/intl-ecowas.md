@@ -32,6 +32,7 @@ domains:
 organisations: []
 related_entities:
   - INTL-ECOWAS-PDP-ACT-2010
+  - INTL-ECOWAS-PDP-ACT-REVISED-2026
   - BJ
   - CV
   - CI

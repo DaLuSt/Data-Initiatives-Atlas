@@ -10,8 +10,8 @@ description: >
   The Supplementary Act signed by ECOWAS Heads of State and Government at Abuja on 16 February 2010. Each Member State
   is to establish a legal framework for the protection of personal data and its own independent data protection
   authority; the Act sets principles (consent, legality and fairness, purpose, accuracy, transparency), rights of
-  access, objection and rectification, and security duties. A revised text was validated by experts in Accra on
-  18-19 November 2024 and awaits ministers' approval.
+  access, objection and rectification, and security duties. A revised Act was adopted by the Authority of Heads of
+  State and Government on 19 July 2026.
 
 level: regional
 country: null
@@ -23,7 +23,7 @@ coverage: medium
 verification: primary-source
 start_date: 2010-02-16
 end_date: null
-last_verified: "2026-12-02"
+last_verified: "2026-12-04"
 previous_version: null
 successor: null
 
@@ -163,8 +163,14 @@ ECOWAS Digital Sector Development Strategy 2024-2029 and a directive on cyber/IC
 revision. The 20th meeting's experts (Freetown, 23-25 March 2026) examined "the revised Supplementary Act on the
 Protection of Personal Data in the ECOWAS region" with a revised cybercrime directive; at the ministerial session on
 27 March 2026 "Ministers considered updated regional frameworks on data protection and cybersecurity", and the outcomes
-"will be submitted to the relevant statutory bodies for formal adoption". So the revision was not yet adopted in the
-latest release read, and the 2010 Act is still the text in force.
+"will be submitted to the relevant statutory bodies for formal adoption".
+
+**Adopted 19 July 2026 (read 2026-12-04).** The final communiqué of the Authority's 69th Ordinary Session (Lungi, Sierra
+Leone), paragraph 33: "The Authority adopts the Revised Supplementary Act on the Protection of Personal Data in the
+ECOWAS Region as recommended by the Council of Ministers". The revision is
+[[INTL-ECOWAS-PDP-ACT-REVISED-2026]]. Its text, and so whether it repeals this Act and from when, was not read, so
+`successor` stays empty and this entity keeps `status: adopted` (its own Official Journal publication was never found)
+with no `end_date`.
 
 ## Relationships
 
