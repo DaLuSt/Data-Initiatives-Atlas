@@ -121,18 +121,18 @@ Part of #500 (what `country` means) and of #508 (the Country filter, the overvie
 | **2026.11** | #446 English names for the last records; #459 UK gaps | #578 renew the LinkedIn token |  |
 | **2026.12** | | | |
 | **2027.01** | #470 countries, group 1; #502 re-check Q1 | #497 manual accessibility checks |  |
-| **2027.02** | #535 Germany's § 91a question | #452 test with real visitors and devices | #457 vocabulary decisions |
+| **2027.02** | #535 Germany's § 91a question | #452 test with real visitors and devices |  |
 | **2027.03** | regions: #545 S America; #472 countries, group 3; #460 coverage gaps; #500 data spaces (three parts left); #501 standards bodies |  |  |
 | **2027.04** | regions: #546 C America and #547 Caribbean; #473 countries, group 4; #503 re-check Q2 |  | #506 multilingual names |
 | **2027.05** | regions: #548 N Africa and #549 W Africa; #474 countries, group 5 |  |  |
 | **2027.06** | regions: #550 E Africa and #551 Middle Africa; #475 countries, group 6 | #508 the site at 200 countries |  |
 | **2027.07** | regions: #553 W Asia; #476 countries, group 7; #504 re-check Q3 |  |  |
 | **2027.08** | regions: #555 S Asia; #477 countries, group 8 |  | #511 UN system and development banks |
-| **2027.09** | #478 countries, group 9 | #512 linked-data export (a proposal) |  |
+| **2027.09** | #478 countries, group 9 |  |  |
 | **2027.10** | regions: #559 Melanesia; #479 countries, group 10; #505 re-check Q4 |  |  |
 | **2027.11** | regions: #560 Micronesia and #561 Polynesia; #480 countries, group 11; #539 the regional layer (umbrella) |  |  |
 | **2027.12** | #481 countries, group 12 |  |  |
-| **2028.01** | #482 countries, group 13 |  | #513 is a schema 2.0 needed? |
+| **2028.01** | #482 countries, group 13 |  |  |
 | **2028.02** | #483 countries, group 14; #451 the country groups (umbrella) |  |  |
 
 **Added by the repository scan of 2026-11-13, not yet scheduled (no milestone):** #767 Wikipedia citations; #768
@@ -141,8 +141,13 @@ core instruments the Atlas lacks (leads in `discovery/research-queue.md`); #772 
 #773 workflow hardening; #774 graph depth; #775 dates of entry into force. The scan itself is
 `docs/repo-scan-2026-11.md`.
 
-**Dependencies worth knowing.** #457 (vocabulary decisions) comes before #513 (does the schema need a
-major version). The manual accessibility checks (#497) update `ACCESSIBILITY.md`. The world map layout was
+**Done ahead of schedule on 2026-12-04:** #457 (vocabulary decisions: `subject-to`, schema 1.2.0; partial
+implementation and infringement stages declined), #513 (no schema 2.0 for now, `metadata/versioning.md`) and #512
+(the JSON-LD export, `site/atlas.jsonld`, #1006). #497's automated pass now runs in CI (#1005); its manual checks
+stay in 2027.01. #511 has the World Bank Group, the ADB and the EIB; the other banks wait on a readable data
+programme.
+
+**Dependencies worth knowing.** The manual accessibility checks (#497) update `ACCESSIBILITY.md`. The world map layout was
 removed on 2026-11-28 (#645 closed, the owner's call). The regional layer (#539) needs the owner's
 answer on whether regions are blocs only (the recommendation) before #540 starts; #511 (UN system) holds the UN
 regional commissions. #578 (the LinkedIn token) needs the owner.
@@ -150,7 +155,7 @@ regional commissions. #578 (the LinkedIn token) needs the owner.
 ### Where each open question in `discovery/` lives
 
 Every open row of `discovery/unresolved.md` was matched to an item on 2026-10-13. Rows that are
-recorded declines (#229, #230, #231, #232) or deliberate non-assertions (#88, #97, #116) need no work.
+recorded declines (#229, #231, #232; #230 was closed on 2026-12-04 by adding the Nordic Council) or deliberate non-assertions (#88, #97, #116) need no work.
 
 | Rows | Roadmap item |
 |---|---|
@@ -158,8 +163,8 @@ recorded declines (#229, #230, #231, #232) or deliberate non-assertions (#88, #9
 | #4, #70, #179, #216 to #220, #222 to #225 (blocked sources) | the items that were waiting on a page; #495 found what a runner can read (row #235 records it) |
 | #9 | #506 |
 | #11 | declined by the owner on 2026-10-09; the row keeps the unranked instruments |
-| #12 | the Dutch registers, decided in #458 and #536; the row keeps the vocabulary questions |
-| #13, #44, #53, #54, #92, #93, #153, #154 | #457 |
+| #12 | declined by the owner on 2026-12-04 (the `authentiek gegeven` status is told in a registry's text) |
+| #13, #44, #53, #54, #92, #93, #153, #154 | #457 (decided 2026-12-04; #44 declined and #92 closed that day) |
 | #90, #91, #117, #139 | #502 to #505 (quarterly re-checks) |
 | #168 | #511 |
 | #187, #200, #209 | #501 |

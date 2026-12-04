@@ -7,5 +7,5 @@ summary: >
   edge; all 193 have one) into a summary of the day, regenerated the source-host
   allowlist and recounted the headline numbers. Full check suite, the M49 table check
   and both browser shards (with axe-core required) pass locally.
-prs: []
-outcome: in-progress
+prs: [1032]
+outcome: merged
