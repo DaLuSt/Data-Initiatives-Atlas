@@ -365,6 +365,8 @@ Each of these is a candidate for a pass with a browser or a runner, none needs i
 
 **2026-12-03.** Read directly on `asean.org` (the PDFs answer though the HTML pages redirect): the ASEAN Model Contractual Clauses for Cross Border Data Flows (23 pages; endorsed by the "2nd" ADGSOM, January 2021) and the ASEAN Data Management Framework (27 pages; endorsed by the "1st" ADGSOM, January 2021; the renamed Data Classification Framework). [[INTL-ASEAN-MCC-2021]] and [[INTL-ASEAN-DMF-2021]] added; the DMF dates the Digital Data Governance Framework's endorsement to the 18th TELMIN, December 2018, recorded on [[INTL-ASEAN-DDG]]. **Still not read:** DEFA, the ASEAN Charter and founding pages, the cybersecurity texts, why the two texts number the same January 2021 ADGSOM differently. All ten members now have country anchors, but no page read names them, so [[INTL-ASEAN]] still has no member edges beyond Malaysia, the Philippines and Singapore. (Later the same day: the ASEAN Secretariat's 2008 Charter publication names the ten and the establishment date, 8 August 1967; all ten are now linked. Timor-Leste's membership was not checked on an ASEAN page. The Charter's 2020 reprint dates ADGMIN and ADGSOM's addition to Annex 1 to 13 December 2019, which bears on the MCCs' "2nd" and the DMF's "1st" ADGSOM of January 2021 without settling it.)
 
+**Re-checked 2026-12-04:** `asean.org` (including its WordPress API) now answers a Sucuri "Website Firewall - Access Denied" page; not worked around.
+
 <a id="row-262"></a>
 ## Row 262 — SADC: what is left unread
 
@@ -528,6 +530,8 @@ Each is a candidate for a pass with a browser, OCR or a runner; none needs its o
 
 **2026-12-03 (later).** The members page re-read; [[INTL-SPC]] now links seventeen of its 27 members (Fiji, Kiribati, the Marshall Islands, Micronesia, Nauru, Palau, Papua New Guinea, Tonga and Tuvalu added). The Pacific Islands Forum ([[INTL-PIF]]) gets the same nine, fourteen of its eighteen.
 
+**Re-checked 2026-12-04:** `spc.int`'s site search for "data policy", "data governance" and "Canberra Agreement" returns no matching document.
+
 <a id="row-276"></a>
 ## Row 276 — BIMSTEC and SAARC: what is unread
 
@@ -555,12 +559,16 @@ Each is a candidate for a pass with a browser, OCR or a runner; none needs its o
 
 **2026-11-01.** **COMTELCA** (`comtelca.org`, two pages read directly: founded 26 April 1966 in Managua; a specialised body of SICA; binding resolutions; nine member states) and **SIECA** (`sieca.int`, the home page and the English page of the Central American Digital Trade Platform) added: [[INTL-COMTELCA]], [[INTL-SIECA]] and [[INTL-PDCC]]. **Not read:** the Central American Telecommunications Treaty and its Protocol of 25 August 1995, COMTELCA's resolutions, SIECA's founding date, member states and statistics observatory, the Central American Trade Facilitation and Competitiveness Strategy (ECFCC) text, the PDCC's own site. **SICA itself** (`sica.int`) answers 403 to the agent and to the fetch tool, and **the OAS** answers 403 too (row #265); neither is modelled. **Association of Caribbean States** (read through the fetch tool, a model's summary of `acs-aec.org/en`): founded by a Convention signed at Cartagena on 24 July 1994, headquartered in Port of Spain, focal areas the Caribbean Sea, trade, disaster risk reduction, transport and sustainable tourism, a Strategic Plan to 2035 approved on 22 May 2026; the page shows no data, statistics or ICT instrument, so it is not modelled. CARICOM, the CTU and the OECS are in the Atlas (rows #257 and #258).
 
+**Re-checked 2026-12-04:** `sica.int` still answers 403 (pages, search and API). SIECA's WordPress search finds COMIECO Resolution 491-2024 (6 December 2024, in force the same day), which "Autoriza el uso de la firma electrónica certificada para la suscripción de actos administrativos" of COMIECO and its Executive Committee: an internal measure, not modelled.
+
 <a id="row-279"></a>
 ## Row 279 — Arab Maghreb Union and UEMOA: what is unread
 
 *Area: Regions (roadmap #548, Northern Africa, and #549, Western Africa).*
 
 **2026-11-01.** **Arab Maghreb Union** (`maghrebarabe.org`, read through the fetch tool, a model's summary of the home page): the organisation's governing bodies (Council of the Presidency, Council of Foreign Ministers, Follow-up Committee, Consultative Council), four specialised ministerial committees (food security, infrastructure, economy and finance, human development), three affiliated institutions and a Secretariat General in Rabat; its pages list statistics and trade sections without figures, and no data, statistics or ICT instrument is named. Not modelled. `amu.org.ma` did not answer. **West African Economic and Monetary Union (UEMOA):** `uemoa.int` did not answer from the agent (no connection) and answered 503 to the fetch tool, in English and French; not modelled. **League of Arab States** (the other lead of #548): `lasportal.org` answers 503 (row #277). The African Union and ECOWAS, the other leads of the two items, are in the Atlas (rows #259 and #260). **Not read:** the AMU's founding treaty and any digital or statistical work, UEMOA's treaty, its telecommunications and statistics directives and the harmonised statistics programmes it runs with AFRISTAT, if any.
+
+**Re-checked 2026-12-04:** `uemoa.int` still does not connect from the agent.
 
 <a id="row-281"></a>
 ## Row 281 — UAE telecommunications regulator: what is unread
