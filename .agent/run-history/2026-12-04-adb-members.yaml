@@ -2,5 +2,5 @@ date: "2026-12-04"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   ADB: opened 19 December 1966 (start_date) and 66 members member-of INTL-ADB from the About page's members table, with year of membership in the evidence; the table lists 68 though the text says 69 (#511).
-prs: []
-outcome: in-progress
+prs: [1010]
+outcome: merged
