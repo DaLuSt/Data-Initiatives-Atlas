@@ -5,5 +5,5 @@ summary: >
   consolidated legislation has no cybersecurity law after the 2019 strategy order.
   Row 154: the consolidated mObywatel Act (Dz.U. 2026 poz. 1232) says nothing about an
   EU digital identity wallet, and no wallet law appears in the Sejm's ELI database.
-prs: []
-outcome: in-progress
+prs: [1027]
+outcome: merged
