@@ -26,6 +26,8 @@ Alternate subdomains/sources exist and closed most entities to a majority (see K
 
 **Still not enacted as at 2026-09-05** (re-checked against The Irish Times, 24 Aug 2026). Escalating: reasoned opinion 7 May 2025, CJEU referral July 2026, an initial €2.8M penalty plus daily fines. **Re-checked 2026-09-26**: still not enacted; the Law Society of Ireland's Gazette, read directly, confirms it is listed for priority publication in the Government's Autumn 2026 legislative programme (Cabinet approval reported 16 September 2026) — a concrete scheduling placement, not an enactment date. **Re-checked 2026-10-10**: still not enacted. The Gazette (7 October 2026), read directly, says the Department of Justice is still preparing a draft of the bill to bring to Government under the third national cyber-security strategy; the bill is on the autumn priority list. **Re-checked 2026-11-09**: still not enacted. The Government Legislation Programme Autumn 2026 (assets.gov.ie), read directly, lists it under Justice for priority publication with the status "Work is ongoing."; the Oireachtas bills pages answer 403, so introduction could not be checked there.
 
+**Re-checked 2026-12-04 in the Oireachtas's own open data** (`api.oireachtas.ie`, every Government bill since 2024, 135 bills): no National Cyber Security Bill has been introduced. The same list shows the Regulation of Artificial Intelligence Act 2026 enacted, now modelled as [[IE-AI-ACT-2026]] with [[IE-OIFIG-IS]] (both in operation since 31 July 2026); the Critical Infrastructure Act 2026 (No. 16, about designating infrastructure projects) was not modelled.
+
 <a id="row-153"></a>
 ## Row 153 — [[PL-KSC]]
 
