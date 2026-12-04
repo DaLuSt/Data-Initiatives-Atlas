@@ -8,9 +8,14 @@ description: null
 next_step: null
 
 notes: >
-  Idle. The last queued task (owner decisions of 2026-12-03, roadmap #539) is done: the member-of
-  relationship type (#986, schema 1.1.0) and the XS anchor for the Sahrawi Arab Democratic Republic.
-  EU and UN memberships became member-of too the same day (#988). Not yet done: most
-  countries (about 170) still have no UN membership edge at all; only the 25 anchors created from
-  2026-11-29 carry one. The log of what each session did is
-  one dated file per session in .agent/run-history/.
+  Idle (housekeeping of 2026-12-04). Today's work, all merged: the owner's vocabulary decisions (#457:
+  subject-to, schema 1.2.0; no schema 2.0, #513), the JSON-LD export (#512), the accessibility pass with
+  axe-core in CI (#497, #1005), the EIB and ADB (#511), and a long run through discovery/unresolved.md
+  (#1012 to #1031): rows closed or declined (12, 44, 92, 139, 230, 234, 273, 280, 282), new entities for
+  the EPO and its adequacy decision, the Japan, US and Korea adequacy reviews, anchors FO, GG, IM and JE
+  with their decisions, Ireland's AI Act and Oifig IS na hEireann, India's DPDP commencement, the Nordic
+  Council, IGAD's health-data framework, ECOWAS's revised data protection Act, the Pacific AI Principles
+  and the APEC Chengdu Statement. Every UN member state is member-of UN (#989). What is left in
+  unresolved.md is mostly regional rows whose bodies' sites refuse the agent (asean.org, sica.int,
+  uemoa.int, norden.org, unece.org, mercosur.int, caricom.org) and laws whose texts are not reachable.
+  The log of each run is one dated file per run in .agent/run-history/.

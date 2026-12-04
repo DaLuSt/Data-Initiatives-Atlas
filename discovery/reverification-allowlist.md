@@ -7,11 +7,11 @@ Generated: 2026-12-04
 
 ## Why this exists
 
-**0 of the Atlas's 1473 entities have never had a cited source read.** Their `sources:` URLs were confirmed to exist by a search index and nothing more, which is what `verification: search-only` records.
+**0 of the Atlas's 1490 entities have never had a cited source read.** Their `sources:` URLs were confirmed to exist by a search index and nothing more, which is what `verification: search-only` records.
 
 Closing that debt — the re-verification pass — needs outbound HTTPS to the hosts those URLs point at. In an environment with a restricted egress policy, this is the allowlist to request. A denial shows up as `403 to CONNECT` from the proxy, which is an environment-level network policy and cannot be changed from inside a session. See `discovery/unresolved.md` for the standing record of the sourcing debt.
 
-The Atlas currently cites **4406 source URLs** across **1100 hosts**, collapsing to **799 registrable domains**.
+The Atlas currently cites **4446 source URLs** across **1104 hosts**, collapsing to **801 registrable domains**.
 
 ## Highest value first
 
@@ -21,8 +21,8 @@ A domain here is an **allowlist pattern**, not a URL. Most of them also happen t
 
 | Domain | URLs | Entities | Example host | Opened | Content confirmed |
 |---|---|---|---|---|---|
-| `europa.eu` | 506 | 256 | `certification.enisa.europa.eu` | ✅ opens | ✅ 2026-08-21 |
-| `un.org` | 282 | 238 | `digitallibrary.un.org` | ✅ opens |  |
+| `europa.eu` | 520 | 261 | `certification.enisa.europa.eu` | ✅ opens | ✅ 2026-08-21 |
+| `un.org` | 286 | 242 | `digitallibrary.un.org` | ✅ opens |  |
 | `wikipedia.org` | 233 | 205 | `ca.wikipedia.org` | ✅ opens |  |
 | `gov.pl` | 85 | 30 | `api.dane.gov.pl` | ✅ opens |  |
 | `iso.org` | 78 | 69 | `committee.iso.org` | ✅ opens | ✅ 2026-08-21 |
@@ -38,8 +38,8 @@ A domain here is an **allowlist pattern**, not a URL. Most of them also happen t
 | `gob.es` | 41 | 21 | `administracion.gob.es` | ⚠ namespace only — no site at the apex |  |
 | `cencenelec.eu` | 39 | 14 | `standards.cencenelec.eu` | ✅ opens |  |
 | `gesetze-im-internet.de` | 28 | 20 | `www.gesetze-im-internet.de` |  |  |
+| `apec.org` | 26 | 24 | `www.apec.org` |  |  |
 | `public.lu` | 25 | 11 | `cnpd.public.lu` | ✅ opens |  |
-| `apec.org` | 25 | 23 | `www.apec.org` |  |  |
 | `rijksoverheid.nl` | 24 | 20 | `www.rijksoverheid.nl` | ✅ opens |  |
 
 **`Opened` and `Content confirmed` are different claims.** The first says the citation points somewhere real. The second says the pages were read and the information on them confirmed correct, which is the only thing that licenses `verification: primary-source`. See `docs/re-verification.md` §"A link check is not a content check".
@@ -674,6 +674,7 @@ nis-2-directive.com
 nisd2.eu
 njb.nl
 nn.hr
+norden.ee
 norden.org
 nsai.ie
 nsb.ie
@@ -691,6 +692,7 @@ officielebekendmakingen.nl
 oic-apps.org
 oic-oci.org
 oiger.de
+oireachtas.ie
 om.nl
 omega-x.eu
 oneid.uk

@@ -1,0 +1,11 @@
+date: "2026-12-04"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  Housekeeping at the end of 2026-12-04. Closed the two run-history entries still
+  marked in progress (#1005, merged by the owner; #1031), rewrote
+  .agent/current-task.yaml's stale note (it said ~170 countries lacked a UN membership
+  edge; all 193 have one) into a summary of the day, regenerated the source-host
+  allowlist and recounted the headline numbers. Full check suite, the M49 table check
+  and both browser shards (with axe-core required) pass locally.
+prs: []
+outcome: in-progress
