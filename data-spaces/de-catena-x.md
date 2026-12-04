@@ -26,7 +26,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-25"
+last_verified: "2026-12-04"
 previous_version: null
 successor: null
 
@@ -41,6 +41,7 @@ related_entities:
   - DE-FACTORY-X
   - DE-AEROSPACE-X
   - DE-CONSTRUCT-X
+  - CN
 relationships:
   - type: based-on
     target: INTL-IDS-RAM
@@ -53,6 +54,13 @@ relationships:
     target: EU-GAIA-X
     source: fact
     evidence: "Confirmed by reading Fraunhofer IFF's own page directly (2026-08-28): Catena-X 'creates a distributed GAIA-X-based data ecosystem built on European standards,' and Fraunhofer ISST's own page (see above) and ARENA2036's own page both independently confirm the same Gaia-X basis in their own words. ARENA2036 additionally describes Catena-X as 'the first major use case of GAIA-X via system-relevant representatives of the automotive value chain.'"
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: applies-in
+    target: CN
+    source: fact
+    evidence: "Catena-X's own press release of 22 July 2026 (catena-x.net, read directly 2026-12-04): 'Catena-X, in partnership with CAAM and VDA China, has established the world's first trusted, cross-border automotive data ecosystem that now extends to China'; 'the new ecosystem will be run from within China by Zhonglian - Catena-X's second operating partner, and its first outside Europe.' Operation in China, under metadata/ontology.md's rule of 2026-10-13 (country stays DE, the seat; operation elsewhere is an applies-in edge once a source states it and the anchor exists). The start of operations (scheduled for mid-November 2026) was not confirmed."
     confidence: high
     valid_from: null
     valid_until: null
