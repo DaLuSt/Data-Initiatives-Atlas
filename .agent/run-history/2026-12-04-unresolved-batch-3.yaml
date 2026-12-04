@@ -9,5 +9,5 @@ summary: >
   2026). Four decisions stay unmodelled (Faroe Islands, Guernsey, Isle of Man,
   Jersey) under the anchors rule for dependent territories; the review reports are
   still unread.
-prs: []
-outcome: in-progress
+prs: [1014]
+outcome: merged
