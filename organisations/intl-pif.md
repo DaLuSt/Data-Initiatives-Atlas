@@ -92,7 +92,7 @@ sources:
 
 ## Relationships
 
-Fourteen of the eighteen members are `member-of` it (nine added 2026-12-03; the Cook Islands, French Polynesia, New Caledonia and Niue have no anchor). `related-to` the 2050 Strategy, the Lagatoi Declaration and the Secretariat's policy.
+Sixteen of the eighteen members are `member-of` it (nine added 2026-12-03, and the Cook Islands and Niue through anchors created the same day; French Polynesia and New Caledonia, French territories, have none by the owner's decision). `related-to` the 2050 Strategy, the Lagatoi Declaration and the Secretariat's policy.
 
 ## Sources
 

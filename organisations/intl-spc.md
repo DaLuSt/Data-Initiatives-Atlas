@@ -77,4 +77,4 @@ sources:
 
 ## Relationships
 
-Includes [[INTL-SPC-SDD]]; lists [[INTL-SPC-PDH]] and [[INTL-SPC-PDH-STAT]]. Seventeen of its 27 members are `member-of` it (nine added 2026-12-03 from the members page; the others have no country anchor).
+Includes [[INTL-SPC-SDD]]; lists [[INTL-SPC-PDH]] and [[INTL-SPC-PDH-STAT]]. Nineteen of its 27 members are `member-of` it (nine added 2026-12-03 from the members page, and the Cook Islands and Niue through anchors created the same day; the others are territories, which the owner decided not to anchor).
