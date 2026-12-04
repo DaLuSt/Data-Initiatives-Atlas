@@ -5,5 +5,5 @@ summary: >
   behind a Sucuri firewall; SPC (row 275) has no data policy in its site search; SICA
   (row 278) still 403, and SIECA's COMIECO Resolution 491-2024 on certified e-signatures
   for its own acts is internal; UEMOA (row 279) still unreachable.
-prs: []
-outcome: in-progress
+prs: [1031]
+outcome: merged
