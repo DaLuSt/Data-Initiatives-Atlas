@@ -1,0 +1,6 @@
+date: "2026-12-04"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  axe-core in CI (#497): the browser job installs a pinned axe-core 4.14.0 and runs WCAG A/AA rules on five views in light and dark; REQUIRE_AXE=1 makes a missing install fail; locally the section skips without axe-core. Opened without auto-merge (workflow change).
+prs: []
+outcome: in-progress

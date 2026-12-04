@@ -12,6 +12,7 @@
  *     python tools/build_graph.py
  *     python -m http.server 8765 --directory site &
  *     npm install playwright-core            # the client only
+ *     npm install axe-core                   # optional: the accessibility rules section (else skipped)
  *     CHROME_PATH=/path/to/chrome node tools/test_ui.mjs
  *
  * Override the target with BASE, and the browser binary with CHROME_PATH. UI_SHARD=desktop or
@@ -19,6 +20,8 @@
  */
 
 import { chromium } from 'playwright-core';
+import { createRequire } from 'module';
+import { readFileSync } from 'fs';
 
 const BASE = process.env.BASE || 'http://127.0.0.1:8765';
 const results = [];
@@ -1352,6 +1355,38 @@ if (runs('rest')) {
     broadened.source === 'live', `source=${broadened.source}`);
   } catch (e) { crash('overview and stored layout', e); }
   await ctx.close();
+}
+
+// ──────────────── axe-core accessibility rules (roadmap #497) ────────────────
+// WCAG 2.0-2.2 A and AA rules on the main views, light and dark, every filter group open. Zero
+// violations is the baseline set by the audits of 2026-10-09 and 2026-12-04 (docs/). Skipped when
+// axe-core is not installed, unless REQUIRE_AXE=1 (CI sets it).
+if (runs('rest')) {
+  try {
+    let axeSource = null;
+    try { axeSource = readFileSync(createRequire(process.cwd() + '/').resolve('axe-core/axe.min.js'), 'utf8'); } catch (e) { axeSource = null; }
+    if (!axeSource && process.env.REQUIRE_AXE === '1') throw new Error('axe-core is not installed');
+    if (!axeSource) console.log('SKIP  axe-core accessibility rules: axe-core is not installed (npm install axe-core)');
+    const views = [['overview', ''], ['list', '#view=list'], ['compare by region', '#view=compare&byregion=1'],
+                   ['explorer', '#view=explorer&focus=NL-NORA'], ['path', '#view=explorer&focus=NL-NORA&path=EU-GDPR']];
+    for (const scheme of axeSource ? ['light', 'dark'] : []) {
+      const ctx = await browser.newContext({ viewport: { width: 1400, height: 900 }, colorScheme: scheme, reducedMotion: 'reduce' });
+      const page = await ctx.newPage();
+      for (const [name, hash] of views) {
+        await page.goto(BASE + '/index.html' + hash, { waitUntil: 'networkidle' });
+        await page.waitForFunction(() => document.getElementById('loading').hidden, null, { timeout: 20000 });
+        await page.click('#start-close').catch(() => {});
+        await page.evaluate(() => document.querySelectorAll('details').forEach(d => { d.open = true; }));
+        await page.waitForTimeout(500);
+        await page.addScriptTag({ content: axeSource });
+        const found = await page.evaluate(async () => (await axe.run(document, { runOnly: { type: 'tag',
+          values: ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa'] } })).violations
+          .map(v => v.id + ' (' + v.nodes.length + '): ' + v.nodes.slice(0, 2).map(n => n.target.join(' ')).join(', ')));
+        check(`axe, ${scheme}, ${name}: no WCAG A/AA violations`, found.length === 0, found.join(' | '));
+      }
+      await ctx.close();
+    }
+  } catch (e) { crash('axe-core accessibility rules', e); }
 }
 
 // ──────────────── faint connection lines (roadmap #497) ────────────────

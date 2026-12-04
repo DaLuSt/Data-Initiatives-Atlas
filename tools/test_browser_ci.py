@@ -99,6 +99,12 @@ class TestWorkflow(unittest.TestCase):
         self.assertNotIn("playwright install", self.shell)
         self.assertIn("google-chrome", self.shell)
 
+    def test_axe_core_is_pinned_and_required(self):
+        # The accessibility rules section (roadmap #497) skips locally without axe-core, so CI
+        # must install a pinned version and set REQUIRE_AXE=1 to make a missing install fail.
+        self.assertRegex(self.shell, r"axe-core@\d+\.\d+\.\d+")
+        self.assertIn("REQUIRE_AXE=1", self.shell)
+
     def test_the_suite_is_run_against_the_local_server(self):
         self.assertIn("node tools/test_ui.mjs", self.shell)
         # Both shards run, and a failure in either one fails the job.
