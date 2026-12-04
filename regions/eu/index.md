@@ -58,6 +58,9 @@ Anchor entity: [[EU]]
   (2001, commercial organisations), [[EU-AR-ADEQUACY]] (2003),
   [[EU-AD-ADEQUACY]] (2010), [[EU-UY-ADEQUACY]] (2012) and
   [[EU-NZ-ADEQUACY]] (2012); [[EU-IL-ADEQUACY]] (2011) added 2026-11-30
+- The four territories anchored on 2026-12-04: [[EU-GG-ADEQUACY]] (Guernsey, 2003), [[EU-IM-ADEQUACY]] (Isle of
+  Man, 2004), [[EU-JE-ADEQUACY]] (Jersey, 2008) and [[EU-FO-ADEQUACY]] (Faroe Islands, 2010), all adopted under
+  Directive 95/46/EC
 - [[EU-EPO-ADEQUACY]] — 2025, the one decision about an international
   organisation, [[INTL-EPO]] _(Implementing Decision (EU) 2025/1382; added
   2026-12-04)_

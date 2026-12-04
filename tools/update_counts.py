@@ -35,16 +35,16 @@ _TENS = ["", "", "twenty", "thirty", "forty", "fifty", "sixty", "seventy", "eigh
 
 
 def words(n: int) -> str:
-    """0 to 199 in lower-case English, hyphenated as the README writes it ('sixty-three')."""
-    if not 0 <= n < 200:
-        raise ValueError(f"words() covers 0 to 199, got {n}")
+    """0 to 999 in lower-case English, hyphenated as the README writes it ('sixty-three')."""
+    if not 0 <= n < 1000:
+        raise ValueError(f"words() covers 0 to 999, got {n}")
     if n < 20:
         return _ONES[n]
     if n < 100:
         t, o = divmod(n, 10)
         return _TENS[t] + (("-" + _ONES[o]) if o else "")
-    rest = n - 100
-    return "one hundred" + ((" and " + words(rest)) if rest else "")
+    h, rest = divmod(n, 100)
+    return _ONES[h] + " hundred" + ((" and " + words(rest)) if rest else "")
 
 
 def commas(n: int) -> str:

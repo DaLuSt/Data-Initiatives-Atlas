@@ -7,7 +7,7 @@ as an open, connected knowledge graph.**
 
 ### [**→ Open the Interactive Atlas**](https://dalust.github.io/Data-Initiatives-Atlas/)
 
-*Search, filter and explore 1,478 entities and 16,327 connections across one hundred and ninety-nine
+*Search, filter and explore 1,486 entities and 16,383 connections across two hundred and three
 countries — no install, no account.*
 
 [![Validation](https://github.com/DaLuSt/Data-Initiatives-Atlas/actions/workflows/validate.yml/badge.svg)](https://github.com/DaLuSt/Data-Initiatives-Atlas/actions/workflows/validate.yml)
@@ -33,13 +33,13 @@ hand-maintained.
 
 | | |
 |---|---|
-| **Entities** | 1,478 |
-| **Connections** | 16,327 — of which **3,445** are typed relationships, each with its provenance |
-| **Country scopes** | **199** — 190 with national entities beyond the anchor itself, the rest base anchors |
+| **Entities** | 1,486 |
+| **Connections** | 16,383 — of which **3,453** are typed relationships, each with its provenance |
+| **Country scopes** | **203** — 190 with national entities beyond the anchor itself, the rest base anchors |
 | **Layers** | UN · Council of Europe · EU · national · subnational (sector is carried by `domains`) |
 | **Source of truth** | Git + Markdown/YAML — no database |
 | **Licence** | CC0 1.0 |
-| **✅ Sourcing** | **All 1,478 entities are `verification: primary-source`** — every cited source has been opened, read and confirmed |
+| **✅ Sourcing** | **All 1,486 entities are `verification: primary-source`** — every cited source has been opened, read and confirmed |
 
 *Figures as of 2026-12-04. The live counts are always on the site itself.*
 
@@ -51,7 +51,7 @@ exactly what it says:
 - **`verification: search-only`** — the URLs in `sources:` were confirmed by
   a search index to exist, but nobody has actually opened and read them yet.
   The claims may well be accurate; they simply haven't been checked against
-  the primary source. **None of the 1,478 entities is still at this stage**, after
+  the primary source. **None of the 1,486 entities is still at this stage**, after
   a sustained multi-batch re-verification effort, though a newly-added entity
   can still start out there before it is verified.
 - **`verification: unverified`** — the entity rests on a secondary source and

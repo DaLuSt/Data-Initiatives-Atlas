@@ -57,10 +57,12 @@ class TestWords(unittest.TestCase):
         self.assertEqual(uc.words(100), "one hundred")
         self.assertEqual(uc.words(120), "one hundred and twenty")
         self.assertEqual(uc.words(7), "seven")
+        self.assertEqual(uc.words(203), "two hundred and three")
+        self.assertEqual(uc.words(200), "two hundred")
 
     def test_out_of_range_is_an_error_not_a_guess(self):
         with self.assertRaises(ValueError):
-            uc.words(200)
+            uc.words(1000)
 
     def test_open_questions_counts_table_rows_only(self):
         text = "| # | Area |\n|---|---|\n| 1 | a |\n| 22 | b |\nnot | 3 | a row\n"

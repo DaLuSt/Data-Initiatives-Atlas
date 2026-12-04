@@ -7,5 +7,5 @@ summary: >
   2023) added as INTL-IGAD-HEALTH-DATA-FRAMEWORK-2021, read in part from its PDF.
   Row 267 re-checked: COMESA's legal-instruments page still links the draft model
   law; no adoption found. ECCAS and CEMAC searches found nothing new.
-prs: []
-outcome: in-progress
+prs: [1024]
+outcome: merged

@@ -1,0 +1,12 @@
+date: "2026-12-04"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  Owner decision of 2026-12-04 on row 282: the Faroe Islands, Guernsey, the Isle of
+  Man and Jersey are anchored (FO, GG, IM, JE, from the M49 table) as an exception to
+  the dependent-territory rule, and their EU adequacy decisions (2010/146/EU,
+  2003/821/EC, 2004/411/EC, 2008/393/EC) are modelled from the Official Journal texts
+  and CELLAR dates, each measured by the 2024 review. All 17 adequacy decisions on the
+  Commission's list are now modelled; row 282 closed.
+  The README's spelled-out country count needed tools/update_counts.py's words() to cover numbers above 199 (now 0 to 999, tested).
+prs: []
+outcome: in-progress
