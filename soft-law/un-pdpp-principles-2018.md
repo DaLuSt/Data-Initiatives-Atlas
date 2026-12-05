@@ -79,4 +79,6 @@ They are principles, not binding rules: "encouraged to adhere".
 
 - `owned-by` [[UN]] (adopted by its system-wide management committee).
 
+[[UN-ITU-DP-POLICY-2023]] (ITU, December 2023) `implements` them.
+
 Compare the World Bank Group's own policy ([[INTL-WBG-PRIVACY-POLICY]]) and the AIIB's ([[INTL-AIIB-PPDP]]).
