@@ -33,6 +33,8 @@ Anchor entity: [[EU]]
 ### Data
 
 - [[EU-GDPR]] — General Data Protection Regulation (Reg. 2016/679) → [[NL-UAVG]]
+- [[EU-EUDPR]] — data protection for the EU's own institutions and bodies (Reg. 2018/1725), in force 11 Dec 2018; the
+  basis of [[EU-EDPS]] _(added 2026-12-05)_
 - [[EU-DGA]] — Data Governance Act (Reg. 2022/868) ⚠ repeal proposed ✅ 2026-08-28
 - [[EU-DATA-ACT]] — Data Act (Reg. 2023/2854)
 - [[EU-EPRIVACY-DIRECTIVE]] — Directive on privacy and electronic communications (Dir. 2002/58/EC), read in its 2002 text; the [[EU-DIGITAL-OMNIBUS]] would amend it (added 2026-11-13)
@@ -176,7 +178,7 @@ NL-CBS ──participates-in──→ EU-EUROSTAT  (European Statistical System)
 - [[EU-AI-OFFICE]] — the Commission's AI function _(`part-of` [[EU-COMMISSION]], under [[EU-AI-ACT]] Article 64; added 2026-11-14)_
 - [[EU-EDIB]] — European Data Innovation Board _(the expert group of [[EU-DGA]] Article 29; added 2026-11-14)_
 - [[EU-EDPB]] — data protection board _(members include [[NL-AP]])_
-- [[EU-EDPS]] — data protection supervisor
+- [[EU-EDPS]] — data protection supervisor _(`governed-by` [[EU-EUDPR]])_
 - [[EU-EUROSTAT]] — statistics _(ESS partner of [[NL-CBS]])_
 
 ### Standardisation

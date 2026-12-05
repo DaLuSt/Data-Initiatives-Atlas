@@ -29,6 +29,7 @@ domains:
   - DOMAIN-GOVERNMENT
 organisations: []
 related_entities:
+  - EU-EUDPR
   - EU-EDPB
 relationships:
   - type: part-of
@@ -46,6 +47,13 @@ relationships:
     valid_from: null
     valid_until: null
 
+  - type: governed-by
+    target: EU-EUDPR
+    source: fact
+    evidence: "Regulation (EU) 2018/1725, read directly 2026-12-05: Article 52(1), 'The European Data Protection Supervisor is hereby established'; Article 1(3), 'The European Data Protection Supervisor shall monitor the application of the provisions of this Regulation'."
+    confidence: high
+    valid_from: 2018-12-11
+    valid_until: null
 sources:
   - title: "EDPB and EDPS support strengthening EU's cybersecurity — press release"
     url: "https://www.edps.europa.eu/press-publications/press-news/press-releases/2026/edpb-and-edps-support-strengthening-eus-cybersecurity-and-easing-compliance-while-protecting-individuals-personal-data_en"
@@ -84,6 +92,7 @@ EDPS's opinion practice, were not researched.
 ## Relationships
 
 - Participates in [[EU-EDPB]].
+- `governed-by` [[EU-EUDPR]] (Regulation (EU) 2018/1725, which establishes it; edge added 2026-12-05).
 
 ## Sources
 
