@@ -29,7 +29,7 @@ verification: primary-source
 
 start_date: 2004-01-01
 end_date: null
-last_verified: "2026-11-22"
+last_verified: "2026-12-05"
 previous_version: null
 successor: null
 
@@ -52,6 +52,16 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "Unternehmen — Dataport (history: Träger and dates)"
+    url: "https://www.dataport.de/unternehmen/"
+    publisher: "Dataport AöR"
+    accessed: "2026-12-05"
+    note: "Read directly: the timeline (2004 founding; 2006 Mecklenburg-Vorpommern 'mit seiner Steuerverwaltung' and Bremen; 2010 Niedersachsen 'mit seiner Steuerverwaltung'; 2012 ITVSH; Sachsen-Anhalt 'sechstes Trägerland' retroactively from 2013) and '7 Träger'."
+  - title: "Die Organe von Dataport"
+    url: "https://www.dataport.de/unternehmen/organe/"
+    publisher: "Dataport AöR"
+    accessed: "2026-12-05"
+    note: "Read directly: 'Sechs Bundesländer und ein kommunaler IT-Verbund'; a Verwaltungsrat of the Träger's representatives; the 'Data Center Steuern, Polizei und Justiz'."
   - title: "Das Unternehmen — Dataport"
     url: "https://www.dataport.de/unternehmen/dataport/"
     publisher: "Dataport AöR"
@@ -110,10 +120,17 @@ Belgian entities might otherwise suggest.
 
 ## Not modelled
 
-- Individual sector-specific services Dataport operates (e.g. tax
-  administration IT for Mecklenburg-Vorpommern and Niedersachsen, which
-  the sources describe as a narrower relationship than full Träger
-  status).
+- Individual sector-specific services Dataport operates, such as the
+  tax-administration IT that Mecklenburg-Vorpommern and Niedersachsen
+  brought in when they joined (Dataport's own history page, read
+  2026-12-05: "Mecklenburg-Vorpommern mit seiner Steuerverwaltung und
+  Bremen treten dem Dataport-Verbund bei und werden Trägerländer";
+  "Niedersachsen tritt Dataport mit seiner Steuerverwaltung bei").
+  Both are full Träger: the same page counts Sachsen-Anhalt (2013) as
+  the "sechstes Trägerland", and the governance page names "Sechs
+  Bundesländer und ein kommunaler IT-Verbund" as Träger. An earlier
+  version of this file called their role narrower than full Träger
+  status; no source read supports that.
 - The Staatsvertrag's own text — this entity rests on Dataport's own page
   and Wikipedia's account of it, not a direct read of the treaty.
 - Any relationship to [[DE-FITKO]] or [[DE-KOSIT]] — no source read
@@ -122,13 +139,16 @@ Belgian entities might otherwise suggest.
   Württemberg) or [[DE-LDI]] (Rhineland-Palatinate), more single-Land IT
   providers now modelled — no source connects them; recorded for
   navigation only.
-- **How Dataport's Niedersachsen Träger role relates to
-  [[DE-IT-NIEDERSACHSEN]]** (Lower Saxony's own Landesbetrieb, founded
-  2014) — added 2026-09-20. The "narrower relationship than full Träger
-  status" already noted above (tax-administration IT specifically) is
-  consistent with the two coexisting rather than conflicting, but no
-  source read states this explicitly; not investigated further this
-  pass.
+- **How Dataport's Niedersachsen role relates to [[DE-IT-NIEDERSACHSEN]]**
+  (answered 2026-12-05, `discovery/unresolved.md` row #243, closed).
+  Niedersachsen joined Dataport as a Träger "mit seiner Steuerverwaltung"
+  (with its tax administration) on 1 January 2010, and Dataport runs a
+  separately secured "Data Center Steuern" for tax offices (governance
+  page). IT.Niedersachsen, by its own "Wer wir sind" page, looks after the
+  hardware and software of the Land's public administration. So Dataport
+  serves Lower Saxony's tax administration and IT.Niedersachsen the rest,
+  as each body describes itself; neither page names the other, so no edge
+  between them is drawn.
 
 ## Relationships
 

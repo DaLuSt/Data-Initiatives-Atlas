@@ -457,6 +457,7 @@ Each of these is a candidate for a pass with a browser or a runner, none needs i
 
 Read directly on eaeunion.org and eec.eaeunion.org on 2026-10-14: the Union's home page and two Commission news items (the Board's 22 August 2023 decision on mutual recognition of electronic signatures in B2G interactions; the Third Major Protocol of 25 May 2023). Not read: the Treaty on the EAEU and its Annex 3 (cannot be reached through the English pages; the 'digital-agenda' page returns 404); the text, number and rules of the Board decision; the Third Major Protocol's text and whether it has entered into force; the Union's Digital Agenda until 2025 (Supreme Council Decision No. 12 of 11 October 2017), known only from secondary sources, so not modelled. Kazakhstan, a Member State, has no country anchor yet, so no edge to it exists. A Russian-language copy of the legal texts may unblock this.
 
+**Re-checked 2026-12-05:** the Union's legal portal `docs.eaeunion.org` answers, but its year-by-year lists are built by script and its full-text search returns untitled Commission acts, so Supreme Council Decision No. 12 of 11 October 2017 (the Digital Agenda's main directions to 2025) was not found there; Kazakhstan's Adilet is a script-only page and the Armenian ARLIS link returned 404. Copies on commercial legal sites (alta.ru, rulaws.ru, zakon.uchet.kz) were seen in search results and not used.
 
 <a id="row-246"></a>
 ## Row 246 — Regions: What is left unread of the Union for the Mediterranean's and the CIS Assembly's digital work, and what do the other bodies hold?

@@ -26,7 +26,7 @@ verification: primary-source
 
 start_date: 2014-01-01
 end_date: null
-last_verified: "2026-11-22"
+last_verified: "2026-12-05"
 previous_version: null
 successor: null
 
@@ -48,6 +48,10 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "Wer wir sind — IT.Niedersachsen"
+    url: "https://www.it.niedersachsen.de/startseite/uber_uns/wer_wir_sind/wer-wir-sind-242879.html"
+    publisher: "IT.Niedersachsen"
+    accessed: "2026-12-05"
   - title: "Landesbetrieb IT.Niedersachsen"
     url: "https://www.mi.niedersachsen.de/startseite/themen/it_bevollmachtigter_der_landesregierung/landesbetrieb_it_niedersachsen/landesbetrieb-itniedersachsen-62270.html"
     publisher: "Niedersächsisches Ministerium für Inneres und Sport"
@@ -88,12 +92,15 @@ rather than [[DE-IT-NRW]]'s multi-body merger.
   prose only.
 - IT.Niedersachsen's three internal Geschäftsbereiche (business
   divisions) and specific site locations beyond Hannover.
-- **How this entity's remit relates to [[DE-DATAPORT]]'s own
-  Niedersachsen Träger role** (joined 2010) — [[DE-DATAPORT]]'s own file
-  notes its Niedersachsen relationship is narrower than full Träger
-  status (tax-administration IT specifically), which is consistent with
-  the two coexisting, but no source read states this explicitly. Logged
-  as an open question in `discovery/unresolved.md` (item #5, now closed; the question is row #243).
+- **How this entity's remit relates to [[DE-DATAPORT]]** (answered
+  2026-12-05, `discovery/unresolved.md` row #243, closed). Its own "Wer wir
+  sind" page, read that day: "wir kümmern uns um die Hard- und Software der
+  öffentlichen Verwaltung", with users "in ganz Niedersachsen" and its own
+  data centres. Dataport's history page says Niedersachsen joined Dataport
+  in 2010 "mit seiner Steuerverwaltung", and Dataport runs a "Data Center
+  Steuern" for tax offices. So the tax administration's IT is with
+  Dataport and the rest of the Land's administration with this body, as
+  each describes itself; neither page names the other, so no edge is drawn.
 
 ## Relationships
 
