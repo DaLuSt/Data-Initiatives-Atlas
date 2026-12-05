@@ -532,7 +532,9 @@ its governing body is established, and where it operates. [[NL-ISHARE]] had alre
 specialised agencies, and the UN or not-UN call looked risky. The Atlas does not need to make it.
 
 1. **In scope when a multilateral body runs a published data programme** (a data platform, a data policy, a
-   report on data) that other Atlas entities already relate to. Nothing is added for a bank's lending alone.
+   report on data) that other Atlas entities already relate to, **or has a data-protection framework of its own**
+   (widened by the owner on 2026-12-05, for the AIIB's Policy on Personal Data Privacy). Nothing is added for a
+   bank's lending alone.
 2. **Filed as `organisation` at `level: international` with `country: null`**, under the prefix `INTL-` unless
    the body is a UN-system body proper (`UN-`: UNESCO, ITU, UNCTAD). The Atlas **does not assert** whether the
    World Bank Group is a UN specialised agency; it records what the body's own pages say about itself.
@@ -540,7 +542,7 @@ specialised agencies, and the UN or not-UN call looked risky. The Atlas does not
    ([[INTL-WBG]], its two data platforms and its World Development Report on data). The regional development
    banks (ADB, AIIB, EBRD, EIB; AfDB, IDB and the IMF refuse the agent) are candidates, one at a time, when
    a data programme of theirs is read. The first was the Asian Development Bank ([[INTL-ADB]], 2026-12-04), for its
-   Key Indicators for Asia and the Pacific ([[INTL-ADB-KEY-INDICATORS]]); then the European Investment Bank ([[EU-EIB]], an EU body, so `EU-` and `part-of` [[EU]]), for EIB open data ([[EU-EIB-OPEN-DATA]]); then the EBRD ([[INTL-EBRD]], 2026-12-05), for its surveys, which it commits to making public, starting with the Life in Transition Survey ([[INTL-EBRD-LITS]]).
+   Key Indicators for Asia and the Pacific ([[INTL-ADB-KEY-INDICATORS]]); then the European Investment Bank ([[EU-EIB]], an EU body, so `EU-` and `part-of` [[EU]]), for EIB open data ([[EU-EIB-OPEN-DATA]]); then the EBRD ([[INTL-EBRD]], 2026-12-05), for its surveys, which it commits to making public, starting with the Life in Transition Survey ([[INTL-EBRD-LITS]]). The AIIB ([[INTL-AIIB]], 2026-12-05) came in under the widened rule, for its Policy on Personal Data Privacy ([[INTL-AIIB-PPDP]]).
 4. **Revisit** if the owner wants the UN family drawn as a boundary on the site: then add a `un_system` flag
    (a schema change, with a `schema_version` bump) instead of overloading the ID prefix.
 
