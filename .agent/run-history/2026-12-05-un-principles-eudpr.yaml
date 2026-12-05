@@ -6,5 +6,5 @@ summary: >
   Regulation (EU) 2018/1725 (EUDPR, data protection for the EU's own institutions; in
   force 11 December 2018), read in the Official Journal, which EU-EDPS cited but had
   no entity; EU-EDPS is now governed-by it.
-prs: []
-outcome: in-progress
+prs: [1038]
+outcome: merged
