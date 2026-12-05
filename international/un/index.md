@@ -39,6 +39,8 @@ Anchor entity: [[UN]] (`primary-source`, verified 2026-08-27)
 - [[UN-2030-AGENDA]] — the 2030 Agenda for Sustainable Development
   (A/RES/70/1, 25 Sept 2015) — `primary-source`
 - [[UN-GDC]] — Global Digital Compact _(not in this pass's scope; untouched)_
+- [[UN-PDPP-PRINCIPLES-2018]] — the UN system's Personal Data Protection and Privacy Principles _(HLCM, 11 October
+  2018; added 2026-12-05)_
 
 ### Organisations
 

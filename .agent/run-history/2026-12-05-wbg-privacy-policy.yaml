@@ -5,5 +5,5 @@ summary: >
   Personal Data Privacy (adopted May 2018) is added from the World Bank's data-privacy
   page, its 2022 directive on request and review mechanisms and its own blog; the
   Policy's text is not linked there and was not read, so no start date.
-prs: []
-outcome: in-progress
+prs: [1037]
+outcome: merged
