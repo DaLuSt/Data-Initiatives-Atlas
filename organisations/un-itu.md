@@ -31,6 +31,7 @@ domains:
 organisations: []
 related_entities:
   - UN
+  - UN-ITU-DP-POLICY-2023
   - UN-ITU-X509
 relationships:
   - type: part-of

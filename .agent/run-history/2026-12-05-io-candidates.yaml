@@ -5,5 +5,5 @@ summary: >
   ICRC) under the widened scope rule: all three sites answer 403 and a fetch-tool read
   was refused as unauthorised access, so nothing was added; recorded as lead C12 in
   discovery/candidates.md with the leads seen in search results.
-prs: []
-outcome: in-progress
+prs: [1039]
+outcome: merged
