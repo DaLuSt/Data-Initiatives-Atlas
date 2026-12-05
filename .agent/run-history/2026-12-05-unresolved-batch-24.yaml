@@ -6,5 +6,5 @@ summary: >
   Economist page, read directly, lists four regular surveys and commits to making
   survey data public; INTL-EBRD and INTL-EBRD-LITS (the Life in Transition Survey,
   with the World Bank, waves 2006 to 2022). Row 120 re-checked without result.
-prs: []
-outcome: in-progress
+prs: [1035]
+outcome: merged
