@@ -540,7 +540,7 @@ specialised agencies, and the UN or not-UN call looked risky. The Atlas does not
    ([[INTL-WBG]], its two data platforms and its World Development Report on data). The regional development
    banks (ADB, AIIB, EBRD, EIB; AfDB, IDB and the IMF refuse the agent) are candidates, one at a time, when
    a data programme of theirs is read. The first was the Asian Development Bank ([[INTL-ADB]], 2026-12-04), for its
-   Key Indicators for Asia and the Pacific ([[INTL-ADB-KEY-INDICATORS]]); then the European Investment Bank ([[EU-EIB]], an EU body, so `EU-` and `part-of` [[EU]]), for EIB open data ([[EU-EIB-OPEN-DATA]]).
+   Key Indicators for Asia and the Pacific ([[INTL-ADB-KEY-INDICATORS]]); then the European Investment Bank ([[EU-EIB]], an EU body, so `EU-` and `part-of` [[EU]]), for EIB open data ([[EU-EIB-OPEN-DATA]]); then the EBRD ([[INTL-EBRD]], 2026-12-05), for its surveys, which it commits to making public, starting with the Life in Transition Survey ([[INTL-EBRD-LITS]]).
 4. **Revisit** if the owner wants the UN family drawn as a boundary on the site: then add a `un_system` flag
    (a schema change, with a `schema_version` bump) instead of overloading the ID prefix.
 

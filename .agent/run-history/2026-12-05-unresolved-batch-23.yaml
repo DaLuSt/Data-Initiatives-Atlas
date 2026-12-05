@@ -7,5 +7,5 @@ summary: >
   administration's IT; DE-DATAPORT's earlier "narrower than full Trager status" note
   is corrected. Row 245: the EAEU legal portal answers but could not be navigated to
   the 2017 Digital Agenda decision.
-prs: []
-outcome: in-progress
+prs: [1034]
+outcome: merged
