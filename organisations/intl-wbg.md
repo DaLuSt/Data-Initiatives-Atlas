@@ -31,6 +31,7 @@ domains:
   - DOMAIN-GOVERNMENT
 organisations: []
 related_entities:
+  - INTL-EBRD-LITS
   - INTL-WB-OPEN-DATA
   - INTL-WB-DATA-CATALOG
   - INTL-WDR-2021
