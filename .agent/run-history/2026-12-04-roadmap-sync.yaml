@@ -5,5 +5,5 @@ summary: >
   from their 2027-28 slots and recorded as done; #497 and #511 status noted; the
   discovery-row map updated for rows 12 (declined), 44, 92 and 230. #512 closed on
   GitHub with a summary; status comments posted on #497, #511 and #539.
-prs: []
-outcome: in-progress
+prs: [1033]
+outcome: merged

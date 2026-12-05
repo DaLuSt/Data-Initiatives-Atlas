@@ -169,7 +169,7 @@ recorded declines (#229, #231, #232; #230 was closed on 2026-12-04 by adding the
 | #168 | #511 |
 | #187, #200, #209 | #501 |
 | #226 | #535 |
-| #243 | none yet (Lower Saxony: Dataport and IT.Niedersachsen; a source is needed) |
+| #243 | closed 2026-12-05 from both bodies' own pages (Dataport: the tax administration; IT.Niedersachsen: the rest) |
 | #244 | #542 (CEFTA's digital instruments: what is left unread) |
 | #245 | #543 (the Eurasian Economic Union's digital instruments: what is left unread) |
 | #246 | #542, #543 (the Union for the Mediterranean and the CIS Assembly: what is left unread; the bodies looked at with nothing found) |
