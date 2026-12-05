@@ -5,5 +5,5 @@ summary: >
   multilateral bodies is widened to include those with their own data-protection
   framework, and the AIIB is added with its Policy on Personal Data Privacy (adopted 13
   October 2021, applying from 1 July 2022), read on AIIB's own pages.
-prs: []
-outcome: in-progress
+prs: [1036]
+outcome: merged
