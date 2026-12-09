@@ -4,7 +4,7 @@ This is what the Data Initiatives Atlas does about accessibility, what has
 and has not been checked, what is known to be hard, and how to tell us about a
 barrier. It describes the interactive site at
 <https://dalust.github.io/Data-Initiatives-Atlas/> and, more briefly, the
-Markdown files in this repository. Last reviewed **2026-12-04**.
+Markdown files in this repository. Last reviewed **2026-12-09**.
 
 ## Our commitment
 
@@ -16,8 +16,9 @@ a high-contrast or dark setting. We use **WCAG 2.2 level AA** as the target.
 developer's review, but not a full audit against WCAG and no testing with
 disabled users (see "What has been checked"). Until that has happened, treat
 this page as a description of effort, not a guarantee. The audit is on the
-public roadmap: [issue #497](https://github.com/DaLuSt/Data-Initiatives-Atlas/issues/497),
-aimed at the 2027.01 release.
+public roadmap: [issue #497](https://github.com/DaLuSt/Data-Initiatives-Atlas/issues/497)
+did everything a browser can emulate (closed 2026-12-09); a real screen reader and
+sessions with people are in [issue #452](https://github.com/DaLuSt/Data-Initiatives-Atlas/issues/452).
 
 The Atlas is an unfunded open-data project, so we cannot promise response
 times of the kind a funded service would. What we can promise is that a report
@@ -34,9 +35,9 @@ only third-party code (Cytoscape.js) from the same address.
 |---|---|
 | **Browsers tested** | Chromium (recent, headless) at desktop width (1366 px), phone width (390 px and 320 px), and a width equal to 200 % zoom on a laptop (683 px). Other browsers (Firefox, Safari) have **not** been tested. |
 | **Screen readers** | **None tested.** |
-| **Keyboard** | Tested by scripted key presses in Chromium. |
-| **Colour schemes** | Light and dark follow the operating-system setting. Chromium's forced-colours mode was run through the automated checks (no violations) but **not looked at by eye**; Windows High Contrast itself has **not** been tested. |
-| **Motion** | The loading spinner and the sidebar slide-in slow down or stop when the system asks for reduced motion. The graph layouts are not animated; the only movement is a 150 ms re-centre when you select an entity or move to one with the arrow keys. |
+| **Keyboard** | Tested by scripted key presses in Chromium, including whole tasks (search and open an entity, follow a relationship, use the List, sort, filter, open and close the filter drawer on a phone) on 2026-12-09. Not tested by a person who does not know the site. |
+| **Colour schemes** | Light and dark follow the operating-system setting. Chromium's forced-colours emulation was run through the automated checks (no violations) and, on 2026-12-09, looked at in screenshots of the overview, List, Compare and detail panel; two problems found there are fixed. Windows High Contrast itself has **not** been tested. |
+| **Motion** | The loading spinner and the sidebar slide-in slow down or stop when the system asks for reduced motion. The graph layouts are not animated; the only movement is a short re-centre when you select an entity or move to one with the arrow keys, and since 2026-12-09 that re-centre is instant when the system asks for reduced motion. |
 
 ## What is in place
 
@@ -51,7 +52,12 @@ only third-party code (Cytoscape.js) from the same address.
 - **Structure.** One page heading, labelled controls, regions for the filters
   and the content, and status messages announced through live regions (result
   counts, the graph status line, the CSV download, copying a link).
-- **Focus.** A visible 3 px focus outline on every control.
+- **Focus.** A visible 3 px focus outline on every control. Opening an entity
+  (from search, the List or Compare) moves focus to its heading in the detail
+  panel; closing the panel by keyboard puts focus back where you were. A focused
+  control is not hidden under the List's or Compare's sticky header or first column.
+- **Phones and zoom.** The filter drawer, when closed, is out of the Tab order;
+  opening it moves focus into it and <kbd>Esc</kbd> closes it.
 - **Touch.** Controls on phones are at least 40 px high.
 - **Reflow.** No horizontal scrolling at 320 px or at 200 % zoom on a laptop
   (checked in Chromium on 2026-10-08).
@@ -96,8 +102,12 @@ only third-party code (Cytoscape.js) from the same address.
   [`docs/accessibility-audit-2026-12.md`](docs/accessibility-audit-2026-12.md).
 - **In CI since 2026-12-04:** the browser suite runs axe-core (WCAG A and AA rules) on five views in light and
   dark on every pull request, so a new violation fails the check instead of waiting for the next audit.
-- **Not done:** a manual WCAG 2.2 audit; testing with NVDA, JAWS, VoiceOver or
-  TalkBack; testing in Firefox or Safari; sessions with disabled users.
+- **Emulated manual pass, 2026-12-09** (issue #497): keyboard-only tasks, focus not obscured (2.4.11) on about
+  2,000 Tab stops in seven views and sizes, 200 % zoom, reduced motion, forced colours looked at in screenshots, and
+  the accessibility tree read as a stand-in for a screen reader. It found eight problems, all fixed, most now held by
+  the browser suite (details in [`docs/accessibility-audit-2026-12.md`](docs/accessibility-audit-2026-12.md)).
+- **Not done:** testing with NVDA, JAWS, VoiceOver or TalkBack; testing in Firefox or Safari; sessions with
+  disabled users. These need people and are in issue #452.
 
 ## Known limitations
 
@@ -155,6 +165,7 @@ the label `accessibility`. We will say plainly when we cannot fix something.
 ## How this page is kept honest
 
 Each statement above is something that was checked or read in the code on the
-date given. When the audit (issue #497) is done, this page will be rewritten from
-its findings: what passes, what fails, and the date. Changes to the site that
+date given. The emulated audit (issue #497) is done; when the sessions with people
+and a screen reader (issue #452) have happened, this page will be rewritten from
+their findings: what passes, what fails, and the date. Changes to the site that
 affect accessibility should update this file in the same pull request.

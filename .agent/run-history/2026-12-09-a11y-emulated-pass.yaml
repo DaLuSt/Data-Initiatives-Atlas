@@ -1,0 +1,6 @@
+date: "2026-12-09"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  Roadmap #497, emulated manual accessibility pass (owner's decision 2026-12-09): eight defects found and fixed in site/app.js and site/app.css (focus obscured in Compare, closed filter drawer in the tab order at phone width and 200% zoom, focus lost or 285 Tabs away after opening/closing an entity, no aria-sort, drawer focus and Escape, re-centre ignoring reduced motion, forced-colours affordances and Compare legend, status line under the graph controls); 11 new browser-suite checks; docs/accessibility-audit-2026-12.md, ACCESSIBILITY.md and docs/roadmap.md updated; real screen reader moved to #452.
+prs: []
+outcome: in-progress
