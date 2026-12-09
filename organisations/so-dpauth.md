@@ -44,12 +44,16 @@ relationships:
   - type: governed-by
     target: SO-DPA-ACT
     source: fact
-    evidence: "Established under the Act ([[SO-DPA-ACT]]) according to the Authority's own site, read directly (2026-10-09): 'Established under the Data Protection Act No. 005 of 2023'. Typed governed-by on 2026-11-28 (roadmap #774), as for other bodies an act creates or empowers; it was related-to."
-    confidence: medium
+    evidence: "Established under the Act ([[SO-DPA-ACT]]) according to the Authority's own site, read directly (2026-10-09): 'Established under the Data Protection Act No. 005 of 2023'. Typed governed-by on 2026-11-28 (roadmap #774). Confirmed 2026-12-09 in the Authority's English text of the Act, Article 6(1): 'There shall be established the Data Protection Authority, which shall have legal personality', constituted 'as a new independent agency'."
+    confidence: high
     valid_from: null
     valid_until: null
 
 sources:
+  - title: "Data Protection Act — Law No. 005 of 2023 (English text, 26 pages)"
+    url: "https://dpa.gov.so/forms/data-protection-act-2023.pdf"
+    publisher: "Somalia Data Protection Authority"
+    accessed: "2026-12-09"
   - title: "Somalia Data Protection Authority — home page"
     url: "https://dpa.gov.so/"
     publisher: "Somalia Data Protection Authority"

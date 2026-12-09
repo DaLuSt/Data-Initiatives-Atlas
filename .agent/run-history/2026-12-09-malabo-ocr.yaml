@@ -2,5 +2,5 @@ date: "2026-12-09"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   Row 259: the AU Malabo Convention's English scan read in full by OCR (Tesseract); INTL-AU-MALABO-CONVENTION now summarises Articles 12-14, 24-26, 28 and 32, notes that Article 36 sets no date for later depositors, coverage low to medium; row 259's stale note on missing anchors corrected.
-prs: []
-outcome: in-progress
+prs: [1060]
+outcome: merged
