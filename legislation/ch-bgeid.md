@@ -30,7 +30,7 @@ verification: primary-source
 
 start_date: 2024-12-20
 end_date: null
-last_verified: "2026-11-29"
+last_verified: "2026-12-09"
 previous_version: null
 successor: null
 
@@ -218,6 +218,10 @@ The Federal Office of Justice's page "Staatliche E-ID" (bj.admin.ch), read direc
 ## Re-checked 2026-11-23: still not in force
 
 The Federal Office of Justice's page "Staatliche E-ID" (bj.admin.ch), read directly again, still lists 30 June 2026 ("Neuer Zeitplan für die Einführung der E-ID und der Vertrauensinfrastruktur") as its latest press entry, with the trust infrastructure expected to start operating "voraussichtlich im ersten Halbjahr 2027", and gives no entry-into-force date for the Act. swiyu.admin.ch did not answer. `status` stays `adopted`.
+
+## Re-checked 2026-12-09: still not in force
+
+Fedlex's own SPARQL endpoint (`fedlex.data.admin.ch`, queried directly for acts whose title contains "Identitätsnachweis" in the official compilation, AS, or the classified compilation, SR) returns nothing: the Act has no AS publication and no SR number, so no commencement has been decreed. The newest entries on eid.admin.ch's blog (read directly) are of September 2026 (a WTO tender for a launch campaign "from 2027 onwards", 15 September; the public beta wallet renamed a sandbox, 4 September) and give no date either. `status` stays `adopted`.
 
 ## Not modelled
 

@@ -37,7 +37,7 @@ verification: primary-source
 
 start_date: 2026-04-03
 end_date: null
-last_verified: "2026-10-16"
+last_verified: "2026-12-09"
 previous_version: null
 successor: null
 
@@ -76,6 +76,10 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "Sprawa K 19/26 — metryka i wniosek Prezydenta RP z lipca 2026 r."
+    url: "https://ipo.trybunal.gov.pl/ipo/Sprawa?cid=1&sprawa=29517"
+    publisher: "Trybunał Konstytucyjny (Internetowy Portal Orzeczeń)"
+    accessed: "2026-12-09"
   - title: "KSC podpisane przez Nawrockiego - część przepisów do Trybunału Konstytucyjnego"
     url: "https://gsmonline.pl/artykuly/ksc-podpisane-przez-nawrcokiego-czesc-przepisow-do-trybunalu-konstytucyjnego"
     publisher: "GSMonline.pl"
@@ -220,11 +224,11 @@ chemicals, food, and water (wastewater). This is the page's summary of the Act, 
 the tags say "the Act's scope names the sector", as for [[DE-BSIG]], [[BE-NIS2-WET]] and [[LU-LOI-NIS2]], without a list of
 entity types. Electronic communications, ICT services, nuclear and waste management have no domain of their own and are not tagged.
 
-## Signed with a request to the Constitutional Tribunal (found 2026-10-16)
+## Signed with a request to the Constitutional Tribunal (found 2026-10-16, case found 2026-12-09)
 
 Roadmap #502's early re-check found something the entity did not say. The President signed the amendment but announced a request to the Constitutional Tribunal for **follow-up review** (*kontrola następcza*) of "the provisions that impose duties on businesses" (GSMonline.pl, quoting the President's statement, read directly). He said the Act "strengthens defence mechanisms ... and makes it possible to eliminate high-risk suppliers", and that business complaints that the duties are "excessive and disproportionate" should be examined by the Tribunal. The referral did not stop the Act from entering into force on 3 April 2026, as above (reports said it would, unless the Tribunal ordered an interim measure; none was found). Osborne Clarke (read directly) confirms the signature and the one-month entry into force, and describes the high-risk-supplier power and the fines (up to EUR 10 million or 2% of turnover for essential entities); it does not mention the referral. Search results suggest the date of signature was in February 2026.
 
-**Not found:** that the request was filed (a case number), when the Tribunal will hear it, or any ruling. If it strikes provisions down, parts of the Act would stop applying, which `status: active` would not show; the quarterly pass (#502) should look at the Tribunal's own site (`trybunal.gov.pl`, not tried).
+**Found 2026-12-09: case K 19/26.** The Tribunal's own case register (`ipo.trybunal.gov.pl`, read directly) lists the President's request as **K 19/26**, received on 21 July 2026, with the Prosecutor General and the Sejm as participants; on 9 December 2026 it is still *sprawa w toku* (pending), with no hearing date or ruling. The request itself (46 pages, read on the same register) challenges the Act as amended by the Act of 23 January 2026 (Dz. U. 2026 poz. 252), and only the **high-risk-supplier procedure**: Articles 67b (the proceedings and the decision recognising a supplier as high-risk, including the duty to withdraw its ICT products within 4 or 7 years), 67c, 67e (no court review of some steps) and 67g, with the definitions in Article 2 points 11k-11m. It invokes, among others, Articles 2, 22, 31(3), 45(1), 64 and 78 of the Constitution. The rest of the Act, including the NIS2 duties of essential and important entities, is not challenged. This is not modelled as an edge: a pending review changes nothing in force. A ruling that strikes these articles down would narrow the Act, not end it, so `status: active` stays right either way; the next quarterly pass (#502) should check the case again. An amicus curiae opinion (27 August 2026) is also on file and was not read.
 
 ## Not modelled
 

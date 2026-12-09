@@ -93,6 +93,8 @@ Alternate subdomains/sources exist and closed most entities to a majority (see K
 <a id="row-239"></a>
 ## Row 239 — Country group 4 (roadmap #473): the DPRK, Dominica, Kazakhstan, Myanmar, Namibia, Qatar, and the laws not read
 
+**2026-12-09 (roadmaps #451, #473): the DPRK, still blocked.** Its 2021 Voluntary National Review, the one official text found that could describe its data or statistics bodies, could not be read from any host this session may use: `hlpf.un.org` answers 403, `digitallibrary.un.org` answers with a 202 challenge page, `sustainabledevelopment.un.org` redirects to the 403 host, and UNESCO's Planipolis serves a bot check. Not worked around. The DPRK stays the only UN member state without a national entity.
+
 *Area: Coverage.*
 
 **Updated 2026-11-01 (roadmap #473): Qatar added.** `cra.gov.qa/en`, the Communications Regulatory Authority's own site, answers (the earlier probe found `ncsa.gov.qa` a JavaScript shell and `mcit.gov.qa` answers 403 with a maintenance page): its About, Vision and Mission and Trust Services pages were read directly. [[QA]], [[QA-CRA]] (established by Emiri Decree 42 of 2014) and [[QA-CSP-REGULATION]] (the trust services regulation, Article 33 making the Authority the supervisory body) added. **Still unread:** the Emiri Decree itself (its page returns 404), the telecommunications law and by-law, the cloud policy, the regulation's text, number and date; **the personal data privacy protection law and its supervisor**, and the national cybersecurity agency (`ncsa.gov.qa`, a JavaScript shell); the Ministry of Communications and Information Technology.
