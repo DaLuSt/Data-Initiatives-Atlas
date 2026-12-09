@@ -30,9 +30,17 @@ domains:
   - DOMAIN-ENVIRONMENT
 organisations: []
 related_entities:
+  - INTL-FAIR-PRINCIPLES
   - EU-COMMON-DATA-SPACES
   - EU-INSPIRE
 relationships:
+  - type: references
+    target: INTL-FAIR-PRINCIPLES
+    source: fact
+    evidence: "Read directly on ad4gd.eu (2026-12-09), the site of AD4GD, an EU-funded project preparing building blocks for this data space: the space 'will ... be established on solid foundations of technologies, governance and trust, respecting European values and applying the principles of findability, accessibility, interoperability and reusability (FAIR)'. Medium: a project's description of a data space still being built, not the Commission's own text."
+    confidence: medium
+    valid_from: null
+    valid_until: null
   - type: part-of
     target: EU-COMMON-DATA-SPACES
     source: fact

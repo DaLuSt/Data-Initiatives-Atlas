@@ -31,9 +31,16 @@ organisations:
   - NL-GEONOVUM
   - NL-DIGIGO
 related_entities:
+  - INTL-FAIR-PRINCIPLES
   - NL-DIGIGO
-relationships: []
-
+relationships:
+  - type: based-on
+    target: INTL-FAIR-PRINCIPLES
+    source: fact
+    evidence: "Confirmed by reading the DSGO design report directly (docs.geostandaarden.nl/dsgo/DSGO/, 2026-12-09): its principles split into public values and data principles ('FAIR dataprincipes', section 5), and 'De dataprincipes in dit rapport zijn beschreven aan de hand van de FAIR-kernbegrippen vindbaar, toegankelijk, uitwisselbaar en herbruikbaar'."
+    confidence: high
+    valid_from: null
+    valid_until: null
 sources:
   - title: "Wat is het Digitaal Stelsel Gebouwde Omgeving — DSGO v1.1 (confirmed genuinely dead — HTTP 404)"
     url: "https://afsprakenstelseldsgo.atlassian.net/wiki/spaces/DSGO/pages/316967452/Wat+is+het+Digitaal+Stelsel+Gebouwde+Omgeving"

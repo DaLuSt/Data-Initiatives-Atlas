@@ -40,10 +40,18 @@ domains:
   - DOMAIN-RESEARCH
 organisations: []
 related_entities:
+  - INTL-FAIR-PRINCIPLES
   - DE
   - EU-EOSC
   - NL-SURF
 relationships:
+  - type: implements
+    target: INTL-FAIR-PRINCIPLES
+    source: fact
+    evidence: "Confirmed by reading the NFDI's own Association page directly (nfdi.de, 2026-12-09): 'Relevant data should be made available in accordance with the FAIR principles (Findable, Accessible, Interoperable and Reusable)', and the strategy item 'Enabling comprehensive implementation of the FAIR principles' (a portfolio of metadata standards 'for a comprehensive implementation of the FAIR principles in the consortia')."
+    confidence: high
+    valid_from: null
+    valid_until: null
   - type: related-to
     target: DE
     source: fact

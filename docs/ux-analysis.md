@@ -164,8 +164,9 @@ nothing marked it as one, so the site could not use it.
   translation could be read** (the earlier estimate of about 38 came from a
   word-list heuristic and was not recomputed; see `discovery/unresolved.md` row
   #233 for what was tried). A translation by a session would be a guess presented as
-  a name, so they are left. This also stays separate from row #9 (a
-  multilingual `name`), which is open.
+  a name, so they are left. This was separate from row #9 (a
+  multilingual `name`), which was settled on 2026-12-04 (roadmap #506): no
+  per-language field; the other official names go in `alternative_names`.
 - A side effect: a graph can now mix English and original names (a node
   without `name_en` keeps its official title), which is why the control exists.
 

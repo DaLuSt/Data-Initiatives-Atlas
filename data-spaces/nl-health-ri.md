@@ -31,11 +31,19 @@ domains:
   - DOMAIN-RESEARCH
 organisations: []
 related_entities:
+  - INTL-FAIR-PRINCIPLES
   - NL
   - NL-NICTIZ
   - EU-EHDS
   - NL-HDAB-NL
 relationships:
+  - type: references
+    target: INTL-FAIR-PRINCIPLES
+    source: fact
+    evidence: "Read directly on health-ri.nl's regional-nodes page (2026-12-09): each of the eight nodes has an 'Expertise area: FAIR Data Implementatie', and the site has a 'FAIR Data' expertise section. Medium: a named expertise area, not a stated adoption of the principles."
+    confidence: medium
+    valid_from: null
+    valid_until: null
   - type: applies-in
     target: NL
     source: fact

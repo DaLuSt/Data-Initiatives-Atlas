@@ -33,10 +33,18 @@ domains:
   - DOMAIN-GOVERNMENT
 organisations: []
 related_entities:
+  - INTL-FAIR-PRINCIPLES
   - NL-NWO
   - NL-CBS
   - NL-DANS
 relationships:
+  - type: references
+    target: INTL-FAIR-PRINCIPLES
+    source: fact
+    evidence: "Read directly on odissei-data.nl's About page (2026-12-09): ODISSEI lists 'ODISSEI FAIR support' among its research-support services. Medium: a named service, not a stated adoption of the principles."
+    confidence: medium
+    valid_from: null
+    valid_until: null
   - type: related-to
     target: NL
     source: fact
