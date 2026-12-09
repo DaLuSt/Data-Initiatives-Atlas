@@ -1423,6 +1423,92 @@ if (runs('rest')) {
   } catch (e) { crash('faint connection lines', e); }
 }
 
+// ──────────────── emulated manual checks (roadmap #497, 2026-12-09) ────────────────
+// Focus order and focus return (2.4.3), the closed filter drawer out of the tab order (2.4.3,
+// 2.4.7), sort state for screen readers, the status line clear of the graph controls, and the
+// forced-colours styles that keep entity buttons and the Compare legend distinguishable.
+if (runs('rest')) {
+  var { ctx, page, errors } = await newPage({ width: 1440, height: 900 });
+  try {
+    await page.goto(BASE + '/index.html', { waitUntil: 'networkidle' });
+    await page.waitForFunction(() => document.getElementById('loading').hidden, null, { timeout: 20000 });
+    await page.keyboard.press('Escape');
+    await page.focus('#search');
+    await page.keyboard.type('nora');
+    await page.waitForTimeout(400);
+    await page.keyboard.press('ArrowDown');
+    await page.keyboard.press('Enter');
+    await page.waitForTimeout(500);
+    let f = await page.evaluate(() => document.activeElement.id);
+    check('focus: a search pick moves focus to the detail heading', f === 'detail-title', f);
+    await page.keyboard.press('Escape');
+    await page.waitForTimeout(300);
+    f = await page.evaluate(() => document.activeElement.id);
+    check('focus: Escape on the detail panel returns focus to search', f === 'search', f);
+
+    await page.goto(BASE + '/index.html#view=list&country=NL', { waitUntil: 'networkidle' });
+    await page.waitForTimeout(500);
+    const sort = await page.evaluate(() => document.querySelector('.sortbtn[data-sort="label"]').closest('th').getAttribute('aria-sort'));
+    check('list: the sorted column carries aria-sort', sort === 'ascending', String(sort));
+    await page.focus('#list-body .namebtn');
+    await page.keyboard.press('Enter');
+    await page.waitForTimeout(500);
+    f = await page.evaluate(() => document.activeElement.id);
+    check('focus: opening a list row moves focus to the detail heading', f === 'detail-title', f);
+    await page.focus('#detail-close');
+    await page.keyboard.press('Enter');
+    await page.waitForTimeout(300);
+    f = await page.evaluate(() => document.activeElement.id);
+    check('focus: closing by keyboard returns focus to the List button', f === 'view-list', f);
+
+    await page.goto(BASE + '/index.html#NL-NORA', { waitUntil: 'networkidle' });
+    await page.waitForTimeout(600);
+    const ov = await page.evaluate(() => {
+      const s = document.getElementById('stage-status').getBoundingClientRect();
+      return [...document.querySelectorAll('.stage-controls button')].filter(x => x.offsetParent).filter(x => {
+        const r = x.getBoundingClientRect();
+        return !(r.right <= s.left || r.left >= s.right || r.bottom <= s.top || r.top >= s.bottom);
+      }).map(x => x.textContent.trim());
+    });
+    check('layout: the status line does not run under the graph controls', ov.length === 0, ov.join(','));
+    if (errors.length) check('no console errors (focus checks)', false, errors.join(' | '));
+  } catch (e) { crash('focus checks', e); }
+  await ctx.close();
+
+  var { ctx, page, errors } = await newPage({ width: 390, height: 844 });
+  try {
+    await page.goto(BASE + '/index.html#view=list', { waitUntil: 'networkidle' });
+    await page.waitForTimeout(500);
+    const vis = () => page.evaluate(() => getComputedStyle(document.getElementById('sidebar')).visibility);
+    check('phone: the closed filter drawer is hidden from the tab order', (await vis()) === 'hidden', await vis());
+    await page.focus('#filters-toggle');
+    await page.keyboard.press('Enter');
+    await page.waitForTimeout(300);
+    const inside = await page.evaluate(() => !!document.activeElement.closest('#sidebar'));
+    check('phone: opening the drawer moves focus into it', inside && (await vis()) === 'visible');
+    await page.keyboard.press('Escape');
+    await page.waitForTimeout(300);
+    const back = await page.evaluate(() => document.activeElement.id);
+    check('phone: Escape closes the drawer and returns focus to Filters', (await vis()) === 'hidden' && back === 'filters-toggle', back);
+  } catch (e) { crash('drawer focus', e); }
+  await ctx.close();
+
+  const fctx = await browser.newContext({ viewport: { width: 1366, height: 800 }, forcedColors: 'active' });
+  try {
+    const fp = await fctx.newPage();
+    await fp.goto(BASE + '/index.html#view=compare', { waitUntil: 'networkidle' });
+    await fp.waitForTimeout(500);
+    const r = await fp.evaluate(() => {
+      const k = c => { const s = getComputedStyle(document.querySelector('.cell-key.' + c)); return s.borderTopStyle + ' ' + s.borderTopWidth; };
+      return { impl: k('is-implemented'), app: k('is-applies'), none: k('is-none'),
+        btn: getComputedStyle(document.querySelector('.namebtn')).textDecorationLine };
+    });
+    check('forced colours: the three Compare keys differ', new Set([r.impl, r.app, r.none]).size === 3, JSON.stringify(r));
+    check('forced colours: entity buttons are underlined', r.btn.includes('underline'), r.btn);
+  } catch (e) { crash('forced colours', e); }
+  await fctx.close();
+}
+
 // ──────────────── hover card (roadmap #640) ────────────────
 // The core information of an entity where the pointer rests or keyboard focus sits: in the
 // graph, the List view and the Compare matrix. WCAG 2.2 1.4.13: Escape dismisses it, the pointer

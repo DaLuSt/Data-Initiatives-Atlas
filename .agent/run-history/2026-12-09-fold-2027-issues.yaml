@@ -2,5 +2,5 @@ date: "2026-12-09"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   Owner's decisions of 2026-12-09: the quarterly re-check issues #502-#505 are folded into discovery/unresolved.md (rows 90, 91, 117, 154 and new rows 294 Swiss e-ID Act and 295 Polish Tribunal case K 19/26 carry "Open — waiting on event; next check 2027-03", with a new convention note); data-space rows 43, 66, 120, 124, 125 are Settled with a recorded negative, closing #500; #511, #539 and #473 close with their remainders in existing rows. docs/roadmap.md updated.
-prs: []
-outcome: in-progress
+prs: [1046]
+outcome: merged

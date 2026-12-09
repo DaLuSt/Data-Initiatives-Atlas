@@ -50,6 +50,8 @@
     anchor: new Set()
   };
   var listSort = { key: "label", dir: 1 };
+  /** Where keyboard focus goes back to when the detail panel closes (WCAG 2.4.3). */
+  var detailOpener = null;
   // grouped | force. Session-only on purpose: the page stores nothing between
   // visits (see SECURITY.md), so this is deliberately not persisted.
   var layoutMode = "grouped";
@@ -524,13 +526,22 @@
     $("list-csv").addEventListener("click", downloadListCsv);
 
     wireCardButtons();
-    $("detail-close").addEventListener("click", closeDetail);
+    $("detail-close").addEventListener("click", function () {
+      closeDetail(this.matches(":focus-visible"));
+    });
     $("detail-expand").addEventListener("click", function () {
       setDetailExpanded(!$("detail").classList.contains("is-expanded"));
     });
     $("filters-toggle").addEventListener("click", function () {
       var open = $("sidebar").classList.toggle("is-open");
       this.setAttribute("aria-expanded", String(open));
+      // An opened drawer takes focus, so the next Tab is inside it.
+      if (open) {
+        var first = Array.prototype.find.call(
+          $("sidebar").querySelectorAll("button, input, select, summary, a[href]"),
+          function (el) { return el.offsetParent !== null && !el.disabled; });
+        if (first) first.focus();
+      }
     });
 
     wireSearch();
@@ -573,7 +584,15 @@
         if (cardVisible()) { hideCardNow(); return; }
         if ($("suggestions").hidden === false) { hideSuggestions(); return; }
         if (!$("start").hidden) { showStart(false); return; }
-        if (!$("detail").hidden) closeDetail();
+        // The filter drawer at narrow widths: close it and hand focus back to
+        // the button that opened it.
+        if ($("sidebar").classList.contains("is-open") && $("filters-toggle").offsetParent !== null) {
+          $("sidebar").classList.remove("is-open");
+          $("filters-toggle").setAttribute("aria-expanded", "false");
+          $("filters-toggle").focus();
+          return;
+        }
+        if (!$("detail").hidden) closeDetail(true);
       }
       if (ev.key === "/" && document.activeElement !== $("search")) {
         ev.preventDefault(); $("search").focus();
@@ -787,6 +806,11 @@
   var CARD_DELAY = 350, CARD_LEAVE = 250;
   var cardEl = null, cardBody = null, cardShowTimer = null, cardHideTimer = null;
 
+  /** Graph moves are instant when the system asks for reduced motion (WCAG 2.3.3). */
+  function moveMs(ms) {
+    return window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : ms;
+  }
+
   function canHover() {
     return !!(window.matchMedia && window.matchMedia("(hover: hover) and (pointer: fine)").matches);
   }
@@ -927,7 +951,7 @@
     hideCardNow();
     if (node.length) {
       cy.animate({ center: { eles: node }, zoom: Math.max(cy.zoom(), 0.9) }, {
-        duration: 150,
+        duration: moveMs(150),
         // Keyboard focus gets the card too, once the node has settled in view.
         complete: function () { if (focusId === id && kbActive) showCardNow(id, nodeRect(node)); }
       });
@@ -1647,13 +1671,13 @@
       refresh();
       if (view !== "explorer" && !fromGraph && cy.getElementById(id).length) {
         cy.animate({ center: { eles: cy.getElementById(id) }, zoom: Math.max(cy.zoom(), 0.9) },
-          { duration: 250 });
+          { duration: moveMs(250) });
       }
     } else if (cy && cy.getElementById(id).length) {
       highlight(id);
       if (!fromGraph) {
         cy.animate({ center: { eles: cy.getElementById(id) }, zoom: Math.max(cy.zoom(), 0.9) },
-          { duration: 250 });
+          { duration: moveMs(250) });
       }
     }
     showDetail(id);
@@ -1687,9 +1711,33 @@
     }
   }
 
-  function closeDetail() {
+  /** Opening an entity moves focus to the panel's heading, so a keyboard user
+   *  does not have to Tab past every filter to read it (WCAG 2.4.3). */
+  function focusDetailTitle() {
+    var t = $("detail-title");
+    if (!t) return;
+    t.setAttribute("tabindex", "-1");
+    t.focus();
+  }
+
+  /** `byKeyboard`: Escape, or the close button pressed from the keyboard. Only
+   *  then does focus move; a tap on the canvas must not pull it to the search
+   *  field (on a phone that would open the on-screen keyboard). */
+  function closeDetail(byKeyboard) {
     setDetailExpanded(false);
+    var hadFocus = byKeyboard === true && ($("detail").contains(document.activeElement) ||
+      document.activeElement === document.body);
     $("detail").hidden = true;
+    // Hand focus back to what opened the panel, or to the visible view.
+    if (hadFocus) {
+      var back = detailOpener && detailOpener.isConnected && detailOpener.offsetParent !== null
+        ? detailOpener : document.querySelector("main:not([hidden])");
+      if (back) {
+        if (back.tagName === "MAIN" && !back.hasAttribute("tabindex")) back.setAttribute("tabindex", "-1");
+        back.focus();
+      }
+    }
+    detailOpener = null;
     if (cy) {
       cy.elements().removeClass("dim hl focus");
       // The canvas just got wider; use it.
@@ -1825,7 +1873,7 @@
     $("detail").hidden = false;
 
     $("detail-body").querySelectorAll("[data-goto]").forEach(function (b) {
-      b.addEventListener("click", function () { selectEntity(b.dataset.goto, false); });
+      b.addEventListener("click", function () { selectEntity(b.dataset.goto, false); focusDetailTitle(); });
     });
   }
 
@@ -1867,7 +1915,7 @@
     $("detail-body").innerHTML = h.join("");
     $("detail").hidden = false;
     $("detail-body").querySelectorAll("[data-goto]").forEach(function (b) {
-      b.addEventListener("click", function () { selectEntity(b.dataset.goto, false); });
+      b.addEventListener("click", function () { selectEntity(b.dataset.goto, false); focusDetailTitle(); });
     });
 
     cy.batch(function () {
@@ -2109,6 +2157,8 @@
     hideSuggestions();
     if (view === "list" || view === "compare") setView("explorer");
     selectEntity(id, false);
+    detailOpener = $("search");
+    focusDetailTitle();
   }
 
   // ── views ────────────────────────────────────────────────────────────
@@ -2207,6 +2257,12 @@
 
   function renderList() {
     var q = $("search").value;
+    // Screen readers announce which column the list is sorted by, and which way.
+    document.querySelectorAll(".sortbtn").forEach(function (b) {
+      var th = b.closest("th");
+      if (th) th.setAttribute("aria-sort", b.dataset.sort === listSort.key
+        ? (listSort.dir > 0 ? "ascending" : "descending") : "none");
+    });
     var rows = listRows();
     $("list-count").textContent = rows.length.toLocaleString() + " of " +
       G.stats.entities.toLocaleString() + " entities" +
@@ -2228,8 +2284,10 @@
 
     $("list-body").querySelectorAll("[data-goto]").forEach(function (b) {
       b.addEventListener("click", function () {
+        detailOpener = $("view-list");
         setView("explorer");
         selectEntity(b.dataset.goto, false);
+        focusDetailTitle();
       });
     });
   }
@@ -2461,8 +2519,10 @@
 
     $("compare-body").querySelectorAll("[data-goto]").forEach(function (b) {
       b.addEventListener("click", function () {
+        detailOpener = $("view-compare");
         setView("explorer");
         selectEntity(b.dataset.goto, false);
+        focusDetailTitle();
       });
     });
   }

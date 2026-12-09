@@ -318,7 +318,9 @@ a:hover { text-decoration: none; }
   font-size: .76rem; color: var(--text-dim);
   background: color-mix(in srgb, var(--surface) 88%, transparent);
   padding: .25rem .5rem; border-radius: 5px; border: 1px solid var(--border);
-  max-width: calc(100% - 5rem);
+  /* Clear of the graph controls in the bottom-right corner, whose widest
+     button ("Re-layout") is about 6rem: the line used to run under it. */
+  max-width: calc(100% - 8rem);
 }
 
 .overview-note {
@@ -355,6 +357,10 @@ a:hover { text-decoration: none; }
   vertical-align: top;
 }
 .entity-table thead th { position: sticky; top: 0; background: var(--surface-2); z-index: 1; }
+/* Keep a focused control clear of the sticky header row and, in the matrix, of
+   the sticky first column when the browser scrolls it into view (WCAG 2.4.11). */
+.listview, .table-wrap { scroll-padding-top: 2.8rem; }
+.compare-inner .table-wrap { scroll-padding-left: 14rem; }
 .entity-table tbody tr:hover { background: var(--surface-2); }
 .entity-table code { font-size: .8rem; color: var(--text-dim); }
 .sortbtn {
@@ -525,10 +531,16 @@ a:hover { text-decoration: none; }
     position: absolute; z-index: 30; inset: 0 auto 0 0;
     width: min(85vw, 20rem); flex-basis: auto;
     box-shadow: 4px 0 24px rgba(0,0,0,.28);
-    transform: translateX(-102%); transition: transform .18s ease;
+    transform: translateX(-102%);
+    /* Hidden, not only moved: a closed drawer's controls must leave the tab
+       order and the accessibility tree (WCAG 2.4.3, 2.4.7), or a keyboard user
+       tabs through some 270 controls that are off screen. The visibility change
+       waits for the slide-out to finish. */
+    visibility: hidden;
+    transition: transform .18s ease, visibility 0s linear .18s;
   }
-  .sidebar.is-open { transform: none; }
-  @media (prefers-reduced-motion: reduce) { .sidebar { transition: none; } }
+  .sidebar.is-open { transform: none; visibility: visible; transition: transform .18s ease, visibility 0s; }
+  @media (prefers-reduced-motion: reduce) { .sidebar, .sidebar.is-open { transition: none; } }
 
   .detail {
     flex: 0 0 auto; width: auto; max-height: 40%;
@@ -589,3 +601,16 @@ a:hover { text-decoration: none; }
 .hovercard .chips { margin: .45rem 0; }
 .hovercard .hc-desc { margin: 0 0 .45rem; }
 .hovercard .hc-meta { color: var(--text-dim); font-size: .76rem; }
+
+/* ───────────────────────── forced colours (Windows High Contrast) ───────────────────────── */
+/* Looked at in Chromium's emulation on 2026-12-09 (roadmap #497). Two things were lost when the
+   system replaces the page's colours: the entity buttons that are styled as links read as plain
+   text, and the Compare legend's three colour keys became the same empty box. */
+@media (forced-colors: active) {
+  .namebtn, .rel-target { color: LinkText; text-decoration: underline; }
+  .cell-key.is-implemented { border: 3px solid CanvasText; }
+  .cell-key.is-applies     { border: 1px dashed CanvasText; }
+  .cell-key.is-none        { border: 1px dotted GrayText; }
+  .matrix td.is-implemented { outline: 3px solid CanvasText; outline-offset: -3px; }
+  .matrix td.is-applies     { outline: 1px dashed CanvasText; outline-offset: -3px; }
+}

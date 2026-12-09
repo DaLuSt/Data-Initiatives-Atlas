@@ -120,7 +120,7 @@ Part of #500 (what `country` means) and of #508 (the Country filter, the overvie
 |---|---|---|---|
 | **2026.11** | #446 English names for the last records; #459 UK gaps | #578 renew the LinkedIn token |  |
 | **2026.12** | | | |
-| **2027.01** | #470 countries, group 1 | #497 manual accessibility checks |  |
+| **2027.01** | #470 countries, group 1 |  |  |
 | **2027.02** | #535 Germany's § 91a question | #452 test with real visitors and devices |  |
 | **2027.03** | regions: #545 S America; #472 countries, group 3; #460 coverage gaps; #501 standards bodies |  |  |
 | **2027.04** | regions: #546 C America and #547 Caribbean; countries, group 4 (#473 closed 2026-12-09) |  | #506 multilingual names |
@@ -143,8 +143,8 @@ core instruments the Atlas lacks (leads in `discovery/research-queue.md`); #772 
 
 **Done ahead of schedule on 2026-12-04:** #457 (vocabulary decisions: `subject-to`, schema 1.2.0; partial
 implementation and infringement stages declined), #513 (no schema 2.0 for now, `metadata/versioning.md`) and #512
-(the JSON-LD export, `site/atlas.jsonld`, #1006). #497's automated pass now runs in CI (#1005); its manual checks
-stay in 2027.01. #511 has the World Bank Group, the ADB and the EIB; the other banks wait on a readable data
+(the JSON-LD export, `site/atlas.jsonld`, #1006). #497's automated pass now runs in CI (#1005); its emulated manual checks
+were done on 2026-12-09 (below). #511 has the World Bank Group, the ADB and the EIB; the other banks wait on a readable data
 programme.
 
 **Closed ahead of schedule on 2026-12-09 (owner's decisions):**
@@ -153,8 +153,9 @@ programme.
 - #511 (UN system and development banks): the scope rule is in `metadata/ontology.md` §6; the IMF, the AfDB and the IDB answer 403 (row #168).
 - #539 (the regional layer): every sub-region has had a pass; what could not be read is in rows #244 to #279.
 - #473 (country group 4): only the DPRK is left, and #451 tracks it.
+- #497 (accessibility audit): the manual checks a browser can emulate were run and their eight findings fixed (`docs/accessibility-audit-2026-12.md`); a real screen reader, Firefox and Safari moved to #452.
 
-**Dependencies worth knowing.** The manual accessibility checks (#497) update `ACCESSIBILITY.md`. The world map layout was
+**Dependencies worth knowing.** The sessions with people and a screen reader (#452) update `ACCESSIBILITY.md`. The world map layout was
 removed on 2026-11-28 (#645 closed, the owner's call). The regional layer (#539) needs the owner's
 answer on whether regions are blocs only (the recommendation) before #540 starts; #511 (UN system) holds the UN
 regional commissions. #578 (the LinkedIn token) needs the owner.
