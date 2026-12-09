@@ -2,6 +2,7 @@
 id: PL-AW
 type: organisation
 name: Agencja Wywiadu
+name_en: "Foreign Intelligence Agency"
 alternative_names:
   - AW
   - Foreign Intelligence Agency
@@ -45,6 +46,10 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "Foreign Intelligence Agency (English home page)"
+    url: "https://aw.gov.pl/en/"
+    publisher: "Agencja Wywiadu"
+    accessed: "2026-12-09"
   - title: "Ramy prawne"
     url: "https://aw.gov.pl/pl/o-nas/ramy-prawne/167,Ramy-prawne.html"
     publisher: "Agencja Wywiadu (AW)"

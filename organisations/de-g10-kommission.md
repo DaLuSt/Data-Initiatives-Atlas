@@ -2,7 +2,9 @@
 id: DE-G10-KOMMISSION
 type: organisation
 name: G10-Kommission
+name_en: "G 10 Commission"
 alternative_names:
+  - "G 10 Commission"
   - G 10-Kommission
 description: >
   Independent German body that decides on the legality and necessity of
@@ -67,6 +69,10 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "Bodies exercising scrutiny — German Bundestag"
+    url: "https://www.bundestag.de/en/committees/bodies/scrutiny"
+    publisher: "German Bundestag"
+    accessed: "2026-12-09"
   - title: "G 10 — Gesetz zur Beschränkung des Brief-, Post- und Fernmeldegeheimnisses (§ 15)"
     url: "https://bundestag.github.io/gesetze/g/g10_2001/"
     publisher: "Deutscher Bundestag (community-maintained statute mirror)"

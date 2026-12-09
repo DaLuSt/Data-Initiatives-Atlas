@@ -2,6 +2,7 @@
 id: DK-KLIMADATASTYRELSEN
 type: organisation
 name: Klimadatastyrelsen
+name_en: "Danish Agency for Climate Data"
 alternative_names:
   - Agency for Climate Data
   - Danish Agency for Climate Data
@@ -56,6 +57,10 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "About DMI, Maps and Basic Data"
+    url: "https://eng.klimadatastyrelsen.dk/about-us"
+    publisher: "Klimadatastyrelsen"
+    accessed: "2026-12-09"
   - title: "Om Klimadatastyrelsen"
     url: "https://klimadatastyrelsen.dk/om-klimadatastyrelsen/om-os"
     publisher: "Klimadatastyrelsen"
