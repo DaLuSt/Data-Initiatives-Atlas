@@ -2,5 +2,5 @@ date: "2026-12-09"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   SO-DPA-ACT read in full from the Somalia Data Protection Authority's English text of Law No. 005 of 2023 (dpa.gov.so/forms/data-protection-act-2023.pdf, found through the site's script): structure, Article 6 (the Authority, independent agency), Articles 30-35, Article 43 (in force on adoption, promulgation and publication, no date); coverage low to medium; SO-DPAUTH's governed-by edge confirmed from Article 6 (high); an article-numbering difference with the Authority's home page recorded.
-prs: []
-outcome: in-progress
+prs: [1061]
+outcome: merged

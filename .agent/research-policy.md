@@ -65,3 +65,13 @@ fit to add at all.
   `discovery/unresolved.md` #220, #222, #223 and #225. A failure on one form of a
   URL is not proof of a block, and a success on one page does not make the whole
   host reachable.
+- **A scan is not a block: read it with OCR (2026-12-09).** In the cloud sandbox,
+  `apt-get install -y tesseract-ocr tesseract-ocr-fra` works (add `-spa`, `-por`,
+  `-ara` etc. as needed); then `pdftoppm -r 200 -gray file.pdf p` and
+  `tesseract p-01.pgm out -l eng` (or `fra`) per page. This read the Malabo
+  Convention's 37-page English scan and Mauritania's 42-page telecom law in full.
+  Say in the entity that the text was read by OCR, quote sparingly (an OCR word
+  can be wrong), and check any claim you rely on against the page image if the
+  OCR text is unclear. Also look inside a script-built site's JavaScript bundle
+  for document links: `dpa.gov.so`'s English text of Somalia's Data Protection
+  Act was found that way, linked from the app's code but not from any HTML page.
