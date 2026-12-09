@@ -14,6 +14,7 @@ Anchor entity: [[AE]]
 
 ## Legislation
 
+- [[AE-DECREE-LAW-46-2021]] — Federal Decree by Law No. 46 of 2021 on Electronic Transactions and Trust Services _(added 2026-12-09)_
 - [[AE-PDPL-45-2021]]
 - [[AE-DECREE-LAW-44-2021]]
 - [[AE-TELECOM-LAW-3-2003]]
