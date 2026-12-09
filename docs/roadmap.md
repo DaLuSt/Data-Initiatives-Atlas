@@ -133,7 +133,7 @@ Part of #500 (what `country` means) and of #508 (the Country filter, the overvie
 | **2027.11** | regions: #560 Micronesia and #561 Polynesia; #480 countries, group 11 |  |  |
 | **2027.12** | #481 countries, group 12 |  |  |
 | **2028.01** | #482 countries, group 13 |  |  |
-| **2028.02** | #483 countries, group 14; #451 the country groups (umbrella) |  |  |
+| **2028.02** | #483 countries, group 14 |  |  |
 
 **Added by the repository scan of 2026-11-13, not yet scheduled (no milestone):** #767 Wikipedia citations; #768
 summarised reads; #769 country index pages and a check for them; #770 national laws with no body attached; #771 EU
@@ -153,6 +153,7 @@ programme.
 - #511 (UN system and development banks): the scope rule is in `metadata/ontology.md` §6; the IMF, the AfDB and the IDB answer 403 (row #168).
 - #539 (the regional layer): every sub-region has had a pass; what could not be read is in rows #244 to #279.
 - #473 (country group 4): only the DPRK is left, and #451 tracks it.
+- #451 (the country groups, umbrella): every UN member state has a verified anchor and all but the DPRK a first sourced entity; the DPRK waits on a readable source in row #239.
 - #497 (accessibility audit): the manual checks a browser can emulate were run and their eight findings fixed (`docs/accessibility-audit-2026-12.md`); a real screen reader, Firefox and Safari moved to #452.
 
 **Dependencies worth knowing.** The sessions with people and a screen reader (#452) update `ACCESSIBILITY.md`. The world map layout was
