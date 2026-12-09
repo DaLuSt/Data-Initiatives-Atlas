@@ -21,7 +21,7 @@ coverage: low
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-10-23"
+last_verified: "2026-12-09"
 previous_version: null
 successor: null
 
@@ -42,6 +42,10 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "2017 Leaders' Declaration (Da Nang Declaration), 11 November 2017"
+    url: "https://www.apec.org/meeting-papers/leaders-declarations/2017/2017_aelm"
+    publisher: "Asia-Pacific Economic Cooperation"
+    accessed: "2026-12-09"
   - title: "Digital Economy Steering Group"
     url: "https://www.apec.org/groups/committee-on-trade-and-investment/digital-economy-steering-group"
     publisher: "Asia-Pacific Economic Cooperation"
@@ -55,6 +59,14 @@ sources:
 ## What the page says
 
 "The Roadmap is a framework that provides guidance on key areas and actions to facilitate technological and policy exchanges among member economies and to promote innovative, inclusive and sustainable growth, as well as to bridge the digital divide in the APEC region." Eleven focus areas, including "Facilitating the free flow of information and data for the development of the internet and digital economy, while respecting applicable domestic laws and regulations" and "Enhancing trust and security in the use of information and communication technologies (ICTs)".
+
+## Adopted by November 2017 (read 2026-12-09)
+
+The 25th APEC Economic Leaders' Meeting, in its Da Nang Declaration of **11 November 2017** (read directly on
+apec.org): "We welcome the adoption of the APEC Internet and Digital Economy Roadmap and the APEC Framework on
+Cross-border E-commerce Facilitation." The Roadmap was therefore adopted no later than that day; the Declaration does
+not say by which body or on which day, so `start_date` stays empty. The Roadmap's own text is still unread (the
+publication URLs tried on apec.org return 404).
 
 ## Relationships
 
