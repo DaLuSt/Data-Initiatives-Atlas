@@ -6,5 +6,5 @@ summary: >
   implements the UN Personal Data Protection and Privacy Principles. WHO's and
   UNESCO's pages show only website privacy notices; UNDP, UNHCR (through its web
   archive) and the OECD were not read (blocked or refused); lead C12 updated.
-prs: []
-outcome: in-progress
+prs: [1040]
+outcome: merged
