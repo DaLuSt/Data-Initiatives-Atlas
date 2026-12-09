@@ -76,5 +76,6 @@ were checked by the scripts of this pass. Both shards passed with axe required (
 ### What is still not done
 
 A real screen reader (NVDA, JAWS, VoiceOver, TalkBack), Firefox and Safari, Windows High Contrast itself, and
-people using the site by keyboard who do not know it. These are in roadmap #452 (sessions with real visitors
-and devices).
+people using the site by keyboard who do not know it. Roadmap #452 (sessions with real visitors and devices) was
+closed by the maintainer on 2026-12-09: several people have used the site on different platforms and said it
+works, and they report problems as they find them. None of these checks was recorded as such.

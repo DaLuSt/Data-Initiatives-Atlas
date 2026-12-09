@@ -121,7 +121,7 @@ Part of #500 (what `country` means) and of #508 (the Country filter, the overvie
 | **2026.11** | #446 English names for the last records; #459 UK gaps | #578 renew the LinkedIn token |  |
 | **2026.12** | | | |
 | **2027.01** | #470 countries, group 1 |  |  |
-| **2027.02** | #535 Germany's § 91a question | #452 test with real visitors and devices |  |
+| **2027.02** | #535 Germany's § 91a question |  |  |
 | **2027.03** | regions: #545 S America; #472 countries, group 3; #460 coverage gaps; #501 standards bodies |  |  |
 | **2027.04** | regions: #546 C America and #547 Caribbean; countries, group 4 (#473 closed 2026-12-09) |  | #506 multilingual names |
 | **2027.05** | regions: #548 N Africa and #549 W Africa; #474 countries, group 5 |  |  |
@@ -155,8 +155,9 @@ programme.
 - #473 (country group 4): only the DPRK is left, and #451 tracks it.
 - #451 (the country groups, umbrella): every UN member state has a verified anchor and all but the DPRK a first sourced entity; the DPRK waits on a readable source in row #239.
 - #497 (accessibility audit): the manual checks a browser can emulate were run and their eight findings fixed (`docs/accessibility-audit-2026-12.md`); a real screen reader, Firefox and Safari moved to #452.
+- #452 (real visitors and devices): closed by the owner; several people have used the site on different platforms and said it works, and they report problems as they find them. No structured sessions were held.
 
-**Dependencies worth knowing.** The sessions with people and a screen reader (#452) update `ACCESSIBILITY.md`. The world map layout was
+**Dependencies worth knowing.** Problems reported by visitors update `ACCESSIBILITY.md`. The world map layout was
 removed on 2026-11-28 (#645 closed, the owner's call). The regional layer (#539) needs the owner's
 answer on whether regions are blocs only (the recommendation) before #540 starts; #511 (UN system) holds the UN
 regional commissions. #578 (the LinkedIn token) needs the owner.

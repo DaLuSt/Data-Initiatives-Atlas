@@ -17,8 +17,12 @@ developer's review, but not a full audit against WCAG and no testing with
 disabled users (see "What has been checked"). Until that has happened, treat
 this page as a description of effort, not a guarantee. The audit is on the
 public roadmap: [issue #497](https://github.com/DaLuSt/Data-Initiatives-Atlas/issues/497)
-did everything a browser can emulate (closed 2026-12-09); a real screen reader and
-sessions with people are in [issue #452](https://github.com/DaLuSt/Data-Initiatives-Atlas/issues/452).
+did everything a browser can emulate (closed 2026-12-09). The item for sessions with
+real visitors ([issue #452](https://github.com/DaLuSt/Data-Initiatives-Atlas/issues/452)) was
+closed the same day by the maintainer: several people have used the site on different
+platforms and said it works, and they report problems as they find them. No structured
+sessions were held and no screen-reader test was recorded, so a report from you (below) is
+the way those gaps get found.
 
 The Atlas is an unfunded open-data project, so we cannot promise response
 times of the kind a funded service would. What we can promise is that a report
@@ -106,8 +110,11 @@ only third-party code (Cytoscape.js) from the same address.
   2,000 Tab stops in seven views and sizes, 200 % zoom, reduced motion, forced colours looked at in screenshots, and
   the accessibility tree read as a stand-in for a screen reader. It found eight problems, all fixed, most now held by
   the browser suite (details in [`docs/accessibility-audit-2026-12.md`](docs/accessibility-audit-2026-12.md)).
-- **Not done:** testing with NVDA, JAWS, VoiceOver or TalkBack; testing in Firefox or Safari; sessions with
-  disabled users. These need people and are in issue #452.
+- **Informal use, reported 2026-12-09:** several people have used the site on different platforms (which ones
+  was not recorded) and told the maintainer it works; they report problems as they find them.
+- **Not done:** a recorded test with NVDA, JAWS, VoiceOver or TalkBack; a recorded test in Firefox or Safari;
+  structured sessions with disabled users. No roadmap item is open for these since 2026-12-09; a barrier report
+  (below) puts one back.
 
 ## Known limitations
 
@@ -165,7 +172,7 @@ the label `accessibility`. We will say plainly when we cannot fix something.
 ## How this page is kept honest
 
 Each statement above is something that was checked or read in the code on the
-date given. The emulated audit (issue #497) is done; when the sessions with people
-and a screen reader (issue #452) have happened, this page will be rewritten from
-their findings: what passes, what fails, and the date. Changes to the site that
+date given. The emulated audit (issue #497) is done; when a screen reader, another
+browser or a visitor turns up a problem, this page is updated with it: what fails,
+what was fixed, and the date. Changes to the site that
 affect accessibility should update this file in the same pull request.
