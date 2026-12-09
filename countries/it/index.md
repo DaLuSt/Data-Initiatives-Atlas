@@ -15,6 +15,7 @@ Anchor entity: [[IT]]
 ## Organisations
 
 - [[IT-AGID]] — Agenzia per l'Italia Digitale
+- [[IT-COGIS]] — Commissione per la garanzia della qualità dell'informazione statistica _(added 2026-12-09)_
 - [[IT-GARANTE]] — Garante per la protezione dei dati personali
 - [[IT-ISTAT]] — Istituto nazionale di statistica
 
