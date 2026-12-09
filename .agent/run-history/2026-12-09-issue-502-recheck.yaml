@@ -2,5 +2,5 @@ date: "2026-12-09"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   Roadmap #502 re-checks and #451/#473 note. PL-KSC: the President's request is Constitutional Tribunal case K 19/26 (received 21 July 2026, pending on 9 December 2026), read on the Tribunal's own register with the 46-page request; it challenges only the high-risk-supplier procedure (Arts 67b, 67c, 67e, 67g and Art. 2 pts 11k-11m), so status stays active. CH-BGEID: Fedlex SPARQL shows no AS publication or SR number; still adopted. Row 239: the DPRK's 2021 VNR blocked on every host tried (hlpf.un.org 403, digitallibrary.un.org challenge, Planipolis bot check).
-prs: []
-outcome: in-progress
+prs: [1042]
+outcome: merged
