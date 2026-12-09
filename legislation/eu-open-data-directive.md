@@ -32,6 +32,7 @@ domains:
   - DOMAIN-GOVERNMENT
 organisations: []
 related_entities:
+  - INTL-FAIR-PRINCIPLES
   - EU-PSI-DIRECTIVE
   - CZ
   - LU
@@ -47,6 +48,13 @@ related_entities:
   - BG-ZDOI
   - LV-IAL
 relationships:
+  - type: references
+    target: INTL-FAIR-PRINCIPLES
+    source: fact
+    evidence: "Confirmed by reading the Directive's text directly (Publications Office, CELEX 32019L1024, 2026-12-09): Article 10(1) requires Member States to adopt national open-access policies for publicly funded research data, 'following the principle of open by default and compatible with the FAIR principles'; recital 27 names 'the FAIR principle' too."
+    confidence: high
+    valid_from: null
+    valid_until: null
   - type: supersedes
     target: EU-PSI-DIRECTIVE
     source: fact

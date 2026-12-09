@@ -171,7 +171,7 @@ recorded declines (#229, #231, #232; #230 was closed on 2026-12-04 by adding the
 |---|---|
 | #43, #66, #120, #124, #125 | settled 2026-12-09 with a recorded negative when #500 closed (row #8, what `country` means, was decided earlier) |
 | #4, #70, #179, #216 to #220, #222 to #225 (blocked sources) | the items that were waiting on a page; #495 found what a runner can read (row #235 records it) |
-| #9 | #506 |
+| #9 | settled 2026-12-04 by #506 (no per-language name field; `metadata/metadata-schema.md`) |
 | #11 | declined by the owner on 2026-10-09; the row keeps the unranked instruments |
 | #12 | declined by the owner on 2026-12-04 (the `authentiek gegeven` status is told in a registry's text) |
 | #13, #44, #53, #54, #92, #93, #153, #154 | #457 (decided 2026-12-04; #44 declined and #92 closed that day) |

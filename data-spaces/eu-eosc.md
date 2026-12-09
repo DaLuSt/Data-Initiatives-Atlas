@@ -34,9 +34,17 @@ domains:
   - DOMAIN-RESEARCH
 organisations: []
 related_entities:
+  - INTL-FAIR-PRINCIPLES
   - EU-COMMON-DATA-SPACES
   - EU-EOSC-ASSOCIATION
 relationships:
+  - type: implements
+    target: INTL-FAIR-PRINCIPLES
+    source: fact
+    evidence: "Confirmed by reading the Commission's own EOSC page directly (research-and-innovation.ec.europa.eu, 2026-12-09): EOSC 'should enable interoperability of data ... in line with the FAIR (Findability, Accessibility, Interoperability, Reusability) data principles' and 'ultimately aims to contribute to a web of FAIR ... data and services for science in Europe'; the EOSC Association's About page (eosc.eu, read the same day) states the same ambition."
+    confidence: high
+    valid_from: null
+    valid_until: null
   - type: part-of
     target: EU-COMMON-DATA-SPACES
     source: fact
@@ -46,6 +54,14 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "European Open Science Cloud (EOSC)"
+    url: "https://research-and-innovation.ec.europa.eu/strategy/strategy-research-and-innovation/our-digital-future/open-science/european-open-science-cloud-eosc_en"
+    publisher: "European Commission, Directorate-General for Research and Innovation"
+    accessed: "2026-12-09"
+  - title: "EOSC — About"
+    url: "https://eosc.eu/eosc-about/"
+    publisher: "EOSC Association"
+    accessed: "2026-12-09"
   - title: "Norway — Tripartite collaboration"
     url: "https://eosc.eu/tripartite-collaboration/norway"
     publisher: "EOSC Association"

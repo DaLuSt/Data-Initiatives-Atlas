@@ -1,0 +1,6 @@
+date: "2026-12-09"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  New entity INTL-FAIR-PRINCIPLES (framework, from the 2016 Scientific Data article read in full) with eight sourced incoming edges: EU-OPEN-DATA-DIRECTIVE references (Art. 10(1)), EU-EOSC and DE-NFDI implement, NL-DSGO based-on, and four medium references (Green Deal data space, Health-RI, ODISSEI, Nordic-Baltic programme). C14 removed from candidates. Housekeeping: long cells of unresolved rows 120, 124, 168, 244 and 291 moved to area files; stale 'open' references to closed rows 9 and 13 corrected; validate_links now clean.
+prs: []
+outcome: in-progress

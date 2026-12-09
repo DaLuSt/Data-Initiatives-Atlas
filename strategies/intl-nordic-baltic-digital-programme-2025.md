@@ -33,6 +33,7 @@ domains:
 organisations:
   - INTL-MR-DIGITAL
 related_entities:
+  - INTL-FAIR-PRINCIPLES
   - INTL-MR-DIGITAL
   - INTL-NORDIC-COUNCIL-OF-MINISTERS
   - EU
@@ -45,6 +46,13 @@ related_entities:
   - LV
   - LT
 relationships:
+  - type: references
+    target: INTL-FAIR-PRINCIPLES
+    source: fact
+    evidence: "Read directly in the programme's PDF (pub.norden.org, politiknord2024-754, 2026-12-09): subgoal 1.1 may include 'pilots showcasing tools based on harmonized, interoperable, and shared data promoting Data-Driven Decision Making: Leveraging FAIR principles'. Medium: one sub-goal's wording."
+    confidence: medium
+    valid_from: null
+    valid_until: null
   - type: owned-by
     target: INTL-MR-DIGITAL
     source: fact
