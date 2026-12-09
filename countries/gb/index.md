@@ -54,6 +54,7 @@ Kingdom. See [[GB]].
 - [[GB-HDRUK]] — Health Data Research UK
 - [[GB-INFORMATION-COMMISSION]] — Information Commission
 - [[GB-IPT]] — Investigatory Powers Tribunal
+- [[GB-NDG]] — National Data Guardian for Health and Social Care _(added 2026-12-09)_
 
 ## Frameworks and strategies
 
@@ -70,6 +71,7 @@ Kingdom. See [[GB]].
 
 - [[GB-UK-GDPR]] — UK GDPR _(`derived-from` [[EU-GDPR]] — **assimilated
   law**, not a transposition)_
+- [[GB-NDG-ACT-2018]] — Health and Social Care (National Data Guardian) Act 2018 _(in force 1 April 2019; added 2026-12-09)_
 - [[GB-DPA-2018]] — Data Protection Act 2018 _(⚠ no legislation.gov.uk
   citation found)_
 - [[GB-DUAA]] — Data (Use and Access) Act 2025 _(amends **both** of the
