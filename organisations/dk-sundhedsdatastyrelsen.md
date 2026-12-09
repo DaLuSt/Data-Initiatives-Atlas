@@ -2,6 +2,7 @@
 id: DK-SUNDHEDSDATASTYRELSEN
 type: organisation
 name: Sundhedsdatastyrelsen
+name_en: "Danish Health Data Authority"
 alternative_names:
   - Danish Health Data Authority
 description: >
@@ -45,6 +46,10 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "The Danish Health Data Authority (English pages)"
+    url: "https://sundhedsdatastyrelsen.dk/da/english"
+    publisher: "Sundhedsdatastyrelsen"
+    accessed: "2026-12-09"
   - title: "About the Danish Health Data Authority"
     url: "https://english.sundhedsdatastyrelsen.dk/about-us"
     publisher: "Sundhedsdatastyrelsen — Danish Health Data Authority"

@@ -2,7 +2,9 @@
 id: DE-PKGR
 type: organisation
 name: Parlamentarisches Kontrollgremium
+name_en: "Parliamentary Oversight Panel"
 alternative_names:
+  - "Parliamentary Oversight Panel"
   - PKGr
 description: >
   Committee of the German Bundestag responsible for the parliamentary
@@ -65,6 +67,10 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "Bodies exercising scrutiny — German Bundestag"
+    url: "https://www.bundestag.de/en/committees/bodies/scrutiny"
+    publisher: "German Bundestag"
+    accessed: "2026-12-09"
   - title: "PKGrG — Gesetz über die parlamentarische Kontrolle nachrichtendienstlicher Tätigkeit des Bundes"
     url: "https://www.gesetze-im-internet.de/pkgrg/BJNR234610009.html"
     publisher: "Bundesministerium der Justiz / juris (Gesetze im Internet)"
