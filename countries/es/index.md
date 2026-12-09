@@ -95,6 +95,7 @@ Anchor entity: [[ES]]
 
 ## Strategy
 
+- [[ES-ESTRATEGIA-SALUD-DIGITAL-SNS]] — Estrategia de Salud Digital del SNS _(2021-2026; added 2026-12-09)_
 - [[ES-ESPANA-DIGITAL-2026]] — national digital roadmap
 
 ## Data spaces

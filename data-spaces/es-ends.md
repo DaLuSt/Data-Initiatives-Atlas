@@ -32,10 +32,18 @@ organisations:
   - ES-ODSNS
 
 related_entities:
+  - ES-ESTRATEGIA-SALUD-DIGITAL-SNS
   - ES
   - EU-EHDS
   - ES-ODSNS
 relationships:
+  - type: implements
+    target: ES-ESTRATEGIA-SALUD-DIGITAL-SNS
+    source: fact
+    evidence: "Read directly in the Estrategia de Salud Digital del SNS (sanidad.gob.es PDF, approved by the Interterritorial Council on 2 December 2021, read 2026-12-09): one of its aims is to 'adoptar políticas de gestión y gobierno de los datos que permitan disponer de una información interoperable y de calidad y crear un Espacio Nacional de Datos de Salud para la generación de conocimiento científico y la evaluación de los servicios'."
+    confidence: high
+    valid_from: null
+    valid_until: null
   - type: related-to
     target: EU-EHDS
     source: fact

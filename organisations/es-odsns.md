@@ -31,9 +31,17 @@ domains:
   - DOMAIN-GOVERNMENT
 organisations: []
 related_entities:
+  - ES-ESTRATEGIA-SALUD-DIGITAL-SNS
   - ES
   - ES-ENDS
 relationships:
+  - type: related-to
+    target: ES-ESTRATEGIA-SALUD-DIGITAL-SNS
+    source: fact
+    evidence: "Read directly in the Estrategia de Salud Digital del SNS (sanidad.gob.es PDF, 2 December 2021, read 2026-12-09): its risk table lists 'Constituir la Oficina del Dato del Ministerio de Sanidad' as a preventive measure. Medium: the strategy plans a data office; no page read says the Office was created to carry out the strategy (its legal basis is Real Decreto 718/2024, recorded above)."
+    confidence: medium
+    valid_from: null
+    valid_until: null
   - type: part-of
     target: ES
     source: fact
