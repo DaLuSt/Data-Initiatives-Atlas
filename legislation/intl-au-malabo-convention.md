@@ -18,11 +18,11 @@ region: null
 
 status: active
 confidence: high
-coverage: low
+coverage: medium
 verification: primary-source
 start_date: 2023-06-08
 end_date: null
-last_verified: "2026-12-03"
+last_verified: "2026-12-09"
 previous_version: null
 successor: null
 
@@ -303,7 +303,33 @@ Read on 2026-11-09 from page images of the English text on au.int (37 pages): th
 - **Cybersecurity** (Chapter III): article 26 requires each State Party to adopt a national cybersecurity system.
 - **Final provisions** (articles 33–38): open to signature, ratification or accession by AU Member States; article 36 puts entry into force thirty days after the Chairperson of the AU Commission receives the 15th instrument of ratification; amendment; the Chairperson of the Commission is depositary.
 
-Not read: the middle articles of each part (for example the rest of the data subjects' rights, the detail of the cybersecurity and criminal-law provisions) were not opened; nothing here should be taken as a complete summary of those parts.
+**Read in full on 2026-12-09** (the same 37-page English scan, run through OCR with Tesseract 5.3; quotations below are
+from that text layer, so a word can carry an OCR error). The middle articles, previously unopened:
+
+- **Article 12 (powers of national protection authorities):** the authority ensures processing complies with the
+  Convention and "that Information and Communication Technologies do not constitute a threat to public freedoms and the
+  private life of citizens"; it answers requests for opinions, informs data subjects and controllers of their rights and
+  obligations, authorises certain processing, receives complaints, and can impose sanctions.
+- **Article 13 (basic principles):** consent and legitimacy (with exceptions such as a legal obligation or a task in the
+  public interest), lawfulness and fairness, purpose, relevance and storage, accuracy, transparency, and confidentiality
+  and security. **Article 14** prohibits processing of sensitive data (racial, ethnic and regional origin, parental
+  filiation, political opinions, religious or philosophical beliefs, trade union membership, sex life, genetic and health
+  data) except in listed cases.
+- **Article 24 (national cyber security framework):** each State Party develops a national cyber security policy that
+  recognises critical information infrastructure, and adopts strategies to implement it.
+- **Article 25 (legal measures):** legislation against cybercrime; national regulatory authorities with "statutory
+  authority and legal capacity to act in all aspects of cyber security application, including ... response to cyber
+  security incidents"; and protection of citizens' rights in these measures.
+- **Article 26 (national cyber security system):** a culture of cyber security, the role of governments,
+  public-private partnership, and education and training.
+- **Article 28 (international cooperation):** harmonisation, mutual legal assistance, and the exchange of information
+  through institutions "such as the Computer Emergency Response Team (CERT) or the Computer Security Incident Response
+  Teams (CSIRTs)".
+- **Article 32 (measures at the level of the African Union):** the Chairperson of the Commission reports to the
+  Assembly on an operational monitoring mechanism for the Convention.
+- **Article 36** has a single rule: entry into force thirty days after the 15th instrument of ratification. It says
+  nothing about when the Convention takes effect for a State that deposits later, so no such date is recorded for
+  Benin or Sao Tome and Principe.
 
 ## Relationships
 
