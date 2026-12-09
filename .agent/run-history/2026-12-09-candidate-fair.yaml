@@ -2,5 +2,5 @@ date: "2026-12-09"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   Owner's request: the FAIR Guiding Principles added to discovery/candidates.md as C14 (proposed INTL-FAIR-PRINCIPLES, a framework), from the 2016 Scientific Data article read in full and Article 10(1) of the Open Data Directive read in the Official Journal text; eight entities that already name FAIR listed for edge checks.
-prs: []
-outcome: in-progress
+prs: [1051]
+outcome: merged
