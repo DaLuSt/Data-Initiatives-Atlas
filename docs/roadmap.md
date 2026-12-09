@@ -120,17 +120,17 @@ Part of #500 (what `country` means) and of #508 (the Country filter, the overvie
 |---|---|---|---|
 | **2026.11** | #446 English names for the last records; #459 UK gaps | #578 renew the LinkedIn token |  |
 | **2026.12** | | | |
-| **2027.01** | #470 countries, group 1; #502 re-check Q1 | #497 manual accessibility checks |  |
+| **2027.01** | #470 countries, group 1 | #497 manual accessibility checks |  |
 | **2027.02** | #535 Germany's § 91a question | #452 test with real visitors and devices |  |
-| **2027.03** | regions: #545 S America; #472 countries, group 3; #460 coverage gaps; #500 data spaces (three parts left); #501 standards bodies |  |  |
-| **2027.04** | regions: #546 C America and #547 Caribbean; #473 countries, group 4; #503 re-check Q2 |  | #506 multilingual names |
+| **2027.03** | regions: #545 S America; #472 countries, group 3; #460 coverage gaps; #501 standards bodies |  |  |
+| **2027.04** | regions: #546 C America and #547 Caribbean; countries, group 4 (#473 closed 2026-12-09) |  | #506 multilingual names |
 | **2027.05** | regions: #548 N Africa and #549 W Africa; #474 countries, group 5 |  |  |
 | **2027.06** | regions: #550 E Africa and #551 Middle Africa; #475 countries, group 6 | #508 the site at 200 countries |  |
-| **2027.07** | regions: #553 W Asia; #476 countries, group 7; #504 re-check Q3 |  |  |
-| **2027.08** | regions: #555 S Asia; #477 countries, group 8 |  | #511 UN system and development banks |
+| **2027.07** | regions: #553 W Asia; #476 countries, group 7 |  |  |
+| **2027.08** | regions: #555 S Asia; #477 countries, group 8 |  |  |
 | **2027.09** | #478 countries, group 9 |  |  |
-| **2027.10** | regions: #559 Melanesia; #479 countries, group 10; #505 re-check Q4 |  |  |
-| **2027.11** | regions: #560 Micronesia and #561 Polynesia; #480 countries, group 11; #539 the regional layer (umbrella) |  |  |
+| **2027.10** | regions: #559 Melanesia; #479 countries, group 10 |  |  |
+| **2027.11** | regions: #560 Micronesia and #561 Polynesia; #480 countries, group 11 |  |  |
 | **2027.12** | #481 countries, group 12 |  |  |
 | **2028.01** | #482 countries, group 13 |  |  |
 | **2028.02** | #483 countries, group 14; #451 the country groups (umbrella) |  |  |
@@ -147,6 +147,13 @@ implementation and infringement stages declined), #513 (no schema 2.0 for now, `
 stay in 2027.01. #511 has the World Bank Group, the ADB and the EIB; the other banks wait on a readable data
 programme.
 
+**Closed ahead of schedule on 2026-12-09 (owner's decisions):**
+- The quarterly re-checks #502 to #505: the early passes of October to December 2026 count as the Q1 pass. The items still waiting on an event are rows #90, #91, #117, #154, #294 (Swiss e-ID Act) and #295 (Polish Tribunal case K 19/26), each with its own next-check month (`discovery/unresolved.md`, "Waiting on an event").
+- #500 (data spaces): each pair has a recorded "no stated relationship" (rows #43, #66, #120, #124, #125, now `Settled`).
+- #511 (UN system and development banks): the scope rule is in `metadata/ontology.md` §6; the IMF, the AfDB and the IDB answer 403 (row #168).
+- #539 (the regional layer): every sub-region has had a pass; what could not be read is in rows #244 to #279.
+- #473 (country group 4): only the DPRK is left, and #451 tracks it.
+
 **Dependencies worth knowing.** The manual accessibility checks (#497) update `ACCESSIBILITY.md`. The world map layout was
 removed on 2026-11-28 (#645 closed, the owner's call). The regional layer (#539) needs the owner's
 answer on whether regions are blocs only (the recommendation) before #540 starts; #511 (UN system) holds the UN
@@ -159,14 +166,14 @@ recorded declines (#229, #231, #232; #230 was closed on 2026-12-04 by adding the
 
 | Rows | Roadmap item |
 |---|---|
-| #43, #66, #120, #124, #125 | #500 (row #8, what `country` means, is decided) |
+| #43, #66, #120, #124, #125 | settled 2026-12-09 with a recorded negative when #500 closed (row #8, what `country` means, was decided earlier) |
 | #4, #70, #179, #216 to #220, #222 to #225 (blocked sources) | the items that were waiting on a page; #495 found what a runner can read (row #235 records it) |
 | #9 | #506 |
 | #11 | declined by the owner on 2026-10-09; the row keeps the unranked instruments |
 | #12 | declined by the owner on 2026-12-04 (the `authentiek gegeven` status is told in a registry's text) |
 | #13, #44, #53, #54, #92, #93, #153, #154 | #457 (decided 2026-12-04; #44 declined and #92 closed that day) |
-| #90, #91, #117, #139 | #502 to #505 (quarterly re-checks) |
-| #168 | #511 |
+| #90, #91, #117, #154, #294, #295 | waiting on an event, each with its own next-check month (the quarterly re-checks #502 to #505 were folded into the rows on 2026-12-09); #139 declined 2026-12-04 |
+| #168 | the banks still unread when #511 closed on 2026-12-09 |
 | #187, #200, #209 | #501 |
 | #226 | #535 |
 | #243 | closed 2026-12-05 from both bodies' own pages (Dataport: the tax administration; IT.Niedersachsen: the rest) |
