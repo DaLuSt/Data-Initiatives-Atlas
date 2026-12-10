@@ -29,12 +29,60 @@ domains:
 organisations:
   - EU-LISA
 related_entities:
+  - EU-ECRIS-TCN-REGULATION
+  - EU-EURODAC-REGULATION
+  - EU-SIS-REGULATION
+  - EU-ETIAS-REGULATION
+  - EU-EES-REGULATION
+  - EU-VIS-REGULATION
   - EU-LISA
   - EU
   - EU-GDPR
   - EU-LED
   - EU-EUDPR
 relationships:
+  - type: amends
+    target: EU-VIS-REGULATION
+    source: fact
+    evidence: "Read in Regulation (EU) 2019/817 (CELEX 32019R0817, 2026-12-10): its title, '... amending Regulations (EC) No 767/2008, (EU) 2016/399, (EU) 2017/2226, (EU) 2018/1240, (EU) 2018/1726 and (EU) 2018/1861', names Regulation (EC) No 767/2008."
+    confidence: high
+    valid_from: 2019-06-11
+    valid_until: null
+  - type: amends
+    target: EU-EES-REGULATION
+    source: fact
+    evidence: "Read in Regulation (EU) 2019/817 (CELEX 32019R0817, 2026-12-10): its title, '... amending Regulations (EC) No 767/2008, (EU) 2016/399, (EU) 2017/2226, (EU) 2018/1240, (EU) 2018/1726 and (EU) 2018/1861', names Regulation (EU) 2017/2226."
+    confidence: high
+    valid_from: 2019-06-11
+    valid_until: null
+  - type: amends
+    target: EU-ETIAS-REGULATION
+    source: fact
+    evidence: "Read in Regulation (EU) 2019/817 (CELEX 32019R0817, 2026-12-10): its title, '... amending Regulations (EC) No 767/2008, (EU) 2016/399, (EU) 2017/2226, (EU) 2018/1240, (EU) 2018/1726 and (EU) 2018/1861', names Regulation (EU) 2018/1240."
+    confidence: high
+    valid_from: 2019-06-11
+    valid_until: null
+  - type: amends
+    target: EU-SIS-REGULATION
+    source: fact
+    evidence: "Read in Regulation (EU) 2019/817 (CELEX 32019R0817, 2026-12-10): its title, '... amending Regulations (EC) No 767/2008, (EU) 2016/399, (EU) 2017/2226, (EU) 2018/1240, (EU) 2018/1726 and (EU) 2018/1861', names Regulation (EU) 2018/1861."
+    confidence: high
+    valid_from: 2019-06-11
+    valid_until: null
+  - type: applies-to
+    target: EU-EURODAC-REGULATION
+    source: fact
+    evidence: "Read in Regulation (EU) 2019/817 (2026-12-10), Article 1: the interoperability framework covers 'the Entry/Exit System (EES), the Visa Information System (VIS), the European Travel Information and Authorisation System (ETIAS), Eurodac, the Schengen Information System (SIS), and the European Criminal Records Information System for third-country nationals (ECRIS-TCN)'. The Eurodac in force today is the one of Regulation (EU) 2024/1358."
+    confidence: medium
+    valid_from: null
+    valid_until: null
+  - type: applies-to
+    target: EU-ECRIS-TCN-REGULATION
+    source: fact
+    evidence: "Read in Regulation (EU) 2019/817 (2026-12-10), Article 1: ECRIS-TCN is among the six systems the interoperability framework covers."
+    confidence: high
+    valid_from: null
+    valid_until: null
   - type: maintained-by
     target: EU-LISA
     source: fact
