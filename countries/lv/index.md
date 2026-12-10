@@ -14,10 +14,12 @@ Anchor entity: [[LV]]
 
 ## Organisations
 
+- [[LV-DVI]] — Datu valsts inspekcija (Data State Inspectorate) _(added 2026-12-10)_
 _None yet._
 
 ## Legislation
 
+- [[LV-PDPL-2018]] — Fizisko personu datu apstrādes likums (Personal Data Processing Law, 2018) _(added 2026-12-10)_
 _None yet._
 - [[LV-IAL]] — Informācijas atklātības likums (Freedom of Information Law)
 
