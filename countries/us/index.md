@@ -13,6 +13,10 @@ Anchor entity: [[US]]
 
 ## Legislation
 
+- [[US-FISMA-2014]] — Federal Information Security Modernization Act of 2014 (44 U.S.C. chapter 35, subchapter II) _(added 2026-12-10)_
+- [[US-PRA-1995]] — Paperwork Reduction Act of 1995 (44 U.S.C. chapter 35, subchapter I) _(added 2026-12-10)_
+- [[US-PRIVACY-ACT-1974]] — Privacy Act of 1974 (5 U.S.C. 552a) _(added 2026-12-10)_
+- [[US-FOIA]] — Freedom of Information Act (5 U.S.C. 552) _(added 2026-12-10)_
 - [[US-EVIDENCE-ACT-2018]]
 - [[US-E-GOV-ACT-2002]]
 
