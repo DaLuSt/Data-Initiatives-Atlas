@@ -124,6 +124,10 @@ Anchor entity: [[EU]]
   2026/1744, COM(2025) 836), `amends` [[EU-AI-ACT]]. Adopted 8 Jul 2026,
   in force 27 Jul 2026. ✅ 2026-09-05
 
+- [[EU-CYBER-SOLIDARITY-ACT]] — Regulation (EU) 2025/38, Cyber Solidarity Act (European Cybersecurity Alert System, Cybersecurity Emergency Mechanism); in force 4 Feb 2025 (added 2026-12-10)
+- [[EU-PNR-DIRECTIVE]] — Directive (EU) 2016/681 on passenger name record data; transposition by 25 May 2018 (added 2026-12-10)
+- [[EU-POLITICAL-ADVERTISING-REGULATION]] — Regulation (EU) 2024/900 on the transparency and targeting of political advertising; applies from 10 Oct 2025 (added 2026-12-10)
+
 ### Pending
 
 - [[EU-DIGITAL-OMNIBUS]] — COM(2025) 837, Commission proposal, 19 Nov 2025.

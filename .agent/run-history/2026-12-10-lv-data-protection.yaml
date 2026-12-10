@@ -2,5 +2,5 @@ date: "2026-12-09"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   Latvia: new entities LV-PDPL-2018 (Personal Data Processing Law, adopted 21 June 2018, in force 5 July 2018, implements-requirement-from EU-GDPR) and LV-DVI (Data State Inspectorate, governed-by the Law, participates-in EU-EDPB), from likumi.lv, dvi.gov.lv and the EDPB members page.
-prs: []
-outcome: in-progress
+prs: [1070]
+outcome: merged
