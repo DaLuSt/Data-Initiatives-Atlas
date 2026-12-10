@@ -14,4 +14,8 @@ Anchor entity: [[MX]]
 
 ## Legislation
 
+- [[MX-LFEA-2012]] — Advanced Electronic Signature Law _(added 2026-12-10)_
+- [[MX-LGTAIP-2025]] — General Law on Transparency and Access to Public Information (2025) _(added 2026-12-10)_
+- [[MX-LGPDPPSO-2025]] — General Law on the Protection of Personal Data Held by Obligated Subjects (2025) _(added 2026-12-10)_
+- [[MX-LFPDPPP-2025]] — Federal Law on the Protection of Personal Data Held by Private Parties (2025) _(added 2026-12-10)_
 - [[MX-LSNIEG]]
