@@ -8,14 +8,15 @@ description: null
 next_step: null
 
 notes: >
-  Idle (end of the session of 2026-12-09/10). The roadmap has no open issues left except the owner's LinkedIn
-  items: the quarterly re-checks (#502-#505) were folded into discovery/unresolved.md rows with a "next check"
-  month (convention note at the top of that file; rows 90, 91, 117, 154, 239, 294 and 295 are due in 2027-03),
-  and #451, #452, #473, #497, #500, #511 and #539 were closed by the owner's decisions. Added that day:
-  INTL-FAIR-PRINCIPLES (with eight sourced edges), IT-COGIS, GB-NDG and GB-NDG-ACT-2018,
-  ES-ESTRATEGIA-SALUD-DIGITAL-SNS, AE-DECREE-LAW-46-2021, and Somalia's Act read in full; the accessibility
-  fixes of #1047. Candidates C11 (EU KIDS Act, waiting for the owner), C12 (blocked) and C13 (EHDS label, waiting
-  for adoption, next check 2027-03) remain. New tools worth reusing are in .agent/research-policy.md: OCR with
-  Tesseract for scanned laws, and looking inside script-built sites' bundles for document links. What is left in
-  unresolved.md is mostly regional rows whose sites refuse the agent and laws whose texts are unreachable.
-  The log of each run is one dated file per run in .agent/run-history/.
+  Idle (end of the session of 2026-12-10). That morning, at the owner's request ("start adding candidates"):
+  C11 became EU-KIDS-ACT; Korea went from one entity to ten from the Korea Legislation Research Institute's English
+  statutes service (elaw.klri.re.kr; its name list, lawNameList.do with page=N, indexes about 3,100 translations and
+  gives each law's hseq, the latest version of a law having the highest hseq): KR-PIPA (current to 2026), the Public
+  Data, AI Basic, Data Industry, E-Government, Statistics, Credit Information, CIIP and Intelligent Informatization
+  Acts; Latvia got LV-PDPL-2018 and LV-DVI from likumi.lv's English translations; the EU got the Cyber Solidarity Act,
+  the PNR Directive, the Political Advertising Regulation, the e-Evidence Regulation, the interoperability framework
+  for EU information systems, the Platform Work Directive, eu-LISA and the Digital Europe Programme. The force
+  layout's low-confidence rest length went from 130 to 160 px (#1074) after new edges made the browser check fail.
+  Candidates C15 (Taiwan, owner's scope decision) and C16 (Singapore's PDPA, blocked) were added. Readable official
+  English-law services worth reusing: KLRI (Korea), likumi.lv (Latvia), the Publications Office's CELEX resource (EU);
+  Japan's law translation site answers 403. The log of each run is one dated file per run in .agent/run-history/.

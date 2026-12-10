@@ -2,5 +2,5 @@ date: "2026-12-09"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   New entity EU-DIGITAL-EUROPE-PROGRAMME (Regulation (EU) 2021/694), read through the Publications Office: objectives, budget, data resources; references EU-COMMON-DATA-SPACES (Annex I); EU-CYBER-SOLIDARITY-ACT amends it (Art. 22).
-prs: []
-outcome: in-progress
+prs: [1074]
+outcome: merged
