@@ -13,6 +13,12 @@ Anchor entity: [[KR]]
 
 ## Legislation
 
+- [[KR-NETWORK-ACT]] — Act on Promotion of Information and Communications Network Utilization and Information Protection _(added 2026-12-10)_
+- [[KR-LOCATION-INFORMATION-ACT]] — Act on the Protection and Use of Location Information _(added 2026-12-10)_
+- [[KR-CLOUD-COMPUTING-ACT]] — Act on the Development of Cloud Computing and Protection of Its Users _(added 2026-12-10)_
+- [[KR-NSDI-ACT]] — Framework Act on National Spatial Data Infrastructure _(added 2026-12-10)_
+- [[KR-PUBLIC-RECORDS-ACT]] — Public Records Management Act _(added 2026-12-10)_
+- [[KR-RESIDENT-REGISTRATION-ACT]] — Resident Registration Act _(added 2026-12-10)_
 - [[KR-PIPA]] — Personal Information Protection Act (Act No. 10465, 2011) _(added 2026-12-10)_
 - [[KR-PUBLIC-DATA-ACT]] — Act on Promotion of the Provision and Use of Public Data (Act No. 11956, 2013) _(added 2026-12-10)_
 - [[KR-AI-BASIC-ACT]] — Framework Act on the Development of Artificial Intelligence and the Creation of a Foundation for Trust _(added 2026-12-10)_
