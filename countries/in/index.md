@@ -9,10 +9,16 @@ Anchor entity: [[IN]]
 
 ## Organisations
 
+- [[IN-CIC]] — Central Information Commission _(added 2026-12-10)_
+- [[IN-UIDAI]] — Unique Identification Authority of India _(added 2026-12-10)_
 - [[IN-MEITY]]
 - [[IN-DPB]]
 
 ## Legislation
 
+- [[IN-RTI-ACT-2005]] — Right to Information Act, 2005 _(added 2026-12-10)_
+- [[IN-IT-ACT-2000]] — Information Technology Act, 2000 _(added 2026-12-10)_
+- [[IN-COLLECTION-OF-STATISTICS-ACT-2008]] — Collection of Statistics Act, 2008 _(added 2026-12-10)_
+- [[IN-AADHAAR-ACT-2016]] — Aadhaar Act, 2016 _(added 2026-12-10)_
 - [[IN-DPDP-ACT-2023]]
 - [[IN-DPDP-RULES-2025]]
