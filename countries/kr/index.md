@@ -19,4 +19,7 @@ Anchor entity: [[KR]]
 - [[KR-DATA-INDUSTRY-ACT]] — Framework Act on Promotion of Data Industry and Data Utilization _(added 2026-12-10)_
 - [[KR-E-GOVERNMENT-ACT]] — Electronic Government Act _(added 2026-12-10)_
 - [[KR-STATISTICS-ACT]] — Statistics Act _(added 2026-12-10)_
+- [[KR-CREDIT-INFORMATION-ACT]] — Credit Information Use and Protection Act _(added 2026-12-10)_
+- [[KR-CIIP-ACT]] — Act on the Protection of Information and Communications Infrastructure _(added 2026-12-10)_
+- [[KR-INTELLIGENT-INFORMATIZATION-ACT]] — Framework Act on Intelligent Informatization _(added 2026-12-10)_
 _None yet._
