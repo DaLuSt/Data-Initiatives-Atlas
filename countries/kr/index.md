@@ -13,4 +13,5 @@ Anchor entity: [[KR]]
 
 ## Legislation
 
+- [[KR-PIPA]] — Personal Information Protection Act (Act No. 10465, 2011) _(added 2026-12-10)_
 _None yet._

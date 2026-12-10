@@ -29,10 +29,18 @@ organisations:
   - EU-COMMISSION
   - KR-PIPC
 related_entities:
+  - KR-PIPA
   - KR
   - EU-GDPR
   - KR-PIPC
 relationships:
+  - type: references
+    target: KR-PIPA
+    source: fact
+    evidence: "The decision (CELEX 32022D0254, read 2026-11-17) finds an adequate level of protection for personal data transferred to entities in Korea subject to the Personal Information Protection Act; the 2026 review (COM(2026) 384) says the same of 'entities subject to the PIPA'. The Act itself was read in KLRI's English translation on 2026-12-10."
+    confidence: high
+    valid_from: null
+    valid_until: null
   - type: applies-in
     target: KR
     source: fact
@@ -49,6 +57,10 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "PERSONAL INFORMATION PROTECTION ACT (English translation, current to Act No. 16930, 4 February 2020)"
+    url: "https://elaw.klri.re.kr/eng_service/lawView.do?hseq=53044&lang=ENG"
+    publisher: "Korea Legislation Research Institute, Statutes of the Republic of Korea"
+    accessed: "2026-12-10"
   - title: "Commission Implementing Decision (EU) 2022/254 of 17 December 2021 on the adequate protection of personal data by the Republic of Korea"
     url: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022D0254"
     publisher: "EUR-Lex — Publications Office of the European Union"
@@ -84,6 +96,6 @@ It was adopted under the GDPR itself (Article 45(3)), so it carries a periodic r
 - `applies-in` [[KR]] — the country the finding is about.
 - No edge to the national law is asserted unless the evidence above names it; a Commission finding assesses a country’s law, it is not governed by it.
 
-The Atlas has no entity for the PIPA itself; the supervisory body is [[KR-PIPC]].
+The Act is [[KR-PIPA]] (added 2026-12-10); the supervisory body is [[KR-PIPC]].
 
 Compare [[EU-UK-ADEQUACY]] (two decisions, a sunset clause) and [[EU-CH-ADEQUACY]] (one decision from 2000).

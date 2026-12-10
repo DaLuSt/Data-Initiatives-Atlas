@@ -2,5 +2,5 @@ date: "2026-12-09"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   Candidate C11 modelled: new entity EU-KIDS-ACT (COM(2026) 681, proposed), read in full through the Publications Office's CELEX resource; depends-on EU-DSA and EU-AI-ACT, references EU-DMA, EU-GDPR, EU-EPRIVACY-DIRECTIVE and EU-EUDI-WALLET; C11 removed from candidates.
-prs: []
-outcome: in-progress
+prs: [1065]
+outcome: merged

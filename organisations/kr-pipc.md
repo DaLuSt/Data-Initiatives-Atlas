@@ -30,8 +30,16 @@ domains:
   - DOMAIN-GOVERNMENT
 organisations: []
 related_entities:
+  - KR-PIPA
   - KR
 relationships:
+  - type: governed-by
+    target: KR-PIPA
+    source: fact
+    evidence: "Read in the KLRI English translation of the Personal Information Protection Act (elaw.klri.re.kr, hseq 53044, current to Act No. 16930 of 4 February 2020; read 2026-12-10), Article 7(1): 'The Personal Information Protection Commission ... shall be established under the Prime Minister to independently conduct work relating to the protection of personal information'."
+    confidence: high
+    valid_from: null
+    valid_until: null
   - type: part-of
     target: KR
     source: fact
