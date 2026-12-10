@@ -132,6 +132,8 @@ Anchor entity: [[EU]]
 - [[EU-IT-SYSTEMS-INTEROPERABILITY]] — Regulation (EU) 2019/817 establishing a framework for interoperability between EU information systems in the field of borders and visa (added 2026-12-10)
 - [[EU-PLATFORM-WORK-DIRECTIVE]] — Directive (EU) 2024/2831 on improving working conditions in platform work (added 2026-12-10)
 
+- [[EU-DIGITAL-EUROPE-PROGRAMME]] — Regulation (EU) 2021/694 establishing the Digital Europe Programme (2021-2027, EUR 7.6 bn; common European data spaces) (added 2026-12-10)
+
 ### Pending
 
 - [[EU-DIGITAL-OMNIBUS]] — COM(2025) 837, Commission proposal, 19 Nov 2025.

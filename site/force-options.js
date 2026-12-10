@@ -22,6 +22,9 @@
    *    tightest class (mean 72px against 132px for associations with every
    *    edge class on), and low-confidence relationships sit visibly further
    *    apart than medium ones — 203px against 166px, over 27 edges and 317.
+   *    By 2026-12-10 the gap had narrowed with the data (low 173 against
+   *    medium 177 failed the browser check), so the low rest length went from
+   *    130 to 160: measured again, low 208 against medium 176.
    *  - **A slack spring is not a long one.** Wikilinks are given almost no
    *    elasticity so 1,392 of them cannot reshape the graph; the cost is that
    *    they do not hold their rest length either. They float at whatever
@@ -38,7 +41,7 @@
     if (cls === "association") return 230;
     if (edge.data("provenance") === "interpretation") return 140;
     var c = edge.data("confidence");
-    return c === "high" ? 40 : c === "low" ? 130 : 70;
+    return c === "high" ? 40 : c === "low" ? 160 : 70;
   }
 
   function options(randomize) {
