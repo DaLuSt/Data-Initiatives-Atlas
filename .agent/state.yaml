@@ -45,7 +45,7 @@ release:
 
 notes: >
   See discovery/unresolved.md for the full open-questions list,
-  discovery/candidates.md (four leads: C10, the UN member states that still have only a base anchor (every member state has one since 2026-11-29; the 25 made from Wikipedia were verified against UN sources on 2026-11-30), split into issues #470-#483; C11, the EU KIDS Act; C12, INTERPOL, UNHCR and the ICRC, whose sites block the agent; C13, the EHDS data quality and utility label, whose implementing act is in draft (the owner chose to wait for its adoption); C14, the FAIR Guiding Principles, became INTL-FAIR-PRINCIPLES on 2026-12-09) and
+  discovery/candidates.md (five leads: C10, the count of UN member states with only a base anchor; C12, INTERPOL, UNHCR and the ICRC, blocked; C13, the EHDS data quality and utility label, waiting for adoption; C15, Taiwan, waiting for the owner's scope decision; C16, Singapore's PDPA, blocked) and
   discovery/research-queue.md (one lead: Portugal's statistics council, whose sites do not answer) for queued leads, and
   progress/backlog.md for the forward plan. All four discovery files now
   share the master-table layout of unresolved.md. See .agent/current-task.yaml for any in-flight task.
