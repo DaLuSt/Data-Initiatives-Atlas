@@ -2,5 +2,5 @@ date: "2026-12-09"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   New entity KR-PIPA (Korea's Personal Information Protection Act, Act No. 10465 of 2011) from the KLRI English translation current to Act No. 16930 (2020); KR-PIPC governed-by it, EU-KR-ADEQUACY references it; KR index updated.
-prs: []
-outcome: in-progress
+prs: [1066]
+outcome: merged

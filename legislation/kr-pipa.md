@@ -41,14 +41,14 @@ relationships:
   - type: applies-in
     target: KR
     source: fact
-    evidence: "Read in the English translation of the Act on the Korea Legislation Research Institute's Statutes of the Republic of Korea service (elaw.klri.re.kr, hseq 53044, current to Act No. 16930 of 4 February 2020; read 2026-12-10): 'PERSONAL INFORMATION PROTECTION ACT, Act No. 10465, Mar. 29, 2011'; Article 1, its purpose is 'to protect the freedom and rights of individuals ... by prescribing the processing and protection of personal information'. Scope anchor under metadata/relationship-types.md §2.3."
+    evidence: "Read in the English translation of the Act on the Korea Legislation Research Institute's Statutes of the Republic of Korea service (elaw.klri.re.kr, hseq 75275, current to Act No. 21445 of 10 March 2026; read 2026-12-10): 'PERSONAL INFORMATION PROTECTION ACT, Act No. 10465, Mar. 29, 2011'; Article 1, its purpose is 'to protect the freedom and rights of individuals ... by prescribing the processing and protection of personal information'. Scope anchor under metadata/relationship-types.md §2.3."
     confidence: high
     valid_from: null
     valid_until: null
 
 sources:
-  - title: "PERSONAL INFORMATION PROTECTION ACT (English translation, current to Act No. 16930, 4 February 2020)"
-    url: "https://elaw.klri.re.kr/eng_service/lawView.do?hseq=53044&lang=ENG"
+  - title: "PERSONAL INFORMATION PROTECTION ACT (English translation, current to Act No. 21445, 10 March 2026)"
+    url: "https://elaw.klri.re.kr/eng_service/lawView.do?hseq=75275&lang=ENG"
     publisher: "Korea Legislation Research Institute, Statutes of the Republic of Korea"
     accessed: "2026-12-10"
 ---
@@ -58,25 +58,27 @@ sources:
 ## Description
 
 Read in the English translation published by the Korea Legislation Research Institute (KLRI), the government-funded
-institute that keeps the official English translations of Korean statutes (`elaw.klri.re.kr`, record hseq 53044), on
-2026-12-10. **That translation is current to Act No. 16930 of 4 February 2020**; later amendments are not in it and
-were not read, so anything below can be out of date in its detail. Korean is the authoritative text.
+institute that keeps the English translations of Korean statutes (`elaw.klri.re.kr`, record hseq 75275), on
+2026-12-10. **That translation is current to Act No. 21445 of 10 March 2026.** Korean is the authoritative text.
 
-- **Enactment:** Act No. 10465, 29 March 2011, amended nine times to 2020 (Acts of 2013, 2014, 2015, 2016, 2017 and
-  2020 are listed at its head).
+- **Enactment and amendments:** Act No. 10465, 29 March 2011, amended twelve times: in 2013 (twice), 2014 (twice),
+  2015, 2016, 2017 (twice), 2020, 2023 (Act No. 19234, 14 March 2023), 2025 and 2026.
 - **Entry into force:** the 2011 Addenda, Article 1: "This Act shall enter into force six months after the date of its
   promulgation", with two provisions a year after. `start_date` holds the date of the law, as for other entries whose
   commencement is counted from promulgation (row #291's convention).
-- **Repeal:** Addenda, Article 2: "The Act on the Protection of Personal Information Maintained by Public Institutions
-  is hereby repealed." That law is not in the Atlas.
+- **Repeal:** 2011 Addenda, Article 2: "The Act on the Protection of Personal Information Maintained by Public
+  Institutions is hereby repealed." That law is not in the Atlas.
 - **The Commission:** Article 7(1), "The Personal Information Protection Commission ... shall be established under the
-  Prime Minister to independently conduct work relating to the protection of personal information" (as amended in
-  2020), and is a central administrative agency ([[KR-PIPC]]).
-- **Selected rules:** collection limited to the minimum necessary (Article 16); provision to third parties with consent
-  or within the purposes of collection (Article 17); pseudonymised information may be processed without consent for
-  statistics, scientific research and public-interest archiving (Article 28-2, inserted 2020); special rules for
-  information and communications service providers, including consent for overseas transfer (Article 39-12) and a
-  domestic agent (Article 39-11 and following).
+  Prime Minister to independently perform business affairs relating to the protection of personal information" (as
+  amended in 2020), and is a central administrative agency ([[KR-PIPC]]).
+- **Selected rules in the current text:** pseudonymised information may be processed without consent for statistics,
+  scientific research and public-interest archiving (Article 28-2, since 2020); **cross-border transfer** is not
+  allowed except in the cases listed, starting with separate consent (Article 28-8); designation of a **domestic agent**
+  by controllers with no address in Korea (Article 31-2); a data subject's **right to request transmission** of
+  personal information (Article 35-2); **rights over automated decisions**, including those made by systems that use
+  artificial intelligence (Article 37-2); and **penalty surcharges** of up to 3/100 of total sales (Article 64-2).
+
+An earlier reading of KLRI's 2020 translation (record hseq 53044) is superseded by this one.
 
 ## Relationships
 

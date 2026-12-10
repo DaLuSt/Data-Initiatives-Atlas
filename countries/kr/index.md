@@ -14,4 +14,5 @@ Anchor entity: [[KR]]
 ## Legislation
 
 - [[KR-PIPA]] — Personal Information Protection Act (Act No. 10465, 2011) _(added 2026-12-10)_
+- [[KR-PUBLIC-DATA-ACT]] — Act on Promotion of the Provision and Use of Public Data (Act No. 11956, 2013) _(added 2026-12-10)_
 _None yet._
