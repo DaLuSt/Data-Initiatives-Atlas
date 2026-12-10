@@ -27,9 +27,17 @@ domains:
   - DOMAIN-GOVERNMENT
 organisations: []
 related_entities:
+  - FI-TIETOSUOJALAKI
   - FI
   - EU-EDPB
 relationships:
+  - type: governed-by
+    target: FI-TIETOSUOJALAKI
+    source: fact
+    evidence: "Read in the consolidated Finnish text served by Finlex's open-data service (statute 1050/2018, consolidated to 22 May 2026; read 2026-12-10): section 8, 'Tietosuoja-asetuksessa tarkoitettuna kansallisena valvontaviranomaisena oikeusministeriön yhteydessä on tietosuojavaltuutettu. Tietosuojavaltuutettu on toiminnassaan itsenäinen ja riippumaton' (the Data Protection Ombudsman, attached to the Ministry of Justice, is the national supervisory authority under the GDPR and is independent)."
+    confidence: high
+    valid_from: null
+    valid_until: null
   - type: part-of
     target: FI
     source: fact

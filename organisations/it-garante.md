@@ -29,9 +29,17 @@ domains:
   - DOMAIN-GOVERNMENT
 organisations: []
 related_entities:
+  - IT-CODICE-PRIVACY
   - IT
   - EU-EDPB
 relationships:
+  - type: governed-by
+    target: IT-CODICE-PRIVACY
+    source: fact
+    evidence: "Read in the text in force on Normattiva (urn:nir:stato:decreto.legislativo:2003-06-30;196; Articles 1, 2-bis, 153 and 186 read 2026-12-10): Article 2-bis, 'L'Autorità di controllo di cui all'articolo 51 del regolamento è individuata nel Garante per la protezione dei dati personali ... di cui all'articolo 153'; Article 153 sets its composition (a Collegio of four members elected by the two Chambers, and the Ufficio)."
+    confidence: high
+    valid_from: null
+    valid_until: null
   - type: part-of
     target: IT
     source: fact

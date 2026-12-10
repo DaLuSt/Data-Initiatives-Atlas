@@ -30,6 +30,7 @@ Anchor entity: [[AT]]
 
 ## Legislation
 
+- [[AT-DSG]] — Data Protection Act (Austria) _(added 2026-12-10)_
 - [[AT-EGOVG]] — E-Government-Gesetz _(the E-ID legal basis for
   [[AT-ID-AUSTRIA]]; added 2026-09-04)_
 - [[AT-UIG]] — Umweltinformationsgesetz _(federal act; implements

@@ -30,6 +30,7 @@ Anchor entity: [[FI]]
 
 ## Legislation
 
+- [[FI-TIETOSUOJALAKI]] — Data Protection Act (Finland, 1050/2018) _(added 2026-12-10)_
 - [[FI-SECONDARY-USE-ACT]] — Act on the Secondary Use of Health and Social
   Data (552/2019) _(the statutory basis for [[FI-FINDATA]]; **not** applied to
   clinical trials)_

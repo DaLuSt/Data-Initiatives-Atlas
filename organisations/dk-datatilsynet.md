@@ -28,9 +28,17 @@ domains:
   - DOMAIN-GOVERNMENT
 organisations: []
 related_entities:
+  - DK-DATABESKYTTELSESLOVEN
   - DK
   - EU-EDPB
 relationships:
+  - type: governed-by
+    target: DK-DATABESKYTTELSESLOVEN
+    source: fact
+    evidence: "Read in the text of Act No. 502 of 23 May 2018 served as XML by Retsinformation (eli/lta/2018/502; read 2026-12-10): § 27, 'Datatilsynet, der består af et råd og et sekretariat, fører i overensstemmelse med databeskyttelsesforordningens kapitel VI og VII tilsyn med enhver behandling, der omfattes af denne lov ... Datatilsynet udøver sine funktioner i fuld uafhængighed'."
+    confidence: high
+    valid_from: null
+    valid_until: null
   - type: part-of
     target: DK
     source: fact

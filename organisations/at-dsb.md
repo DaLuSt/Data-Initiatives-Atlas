@@ -28,9 +28,17 @@ domains:
   - DOMAIN-GOVERNMENT
 organisations: []
 related_entities:
+  - AT-DSG
   - AT
   - EU-EDPB
 relationships:
+  - type: governed-by
+    target: AT-DSG
+    source: fact
+    evidence: "Read in the consolidated version in the federal legal information system RIS (Gesetzesnummer 10001597; read 2026-12-10): § 18(1), 'Die Datenschutzbehörde wird als nationale Aufsichtsbehörde gemäß Art. 51 DSGVO eingerichtet'."
+    confidence: high
+    valid_from: null
+    valid_until: null
   - type: part-of
     target: AT
     source: fact

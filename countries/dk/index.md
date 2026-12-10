@@ -21,6 +21,10 @@ Anchor entity: [[DK]]
   for [[DK-DATAFORDELER]]; also administers Denmark's [[EU-INSPIRE]]
   transposition)_
 
+## Legislation
+
+- [[DK-DATABESKYTTELSESLOVEN]] — Danish Data Protection Act (Act No. 502 of 23 May 2018) _(added 2026-12-10)_
+
 ## Platforms and portals
 
 - [[DK-DATAFORDELER]] — Datafordeleren _(`maintained-by`
