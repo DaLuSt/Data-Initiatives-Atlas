@@ -2,5 +2,5 @@ date: "2026-12-09"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   Six more Korean laws from KLRI's English translations: the Network Act, the Location Information Act, the Cloud Computing Act, the NSDI Framework Act, the Public Records Management Act and the Resident Registration Act.
-prs: []
-outcome: in-progress
+prs: [1076]
+outcome: merged
