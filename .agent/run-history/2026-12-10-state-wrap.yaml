@@ -2,5 +2,5 @@ date: "2026-12-09"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   End-of-session housekeeping: .agent/current-task.yaml idle note rewritten for the session of 2026-12-09/10; state.yaml research-queue note updated (one lead left).
-prs: []
-outcome: in-progress
+prs: [1064]
+outcome: merged

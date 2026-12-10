@@ -131,6 +131,7 @@ Anchor entity: [[EU]]
   [[EU-DGA]] and [[EU-OPEN-DATA-DIRECTIVE]] into [[EU-DATA-ACT]], and amend
   [[EU-GDPR]]. Corrected 2026-08-28: does **not** amend [[EU-AI-ACT]] — that
   is a distinct sibling proposal, [[EU-DIGITAL-OMNIBUS-AI]] (see above). ✅ 2026-08-28
+- [[EU-KIDS-ACT]] — EU KIDS Act, COM(2026) 681, Commission proposal of 17 Sep 2026 on minors' safety online; specifies and complements the DSA and the AI Act. Not adopted. (added 2026-12-10)
 
 ## Cross-level chains established
 
