@@ -26,13 +26,22 @@ successor: null
 domains:
   - DOMAIN-NATIONAL-SECURITY
   - DOMAIN-DIGITAL-INFRASTRUCTURE
-organisations: []
+organisations:
+  - EU-LISA
 related_entities:
+  - EU-LISA
   - EU
   - EU-GDPR
   - EU-LED
   - EU-EUDPR
 relationships:
+  - type: maintained-by
+    target: EU-LISA
+    source: fact
+    evidence: "Read in Regulation (EU) 2019/817 (CELEX 32019R0817, 2026-12-10), Article 1: the Regulation lays down 'the responsibilities of ... the European Agency for the operational management of large-scale IT systems in the area of freedom, security and justice (eu-LISA), with respect to the design, development and operation of the interoperability components'."
+    confidence: high
+    valid_from: null
+    valid_until: null
   - type: part-of
     target: EU
     source: fact
@@ -84,7 +93,7 @@ Read in full in the Official Journal text served by the Publications Office's CE
   the responsibilities of **eu-LISA** (the EU agency for large-scale IT systems) for designing, developing and running
   the components.
 - **Amends** Regulations (EC) No 767/2008, (EU) 2016/399, 2017/2226, 2018/1240, 2018/1726 and 2018/1861, none of them in
-  the Atlas; the sister Regulation (EU) 2019/818 and eu-LISA are not in the Atlas either.
+  the Atlas; the sister Regulation (EU) 2019/818 is not in the Atlas either; eu-LISA is [[EU-LISA]].
 
 ## Not researched
 
