@@ -57,8 +57,8 @@ relationships:
     valid_until: null
 
 sources:
-  - title: "PERSONAL INFORMATION PROTECTION ACT (English translation, current to Act No. 16930, 4 February 2020)"
-    url: "https://elaw.klri.re.kr/eng_service/lawView.do?hseq=53044&lang=ENG"
+  - title: "PERSONAL INFORMATION PROTECTION ACT (English translation, current to Act No. 21445, 10 March 2026)"
+    url: "https://elaw.klri.re.kr/eng_service/lawView.do?hseq=75275&lang=ENG"
     publisher: "Korea Legislation Research Institute, Statutes of the Republic of Korea"
     accessed: "2026-12-10"
   - title: "Commission Implementing Decision (EU) 2022/254 of 17 December 2021 on the adequate protection of personal data by the Republic of Korea"
