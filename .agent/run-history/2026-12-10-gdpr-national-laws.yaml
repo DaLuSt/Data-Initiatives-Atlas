@@ -2,5 +2,5 @@ date: "2026-12-09"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   National GDPR laws for five EU member states that had none in the Atlas: Finland (Tietosuojalaki 1050/2018), Denmark (databeskyttelsesloven, Act 502/2018), Sweden (SFS 2018:218), Austria (DSG) and Italy (Codice privacy, D.lgs. 196/2003), each read on its official legal database; the Finnish, Danish, Austrian and Italian authorities are now governed-by the law that designates them.
-prs: []
-outcome: in-progress
+prs: [1086]
+outcome: merged

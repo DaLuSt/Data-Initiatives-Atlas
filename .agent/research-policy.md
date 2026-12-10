@@ -75,3 +75,30 @@ fit to add at all.
   OCR text is unclear. Also look inside a script-built site's JavaScript bundle
   for document links: `dpa.gov.so`'s English text of Somalia's Data Protection
   Act was found that way, linked from the app's code but not from any HTML page.
+- **Official legal databases with machine-readable access (checked 2026-12-10).**
+  Each was read directly; prefer them over secondary copies:
+  - **Australia:** Federal Register of Legislation API,
+    `api.prod.legislation.gov.au/v1/titles?$filter=name eq '<Act name>'` gives the title id;
+    the page `legislation.gov.au/<id>/latest/text` embeds the compilation's HTML in an
+    `epubFrame` iframe whose `src` serves the full text.
+  - **Brazil:** the Senate's open data, `legis.senado.leg.br/dadosabertos/legislacao/lista?tipo=LEI&numero=N&ano=Y`
+    (also `tipo=DEC`), gives the norma id; `legis.senado.leg.br/norma/<id>` lists the
+    publications, revocations and amendments, and `.../norma/<id>/publicacao/<pubid>` serves
+    the original text. `planalto.gov.br` timed out; `normas.leg.br` is JavaScript-only.
+  - **Mexico:** consolidated federal laws as PDFs at `diputados.gob.mx/LeyesBiblio/pdf/<ABBR>.pdf`.
+  - **United States:** the US Code on govinfo.gov,
+    `govinfo.gov/content/pkg/USCODE-2023-title<T>/html/USCODE-2023-title<T>-<part/chapter path>-sec<N>.htm`,
+    with statutory notes (enactment dates, short titles). uscode.house.gov URLs tried gave 404.
+  - **Finland:** Finlex open data, Akoma Ntoso XML,
+    `opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/<year>/<number>/fin@`
+    (the finlex.fi pages are JavaScript-only).
+  - **Denmark:** `retsinformation.dk/eli/lta/<year>/<number>/xml`.
+  - **Sweden:** Riksdag open data, `data.riksdagen.se/dokumentlista/?sok=<SFS no>&doktyp=sfs&utformat=json`,
+    then `data.riksdagen.se/dokument/sfs-<year>-<number>.text`.
+  - **Norway:** Lovdata's whole-law page shows only the table of contents; each section is
+    readable at `lovdata.no/lov/<date>-<number>/§<n>`.
+  - **Austria:** RIS, `ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=<n>`.
+  - **Italy:** Normattiva shows one article per page; add `~art<n>` (e.g. `~art2bis`) to the
+    `uri-res/N2Ls?urn:nir:...` URL.
+  - Not usable: legislation.govt.nz (empty 202, a bot check), gesetze-im-internet.de (no
+    answer), legifrance.gouv.fr (403).
