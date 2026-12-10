@@ -2,5 +2,5 @@ date: "2026-12-09"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   South Africa: new entities ZA-PAIA (Act 2 of 2000), ZA-STATISTICS-ACT (Act 6 of 1999) and ZA-STATS-SA, from the Government Gazette PDFs on gov.za; ZA-INFO-REGULATOR related-to ZA-PAIA from its own page.
-prs: []
-outcome: in-progress
+prs: [1079]
+outcome: merged
