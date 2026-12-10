@@ -2,5 +2,5 @@ date: "2026-12-09"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   Three more Korean entities from KLRI: KR-CREDIT-INFORMATION-ACT (related-to KR-PIPC, Art. 45-3), KR-CIIP-ACT (critical information infrastructure, in force 1 July 2001) and KR-INTELLIGENT-INFORMATIZATION-ACT (National Information Society Agency; related-to KR-PUBLIC-DATA-ACT).
-prs: []
-outcome: in-progress
+prs: [1069]
+outcome: merged
