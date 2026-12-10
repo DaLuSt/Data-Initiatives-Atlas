@@ -19,4 +19,10 @@ notes: >
   layout's low-confidence rest length went from 130 to 160 px (#1074) after new edges made the browser check fail.
   Candidates C15 (Taiwan, owner's scope decision) and C16 (Singapore's PDPA, blocked) were added. Readable official
   English-law services worth reusing: KLRI (Korea), likumi.lv (Latvia), the Publications Office's CELEX resource (EU);
-  Japan's law translation site answers 403. The log of each run is one dated file per run in .agent/run-history/.
+  Japan's law translation site answers 403. Later the same day (#1081–#1086): the six founding Regulations of the EU large-scale IT
+  systems (SIS, VIS, EES, ETIAS, Eurodac, ECRIS-TCN) linked to eu-LISA; eight Australian Commonwealth Acts and the ABS;
+  Mexico's 2025 data protection and transparency laws; six Brazilian instruments including Decree 13.201 of 9 December
+  2026 (Federal Executive Data Governance Policy, published 10 December 2026); FOIA, the Privacy Act, the PRA and FISMA
+  (US); and the national GDPR laws of Finland, Denmark, Sweden, Austria and Italy. National GDPR laws still missing:
+  Bulgaria, Cyprus, Lithuania, Romania (sites blocked); Hungary's Info Act has no GDPR link yet. The machine-readable
+  legal databases found are listed in .agent/research-policy.md. The log of each run is one dated file per run in .agent/run-history/.
