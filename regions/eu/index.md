@@ -178,6 +178,7 @@ NL-CBS ──participates-in──→ EU-EUROSTAT  (European Statistical System)
 
 ## Organisations
 
+- [[EU-LISA]] — eu-LISA, the EU agency for large-scale IT systems in freedom, security and justice (Tallinn) _(added 2026-12-10)_
 ### Institutions
 - [[EU-COMMISSION]] · [[EU-PARLIAMENT]] · [[EU-COUNCIL]]
 - [[EU-PUBLICATIONS-OFFICE]] — publisher of EUR-Lex and the Official Journal
