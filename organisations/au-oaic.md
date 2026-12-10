@@ -22,7 +22,7 @@ coverage: low
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-10-16"
+last_verified: "2026-12-10"
 previous_version: null
 successor: null
 
@@ -31,8 +31,17 @@ domains:
 organisations: []
 related_entities:
   - AU
+  - AU-AIC-ACT-2010
+  - AU-DIGITAL-ID-ACT-2024
   - AU-PRIVACY-ACT-1988
 relationships:
+  - type: governed-by
+    target: AU-AIC-ACT-2010
+    source: fact
+    evidence: "Australian Information Commissioner Act 2010 (C2010A00052, compilation of 11 December 2024), read 2026-12-10 on the Federal Register of Legislation: section 5(1), 'The Office of the Australian Information Commissioner is established by this section'; sections 3 to 36 commenced 1 November 2010 (section 2, column 3)."
+    confidence: high
+    valid_from: 2010-11-01
+    valid_until: null
   - type: part-of
     target: AU
     source: fact
