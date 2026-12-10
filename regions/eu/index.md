@@ -128,6 +128,10 @@ Anchor entity: [[EU]]
 - [[EU-PNR-DIRECTIVE]] — Directive (EU) 2016/681 on passenger name record data; transposition by 25 May 2018 (added 2026-12-10)
 - [[EU-POLITICAL-ADVERTISING-REGULATION]] — Regulation (EU) 2024/900 on the transparency and targeting of political advertising; applies from 10 Oct 2025 (added 2026-12-10)
 
+- [[EU-E-EVIDENCE-REGULATION]] — Regulation (EU) 2023/1543 on European Production Orders and European Preservation Orders for electronic evidence (added 2026-12-10)
+- [[EU-IT-SYSTEMS-INTEROPERABILITY]] — Regulation (EU) 2019/817 establishing a framework for interoperability between EU information systems in the field of borders and visa (added 2026-12-10)
+- [[EU-PLATFORM-WORK-DIRECTIVE]] — Directive (EU) 2024/2831 on improving working conditions in platform work (added 2026-12-10)
+
 ### Pending
 
 - [[EU-DIGITAL-OMNIBUS]] — COM(2025) 837, Commission proposal, 19 Nov 2025.
