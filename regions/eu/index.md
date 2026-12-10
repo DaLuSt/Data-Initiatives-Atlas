@@ -138,6 +138,13 @@ Anchor entity: [[EU]]
 - [[EU-ECODESIGN-REGULATION]] — Regulation (EU) 2024/1781 establishing a framework for the setting of ecodesign requirements for sustainable products (added 2026-12-10)
 - [[EU-BATTERIES-REGULATION]] — Regulation (EU) 2023/1542 concerning batteries and waste batteries (added 2026-12-10)
 
+- [[EU-SIS-REGULATION]] — Regulation (EU) 2018/1861 on the establishment, operation and use of the Schengen Information System (SIS) in the field of border checks (added 2026-12-10)
+- [[EU-VIS-REGULATION]] — Regulation (EC) No 767/2008 concerning the Visa Information System (VIS) and the exchange of data between Member States on short-stay visas (added 2026-12-10)
+- [[EU-EES-REGULATION]] — Regulation (EU) 2017/2226 establishing an Entry/Exit System (EES) (added 2026-12-10)
+- [[EU-ETIAS-REGULATION]] — Regulation (EU) 2018/1240 establishing a European Travel Information and Authorisation System (ETIAS) (added 2026-12-10)
+- [[EU-EURODAC-REGULATION]] — Regulation (EU) 2024/1358 on the establishment of 'Eurodac' for the comparison of biometric data (added 2026-12-10)
+- [[EU-ECRIS-TCN-REGULATION]] — Regulation (EU) 2019/816 establishing a centralised system for the identification of Member States holding conviction information on third-country nationals and stateless persons (ECRIS-TCN) (added 2026-12-10)
+
 ### Pending
 
 - [[EU-DIGITAL-OMNIBUS]] — COM(2025) 837, Commission proposal, 19 Nov 2025.

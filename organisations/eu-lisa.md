@@ -72,6 +72,10 @@ Read in Regulation (EU) 2018/1726 (Official Journal text, 2026-12-10):
 Regulation (EU) 2019/817 ([[EU-IT-SYSTEMS-INTEROPERABILITY]]) lays down eu-LISA's responsibilities for the design,
 development and operation of the interoperability components, so that Regulation is `maintained-by` this agency.
 
+The founding Regulations of the systems it operates are in the Atlas, each `related-to` this agency: [[EU-SIS-REGULATION]],
+[[EU-VIS-REGULATION]], [[EU-EES-REGULATION]], [[EU-ETIAS-REGULATION]], [[EU-EURODAC-REGULATION]] and
+[[EU-ECRIS-TCN-REGULATION]] (added 2026-12-10).
+
 ## Not researched
 
 The 2011 Regulation; the entry-into-force article of 2018/1726; the newer systems (EES, ETIAS, ECRIS-TCN) entrusted to
