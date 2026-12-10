@@ -2,5 +2,5 @@ date: "2026-12-09"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   Four new Korean entities from KLRI's English statutes service: KR-AI-BASIC-ACT (2025), KR-DATA-INDUSTRY-ACT (2021), KR-E-GOVERNMENT-ACT (2010 wholly amended) and KR-STATISTICS-ACT (2007 wholly amended), each with purpose, commencement, bodies and key articles; Data Industry Act references the Public Data Act.
-prs: []
-outcome: in-progress
+prs: [1068]
+outcome: merged
