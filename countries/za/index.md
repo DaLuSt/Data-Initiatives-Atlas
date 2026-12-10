@@ -9,8 +9,11 @@ Anchor entity: [[ZA]]
 
 ## Organisations
 
+- [[ZA-STATS-SA]] — Statistics South Africa _(added 2026-12-10)_
 - [[ZA-INFO-REGULATOR]]
 
 ## Legislation
 
+- [[ZA-PAIA]] — Promotion of Access to Information Act 2 of 2000 _(added 2026-12-10)_
+- [[ZA-STATISTICS-ACT]] — Statistics Act 6 of 1999 _(added 2026-12-10)_
 - [[ZA-POPIA]]

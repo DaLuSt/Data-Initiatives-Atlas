@@ -30,9 +30,17 @@ domains:
   - DOMAIN-GOVERNMENT
 organisations: []
 related_entities:
+  - ZA-PAIA
   - ZA
   - ZA-POPIA
 relationships:
+  - type: related-to
+    target: ZA-PAIA
+    source: fact
+    evidence: "inforegulator.org.za, read directly (2026-10-11): the Regulator is 'empowered to monitor and enforce compliance by public and private bodies' with the Protection of Personal Information Act and with the Promotion of Access to Information Act, 2000 (Act 2 of 2000). An enforcement role under a law that did not create it, so related-to; the amendments that gave it this role were not read."
+    confidence: high
+    valid_from: null
+    valid_until: null
   - type: part-of
     target: ZA
     source: fact
