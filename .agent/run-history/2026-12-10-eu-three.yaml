@@ -2,5 +2,5 @@ date: "2026-12-09"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   Three EU instruments the Atlas lacked, read in full through the Publications Office: EU-CYBER-SOLIDARITY-ACT (Reg. 2025/38), EU-PNR-DIRECTIVE (Dir. 2016/681) and EU-POLITICAL-ADVERTISING-REGULATION (Reg. 2024/900), with sourced references to NIS2, ENISA, GDPR, EUDPR and DSA.
-prs: []
-outcome: in-progress
+prs: [1071]
+outcome: merged
