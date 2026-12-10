@@ -2,5 +2,5 @@ date: "2026-12-09"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   United States: FOIA (5 U.S.C. 552), Privacy Act of 1974 (5 U.S.C. 552a), Paperwork Reduction Act of 1995 and FISMA 2014 (44 U.S.C. chapter 35), read in the 2023 edition of the US Code on govinfo.gov; FOIA and the Privacy Act linked to OMB.
-prs: []
-outcome: in-progress
+prs: [1085]
+outcome: merged

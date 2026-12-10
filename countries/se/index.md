@@ -16,6 +16,10 @@ Anchor entity: [[SE]]
 - [[SE-SCB]] — Statistics Sweden
 - [[SE-ROS]] — Rådet för den officiella statistiken (Council for Official Statistics)
 
+## Legislation
+
+- [[SE-DATASKYDDSLAG]] — Act containing supplementary provisions to the EU General Data Protection Regulation (Sweden, SFS 2018:218) _(added 2026-12-10)_
+
 ## Platforms and portals
 
 - [[SE-DATAPORTAL]] — Sveriges dataportal

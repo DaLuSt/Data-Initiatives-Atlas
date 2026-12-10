@@ -21,6 +21,7 @@ Anchor entity: [[IT]]
 
 ## Legislation
 
+- [[IT-CODICE-PRIVACY]] — Personal Data Protection Code (Italy, Legislative Decree No. 196 of 30 June 2003) _(added 2026-12-10)_
 - [[IT-CAD]] — Codice dell'Amministrazione Digitale
 
 ## Platforms and portals
