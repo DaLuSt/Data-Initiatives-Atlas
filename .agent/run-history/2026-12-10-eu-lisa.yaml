@@ -2,5 +2,5 @@ date: "2026-12-09"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   New entity EU-LISA (eu-LISA, from Regulation (EU) 2018/1726); EU-IT-SYSTEMS-INTEROPERABILITY maintained-by it. Candidates C15 (Taiwan, owner's scope decision needed; MOJ English law database readable) and C16 (Singapore's PDPA 2012, blocked) added.
-prs: []
-outcome: in-progress
+prs: [1073]
+outcome: merged

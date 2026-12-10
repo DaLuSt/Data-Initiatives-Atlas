@@ -28,10 +28,18 @@ domains:
 organisations:
   - EU-ENISA
 related_entities:
+  - EU-DIGITAL-EUROPE-PROGRAMME
   - EU
   - EU-NIS2
   - EU-ENISA
 relationships:
+  - type: amends
+    target: EU-DIGITAL-EUROPE-PROGRAMME
+    source: fact
+    evidence: "Read in Regulation (EU) 2025/38 (CELEX 32025R0038, 2026-12-10): its title ends 'and amending Regulation (EU) 2021/694', and Article 22, 'Amendments to Regulation (EU) 2021/694', amends that Regulation's Article 6 among others."
+    confidence: high
+    valid_from: 2025-02-04
+    valid_until: null
   - type: part-of
     target: EU
     source: fact
@@ -77,8 +85,7 @@ Read in full in the Official Journal text served by the Publications Office's CE
   Reserve** of trusted managed security service providers; and an incident review mechanism.
 - **Relation to NIS2:** its actions are complementary to the CSIRTs network, EU-CyCLONe and the NIS Cooperation Group,
   and it uses NIS2's definitions.
-- **Article 22:** amends Regulation (EU) 2021/694 (the Digital Europe Programme), which funds it; that Regulation is not
-  in the Atlas.
+- **Article 22:** amends Regulation (EU) 2021/694, the Digital Europe Programme ([[EU-DIGITAL-EUROPE-PROGRAMME]]).
 
 ## Not researched
 
