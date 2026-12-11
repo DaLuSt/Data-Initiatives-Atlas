@@ -157,6 +157,19 @@ programme.
 - #497 (accessibility audit): the manual checks a browser can emulate were run and their eight findings fixed (`docs/accessibility-audit-2026-12.md`); a real screen reader, Firefox and Safari moved to #452.
 - #452 (real visitors and devices): closed by the owner; several people have used the site on different platforms and said it works, and they report problems as they find them. No structured sessions were held.
 
+**Added on 2026-12-11 (from coverage counts and the site's size budget):**
+
+| Release | Item |
+|---|---|
+| **2027.01** | #1088 the EU and EEA data protection layer (Bulgaria, Cyprus, Lithuania and Romania's GDPR laws; Hungary's GDPR link; 13 authorities with no `governed-by`); #1089 the G20 data protection laws (Indonesia, Saudi Arabia, Türkiye, Russia); #1090 the load budget at 1,600 entities (`graph.json` at 79%, `details.json` at 83% of budget); #1091 the owner's decision on non-UN anchors, starting with Taiwan (C15) |
+| **2027.02** | #1092 a report of repeals and replacements from the official legal databases with machine-readable access |
+| **2027.04** | #1093 access-to-information laws (about 28 countries now) |
+| **2027.05** | #1094 national statistics offices and their laws (about 48 countries now) |
+| **2027.06** | #1095 a data protection law for every country that has one (about 108 of 202 anchors now) |
+| **2027.08** | #1096 the re-verification wave: 187 entities verified in August 2026 and 293 in September 2026 reach 12 months |
+
+The counts come from matching entity names and descriptions on 2026-12-11; each item's first step is an exact list.
+
 **Dependencies worth knowing.** Problems reported by visitors update `ACCESSIBILITY.md`. The world map layout was
 removed on 2026-11-28 (#645 closed, the owner's call). The regional layer (#539) needs the owner's
 answer on whether regions are blocs only (the recommendation) before #540 starts; #511 (UN system) holds the UN
