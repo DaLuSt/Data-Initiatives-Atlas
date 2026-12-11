@@ -2,5 +2,5 @@ date: "2026-12-09"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   Agent notes: the machine-readable official legal databases found today (Australia, Brazil, Mexico, US, Finland, Denmark, Sweden, Norway, Austria, Italy) recorded in research-policy.md; current-task.yaml summarises #1081–#1086 and the remaining national GDPR gaps.
-prs: []
-outcome: in-progress
+prs: [1087]
+outcome: merged
