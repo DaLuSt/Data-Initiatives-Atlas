@@ -170,6 +170,18 @@ programme.
 
 The counts come from matching entity names and descriptions on 2026-12-11; each item's first step is an exact list.
 
+**Added on 2026-12-12 (from a review of the site, measured in a headless browser and on the live site):**
+
+| Release | Item |
+|---|---|
+| **2027.01** | #1098 search that matches every word and ignores accents (`data governance brazil` and `proteccion de datos` find nothing today); #1099 the phone layout (header and footer take 40% of an iPhone 13 screen) |
+| **2027.02** | #1100 each entity's research notes and source dates in the detail panel, loaded per entity (they are not in `details.json`); #1101 what's new (recent additions, date columns in the List view, a feed, how current the data is); #1102 citable, downloadable releases (`CITATION.cff`, release files, a DOI) |
+| **2027.03** | #1103 indexable entity pages, `sitemap.xml` and `robots.txt` (both 404 on the live site) |
+| **2027.04** | #1104 country profiles, side by side |
+| **2027.06** | #1105 a time view: the Atlas as of a date, and timelines |
+
+#1100 and #1103 can share one generator of per-entity files, which also keeps `details.json` within its budget (#1090).
+
 **Dependencies worth knowing.** Problems reported by visitors update `ACCESSIBILITY.md`. The world map layout was
 removed on 2026-11-28 (#645 closed, the owner's call). The regional layer (#539) needs the owner's
 answer on whether regions are blocs only (the recommendation) before #540 starts; #511 (UN system) holds the UN
