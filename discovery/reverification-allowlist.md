@@ -3,15 +3,15 @@
 > **Generated file — do not hand-edit.** Regenerate with
 > `python tools/source_hosts.py --markdown -o discovery/reverification-allowlist.md`
 
-Generated: 2026-12-04
+Generated: 2026-12-13
 
 ## Why this exists
 
-**0 of the Atlas's 1490 entities have never had a cited source read.** Their `sources:` URLs were confirmed to exist by a search index and nothing more, which is what `verification: search-only` records.
+**0 of the Atlas's 1585 entities have never had a cited source read.** Their `sources:` URLs were confirmed to exist by a search index and nothing more, which is what `verification: search-only` records.
 
 Closing that debt — the re-verification pass — needs outbound HTTPS to the hosts those URLs point at. In an environment with a restricted egress policy, this is the allowlist to request. A denial shows up as `403 to CONNECT` from the proxy, which is an environment-level network policy and cannot be changed from inside a session. See `discovery/unresolved.md` for the standing record of the sourcing debt.
 
-The Atlas currently cites **4446 source URLs** across **1104 hosts**, collapsing to **801 registrable domains**.
+The Atlas currently cites **4580 source URLs** across **1121 hosts**, collapsing to **811 registrable domains**.
 
 ## Highest value first
 
@@ -21,26 +21,26 @@ A domain here is an **allowlist pattern**, not a URL. Most of them also happen t
 
 | Domain | URLs | Entities | Example host | Opened | Content confirmed |
 |---|---|---|---|---|---|
-| `europa.eu` | 520 | 261 | `certification.enisa.europa.eu` | ✅ opens | ✅ 2026-08-21 |
+| `europa.eu` | 546 | 282 | `certification.enisa.europa.eu` | ✅ opens | ✅ 2026-08-21 |
 | `un.org` | 286 | 242 | `digitallibrary.un.org` | ✅ opens |  |
 | `wikipedia.org` | 233 | 205 | `ca.wikipedia.org` | ✅ opens |  |
-| `gov.pl` | 85 | 30 | `api.dane.gov.pl` | ✅ opens |  |
+| `gov.pl` | 88 | 30 | `api.dane.gov.pl` | ✅ opens |  |
+| `legislation.gov.uk` | 80 | 47 | `www.legislation.gov.uk` | ✅ opens |  |
 | `iso.org` | 78 | 69 | `committee.iso.org` | ✅ opens | ✅ 2026-08-21 |
-| `legislation.gov.uk` | 77 | 45 | `www.legislation.gov.uk` | ✅ opens |  |
 | `coe.int` | 75 | 43 | `edoc.coe.int` | ✅ opens | ✅ 2026-08-21 |
 | `gouv.fr` | 71 | 27 | `aide.monespacenis2.cyber.gouv.fr` | ✅ opens |  |
 | `overheid.nl` | 67 | 49 | `data.overheid.nl` | ✅ opens |  |
 | `bund.de` | 55 | 27 | `bmds.bund.de` | ✅ opens | ✅ 2026-08-21 |
 | `digitaleoverheid.nl` | 48 | 33 | `www.digitaleoverheid.nl` | ✅ opens |  |
 | `admin.ch` | 47 | 14 | `www.bacs.admin.ch` |  |  |
-| `boe.es` | 43 | 32 | `www.boe.es` | ✅ opens |  |
+| `boe.es` | 44 | 32 | `www.boe.es` | ✅ opens |  |
+| `gob.es` | 42 | 22 | `administracion.gob.es` | ⚠ namespace only — no site at the apex |  |
 | `government.nl` | 42 | 42 | `www.government.nl` | ✅ opens |  |
-| `gob.es` | 41 | 21 | `administracion.gob.es` | ⚠ namespace only — no site at the apex |  |
 | `cencenelec.eu` | 39 | 14 | `standards.cencenelec.eu` | ✅ opens |  |
-| `gesetze-im-internet.de` | 28 | 20 | `www.gesetze-im-internet.de` |  |  |
-| `apec.org` | 26 | 24 | `www.apec.org` |  |  |
+| `gesetze-im-internet.de` | 29 | 21 | `www.gesetze-im-internet.de` |  |  |
+| `apec.org` | 27 | 24 | `www.apec.org` |  |  |
+| `bundestag.de` | 25 | 16 | `dserver.bundestag.de` | ✅ opens |  |
 | `public.lu` | 25 | 11 | `cnpd.public.lu` | ✅ opens |  |
-| `rijksoverheid.nl` | 24 | 20 | `www.rijksoverheid.nl` | ✅ opens |  |
 
 **`Opened` and `Content confirmed` are different claims.** The first says the citation points somewhere real. The second says the pages were read and the information on them confirmed correct, which is the only thing that licenses `verification: primary-source`. See `docs/re-verification.md` §"A link check is not a content check".
 
@@ -59,7 +59,7 @@ Two things about that list are worth stating precisely:
 - **`legifrance.gouv.fr`, not `gouv.fr`.** The confirmation names one host under the French government namespace. This table collapses all of `gouv.fr` into one row — `cyber.gouv.fr`, `numerique.gouv.fr`, `data.gouv.fr` and the rest — so that row is **not** marked confirmed, and it should not be.
 - **The Legifrance confirmation moved no entity.** Five entities cite it and every one of them also cites something unconfirmed, so none qualified. That is the partial-coverage rule doing its job rather than a defect: a confirmation is not required to yield anything.
 
-**Also checked, outside the table above:** `belgium.be`, `bundestag.de`, `gov.cz`, `gov.pt`, `unece.org` — the other government namespaces among the Atlas's citations. All serve a site at the apex, which settles the question `gob.es` raised: it is the **sole exception**, not the first of several.
+**Also checked, outside the table above:** `belgium.be`, `gov.cz`, `gov.pt`, `rijksoverheid.nl`, `unece.org` — the other government namespaces among the Atlas's citations. All serve a site at the apex, which settles the question `gob.es` raised: it is the **sole exception**, not the first of several.
 
 ## Institutional domains
 
@@ -148,6 +148,7 @@ gov.kz
 gov.la
 gov.lb
 gov.lk
+gov.lv
 gov.mm
 gov.mn
 gov.mv
@@ -190,6 +191,7 @@ govcert.lu
 govdata.de
 government.is
 government.nl
+governo.it
 govinfo.gov
 igad.int
 internationaldataspaces.org
@@ -255,6 +257,7 @@ afnor.org
 aftermarket-trends.de
 ager.st
 agoria.be
+aiib.org
 aip-bg.org
 aivd.nl
 akademicka.pl
@@ -301,6 +304,7 @@ aventris.fr
 axesor.es
 azlp.me
 azlp.mk
+azureedge.net
 b3-it.de
 bahrain.bh
 banquedesterritoires.fr
@@ -448,6 +452,7 @@ e-estonia.com
 e-qanun.az
 e-recht24.de
 eaeunion.org
+ebrd.com
 eca.et
 ecija.com
 ecp.nl
@@ -657,6 +662,7 @@ naih.hu
 nask.pl
 nationaalarchief.nl
 nationaalgroeifonds.nl
+nature.com
 nbn.be
 ncsc.nl
 nctv.nl
@@ -676,6 +682,7 @@ njb.nl
 nn.hr
 norden.ee
 norden.org
+normattiva.it
 nsai.ie
 nsb.ie
 nsi.bg
@@ -750,17 +757,20 @@ puc.bz
 qanoon.om
 quality.de
 rdw.nl
+re.kr
 red.es
 redsara.es
 reedsmith.com
 regjeringen.no
 rehm-verlag.de
+retsinformation.dk
 rhein-zeitung.de
 ria.ee
 riigiteataja.ee
 rijksbegroting.nl
 rijksfinancien.nl
 rijkswaterstaat.nl
+riksdagen.se
 rivm.nl
 rlp.de
 rmiparliament.org
