@@ -2,5 +2,5 @@ date: "2026-12-09"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   #1098: search matches every word of a query, ignores accents and case, and looks beyond the name (country name, type, scope, domains, and the description once details.json has loaded); name matches still rank first. "data governance brazil" now finds the Brazilian decree, "proteccion de datos" finds the same as "protección de datos".
-prs: []
-outcome: in-progress
+prs: [1120]
+outcome: merged

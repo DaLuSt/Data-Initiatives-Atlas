@@ -376,6 +376,9 @@
 </div>
 
 <footer class="footer">
+  <!-- On a phone the footer folds into this one line (roadmap #1099); wider screens open it at boot. -->
+  <details class="footer-more" id="footer-more" open>
+  <summary>About this site, the data and the release</summary>
   <p>
     Generated from the <a id="repo-link" href="#">Data Initiatives Atlas</a> repository.
     The repository is the source of truth; this graph is a derived view.
@@ -390,9 +393,10 @@
     <a href="details.json" download>entity details (JSON)</a>,
     <a href="atlas.jsonld" download>linked data (JSON-LD)</a>,
     catalogue description (DCAT-AP: <a href="dcat-ap.jsonld">JSON-LD</a>, <a href="dcat-ap.ttl">Turtle</a>)
-    <span id="copy-status" class="sr-only" role="status" aria-live="polite"></span>
   </p>
   <p class="footer-version" id="release-info" hidden></p>
+  </details>
+  <span id="copy-status" class="sr-only" role="status" aria-live="polite"></span>
 </footer>
 
 <script src="vendor/cytoscape.min.js"></script>
