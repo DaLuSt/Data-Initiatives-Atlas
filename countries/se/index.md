@@ -18,6 +18,7 @@ Anchor entity: [[SE]]
 
 ## Legislation
 
+- [[SE-IMY-INSTRUKTION]] — Ordinance (2007:975) containing instructions for the Swedish Authority for Privacy Protection _(added 2026-12-13)_
 - [[SE-DATASKYDDSLAG]] — Act containing supplementary provisions to the EU General Data Protection Regulation (Sweden, SFS 2018:218) _(added 2026-12-10)_
 
 ## Platforms and portals

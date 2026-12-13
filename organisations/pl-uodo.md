@@ -40,9 +40,17 @@ domains:
   - DOMAIN-GOVERNMENT
 organisations: []
 related_entities:
+  - PL-ODO
   - EU-EDPB
   - PL-ODO
 relationships:
+  - type: governed-by
+    target: PL-ODO
+    source: fact
+    evidence: "Ustawa z dnia 10 maja 2018 r. o ochronie danych osobowych (Dz.U. 2018 poz. 1000), text as published, read 2026-12-13 through the Sejm's ELI API (api.sejm.gov.pl, DU/2018/1000; in force 2018-05-25): Art. 34.1 'Prezes Urzędu jest organem właściwym w sprawie ochrony danych osobowych'; 34.2 'Prezes Urzędu jest organem nadzorczym w rozumieniu rozporządzenia 2016/679'."
+    confidence: high
+    valid_from: 2018-05-25
+    valid_until: null
   - type: participates-in
     target: EU-EDPB
     source: fact
@@ -59,6 +67,10 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "Ustawa z dnia 10 maja 2018 r. o ochronie danych osobowych (Dz.U. 2018 poz. 1000), tekst ogłoszony"
+    url: "https://api.sejm.gov.pl/eli/acts/DU/2018/1000/text.html"
+    publisher: "Kancelaria Sejmu, ELI API (Internetowy System Aktów Prawnych)"
+    accessed: "2026-12-13"
   - title: "Art. 68 GDPR — European Data Protection Board"
     url: "https://gdpr-info.eu/art-68-gdpr/"
     publisher: "gdpr-info.eu (Intersoft Consulting)"
