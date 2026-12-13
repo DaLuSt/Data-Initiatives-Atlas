@@ -14,6 +14,9 @@ site/atlas.jsonld
 site/dcat-ap.jsonld
 site/dcat-ap.ttl
 site/entities/
+site/entity/
+site/sitemap.xml
+site/robots.txt
 site/vocab/
 site/vocab.jsonld
 site/vocab.ttl

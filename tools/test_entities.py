@@ -81,5 +81,43 @@ class TestSplit(unittest.TestCase):
         self.assertIn("<h4>", docs["EU-GDPR"]["notes_html"])
 
 
+class TestPages(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        import tempfile
+        payload, errors, _ = build_graph.build()
+        assert not errors, errors
+        cls.tmp = tempfile.TemporaryDirectory()
+        cls.site = Path(cls.tmp.name)
+        cls.n = be.write_pages(payload["graph"], payload["details_full"], payload["entities"], cls.site)
+        cls.ids = {n["id"] for n in payload["graph"]["nodes"]}
+
+    @classmethod
+    def tearDownClass(cls):
+        cls.tmp.cleanup()
+
+    def test_one_page_per_entity_with_its_canonical_address(self):
+        self.assertEqual(self.n, len(self.ids))
+        page = (self.site / "entity" / "EU-GDPR.html").read_text(encoding="utf-8")
+        self.assertIn('<link rel="canonical" href="https://dalust.github.io/Data-Initiatives-Atlas/entity/EU-GDPR.html">', page)
+        self.assertIn('href="../#EU-GDPR"', page)
+        self.assertIn("<h2>Sources</h2>", page)
+        self.assertNotIn("data-goto", page)
+
+    def test_the_sitemap_lists_every_page_and_robots_points_to_it(self):
+        sm = (self.site / "sitemap.xml").read_text(encoding="utf-8")
+        self.assertEqual(sm.count("<loc>"), len(self.ids) + 2)
+        self.assertIn("Sitemap: https://dalust.github.io/Data-Initiatives-Atlas/sitemap.xml",
+                      (self.site / "robots.txt").read_text(encoding="utf-8"))
+
+    def test_a_page_escapes_what_it_shows(self):
+        node = {"id": "X-1", "label": "<b>x</b>", "type": "act"}
+        out = be.page_html(node, {"description": 'a "b" <c>'}, {"sources": [{"title": "<t>", "url": "javascript:x"}]},
+                           {}, [], [], None)
+        self.assertNotIn("<b>x</b>", out)
+        self.assertNotIn("<c>", out)
+        self.assertNotIn('href="javascript', out)
+
+
 if __name__ == "__main__":
     unittest.main()

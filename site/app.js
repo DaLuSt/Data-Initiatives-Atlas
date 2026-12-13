@@ -1932,6 +1932,8 @@
     }
 
     if (url) h.push('<a class="ghlink" href="' + esc(url) + '" rel="noopener">Open entity on GitHub →</a>');
+    // A plain page per entity, for sharing and for search engines (roadmap #1103).
+    h.push('<p class="hint"><a href="entity/' + encodeURIComponent(id) + '.html">This entity as a plain page</a></p>');
 
     $("detail-body").innerHTML = h.join("");
     $("detail-body").dataset.edge = "";

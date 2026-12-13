@@ -661,6 +661,9 @@ def main() -> int:
     import build_entities
     n_files = build_entities.write(entity_docs, args.out.with_name("entities"))
     print(f"build_graph: wrote {n_files} files in site/entities/")
+    # A static page per entity, a sitemap and a robots.txt, for search engines (roadmap #1103).
+    n_pages = build_entities.write_pages(graph, details_full, entity_docs, args.out.parent)
+    print(f"build_graph: wrote {n_pages} pages in site/entity/, sitemap.xml and robots.txt")
     # The same data as JSON-LD, for linked-data use (roadmap #512).
     import build_jsonld
     ld = build_jsonld.write(graph, details_full, args.out.with_name("atlas.jsonld"))
