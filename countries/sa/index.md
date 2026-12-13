@@ -13,6 +13,7 @@ Anchor entity: [[SA]]
 
 ## Legislation, standards, strategy
 
+- [[SA-PDPL]] — Personal Data Protection Law _(added 2026-12-13)_
 - [[SA-NCA-LEGAL-POWERS-2024]]
 - [[SA-NCA-ECC]]
 - [[SA-NCA-DCC]]
