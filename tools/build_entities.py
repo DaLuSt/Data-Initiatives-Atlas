@@ -162,3 +162,139 @@ def write(docs: dict[str, dict], out_dir: Path) -> int:
             json.dump(doc, f, ensure_ascii=False, separators=(",", ":"))
             f.write("\n")
     return len(docs)
+
+
+# ── static pages for search engines (roadmap #1103) ────────────────────────────────────────────
+
+SITE_URL = "https://dalust.github.io/Data-Initiatives-Atlas/"
+
+_PAGE_CSS = """
+body{font:16px/1.5 system-ui,sans-serif;max-width:50rem;margin:0 auto;padding:1rem;color:#1b1f24;background:#fff}
+a{color:#0b57d0} .meta{color:#555} .chips span{display:inline-block;border:1px solid #ccd;border-radius:1rem;
+padding:0 .55rem;margin:0 .25rem .25rem 0;font-size:.85rem} h2{font-size:1.1rem;margin-top:1.6rem}
+li{margin:.25rem 0} details summary{cursor:pointer;color:#0b57d0} .ev{font-size:.9rem;color:#333}
+table{border-collapse:collapse;font-size:.9rem} th,td{border:1px solid #ccd;padding:.2rem .4rem;text-align:left;vertical-align:top}
+.table-wrap{overflow-x:auto} .open{display:inline-block;margin:.6rem 0;padding:.4rem .8rem;border:1px solid #0b57d0;border-radius:6px}
+@media (prefers-color-scheme:dark){body{color:#e6e8eb;background:#14171a}a{color:#7fb0ff}.meta,.ev{color:#b9c0c8}
+.chips span,th,td{border-color:#3a4048}.open{border-color:#7fb0ff}}
+"""
+
+
+def _label(node: dict) -> str:
+    return node.get("name_en") or node.get("label") or node["id"]
+
+
+def page_html(node: dict, detail: dict, doc: dict, nodes: dict[str, dict], rel_out: list, rel_in: list,
+              country_label: str | None) -> str:
+    """One entity as a static HTML page: what a search engine indexes, with a link into the site."""
+    e = html.escape
+    i = node["id"]
+    url = SITE_URL + "entity/" + i + ".html"
+    title = _label(node)
+    desc = (detail.get("description") or "").strip()
+    official = node.get("label") if node.get("name_en") and node.get("label") != node.get("name_en") else None
+    chips = [x for x in (node.get("type", "").replace("-", " "), node.get("level"), node.get("status"),
+                         country_label) if x]
+    ev = doc.get("evidence") or {}
+
+    def rels(items, arrow):
+        out = []
+        for r in items:
+            other = r["target"] if arrow == "→" else r["source"]
+            key = f'{r["source"]}|{r["target"]}|{r.get("type", "")}'
+            o = nodes.get(other)
+            name = e(_label(o)) if o else e(other)
+            link = f'<a href="{e(other)}.html">{name}</a>' if o else name
+            text = ev.get(key)
+            out.append(f'<li>{arrow} <code>{e(r.get("type", ""))}</code> {link}'
+                       + (f'<details class="ev"><summary>Evidence</summary>{e(text)}</details>' if text else "")
+                       + "</li>")
+        return "<ul>" + "".join(out) + "</ul>"
+
+    srcs = "".join(
+        "<li>" + (f'<a href="{e(s["url"])}" rel="noopener nofollow">{e(s.get("title") or s["url"])}</a>'
+                  if str(s.get("url", "")).startswith(("http://", "https://")) else e(s.get("title") or ""))
+        + (f' — {e(s["publisher"])}' if s.get("publisher") else "")
+        + (f' (read {e(str(s["accessed"]))})' if s.get("accessed") else "") + "</li>"
+        for s in doc.get("sources") or [])
+    ld = {"@context": "https://schema.org", "@type": "Thing", "@id": SITE_URL + "#" + i, "url": url,
+          "identifier": i, "name": title, "description": desc,
+          "isPartOf": {"@type": "Dataset", "name": "Data Initiatives Atlas", "url": SITE_URL},
+          "license": "https://creativecommons.org/publicdomain/zero/1.0/"}
+    notes = doc.get("notes_html") or ""
+    # Buttons in the notes open entities inside the interactive site; on a static page they become links.
+    notes = re.sub(r'<button class="rel-target" data-goto="([A-Za-z0-9_-]+)">(.*?)</button>',
+                   r'<a href="\1.html">\2</a>', notes)
+    ld_json = json.dumps(ld, ensure_ascii=False).replace("<", "\\u003c")
+    chip_html = "".join(f"<span>{e(c)}</span>" for c in chips)
+    official_html = f'<p class="meta">Official name: {e(official)}</p>' if official else ""
+    out_html = f"<h2>Relationships from this entity</h2>{rels(rel_out, '→')}" if rel_out else ""
+    in_html = f"<h2>Relationships to this entity</h2>{rels(rel_in, '←')}" if rel_in else ""
+    src_html = f"<h2>Sources</h2><ul>{srcs}</ul>" if srcs else ""
+    notes_block = f"<h2>Research notes</h2>{notes}" if notes else ""
+    checked = e(str(detail.get("last_verified") or "—"))
+    gh = e(node.get("path", ""))
+    return f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{e(title)} | Data Initiatives Atlas</title>
+<meta name="description" content="{e(desc[:300])}">
+<link rel="canonical" href="{e(url)}">
+<meta property="og:title" content="{e(title)}">
+<meta property="og:description" content="{e(desc[:300])}">
+<meta property="og:url" content="{e(url)}">
+<meta property="og:type" content="article">
+<script type="application/ld+json">{ld_json}</script>
+<style>{_PAGE_CSS}</style>
+</head>
+<body>
+<p class="meta"><a href="../">Data Initiatives Atlas</a> · <code>{e(i)}</code></p>
+<h1>{e(title)}</h1>
+{official_html}
+<p class="chips">{chip_html}</p>
+<p>{e(desc)}</p>
+<a class="open" href="../#{e(i)}">Open in the interactive Atlas →</a>
+{out_html}
+{in_html}
+{src_html}
+{notes_block}
+<p class="meta">Last checked {checked}. Open data under CC0 1.0.
+<a href="https://github.com/DaLuSt/Data-Initiatives-Atlas/blob/main/{gh}">The entity file on GitHub</a>.</p>
+</body>
+</html>
+"""
+
+
+def write_pages(graph: dict, details_full: dict, docs: dict[str, dict], site: Path) -> int:
+    """site/entity/<ID>.html for every entity, plus site/sitemap.xml and site/robots.txt."""
+    nodes = {n["id"]: n for n in graph["nodes"]}
+    countries = {c["code"]: c["label"] for c in (graph.get("facets") or {}).get("countries", [])}
+    out_rel: dict[str, list] = {}
+    in_rel: dict[str, list] = {}
+    for ed in graph["edges"]:
+        if ed.get("class") == "relationship":
+            out_rel.setdefault(ed["source"], []).append(ed)
+            in_rel.setdefault(ed["target"], []).append(ed)
+    out_dir = site / "entity"
+    if out_dir.exists():
+        shutil.rmtree(out_dir)
+    out_dir.mkdir(parents=True)
+    urls = [(SITE_URL, None), (SITE_URL + "vocab/", None)]
+    for i in sorted(nodes):
+        n = nodes[i]
+        d = details_full["nodes"].get(i, {})
+        page = page_html(n, d, docs.get(i, {}), nodes, out_rel.get(i, []), in_rel.get(i, []),
+                         countries.get(n.get("country")) if n.get("country") else None)
+        (out_dir / f"{i}.html").write_text(page, encoding="utf-8")
+        urls.append((SITE_URL + "entity/" + i + ".html", d.get("last_verified")))
+    sm = ['<?xml version="1.0" encoding="UTF-8"?>',
+          '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    for u, lastmod in urls:
+        sm.append("  <url><loc>" + html.escape(u) + "</loc>"
+                  + (f"<lastmod>{html.escape(str(lastmod))}</lastmod>" if lastmod else "") + "</url>")
+    sm.append("</urlset>")
+    (site / "sitemap.xml").write_text("\n".join(sm) + "\n", encoding="utf-8")
+    (site / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}sitemap.xml\n", encoding="utf-8")
+    return len(nodes)
