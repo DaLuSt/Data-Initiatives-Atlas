@@ -2084,25 +2084,53 @@
     refresh();
   }
 
+  /** Lower case without accents, so "proteccion" finds "protección" (roadmap #1098). */
+  function fold(s) {
+    return String(s === null || s === undefined ? "" : s).normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "").toLowerCase();
+  }
+
+  /** The folded text search reads, built once per node. The description arrives with
+   *  details.json, after the first graph, so it is folded the first time it is there. */
+  function searchText(n) {
+    if (!n._sNames) {
+      n._sNames = [n.label, n.official, n.id].concat(n.name_en ? [n.name_en] : [], n.aliases || [])
+        .map(fold);
+      n._sExtra = fold([n.type, titly(n.type), n.level, n.status, n.scope, n.region,
+        n.country, n.country ? countryLabel(n.country) : ""].concat(n.domains || []).join(" "));
+    }
+    if (n._sDesc === undefined && n.description) n._sDesc = fold(n.description);
+    return n;
+  }
+
+  /** 100 exact name, 80 a name starts with the query, 55 a name contains it; otherwise every
+   *  word of the query must appear somewhere: 45 all in the names, 30 in the names, scope or
+   *  type, 20 also using the description. */
   function scoreNode(n, q) {
-    var hay = [n.label, n.official, n.id].concat(n.name_en ? [n.name_en] : [], n.aliases || []);
-    var best = 0;
-    for (var i = 0; i < hay.length; i++) {
-      var s = String(hay[i]).toLowerCase();
+    var t = searchText(n), best = 0;
+    for (var i = 0; i < t._sNames.length; i++) {
+      var s = t._sNames[i];
       if (s === q) return 100;
       if (s.indexOf(q) === 0) best = Math.max(best, 80);
       else if (s.indexOf(q) > -1) best = Math.max(best, 55);
     }
-    if (!best) {
-      var extra = [n.type, n.level, n.status, n.scope, n.country, n.region]
-        .concat(n.domains || []).join(" ").toLowerCase();
-      if (extra.indexOf(q) > -1) best = 25;
+    if (best) return best;
+    var words = q.split(/\s+/).filter(Boolean);
+    if (!words.length) return 0;
+    var names = t._sNames.join(" | "), desc = t._sDesc || "";
+    var inNames = 0, inMeta = 0, inDesc = 0;
+    for (var w = 0; w < words.length; w++) {
+      if (names.indexOf(words[w]) > -1) inNames++;
+      else if (t._sExtra.indexOf(words[w]) > -1) inMeta++;
+      else if (desc.indexOf(words[w]) > -1) inDesc++;
+      else return 0;
     }
-    return best;
+    if (inNames === words.length) return 45;
+    return inDesc ? 20 : 30;
   }
 
   function matches(q) {
-    q = String(q || "").trim().toLowerCase();
+    q = fold(String(q || "").trim()).replace(/\s+/g, " ");
     if (!q) return [];
     return G.nodes.map(function (n) { return { n: n, s: scoreNode(n, q) }; })
       .filter(function (x) { return x.s > 0; })
