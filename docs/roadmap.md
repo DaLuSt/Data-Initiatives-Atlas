@@ -194,6 +194,15 @@ The counts come from matching entity names and descriptions on 2026-12-11; each 
 
 The scan also points at items already filed: #1100 (notes in the exports, F2), #1102 (archived releases and a DOI, F1 and A2) and #1103 (sitemap, F4).
 
+**Done on 2026-12-13:** #1090 (the load re-measured at 1,585 entities; `details.json` would have hit its budget at
+about 1,830), #1098 (search: every word, accents ignored), #1099 (the phone footer folds to one line), #1100 (each
+entity's sources, evidence and research notes in `site/entities/<ID>.json`; `details.json` 836 → 239 KB gzipped),
+#1107 (licence, build commit and source dates in every file) and #1108 (FAIR-Checker baseline 18/24 and a monthly
+check). Part of #1111: the DCAT-AP 3.0.1 description is published and validated; the owner chose data.europa.eu and
+#1118 waits on its reply. Part of #1088 (seven of 13 authorities linked) and #1089 (Türkiye, Indonesia, Saudi
+Arabia added; Russia left); what is left is in rows #296 and #297. #1100 was moved from 2027.02 to 2027.01 by the
+owner's decision because of the `details.json` budget.
+
 **Dependencies worth knowing.** Problems reported by visitors update `ACCESSIBILITY.md`. The world map layout was
 removed on 2026-11-28 (#645 closed, the owner's call). The regional layer (#539) needs the owner's
 answer on whether regions are blocs only (the recommendation) before #540 starts; #511 (UN system) holds the UN
