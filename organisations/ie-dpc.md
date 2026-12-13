@@ -34,9 +34,17 @@ domains:
 organisations: []
 related_entities:
   - IE-DPA-2018
+  - IE-DPA-2018
   - EU-GDPR
   - EU-EDPB
 relationships:
+  - type: governed-by
+    target: IE-DPA-2018
+    source: fact
+    evidence: "Data Protection Act 2018 (No. 7 of 2018), section 10, read 2026-12-13 on the Irish Statute Book (eli/2018/act/7/section/10/enacted/en): '(1) On the establishment day there shall stand established a body to be known as An Coimisiún um Chosaint Sonraí or, in the English language, the Data Protection Commission ... (2) Schedule 2 shall have effect in relation to the Commission.'"
+    confidence: high
+    valid_from: null
+    valid_until: null
   - type: applies-to
     target: IE-DPA-2018
     source: fact
@@ -53,6 +61,10 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "Data Protection Act 2018, section 10 (as enacted)"
+    url: "https://www.irishstatutebook.ie/eli/2018/act/7/section/10/enacted/en/html"
+    publisher: "Government of Ireland, Irish Statute Book"
+    accessed: "2026-12-13"
   - title: "Data Protection Act 2018, section 10 (as enacted)"
     url: "https://www.irishstatutebook.ie/eli/2018/act/7/section/10/enacted/en/html"
     publisher: "Office of the Attorney General (irishstatutebook.ie)"

@@ -33,9 +33,17 @@ domains:
   - DOMAIN-GOVERNMENT
 organisations: []
 related_entities:
+  - FR-LIL
   - EU-EDPB
   - FR-LIL
 relationships:
+  - type: governed-by
+    target: FR-LIL
+    source: fact
+    evidence: "Loi n° 78-17 du 6 janvier 1978, Chapitre II, Article 8, as reproduced on the CNIL's own page 'La loi Informatique et Libertés' (read 2026-12-13; Légifrance answers 403): 'La Commission nationale de l'informatique et des libertés est une autorité administrative indépendante. I. - Elle est l'autorité de contrôle nationale au sens et pour l'application du règlement (UE) 2016/679'."
+    confidence: high
+    valid_from: null
+    valid_until: null
   - type: participates-in
     target: EU-EDPB
     source: fact
@@ -52,6 +60,10 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "La loi Informatique et Libertés (texte de la loi n° 78-17, article 8)"
+    url: "https://www.cnil.fr/fr/la-loi-informatique-et-libertes"
+    publisher: "Commission nationale de l'informatique et des libertés (CNIL)"
+    accessed: "2026-12-13"
   - title: "Entrée en vigueur de la nouvelle loi Informatique et Libertés"
     url: "https://www.cnil.fr/fr/entree-en-vigueur-de-la-nouvelle-loi-informatique-et-libertes"
     publisher: "Commission nationale de l'informatique et des libertés (CNIL)"

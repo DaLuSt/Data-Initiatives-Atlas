@@ -33,9 +33,17 @@ domains:
   - DOMAIN-GOVERNMENT
 organisations: []
 related_entities:
+  - ES-LOPDGDD
   - EU-EDPB
   - ES-LOPDGDD
 relationships:
+  - type: governed-by
+    target: ES-LOPDGDD
+    source: fact
+    evidence: "Ley Orgánica 3/2018 (BOE-A-2018-16673), consolidated text read 2026-12-13 on the BOE: Artículo 44.1, 'La Agencia Española de Protección de Datos es una autoridad administrativa independiente de ámbito estatal ... con personalidad jurídica y plena capacidad pública y privada, que actúa con plena independencia de los poderes públicos en el ejercicio de sus funciones'."
+    confidence: high
+    valid_from: null
+    valid_until: null
   - type: participates-in
     target: EU-EDPB
     source: fact
@@ -52,6 +60,10 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "Ley Orgánica 3/2018, de 5 de diciembre (texto consolidado), artículo 44"
+    url: "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673"
+    publisher: "Agencia Estatal Boletín Oficial del Estado"
+    accessed: "2026-12-13"
   - title: "Art. 68 GDPR — European Data Protection Board"
     url: "https://gdpr-info.eu/art-68-gdpr/"
     publisher: "gdpr-info.eu (Intersoft Consulting)"

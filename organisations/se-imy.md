@@ -27,9 +27,17 @@ domains:
   - DOMAIN-GOVERNMENT
 organisations: []
 related_entities:
+  - SE-IMY-INSTRUKTION
   - SE
   - EU-EDPB
 relationships:
+  - type: governed-by
+    target: SE-IMY-INSTRUKTION
+    source: fact
+    evidence: "Förordning (2007:975) med instruktion för Integritetsskyddsmyndigheten, consolidated to SFS 2026:2011, read 2026-12-13 through the Riksdag's open data: section 1 sets IMY's task; section 2 a, 'Myndigheten är tillsynsmyndighet enligt - artikel 51.1 i Europaparlamentets och rådets förordning (EU) 2016/679'."
+    confidence: high
+    valid_from: null
+    valid_until: null
   - type: part-of
     target: SE
     source: fact

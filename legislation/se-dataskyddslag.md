@@ -61,8 +61,8 @@ Read in the consolidated text served by the Riksdag's open-data service (SFS 201
   25 maj 2018" (`start_date`); provision 2 repealed the Personal Data Act (1998:204). Amended up to SFS 2026:1589.
 - **Chapter 1, § 1:** the Act "kompletterar" (supplements) the GDPR.
 - **Chapter 6:** the supervisory authority's handling and decisions; its powers under Article 58(1)–(3) GDPR also apply
-  to supervision of this Act. The Act speaks of "tillsynsmyndigheten" without naming it, so it is not linked to
-  [[SE-IMY]] here: the designation was not read.
+  to supervision of this Act. The Act speaks of "tillsynsmyndigheten" without naming it; the designation of
+  [[SE-IMY]] is in the government ordinance [[SE-IMY-INSTRUKTION]] (section 2 a), read 2026-12-13.
 
 ## Not researched
 

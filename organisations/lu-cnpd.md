@@ -29,11 +29,19 @@ domains:
   - DOMAIN-GOVERNMENT
 organisations: []
 related_entities:
+  - LU-LOI-PROTECTION-DONNEES
   - EU-EDPB
   - EU-GDPR
   - LU-LOI-PROTECTION-DONNEES
   - LU-LOI-DONNEES-PENAL-2018
 relationships:
+  - type: governed-by
+    target: LU-LOI-PROTECTION-DONNEES
+    source: fact
+    evidence: "Loi du 1er août 2018 portant organisation de la Commission nationale pour la protection des données (Mémorial A No. 686), read directly 2026-09-30 as the Mémorial PDF (recorded on the law's own entity): Article 3, 'La Commission nationale pour la protection des données, désignée ci-après par le terme «CNPD», est un établissement public indépendant doté de la personnalité juridique'."
+    confidence: high
+    valid_from: null
+    valid_until: null
   - type: participates-in
     target: EU-EDPB
     source: fact
