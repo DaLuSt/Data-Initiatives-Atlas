@@ -17,7 +17,8 @@ written graph.json, details.json and atlas.jsonld; it can also be run on its own
 
     python tools/build_dcat_ap.py
 
-Validate the result against SEMIC's SHACL shapes with tools/validate_dcat_ap.py.
+Validate the result against SEMIC's SHACL shapes with tools/validate_dcat_ap.py. The same
+description is also written as Turtle (dcat-ap.ttl), the form data.europa.eu harvests.
 """
 from __future__ import annotations
 
@@ -211,7 +212,29 @@ def write(graph: dict, out: Path) -> Path:
     with open(out, "w", encoding="utf-8") as f:
         json.dump(doc, f, ensure_ascii=False, indent=1)
         f.write("\n")
+    write_turtle(out)
     return out
+
+
+def write_turtle(jsonld: Path) -> Path | None:
+    """The same description as Turtle (dcat-ap.ttl), next to the JSON-LD.
+
+    data.europa.eu harvests DCAT-AP as RDF/XML, N-Triples or Turtle, not JSON-LD (its data provider
+    manual, "How to request harvesting", read 2026-12-13), so the harvesting endpoint is this file.
+    Needs rdflib (validation/requirements.txt, installed in CI and for the Pages build); without it
+    the Turtle file is skipped with a message.
+    """
+    try:
+        import rdflib
+    except ImportError:
+        print("build_dcat_ap: rdflib is not installed; dcat-ap.ttl not written")
+        return None
+    g = rdflib.Graph().parse(str(jsonld), format="json-ld")
+    for prefix, ns in CONTEXT.items():
+        g.bind(prefix, rdflib.Namespace(ns))
+    ttl = jsonld.with_suffix(".ttl")
+    ttl.write_text(g.serialize(format="turtle"), encoding="utf-8")
+    return ttl
 
 
 def main() -> int:
