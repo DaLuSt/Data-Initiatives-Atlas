@@ -182,6 +182,18 @@ The counts come from matching entity names and descriptions on 2026-12-11; each 
 
 #1100 and #1103 can share one generator of per-entity files, which also keeps `details.json` within its budget (#1090).
 
+**Added on 2026-12-13 (from the FAIR scan, `docs/fair-scan-2026-12.md`):**
+
+| Release | Item |
+|---|---|
+| **2027.01** | #1107 licence, build commit and source dates in every published file (R1.1, R1.2); #1108 an automated FAIR assessment at each release |
+| **2027.02** | #1109 the `atlas:` vocabulary published at its namespace, which returns 404 today (I1, I2) |
+| **2027.03** | #1110 persistent, resolvable identifiers per entity and tombstones (F1, A1, A2); #1111 a DCAT-AP description and registration in dataset catalogues (F4) |
+| **2027.04** | #1112 official external identifiers on entities: CELEX, ELI, ISO 3166 (I3) |
+| **2027.05** | #1113 the vocabulary mapped to ELI, ORG, DCAT, SKOS and PROV (I2, R1.3) |
+
+The scan also points at items already filed: #1100 (notes in the exports, F2), #1102 (archived releases and a DOI, F1 and A2) and #1103 (sitemap, F4).
+
 **Dependencies worth knowing.** Problems reported by visitors update `ACCESSIBILITY.md`. The world map layout was
 removed on 2026-11-28 (#645 closed, the owner's call). The regional layer (#539) needs the owner's
 answer on whether regions are blocs only (the recommendation) before #540 starts; #511 (UN system) holds the UN

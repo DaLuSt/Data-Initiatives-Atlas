@@ -2,5 +2,5 @@ date: "2026-12-09"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   Roadmap: eight platform improvements filed at the owner's request (#1098–#1105) from a review of the site in a headless browser and on the live site; docs/roadmap.md lists them by release.
-prs: []
-outcome: in-progress
+prs: [1106]
+outcome: merged
