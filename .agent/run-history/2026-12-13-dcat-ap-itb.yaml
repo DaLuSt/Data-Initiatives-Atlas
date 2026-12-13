@@ -1,0 +1,6 @@
+date: "2026-12-09"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  DCAT-AP follow-up: the EU's online validator (ITB) found one violation in the full check (the catalogue's conformsTo was not typed as dct:Standard); fixed, and the catalogue gets contact point, keywords and themes; all five ITB checks now show no violations on the Atlas's own nodes, recorded in validation/dcat-ap/README.md.
+prs: []
+outcome: in-progress
