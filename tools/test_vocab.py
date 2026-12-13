@@ -58,5 +58,13 @@ class TestVocabulary(unittest.TestCase):
         self.assertEqual(self.ld["@context"]["atlas"], bv.NS)
 
 
+    def test_external_matches_use_only_checked_terms(self):
+        for n in self.doc["@graph"]:
+            for pred in ("rdfs:subClassOf", "skos:closeMatch", "skos:relatedMatch"):
+                for m in n.get(pred, []):
+                    self.assertIn(m["@id"], bv.VERIFIED_EXTERNAL, n["@id"])
+        by_id = {n["@id"]: n for n in self.doc["@graph"]}
+        self.assertIn({"@id": bv.ELI + "transposes"}, by_id[bv.NS + "implements-requirement-from"]["skos:closeMatch"])
+
 if __name__ == "__main__":
     unittest.main()
