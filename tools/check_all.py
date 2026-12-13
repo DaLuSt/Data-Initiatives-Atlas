@@ -33,6 +33,8 @@ CHECKS: list[tuple[str, list[str], str]] = [
     ("Test the JSON-LD export", ["python", "tools/test_jsonld.py"], "."),
     # The DCAT-AP 3.0.1 description of the Atlas (tools/build_dcat_ap.py, roadmap #1111), against SEMIC's shapes.
     ("Test the DCAT-AP description", ["python", "tools/test_dcat_ap.py"], "."),
+    # The FAIR assessment script and its monthly workflow (tools/fair_assessment.py, roadmap #1108). No network.
+    ("Test the FAIR assessment", ["python", "tools/test_fair_assessment.py"], "."),
     # The re-verification runner. Pure functions, no network.
     ("Test the re-verification runner", ["python", "tools/test_reverify.py"], "."),
     # The release tooling: version arithmetic, change classification, the CHANGELOG entry, the
