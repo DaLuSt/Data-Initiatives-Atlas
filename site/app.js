@@ -523,6 +523,15 @@
     $("fit").addEventListener("click", function () { cy.fit(undefined, 40); });
     $("relayout").addEventListener("click", function () { runLayout(true); });
     $("copy-link").addEventListener("click", copyLink);
+    // The footer is folded on a phone and open elsewhere (roadmap #1099); a visitor's own
+    // toggle is kept until the width crosses the breakpoint again.
+    var footerMore = $("footer-more");
+    if (footerMore && window.matchMedia) {
+      var narrow = window.matchMedia("(max-width: 860px)");
+      var syncFooter = function () { footerMore.open = !narrow.matches; };
+      syncFooter();
+      if (narrow.addEventListener) narrow.addEventListener("change", syncFooter);
+    }
     $("list-csv").addEventListener("click", downloadListCsv);
 
     wireCardButtons();

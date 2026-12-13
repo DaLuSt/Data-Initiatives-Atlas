@@ -198,6 +198,7 @@ if (runs('desktop')) {
   await search(page, 'DE-BDSG');
   var byId = await page.$$eval('#suggestions li[data-id]', els => els.map(e => e.dataset.id));
   check('search by ID works', byId[0] === 'DE-BDSG', byId.slice(0, 3).join(','));
+  check('desktop: the footer is open', await page.evaluate(() => document.getElementById('footer-more').open));
 
   // search by country name
   await search(page, 'Germany');
@@ -1057,6 +1058,15 @@ if (runs('rest')) {
 
   var toggleVisible = await page.isVisible('#filters-toggle');
   check('mobile: filters toggle is shown', toggleVisible);
+
+  // The footer folds into one line on a phone and opens on demand (roadmap #1099).
+  var footerH = await page.evaluate(() => document.querySelector('.footer').getBoundingClientRect().height);
+  check('mobile: the footer is folded to one line', footerH < 40, Math.round(footerH) + ' px');
+  await page.click('#footer-more > summary');
+  var footerOpen = await page.evaluate(() => document.getElementById('footer-more').open &&
+    document.getElementById('copy-link').getBoundingClientRect().height > 0);
+  check('mobile: the footer opens on demand', footerOpen);
+  await page.click('#footer-more > summary');
 
   var sidebarHidden = await page.evaluate(() => {
     const r = document.getElementById('sidebar').getBoundingClientRect();

@@ -1,0 +1,6 @@
+date: "2026-12-09"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  #1099: on phones (≤ 860 px) the footer folds into a one-line "About this site, the data and the release" toggle (121 px → 23 px on an iPhone 13), giving the entity panel 159 → 198 px; wider screens open it at boot.
+prs: []
+outcome: in-progress
