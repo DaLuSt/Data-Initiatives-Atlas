@@ -65,6 +65,18 @@ jobs:
               --title "Data release $version" --notes-file notes.md
           fi
 
+      # The release's data as files (roadmap #1102): built from the tagged commit, so a citation of
+      # the tag points to exactly these files.
+      - name: Attach the data files
+        run: |
+          version=$(python -c "import yaml; print(yaml.safe_load(open('metadata/version.yaml'))['data_release'])")
+          tag="data-$version"
+          python tools/build_graph.py
+          (cd site && zip -qr "../atlas-data-$version.zip" graph.json details.json atlas.jsonld \
+            atlas-entities.csv atlas-relationships.csv dcat-ap.jsonld dcat-ap.ttl vocab.jsonld vocab.ttl entities)
+          gh release upload "$tag" --clobber "atlas-data-$version.zip" \
+            site/atlas-entities.csv site/atlas-relationships.csv site/atlas.jsonld
+
       - name: Open an issue with a LinkedIn post draft
         run: |
           version=$(python -c "import yaml; print(yaml.safe_load(open('metadata/version.yaml'))['data_release'])")

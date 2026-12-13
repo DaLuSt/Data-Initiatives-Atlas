@@ -515,6 +515,12 @@ what changed, the [Releases page](https://github.com/DaLuSt/Data-Initiatives-Atl
 holds the tagged snapshots, and [`metadata/versioning.md`](metadata/versioning.md)
 explains the rules. The site's footer shows the release it was built from.
 
+**Citing and downloading a release.** From the next release on, each release on the Releases page carries its data
+as files: `atlas-data-<release>.zip` (the graph, details, JSON-LD, the two CSVs, the DCAT-AP description, the
+vocabulary and the per-entity files), plus `atlas-entities.csv`, `atlas-relationships.csv` and `atlas.jsonld` on
+their own. [`CITATION.cff`](CITATION.cff) gives the citation (GitHub shows it as "Cite this repository"); cite the
+release tag you used. A DOI per release follows if the repository is connected to Zenodo (roadmap #1102).
+
 What is planned next is on the public
 [Atlas roadmap board](https://github.com/users/DaLuSt/projects/1), fed by the repository's issues labelled
 `roadmap`; [`docs/roadmap.md`](docs/roadmap.md) explains how it works.

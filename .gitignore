@@ -16,6 +16,8 @@ site/dcat-ap.ttl
 site/entities/
 site/entity/
 site/sitemap.xml
+site/atlas-entities.csv
+site/atlas-relationships.csv
 site/robots.txt
 site/vocab/
 site/vocab.jsonld

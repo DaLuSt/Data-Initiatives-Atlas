@@ -1,0 +1,24 @@
+# How to cite the Data Initiatives Atlas (roadmap #1102). GitHub shows this as "Cite this repository".
+# No version or date here on purpose: each data release is a tag (data-YYYY.MM.N) with its own files
+# attached, and citing a release means citing that tag.
+cff-version: 1.2.0
+message: "If you use the Data Initiatives Atlas, please cite it as below, naming the data release you used."
+type: dataset
+title: "Data Initiatives Atlas"
+abstract: >-
+  An open knowledge graph of data governance: the laws, public bodies, standards, frameworks, strategies,
+  platforms and data spaces that govern data across the United Nations, the European Union and countries
+  worldwide. Every entity cites the primary sources it was read from, and every typed relationship says
+  whether it is a sourced fact or the Atlas's own interpretation.
+authors:
+  - family-names: Steur
+    given-names: Daan
+license: CC0-1.0
+url: "https://dalust.github.io/Data-Initiatives-Atlas/"
+repository-code: "https://github.com/DaLuSt/Data-Initiatives-Atlas"
+keywords:
+  - data governance
+  - data protection
+  - open data
+  - legislation
+  - knowledge graph

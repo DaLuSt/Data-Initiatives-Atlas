@@ -65,7 +65,8 @@ class TestDescription(unittest.TestCase):
     def test_every_distribution_is_a_published_file_under_cc0(self):
         dists = self.by_type["dcat:Distribution"]
         self.assertEqual([x["dcat:downloadURL"]["@id"].rsplit("/", 1)[1] for x in dists],
-                         ["graph.json", "details.json", "atlas.jsonld"])
+                         ["graph.json", "details.json", "atlas.jsonld", "atlas-entities.csv",
+                          "atlas-relationships.csv"])
         for x in dists:
             self.assertEqual(x["dcat:accessURL"]["@id"], dcat.BASE)
             self.assertEqual(x["dct:license"]["@id"], NAL + "licence/CC0")
@@ -80,7 +81,8 @@ class TestDescription(unittest.TestCase):
         used = {n["@id"] for n in self.doc["@graph"] if n["@id"].startswith(NAL)}
         self.assertEqual(used, {NAL + "licence/CC0", NAL + "data-theme", NAL + "language/ENG",
                                 NAL + "access-right/PUBLIC", NAL + "file-type/JSON",
-                                NAL + "file-type/JSON_LD", NAL + "planned-availability/AVAILABLE"} |
+                                NAL + "file-type/JSON_LD", NAL + "file-type/CSV",
+                                NAL + "planned-availability/AVAILABLE"} |
                          {NAL + "data-theme/" + t for t in ("GOVE", "JUST", "TECH")})
 
     def test_it_conforms_to_the_dcat_ap_shapes(self):

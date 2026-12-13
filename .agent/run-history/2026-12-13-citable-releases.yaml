@@ -1,0 +1,6 @@
+date: "2026-12-09"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  #1102: citable, downloadable releases — CITATION.cff; entities and relationships as CSV (tools/export_csv.py, on the site and in the DCAT-AP description); the release workflow attaches atlas-data-<release>.zip and the CSVs and JSON-LD to each GitHub Release. A Zenodo DOI waits on the owner connecting Zenodo.
+prs: []
+outcome: in-progress

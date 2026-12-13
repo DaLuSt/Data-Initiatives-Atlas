@@ -2,5 +2,5 @@ date: "2026-12-09"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   #1103: a static page per entity (site/entity/<ID>.html: name, description, relationships with evidence, sources, research notes, canonical URL, schema.org markup, link into the site), a sitemap.xml of all 1,587 addresses and a robots.txt; the detail panel links to the entity's page.
-prs: []
-outcome: in-progress
+prs: [1132]
+outcome: merged
