@@ -50,6 +50,29 @@ PROPERTIES = [
     ("sourceCommit", "source commit", "The git commit of the repository the export was built from.", "literal"),
 ]
 
+# Matches to established vocabularies (roadmap #1113), each checked on 2026-12-13 against the published
+# ontology files: ELI (http://data.europa.eu/eli/ontology), W3C ORG (https://www.w3.org/ns/org.ttl) and
+# DCMI Terms. Close or related matches only, written into the vocabulary; the export keeps its own terms.
+# The reasons are in metadata/relationship-types.md §2.9.
+ELI = "http://data.europa.eu/eli/ontology#"
+ORG = "http://www.w3.org/ns/org#"
+DCT = "http://purl.org/dc/terms/"
+PROPERTY_MATCHES = {
+    "member-of": [("skos:closeMatch", ORG + "memberOf")],
+    "part-of": [("skos:closeMatch", DCT + "isPartOf")],
+    "references": [("skos:closeMatch", DCT + "references"), ("skos:relatedMatch", ELI + "cites")],
+    "replaces": [("skos:closeMatch", DCT + "replaces")],
+    "supersedes": [("skos:closeMatch", DCT + "replaces"), ("skos:relatedMatch", ELI + "repeals")],
+    "amends": [("skos:closeMatch", ELI + "amends")],
+    "implements-requirement-from": [("skos:closeMatch", ELI + "transposes")],
+}
+LEGAL_TYPES = ("act", "regulation", "directive", "decision", "subordinate-legislation", "agreement")
+CLASS_MATCHES = {**{t: [("rdfs:subClassOf", ELI + "LegalResource")] for t in LEGAL_TYPES},
+                 "organisation": [("rdfs:subClassOf", ORG + "Organization")]}
+VERIFIED_EXTERNAL = {ORG + "memberOf", ORG + "Organization", DCT + "isPartOf", DCT + "references",
+                     DCT + "replaces", ELI + "cites", ELI + "repeals", ELI + "amends", ELI + "transposes",
+                     ELI + "LegalResource"}
+
 LISTS = [  # (scheme name, label, schema.json key, the property whose values they are)
     ("levels", "Geographic levels", "levels", "level"),
     ("statuses", "Statuses", "statuses", "status"),
@@ -111,13 +134,19 @@ def build(version: str | None = None) -> dict:
               "rdfs:comment": "A qualified relationship statement: its type, target, provenance, confidence, "
                               "evidence and dates.", "rdfs:isDefinedBy": {"@id": DOC}})
     for t in schema["types"]:
-        g.append({"@id": NS + t, "@type": "rdfs:Class", "rdfs:label": t.replace("-", " "),
-                  "rdfs:comment": d["types"].get(t, "An Atlas entity type (metadata/ontology.md §1)."),
-                  "rdfs:isDefinedBy": {"@id": DOC}})
+        node = {"@id": NS + t, "@type": "rdfs:Class", "rdfs:label": t.replace("-", " "),
+                "rdfs:comment": d["types"].get(t, "An Atlas entity type (metadata/ontology.md §1)."),
+                "rdfs:isDefinedBy": {"@id": DOC}}
+        for pred, target in CLASS_MATCHES.get(t, []):
+            node.setdefault(pred, []).append({"@id": target})
+        g.append(node)
     for r in schema["relationship_types"]:
-        g.append({"@id": NS + r, "@type": ["rdf:Property", "owl:ObjectProperty"], "rdfs:label": r.replace("-", " "),
-                  "rdfs:comment": first_sentence(d["rels"].get(r, "An Atlas relationship type (metadata/relationship-types.md §2.1).")),
-                  "rdfs:isDefinedBy": {"@id": DOC}})
+        node = {"@id": NS + r, "@type": ["rdf:Property", "owl:ObjectProperty"], "rdfs:label": r.replace("-", " "),
+                "rdfs:comment": first_sentence(d["rels"].get(r, "An Atlas relationship type (metadata/relationship-types.md §2.1).")),
+                "rdfs:isDefinedBy": {"@id": DOC}}
+        for pred, target in PROPERTY_MATCHES.get(r, []):
+            node.setdefault(pred, []).append({"@id": target})
+        g.append(node)
     for name, label, comment, kind in PROPERTIES:
         g.append({"@id": NS + name,
                   "@type": ["rdf:Property", "owl:ObjectProperty" if kind == "link" else "owl:DatatypeProperty"],
@@ -149,11 +178,20 @@ def page(doc: dict) -> str:
         t = n["@type"]
         return t if isinstance(t, list) else [t]
 
+    def matches(n):
+        parts = []
+        for pred, word in (("rdfs:subClassOf", "Subclass of"), ("skos:closeMatch", "Close match"),
+                           ("skos:relatedMatch", "Related match")):
+            for m in n.get(pred, []):
+                parts.append(f'{word}: <a href="{esc(m["@id"])}">{esc(m["@id"])}</a>')
+        return ("<br><small>" + "; ".join(parts) + "</small>") if parts else ""
+
     def section(title, items):
         rows = "".join(
             f'<dt id="{esc(n["@id"].split("#", 1)[1])}"><code>atlas:{esc(n["@id"].split("#", 1)[1])}</code> '
             f'<a class="anchor" href="#{esc(n["@id"].split("#", 1)[1])}" aria-label="Link to this term">#</a></dt>'
-            f'<dd>{esc(n.get("rdfs:comment") or n.get("skos:definition") or "")}</dd>'
+            f'<dd>{esc(n.get("rdfs:comment") or n.get("skos:definition") or "")}{matches(n)}</dd>'
+
             for n in items)
         return f"<h2>{esc(title)}</h2><dl>{rows}</dl>"
 

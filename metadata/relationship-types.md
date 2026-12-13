@@ -300,6 +300,30 @@ The vocabulary gaps listed in roadmap #457, decided one by one:
   `metadata/metadata-schema.md` (`successor`, `status`), no new vocabulary.
 - **What `country` means for a data space** was already settled in `metadata/ontology.md` (2026-10-13).
 
+
+### 2.9 Matches to other vocabularies (2026-12-13, roadmap #1113)
+
+The published vocabulary (`site/vocab/`, `tools/build_vocab.py`, #1109) records how some Atlas terms relate to
+established vocabularies, so that tools built on them can read the Atlas. Each term below was checked in the
+published ontology file on 2026-12-13: ELI (`http://data.europa.eu/eli/ontology`), the W3C Organization Ontology
+(`https://www.w3.org/ns/org.ttl`) and DCMI Terms. They are **close** or **related** matches, never exact ones, so
+`atlas.jsonld` keeps its own terms; an exact match would be a further decision.
+
+| Atlas term | Match | Why not exact |
+|---|---|---|
+| `member-of` | close: `org:memberOf` | ORG's member is an agent; the Atlas's members are mostly countries |
+| `part-of` | close: `dcterms:isPartOf` | the Atlas uses it for structure (a body within a ministry), DCMI for resources |
+| `references` | close: `dcterms:references`; related: `eli:cites` | `eli:cites` is a citation in the text of legislation; Atlas `references` is wider |
+| `replaces` | close: `dcterms:replaces` | |
+| `supersedes` | close: `dcterms:replaces`; related: `eli:repeals` | supersession is not always a formal repeal |
+| `amends` | close: `eli:amends` | ELI's sense ("introduces legal changes in another resource") is near, at the level of a legal work |
+| `implements-requirement-from` | close: `eli:transposes` | ELI's sense is transposition of a directive; the Atlas also uses it for national laws that implement a regulation (the GDPR) |
+| the six legislation types | subclass of `eli:LegalResource` | |
+| `organisation` | subclass of `org:Organization` | |
+
+DCAT for platforms and data spaces, SKOS for the domain list, EuroVoc matches and PROV-O for provenance are still
+open in #1113.
+
 ## 3. Facts vs. Atlas interpretation
 
 - **Fact**: a directly sourced statement — "the initiative is maintained by
