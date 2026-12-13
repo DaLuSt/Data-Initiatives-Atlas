@@ -203,6 +203,15 @@ check). Part of #1111: the DCAT-AP 3.0.1 description is published and validated;
 Arabia added; Russia left); what is left is in rows #296 and #297. #1100 was moved from 2027.02 to 2027.01 by the
 owner's decision because of the `details.json` budget.
 
+**Done later on 2026-12-13:** #1109 (the `atlas:` vocabulary published at its namespace), #1103 (a static page per
+entity, `sitemap.xml`, `robots.txt`; submit the sitemap in Search Console, since robots.txt only counts at a domain's
+root), #1102 (`CITATION.cff`, CSV exports, data files attached to each release from the next one; a DOI waits on
+connecting Zenodo), #1101 (added dates from git, date columns, an Atom feed, "data as of" in the footer) and #1092 (a
+monthly check of EU and Brazilian legal status against the Atlas; first run found no disagreement). Part of #1110
+(retired IDs keep answering; the persistent redirect domain is the owner's step) and of #1113 (close matches to ELI,
+ORG and DCMI Terms). FAIR-Checker still scores 18/24: its two zeros wait on a persistent identifier or DOI and on
+external identifiers (#1112).
+
 **Dependencies worth knowing.** Problems reported by visitors update `ACCESSIBILITY.md`. The world map layout was
 removed on 2026-11-28 (#645 closed, the owner's call). The regional layer (#539) needs the owner's
 answer on whether regions are blocs only (the recommendation) before #540 starts; #511 (UN system) holds the UN

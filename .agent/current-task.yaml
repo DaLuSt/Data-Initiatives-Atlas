@@ -8,7 +8,14 @@ description: null
 next_step: null
 
 notes: >
-  Session of 2026-12-13 (owner's requests): a FAIR scan (docs/fair-scan-2026-12.md) and roadmap items #1088-#1113
+  Later on 2026-12-13 (owner: "continue for 2 hours"): closed #1109 (vocabulary, tools/build_vocab.py), #1103 (static
+  entity pages, sitemap, robots; tools/build_entities.py write_pages), #1102 (CITATION.cff, tools/export_csv.py, release
+  files), #1101 (tools/git_dates.py, tools/build_feed.py; Pages checks out full history) and #1092
+  (tools/legal_status.py, legal-status.yml monthly); part of #1110 (metadata/retired-ids.yaml) and #1113 (matches in
+  §2.9 of metadata/relationship-types.md). Owner steps waiting: Zenodo (DOI), Search Console (sitemap), a w3id.org
+  redirect, data.europa.eu's reply (#1118), Taiwan (#1091). The site build now writes, besides graph/details:
+  entities/, entity/, atlas.jsonld, dcat-ap.*, vocab/, vocab.*, CSVs, feed.xml, sitemap.xml, robots.txt.
+   Session of 2026-12-13 (owner's requests): a FAIR scan (docs/fair-scan-2026-12.md) and roadmap items #1088-#1113
   and #1118; the Atlas's own DCAT-AP 3.0.1 description (site/dcat-ap.jsonld and .ttl, tools/build_dcat_ap.py,
   validated in CI against SEMIC's shapes in validation/dcat-ap/, and on the EU's ITB validator); the owner chose
   data.europa.eu and is sending the harvesting request (docs/data-europa-eu.md; #1118 waits on the reply). Then
