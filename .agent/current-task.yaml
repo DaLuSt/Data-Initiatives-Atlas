@@ -8,7 +8,17 @@ description: null
 next_step: null
 
 notes: >
-  Idle (end of the session of 2026-12-10). That morning, at the owner's request ("start adding candidates"):
+  Session of 2026-12-13 (owner's requests): a FAIR scan (docs/fair-scan-2026-12.md) and roadmap items #1088-#1113
+  and #1118; the Atlas's own DCAT-AP 3.0.1 description (site/dcat-ap.jsonld and .ttl, tools/build_dcat_ap.py,
+  validated in CI against SEMIC's shapes in validation/dcat-ap/, and on the EU's ITB validator); the owner chose
+  data.europa.eu and is sending the harvesting request (docs/data-europa-eu.md; #1118 waits on the reply). Then
+  closed #1107 (licence and build commit in every file, source accessed dates), #1098 (search: every word, no
+  accents), #1099 (phone footer), #1108 (FAIR-Checker baseline 18/24, monthly workflow fair-assessment.yml) and
+  #1090 (details.json reaches its 1 MB budget at about 1,830 entities: per-entity detail files are the next step and
+  must land before about 1,800; they also serve #1100 and #1103). Partly done: #1088 (7 of 13 authorities linked;
+  SE-IMY-INSTRUKTION added) and #1089 (Turkey, Indonesia, Saudi Arabia added; Russia open). The runner workflow
+  fetch-pages.yml reads hosts that do not answer here (https only; artifacts hold PDFs). Earlier notes follow.
+   Idle (end of the session of 2026-12-10). That morning, at the owner's request ("start adding candidates"):
   C11 became EU-KIDS-ACT; Korea went from one entity to ten from the Korea Legislation Research Institute's English
   statutes service (elaw.klri.re.kr; its name list, lawNameList.do with page=N, indexes about 3,100 translations and
   gives each law's hseq, the latest version of a law having the highest hseq): KR-PIPA (current to 2026), the Public
