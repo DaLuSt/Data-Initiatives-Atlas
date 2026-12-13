@@ -668,6 +668,10 @@ def main() -> int:
     import build_jsonld
     ld = build_jsonld.write(graph, details_full, args.out.with_name("atlas.jsonld"))
     print(f"build_graph: wrote {ld.relative_to(REPO_ROOT)} ({ld.stat().st_size / 1024:.0f} KB)")
+    # Entities and relationships as CSV, for spreadsheets and release files (roadmap #1102).
+    import export_csv
+    for cp in export_csv.write(graph, details_full, args.out.parent):
+        print(f"build_graph: wrote {cp.relative_to(REPO_ROOT)}")
     # The atlas: vocabulary at its own namespace (roadmap #1109).
     import build_vocab
     for vp in build_vocab.write(args.out.parent, (graph.get("release") or {}).get("schema_version")):

@@ -56,6 +56,12 @@ DISTRIBUTIONS = [
      "Every entity and relationship as JSON-LD, with schema.org terms and the Atlas's own "
      "vocabulary; qualified relationships keep provenance, confidence, evidence and dates.",
      "JSON_LD", "application/ld+json"),
+    ("atlas-entities.csv", "Entities as CSV",
+     "One row per entity: ID, names, type, level, country, status, dates, confidence and research depth.",
+     "CSV", "text/csv"),
+    ("atlas-relationships.csv", "Relationships as CSV",
+     "One row per typed relationship: source, target, type, provenance, confidence, dates and evidence.",
+     "CSV", "text/csv"),
 ]
 
 CONTEXT = {
