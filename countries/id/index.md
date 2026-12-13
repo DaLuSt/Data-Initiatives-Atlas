@@ -13,4 +13,5 @@ Anchor entity: [[ID]]
 
 ## Legislation
 
+- [[ID-UU-PDP-2022]] — Law No. 27 of 2022 on Personal Data Protection _(added 2026-12-13)_
 - [[ID-PERMEN-KOMINFO-20-2016]]
