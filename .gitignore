@@ -11,3 +11,4 @@ site/graph.json
 site/details.json
 site/layout.json
 site/atlas.jsonld
+site/dcat-ap.jsonld

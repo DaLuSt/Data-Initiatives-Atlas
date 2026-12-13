@@ -1,0 +1,6 @@
+date: "2026-12-09"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  DCAT-AP 3.0.1 description of the Atlas (#1111), with the owner's choices (project as publisher, owner as creator, issues page as contact, base DCAT-AP, themes GOVE/JUST/TECH): tools/build_dcat_ap.py writes site/dcat-ap.jsonld at every build; it passes SEMIC's mandatory shapes and the recommended ones with six documented warnings; CI checks it with pyshacl.
+prs: []
+outcome: in-progress
