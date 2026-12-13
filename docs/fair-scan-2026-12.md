@@ -50,4 +50,7 @@ means the scan found no implementation.
 
 ## Measuring it again
 
-#1108 adds an automated assessment at each release, so that the state above becomes a measured baseline.
+#1108 adds an automated assessment, so that the state above becomes a measured baseline. The first run (FAIR-Checker,
+2026-12-13) scored **18 of 24**: persistent IDs (F1) and external links (I3) at 0, structured metadata (F2) and
+machine-readable format (I1) at 1, the other eight tests at 2. The record and its monthly check are in
+[`fair-assessment.md`](fair-assessment.md).
