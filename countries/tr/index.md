@@ -12,10 +12,12 @@ Anchor entity: [[TR]]
 
 ## Organisations
 
+- [[TR-KVKK]] — Personal Data Protection Authority _(added 2026-12-13)_
 - [[TR-TUIK]]
 
 ## Legislation
 
+- [[TR-KVKK-6698]] — Law on the Protection of Personal Data (Law No. 6698) _(added 2026-12-13)_
 - [[TR-LAW-5429]]
 
 ## Frameworks and standards

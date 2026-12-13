@@ -36,6 +36,13 @@ related_entities:
   - DE-BDSG
   - DE-IFG
 relationships:
+  - type: governed-by
+    target: DE-BDSG
+    source: fact
+    evidence: "Bundesdatenschutzgesetz, § 8 'Errichtung', read 2026-12-13 on gesetze-im-internet.de through the repository's runner workflow (fetch-pages.yml; the host does not answer from the agent's environment): '(1) Die oder der Bundesbeauftragte für den Datenschutz und die Informationsfreiheit (Bundesbeauftragte) ist eine oberste Bundesbehörde. Der Dienstsitz ist Bonn.'"
+    confidence: high
+    valid_from: null
+    valid_until: null
   - type: participates-in
     target: EU-EDPB
     source: fact
@@ -59,6 +66,10 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "Bundesdatenschutzgesetz (BDSG), § 8 Errichtung"
+    url: "https://www.gesetze-im-internet.de/bdsg_2018/__8.html"
+    publisher: "Bundesministerium der Justiz, Gesetze im Internet (read on a GitHub runner, fetch-pages.yml)"
+    accessed: "2026-12-13"
   - title: "Art. 68 GDPR — European Data Protection Board"
     url: "https://gdpr-info.eu/art-68-gdpr/"
     publisher: "gdpr-info.eu (Intersoft Consulting)"
