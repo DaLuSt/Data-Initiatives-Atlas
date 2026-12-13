@@ -36,7 +36,7 @@ means the scan found no implementation.
 | Principle | State | What the scan found | Roadmap |
 |---|---|---|---|
 | I1. (meta)data use a formal, accessible, shared, and broadly applicable language for knowledge representation | met, mostly | JSON-LD with schema.org (`atlas.jsonld`, #512). | #1109 |
-| I2. (meta)data use vocabularies that follow FAIR principles | not met for the Atlas's own terms | The `atlas:` namespace (`/vocab`) returns 404; the relationship types, statuses and domains are defined only in Markdown. No mapping to ELI, the W3C Organization Ontology, DCAT, SKOS or PROV-O. | #1109, #1113 |
+| I2. (meta)data use vocabularies that follow FAIR principles | partly (updated 2026-12-13) | **Since #1109 the `atlas:` namespace resolves** to a page, `vocab.jsonld` and `vocab.ttl` generated from the repository's definitions. Still missing: a mapping to ELI, the W3C Organization Ontology, DCAT, SKOS or PROV-O. | #1109, #1113 |
 | I3. (meta)data include qualified references to other (meta)data | partly | Links between entities are qualified (type, provenance, confidence, evidence, dates). Links outward are only source URLs: no CELEX, ELI, ISO 3166 or Wikidata identifiers as data. | #1112 |
 
 ## Reusable

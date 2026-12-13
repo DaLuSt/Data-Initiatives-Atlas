@@ -665,6 +665,10 @@ def main() -> int:
     import build_jsonld
     ld = build_jsonld.write(graph, details_full, args.out.with_name("atlas.jsonld"))
     print(f"build_graph: wrote {ld.relative_to(REPO_ROOT)} ({ld.stat().st_size / 1024:.0f} KB)")
+    # The atlas: vocabulary at its own namespace (roadmap #1109).
+    import build_vocab
+    for vp in build_vocab.write(args.out.parent, (graph.get("release") or {}).get("schema_version")):
+        print(f"build_graph: wrote {vp.relative_to(REPO_ROOT)}")
     # The Atlas described as a DCAT-AP 3.0.1 catalogue, for data portals (roadmap #1111).
     import build_dcat_ap
     dc = build_dcat_ap.write(graph, args.out.with_name("dcat-ap.jsonld"))
