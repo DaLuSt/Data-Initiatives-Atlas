@@ -2,5 +2,5 @@ date: "2026-12-09"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   #1113 (part, FAIR I2/R1.3): the published vocabulary now records close and related matches to ELI (amends, transposes, repeals, cites, LegalResource), the W3C Organization Ontology (memberOf, Organization) and DCMI Terms (isPartOf, references, replaces), each checked in the ontology files; reasons in metadata/relationship-types.md §2.9. The export keeps its own terms.
-prs: []
-outcome: in-progress
+prs: [1137]
+outcome: merged
