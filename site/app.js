@@ -10,6 +10,7 @@
   // ── state ────────────────────────────────────────────────────────────
   var G = null;            // graph.json
   var D = null;            // details.json (may still be loading)
+  var ENT = {};            // entities/<ID>.json, fetched when an entity is opened (roadmap #1100)
   var cy = null;
   var nodeById = Object.create(null);
   // Which name to show. "en": the short English name where the entity has one,
@@ -1781,10 +1782,50 @@
     return '<p class="hint d-names">In English: <strong>' + esc(n.name_en) + "</strong></p>";
   }
 
+  /** An entity's own file: its sources, the evidence of every typed relationship that touches it,
+   *  and its research notes. Fetched once, when the entity (or one of its edges) is first opened;
+   *  `then` runs when it arrives. Returns the file if it is already here, otherwise null. */
+  function entityDoc(id, then) {
+    if (ENT[id]) return ENT[id];
+    if (ENT[id] === undefined) {
+      ENT[id] = null;
+      fetch("entities/" + encodeURIComponent(id) + ".json", { cache: "no-cache" })
+        .then(function (r) { return r.ok ? r.json() : { failed: true }; })
+        .catch(function () { return { failed: true }; })
+        .then(function (doc) {
+          ENT[id] = doc || { failed: true };
+          (entityWaiters[id] || []).forEach(function (f) { f(ENT[id]); });
+          delete entityWaiters[id];
+        });
+    }
+    if (then) (entityWaiters[id] = entityWaiters[id] || []).push(then);
+    return null;
+  }
+  var entityWaiters = {};
+
+  /** Redraw the panel for `id` once its file has arrived, if it is still the one shown. */
+  function refreshDetailWhenLoaded(id) {
+    return function () {
+      if (focusId !== id || $("detail").hidden) return;
+      var inner = $("detail").querySelector(".detail-inner") || $("detail");
+      var top = inner.scrollTop;
+      // The redraw replaces the panel's content; focus inside it must not fall back to the page.
+      var a = document.activeElement;
+      var hadFocus = a && $("detail").contains(a) && a !== $("detail");
+      showDetail(id);
+      inner.scrollTop = top;
+      if (hadFocus) {
+        var t = $("detail-title");
+        if (t) { t.setAttribute("tabindex", "-1"); t.focus({ preventScroll: true }); }
+      }
+    };
+  }
+
   function showDetail(id) {
     var n = nodeById[id];
     if (!n) return;
     var d = (D && D.nodes && D.nodes[id]) || {};
+    var doc = entityDoc(id, refreshDetailWhenLoaded(id));
     var repo = G.repository || {};
     var url = repo.owner && repo.name && n.path
       ? "https://github.com/" + repo.owner + "/" + repo.name + "/blob/" +
@@ -1854,21 +1895,34 @@
     }
 
     var rels = relationsOf(id);
-    if (rels.out.length) h.push(sec("Relationships from this entity", relList(rels.out, "→")));
-    if (rels.in.length) h.push(sec("Relationships to this entity", relList(rels.in, "←")));
+    var evid = (doc && doc.evidence) || {};
+    if (rels.out.length) h.push(sec("Relationships from this entity", relList(rels.out, "→", evid)));
+    if (rels.in.length) h.push(sec("Relationships to this entity", relList(rels.in, "←", evid)));
     if (!rels.out.length && !rels.in.length) {
       h.push(sec("Relationships",
         '<p class="hint">No typed relationship in either direction. Enable ' +
         '“Shared context” or “Mentions” in the sidebar to see softer links.</p>'));
     }
 
-    if (d.sources && d.sources.length) {
-      h.push(sec("Sources", "<ul>" + d.sources.map(function (s) {
+    if (!doc) {
+      h.push(sec("Sources", '<p class="hint">Loading the sources, evidence and research notes…</p>'));
+    } else if (doc.failed) {
+      h.push(sec("Sources", '<p class="hint">The sources could not be loaded; they are in the entity file on GitHub.</p>'));
+    }
+    if (doc && doc.sources && doc.sources.length) {
+      h.push(sec("Sources", "<ul>" + doc.sources.map(function (s) {
         var label = esc(s.title || s.url || "Source");
         var body = safeHref(s.url) ? '<a href="' + esc(safeHref(s.url)) + '" rel="noopener nofollow">' + label + "</a>" : label;
         return "<li>" + body + (s.publisher ? ' <span class="rel-dir">— ' + esc(s.publisher) + "</span>" : "") +
           (s.accessed ? ' <span class="rel-dir">(read ' + esc(s.accessed) + ")</span>" : "") + "</li>";
       }).join("") + "</ul>"));
+    }
+
+    // The research notes: the entity file's own text, rendered at build time from a safe Markdown
+    // subset (tools/build_entities.py). Collapsed, since some run to several screens.
+    if (doc && doc.notes_html) {
+      h.push(sec("Research notes", '<details class="notes"><summary>What was read, and what was not</summary>' +
+        '<div class="notes-body">' + doc.notes_html + "</div></details>"));
     }
 
     if (d.verification && d.verification !== "primary-source") {
@@ -1880,6 +1934,7 @@
     if (url) h.push('<a class="ghlink" href="' + esc(url) + '" rel="noopener">Open entity on GitHub →</a>');
 
     $("detail-body").innerHTML = h.join("");
+    $("detail-body").dataset.edge = "";
     $("detail").hidden = false;
 
     $("detail-body").querySelectorAll("[data-goto]").forEach(function (b) {
@@ -1912,17 +1967,22 @@
     // description in the sidebar).
     if (d.cls === "relationship") {
       var key = d.source + "|" + d.target + "|" + (d.type || "");
-      var ed = D && D.edges && D.edges[key];
-      if (ed && ed.evidence) h.push(sec("Evidence",
-        (evidenceNotRead(ed.evidence)
+      var srcDoc = entityDoc(d.source, function () {
+        if (!$("detail").hidden && $("detail-body").dataset.edge === key) showEdgeDetail(edge);
+      });
+      var evText = srcDoc && srcDoc.evidence && srcDoc.evidence[key];
+      if (evText) h.push(sec("Evidence",
+        (evidenceNotRead(evText)
           ? '<p class="caveat">The page cited for this link was found by search but not opened and read.</p>' : "") +
-        '<p class="evidence">' + esc(ed.evidence) + "</p>"));
-      else if (!D) h.push(sec("Evidence", '<p class="hint">Loading…</p>'));
+        '<p class="evidence">' + esc(evText) + "</p>"));
+      else if (!srcDoc) h.push(sec("Evidence", '<p class="hint">Loading…</p>'));
     } else {
       h.push(sec("What this is", '<p class="hint">' + esc(CLASS_LABEL[d.cls] || "") + "</p>"));
     }
 
     $("detail-body").innerHTML = h.join("");
+    $("detail-body").dataset.edge = d.cls === "relationship"
+      ? d.source + "|" + d.target + "|" + (d.type || "") : "";
     $("detail").hidden = false;
     $("detail-body").querySelectorAll("[data-goto]").forEach(function (b) {
       b.addEventListener("click", function () { selectEntity(b.dataset.goto, false); focusDetailTitle(); });
@@ -1961,11 +2021,11 @@
     return { out: out, in: inn };
   }
 
-  function relList(list, dir) {
+  function relList(list, dir, evid) {
     return "<ul>" + list.map(function (e) {
       var other = dir === "→" ? e.target : e.source;
       var key = e.source + "|" + e.target + "|" + (e.type || "");
-      var ed = D && D.edges && D.edges[key];
+      var ed = evid && evid[key] ? { evidence: evid[key] } : null;
       return "<li>" +
         '<div class="rel-line"><span class="rel-dir">' + dir + "</span>" +
         '<span class="rel-type">' + esc(e.type) + "</span>" + link(other) +

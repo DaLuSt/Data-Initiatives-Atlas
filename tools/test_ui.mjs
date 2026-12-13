@@ -243,7 +243,9 @@ if (runs('desktop')) {
   check('GitHub entity link present and well-formed',
         /^https:\/\/github\.com\/[^/]+\/[^/]+\/blob\/[^/]+\/legislation\/eu-data-act\.md$/.test(gh), gh);
 
-  // evidence from details.json
+  // Sources, evidence and notes come from the entity's own file (roadmap #1100), so wait for it.
+  await page.waitForSelector('#detail-body .notes, #detail-body .evidence', { state: 'attached', timeout: 8000 });
+  check('research notes load in the detail panel', await page.$('#detail-body .notes') !== null);
   var ev = await page.$$eval('.evidence', els => els.length);
   check('relationship evidence rendered', ev > 0, `${ev} evidence blocks`);
 

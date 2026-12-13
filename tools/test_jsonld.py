@@ -23,7 +23,7 @@ class TestExport(unittest.TestCase):
     def setUpClass(cls):
         payload, errors, _ = build_graph.build(strict_wikilinks=True)
         assert not errors, errors
-        cls.graph, cls.details = payload["graph"], payload["details"]
+        cls.graph, cls.details = payload["graph"], payload["details_full"]
         cls.doc = ld.build(cls.graph, cls.details)
         cls.by_id = {n["identifier"]: n for n in cls.doc["@graph"]}
 

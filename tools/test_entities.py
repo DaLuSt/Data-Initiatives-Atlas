@@ -1,0 +1,85 @@
+#!/usr/bin/env python3
+"""Tests for tools/build_entities.py: the per-entity files and the notes renderer (roadmaps #1090, #1100).
+
+    python tools/test_entities.py
+"""
+from __future__ import annotations
+
+import sys
+import unittest
+from pathlib import Path
+
+REPO_ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(REPO_ROOT / "tools"))
+
+import build_entities as be  # noqa: E402
+import build_graph  # noqa: E402
+
+
+class TestRenderer(unittest.TestCase):
+    IDS = {"EU-GDPR", "NL"}
+
+    def r(self, md):
+        return be.render_notes(md, self.IDS)
+
+    def test_markup_in_a_note_is_escaped(self):
+        out = self.r('A <script>alert(1)</script> and <img src=x onerror=y> "quote"')
+        self.assertNotIn("<script", out)
+        self.assertNotIn("<img", out)
+        self.assertIn("&lt;script&gt;", out)
+
+    def test_only_http_links_become_links(self):
+        out = self.r("[ok](https://example.org/a) and [bad](javascript:alert(1))")
+        self.assertIn('<a href="https://example.org/a" rel="noopener nofollow">ok</a>', out)
+        self.assertNotIn('href="javascript', out)
+
+    def test_wikilinks_to_known_entities_become_buttons(self):
+        out = self.r("See [[EU-GDPR]] and [[NOT-AN-ENTITY]].")
+        self.assertIn('<button class="rel-target" data-goto="EU-GDPR">EU-GDPR</button>', out)
+        self.assertNotIn('data-goto="NOT-AN-ENTITY"', out)
+        self.assertIn("NOT-AN-ENTITY", out)
+
+    def test_structure(self):
+        out = self.r("# Title\n\n## Description\n\nOne\nline.\n\n- **a** item\n  continued\n- `code`\n\n| A | B |\n|---|---|\n| 1 | 2 |\n")
+        self.assertNotIn("Title", out)
+        self.assertIn("<h4>Description</h4>", out)
+        self.assertIn("<p>One line.</p>", out)
+        self.assertIn("<li><strong>a</strong> item continued</li>", out)
+        self.assertIn("<code>code</code>", out)
+        self.assertIn("<th>A</th>", out)
+        self.assertIn("<td>2</td>", out)
+        self.assertNotIn("---", out)
+
+
+class TestSplit(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        payload, errors, _ = build_graph.build()
+        assert not errors, errors
+        cls.p = payload
+
+    def test_details_keeps_no_sources_or_evidence(self):
+        d = self.p["details"]
+        self.assertFalse(any("sources" in n for n in d["nodes"].values()))
+        self.assertFalse(any("evidence" in e for e in d["edges"].values()))
+        self.assertTrue(any("description" in n for n in d["nodes"].values()))
+
+    def test_every_entity_has_a_file_with_its_sources_and_evidence(self):
+        full, docs = self.p["details_full"], self.p["entities"]
+        self.assertEqual(set(docs), set(full["nodes"]))
+        for i, n in full["nodes"].items():
+            self.assertEqual(docs[i].get("sources"), n.get("sources"), i)
+        for key, ed in full["edges"].items():
+            if ed.get("evidence"):
+                src, tgt, _ = key.split("|", 2)
+                self.assertEqual(docs[src]["evidence"][key], ed["evidence"])
+                self.assertEqual(docs[tgt]["evidence"][key], ed["evidence"])
+
+    def test_research_notes_are_there(self):
+        docs = self.p["entities"]
+        self.assertGreater(sum(1 for d in docs.values() if d.get("notes_html")), len(docs) * 0.9)
+        self.assertIn("<h4>", docs["EU-GDPR"]["notes_html"])
+
+
+if __name__ == "__main__":
+    unittest.main()
