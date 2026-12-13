@@ -298,3 +298,61 @@ def write_pages(graph: dict, details_full: dict, docs: dict[str, dict], site: Pa
     (site / "sitemap.xml").write_text("\n".join(sm) + "\n", encoding="utf-8")
     (site / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}sitemap.xml\n", encoding="utf-8")
     return len(nodes)
+
+
+# ── retired IDs (roadmap #1110) ─────────────────────────────────────────────────────────────────
+
+RETIRED_FILE = Path(__file__).resolve().parent.parent / "metadata" / "retired-ids.yaml"
+
+
+def load_retired(path: Path = RETIRED_FILE) -> list[dict]:
+    import yaml
+    if not path.exists():
+        return []
+    data = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+    return list(data.get("retired") or [])
+
+
+def retired_problems(retired: list[dict], live_ids: set[str]) -> list[str]:
+    problems = []
+    seen = set()
+    for r in retired:
+        i = r.get("id")
+        if not i or not re.fullmatch(r"[A-Z0-9][A-Z0-9_-]*", str(i)):
+            problems.append(f"retired entry without a valid id: {r!r}")
+            continue
+        if i in seen:
+            problems.append(f"{i} is listed twice")
+        seen.add(i)
+        if i in live_ids:
+            problems.append(f"{i} is retired but an entity uses it again (IDs are never reused)")
+        if r.get("successor") and r["successor"] not in live_ids:
+            problems.append(f"{i}: successor {r['successor']} is not an entity")
+        if r.get("reason") not in ("merged", "withdrawn", "replaced"):
+            problems.append(f"{i}: reason must be merged, withdrawn or replaced")
+    return problems
+
+
+def write_retired(retired: list[dict], nodes: dict[str, dict], site: Path) -> int:
+    """A small page and file for each retired ID, so its address keeps answering."""
+    e = html.escape
+    for r in retired:
+        i = str(r["id"])
+        succ = r.get("successor")
+        doc = {"id": i, "retired": str(r.get("retired") or ""), "reason": r.get("reason"),
+               "successor": succ, "note": r.get("note")}
+        (site / "entities").mkdir(parents=True, exist_ok=True)
+        (site / "entities" / f"{i}.json").write_text(json.dumps(doc, ensure_ascii=False) + "\n", encoding="utf-8")
+        go = (f'<p>Go to <a href="{e(succ)}.html">{e(_label(nodes[succ]))}</a> '
+              f'(<a href="../#{e(succ)}">in the interactive Atlas</a>).</p>') if succ and succ in nodes else ""
+        page = (f'<!doctype html><html lang="en"><head><meta charset="utf-8">'
+                f'<meta name="viewport" content="width=device-width, initial-scale=1">'
+                f'<meta name="robots" content="noindex"><title>{e(i)} (retired) | Data Initiatives Atlas</title>'
+                f'<style>{_PAGE_CSS}</style></head><body>'
+                f'<p class="meta"><a href="../">Data Initiatives Atlas</a> · <code>{e(i)}</code></p>'
+                f'<h1>{e(i)} is no longer an entity</h1>'
+                f'<p>It was {e(str(r.get("reason") or "retired"))} on {e(str(r.get("retired") or "an unrecorded date"))}.'
+                f' {e(str(r.get("note") or ""))}</p>{go}</body></html>\n')
+        (site / "entity").mkdir(parents=True, exist_ok=True)
+        (site / "entity" / f"{i}.html").write_text(page, encoding="utf-8")
+    return len(retired)
