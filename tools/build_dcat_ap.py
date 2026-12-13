@@ -172,6 +172,11 @@ def build(graph: dict, site: Path = SITE) -> dict:
         "dcat:themeTaxonomy": ref(NAL + "data-theme"),
         "dcat:dataset": ref(dataset["@id"]),
         "dct:conformsTo": ref(PROFILE),
+        # In DCAT 3 a catalogue is also a dataset, so the EU validator's full check (with background
+        # knowledge) applies the dataset's recommendations to it too; these three hold for both.
+        "dcat:contactPoint": ref(contact["@id"]),
+        "dcat:keyword": [text(k) for k in KEYWORDS],
+        "dcat:theme": [ref(NAL + "data-theme/" + t) for t in THEMES],
     }
     if built:
         catalogue["dct:modified"] = typed(built, "date")
@@ -182,6 +187,8 @@ def build(graph: dict, site: Path = SITE) -> dict:
     # The classes of the resources referred to. A harvester that loads the EU vocabularies knows
     # them already; stating them here lets the file validate on its own against SEMIC's shapes.
     kinds = [{"@id": u, "@type": "foaf:Document"} for u in (BASE, REPO)]
+    kinds.append({"@id": PROFILE, "@type": "dct:Standard",
+                  "dct:title": text("DCAT-AP 3.0.1, the DCAT Application Profile for data portals in Europe")})
     kinds.append({"@id": NAL + "data-theme", "@type": "skos:ConceptScheme",
                   "dct:title": text("Data theme")})
     kinds += [{"@id": NAL + "data-theme/" + t, "@type": "skos:Concept", "skos:prefLabel": text(lbl),
