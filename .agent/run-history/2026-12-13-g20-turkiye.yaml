@@ -2,5 +2,5 @@ date: "2026-12-09"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   #1089: Türkiye's Law No. 6698 on the Protection of Personal Data (2016) and its Personal Data Protection Authority (KVKK, Article 19), read on mevzuat.gov.tr. #1088: Germany's BfDI governed-by the BDSG (§ 8, read on gesetze-im-internet.de through the runner workflow).
-prs: []
-outcome: in-progress
+prs: [1123]
+outcome: merged
