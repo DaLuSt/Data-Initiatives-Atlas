@@ -102,7 +102,8 @@ def build(graph: dict, details: dict) -> dict:
         if d.get("sources"):
             node["citation"] = [
                 {k2: v for k2, v in (("@type", "CreativeWork"), ("name", s.get("title")),
-                                     ("url", s.get("url")), ("publisher", s.get("publisher")))
+                                     ("url", s.get("url")), ("publisher", s.get("publisher")),
+                                     ("atlas:accessed", s.get("accessed")))
                  if v}
                 for s in d["sources"]]
         quals = []
@@ -124,7 +125,7 @@ def build(graph: dict, details: dict) -> dict:
         nodes.append(node)
 
     rel = graph.get("release") or {}
-    return {
+    doc = {
         "@context": context(rel_types),
         "@id": BASE,
         "@type": "Dataset",
@@ -135,8 +136,11 @@ def build(graph: dict, details: dict) -> dict:
         "version": rel.get("data_release"),
         "atlas:schemaVersion": rel.get("schema_version"),
         "isBasedOn": "https://github.com/DaLuSt/Data-Initiatives-Atlas",
+        "license": (graph.get("license") or {}).get("url"),
+        "atlas:sourceCommit": (graph.get("repository") or {}).get("commit"),
         "@graph": nodes,
     }
+    return {k: v for k, v in doc.items() if v is not None}
 
 
 def write(graph: dict, details: dict, out: Path) -> Path:

@@ -1,0 +1,6 @@
+date: "2026-12-09"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  #1107 (FAIR R1.1/R1.2): graph.json, details.json and atlas.jsonld now name the CC0 licence and the commit they were built from; sources keep their accessed date in details.json and the JSON-LD citations, and the detail panel shows it; the List view's CSV has a Licence column.
+prs: []
+outcome: in-progress
