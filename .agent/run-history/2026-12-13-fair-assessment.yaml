@@ -2,5 +2,5 @@ date: "2026-12-09"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   #1108: an automated FAIR assessment with FAIR-Checker (tools/fair_assessment.py), a record in docs/fair-assessment.md with the first run (18/24: persistent IDs and external links at 0), and a monthly workflow that fails if any test scores lower than the last recorded run.
-prs: []
-outcome: in-progress
+prs: [1126]
+outcome: merged

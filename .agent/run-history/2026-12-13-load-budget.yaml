@@ -1,0 +1,6 @@
+date: "2026-12-09"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  #1090: load re-measured at 1,585 entities (first graph 3.9 s on Slow 4G; details.json 836 KB = 84% of budget); details.json reaches its 1 MB budget at about 1,830 entities, so the next step is per-entity detail files (shared with #1100 and #1103); recorded in docs/performance.md.
+prs: []
+outcome: in-progress
