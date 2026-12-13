@@ -153,6 +153,8 @@
     if (r.data_release) parts.push("Data release " + esc(r.data_release) +
       (r.released ? " (" + esc(r.released) + ")" : ""));
     if (r.schema_version) parts.push("Schema " + esc(r.schema_version));
+    // The site is rebuilt on every change, so the data is usually newer than the release (#1101).
+    if (G.generated_at) parts.push("Data as of " + esc(String(G.generated_at).slice(0, 10)));
     var html = parts.join(" · ");
     if (base) html += ' · <a href="' + base + "/blob/" + esc(repo.branch || "main") +
       '/CHANGELOG.md" rel="noopener">Changelog</a> · <a href="' + base + '/releases" rel="noopener">Releases</a>';
@@ -2332,11 +2334,12 @@
     var rows = listRows();
     var csv = AtlasCsv.toCsv(
       ["ID", "Official name", "English name", "Type", "Level", "Country", "Scope",
-       "Status", "Typed relationships", "Source file", "Licence"],
+       "Status", "Typed relationships", "Start date", "Last checked", "Added", "Source file", "Licence"],
       rows.map(function (n) {
         // The licence on every row, so a copied or filtered sheet still says it (roadmap #1107).
         return [n.id, n.official || n.label, n.name_en || "", n.type, n.level,
                 n.country || "", n.scope || "", n.status, n.rel_degree || 0,
+                n.start_date || "", n.last_verified || "", n.added || "",
                 entityUrl(n) || "", "CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)"];
       }));
     var blob = new Blob([csv], { type: "text/csv;charset=utf-8" });
@@ -2379,6 +2382,10 @@
         "<td>" + esc(n.country ? countryLabel(n.country) : (n.region || n.scope)) + "</td>" +
         "<td>" + esc(titly(n.status)) + "</td>" +
         "<td>" + (n.rel_degree || 0) + "</td>" +
+        // From details.json, so empty for a moment after the first load (roadmap #1101).
+        "<td>" + esc(n.start_date || "") + "</td>" +
+        "<td>" + esc(n.last_verified || "") + "</td>" +
+        "<td>" + esc(n.added || "") + "</td>" +
         "<td>" + (url ? '<a href="' + esc(url) + '" rel="noopener">Markdown</a>' : "—") + "</td>" +
         "</tr>";
     }).join("");

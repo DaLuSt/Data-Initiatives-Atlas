@@ -50,7 +50,7 @@ FORCE_OPTIONS_JS = REPO_ROOT / "site" / "force-options.js"
 NODE_DETAIL_FIELDS = (
     "description", "organisations", "sources",
     "confidence", "coverage", "verification", "organisation_role", "rank",
-    "last_verified", "start_date", "end_date", "previous_version", "successor",
+    "last_verified", "start_date", "end_date", "previous_version", "successor", "added",
 )
 
 # Frontmatter fields holding lists of entity IDs. These are associations the
@@ -538,6 +538,13 @@ def build(strict_wikilinks: bool = True) -> tuple[dict, list[str], list[str]]:
         ),
     }
 
+    # --- the date each entity file was added (roadmap #1101); none in a shallow clone ---
+    import git_dates
+    added = git_dates.added_dates()
+    for n in nodes:
+        if added.get(n.get("path", "")):
+            n["added"] = added[n["path"]]
+
     # --- split the payload ----------------------------------------------
     details: dict[str, dict] = {}
     light_nodes = []
@@ -672,6 +679,11 @@ def main() -> int:
     import export_csv
     for cp in export_csv.write(graph, details_full, args.out.parent):
         print(f"build_graph: wrote {cp.relative_to(REPO_ROOT)}")
+    # An Atom feed of the newest entities (roadmap #1101); needs git history.
+    import build_feed
+    fp = build_feed.write(graph, details_full, args.out.parent)
+    print(f"build_graph: wrote {fp.relative_to(REPO_ROOT)}" if fp else
+          "build_graph: no git history (shallow clone), feed.xml not written")
     # The atlas: vocabulary at its own namespace (roadmap #1109).
     import build_vocab
     for vp in build_vocab.write(args.out.parent, (graph.get("release") or {}).get("schema_version")):
