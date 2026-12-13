@@ -33,6 +33,8 @@ CHECKS: list[tuple[str, list[str], str]] = [
     ("Test the JSON-LD export", ["python", "tools/test_jsonld.py"], "."),
     # The per-entity files and the safe notes renderer (tools/build_entities.py, roadmaps #1090, #1100).
     ("Test the per-entity files", ["python", "tools/test_entities.py"], "."),
+    # The atlas: vocabulary: every term the JSON-LD export uses is defined (tools/build_vocab.py, roadmap #1109).
+    ("Test the vocabulary", ["python", "tools/test_vocab.py"], "."),
     # The DCAT-AP 3.0.1 description of the Atlas (tools/build_dcat_ap.py, roadmap #1111), against SEMIC's shapes.
     ("Test the DCAT-AP description", ["python", "tools/test_dcat_ap.py"], "."),
     # The FAIR assessment script and its monthly workflow (tools/fair_assessment.py, roadmap #1108). No network.

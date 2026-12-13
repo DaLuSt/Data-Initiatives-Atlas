@@ -2,5 +2,5 @@ date: "2026-12-09"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   Housekeeping after the session of 2026-12-13: regenerated the source-host allowlist; rows #296 (EU/EEA data protection layer, what is left of #1088) and #297 (Saudi PDPL date, Russia; #1089) in discovery/unresolved.md; docs/roadmap.md records what was done; agent notes updated.
-prs: []
-outcome: in-progress
+prs: [1130]
+outcome: merged
