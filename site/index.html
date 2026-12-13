@@ -7,6 +7,7 @@
 <meta name="description" content="Interactive knowledge graph of international, EU and national data, digital, governance, standards and policy initiatives. Generated from the Data Initiatives Atlas repository.">
 <link rel="canonical" href="https://dalust.github.io/Data-Initiatives-Atlas/">
 <link rel="alternate" type="application/ld+json" href="dcat-ap.jsonld" title="DCAT-AP 3.0.1 description of this dataset">
+<link rel="alternate" type="application/atom+xml" href="feed.xml" title="Data Initiatives Atlas: new entities">
 <link rel="alternate" type="text/turtle" href="dcat-ap.ttl" title="DCAT-AP 3.0.1 description of this dataset (Turtle)">
 <!-- What a shared link shows on LinkedIn, in chats and in search results (roadmap #772). The picture is
      site/og-image.png, rendered from docs/assets/og-card.html. No counts here: previews are cached and go stale. -->
@@ -325,6 +326,9 @@
               <th scope="col"><button class="sortbtn" data-sort="scope">Scope</button></th>
               <th scope="col"><button class="sortbtn" data-sort="status">Status</button></th>
               <th scope="col"><button class="sortbtn" data-sort="rel_degree">Links</button></th>
+              <th scope="col"><button class="sortbtn" data-sort="start_date">Start date</button></th>
+              <th scope="col"><button class="sortbtn" data-sort="last_verified">Last checked</button></th>
+              <th scope="col"><button class="sortbtn" data-sort="added">Added</button></th>
               <th scope="col">Source</th>
             </tr>
           </thead>
@@ -406,7 +410,8 @@
     <a href="atlas.jsonld" download>linked data (JSON-LD)</a>,
     CSV (<a href="atlas-entities.csv" download>entities</a>, <a href="atlas-relationships.csv" download>relationships</a>),
     catalogue description (DCAT-AP: <a href="dcat-ap.jsonld">JSON-LD</a>, <a href="dcat-ap.ttl">Turtle</a>),
-    <a href="vocab/">vocabulary</a>
+    <a href="vocab/">vocabulary</a>,
+    <a href="feed.xml">new entities (Atom feed)</a>
   </p>
   <p class="footer-version" id="release-info" hidden></p>
   </details>

@@ -37,6 +37,8 @@ CHECKS: list[tuple[str, list[str], str]] = [
     ("Test the vocabulary", ["python", "tools/test_vocab.py"], "."),
     # The CSV exports, CITATION.cff and the release's attached files (roadmap #1102).
     ("Test the CSV exports and citation", ["python", "tools/test_export_csv.py"], "."),
+    # What's new: the git added dates and the Atom feed (tools/git_dates.py, tools/build_feed.py, roadmap #1101).
+    ("Test what's new", ["python", "tools/test_whats_new.py"], "."),
     # The DCAT-AP 3.0.1 description of the Atlas (tools/build_dcat_ap.py, roadmap #1111), against SEMIC's shapes.
     ("Test the DCAT-AP description", ["python", "tools/test_dcat_ap.py"], "."),
     # The FAIR assessment script and its monthly workflow (tools/fair_assessment.py, roadmap #1108). No network.
