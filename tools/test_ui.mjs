@@ -204,6 +204,16 @@ if (runs('desktop')) {
   var byCountry = await page.$$eval('#suggestions li[data-id]', els => els.map(e => e.dataset.id));
   check('search by country works', byCountry.includes('DE'), byCountry.slice(0, 3).join(','));
 
+  // Every word of the query, accents ignored, beyond the name (roadmap #1098).
+  await search(page, 'data governance brazil');
+  var words = await page.$$eval('#suggestions li[data-id]', els => els.map(e => e.dataset.id));
+  check('search matches every word across name and country', words.includes('BR-DEC-13201-2026'), words.slice(0, 3).join(','));
+  await search(page, 'protección de datos');
+  var accented = await page.$$eval('#suggestions li[data-id]', els => els.map(e => e.dataset.id));
+  await search(page, 'proteccion de datos');
+  var folded = await page.$$eval('#suggestions li[data-id]', els => els.map(e => e.dataset.id));
+  check('search ignores accents', folded.length > 0 && folded.join() === accented.join(), folded.slice(0, 3).join(','));
+
   // keyboard nav + select
   await search(page, 'EU Data Act');
   await page.keyboard.press('ArrowDown');
