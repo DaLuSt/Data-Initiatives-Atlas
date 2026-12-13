@@ -2,5 +2,5 @@ date: "2026-12-09"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   #1101: what's new — each entity's added date from git history (in details.json), Start date / Last checked / Added as sortable List view and CSV columns, an Atom feed of the 60 newest entities (site/feed.xml, linked in the head and footer), and "Data as of" in the footer; Pages checks out the full history.
-prs: []
-outcome: in-progress
+prs: [1134]
+outcome: merged

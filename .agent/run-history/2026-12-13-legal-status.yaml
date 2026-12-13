@@ -1,0 +1,6 @@
+date: "2026-12-09"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  #1092: tools/legal_status.py compares the official status of EU acts (Publications Office linked data, by CELEX) and Brazilian federal norms (Senate records, "Norma revogada") with the Atlas's status; a monthly workflow (legal-status.yml) fails when one disagrees. First run: no disagreement.
+prs: []
+outcome: in-progress

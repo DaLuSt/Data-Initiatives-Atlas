@@ -1,0 +1,39 @@
+name: Legal status check
+
+# Compares the official status of EU acts (Publications Office, by CELEX) and Brazilian federal norms
+# (Senate records) with the Atlas's `status`, and fails if one disagrees, so the owner is notified
+# (roadmap #1092). It changes nothing and uses no secrets; the report is on the run's summary page.
+# Runs on the 2nd of each month and by hand. tools/legal_status.py.
+on:
+  schedule:
+    - cron: "23 6 2 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: legal-status
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r validation/requirements.txt
+
+      - name: Compare the official status with the Atlas
+        run: |
+          set +e
+          python tools/legal_status.py --fail-on-disagreement -o report.md
+          status=$?
+          cat report.md >> "$GITHUB_STEP_SUMMARY"
+          exit $status
