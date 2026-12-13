@@ -632,6 +632,10 @@ def main() -> int:
     import build_jsonld
     ld = build_jsonld.write(graph, detail_payload, args.out.with_name("atlas.jsonld"))
     print(f"build_graph: wrote {ld.relative_to(REPO_ROOT)} ({ld.stat().st_size / 1024:.0f} KB)")
+    # The Atlas described as a DCAT-AP 3.0.1 catalogue, for data portals (roadmap #1111).
+    import build_dcat_ap
+    dc = build_dcat_ap.write(graph, args.out.with_name("dcat-ap.jsonld"))
+    print(f"build_graph: wrote {dc.relative_to(REPO_ROOT)} ({dc.stat().st_size / 1024:.0f} KB)")
     return 0
 
 

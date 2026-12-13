@@ -20,7 +20,7 @@ means the scan found no implementation.
 | F1. (meta)data are assigned a globally unique and persistent identifier | partly | Every entity has a unique ID that is never reused (`CONTRIBUTING.md`) and a URI, `https://dalust.github.io/Data-Initiatives-Atlas/#<ID>`. The URI depends on the owner's GitHub account and repository name, and the dataset has no DOI. | #1110, #1102 |
 | F2. data are described with rich metadata | met, mostly | Description, dates, status, sources, confidence, research depth and typed, sourced relationships for every entity. The research notes in each file's body are not in the exports (#1100). | #1100 |
 | F3. metadata clearly and explicitly include the identifier of the data it describes | met | `identifier` and `@id` on every node in `atlas.jsonld`; `id` in every file. | — |
-| F4. (meta)data are registered or indexed in a searchable resource | partly | A schema.org `Dataset` with licence and distributions on the home page; no `sitemap.xml` or `robots.txt` (404); no DCAT-AP description; not registered in a catalogue the scan could find. | #1103, #1111 |
+| F4. (meta)data are registered or indexed in a searchable resource | partly | A schema.org `Dataset` with licence and distributions on the home page; no `sitemap.xml` or `robots.txt` (404); not registered in a catalogue the scan could find. **Update 2026-12-13:** a DCAT-AP 3.0.1 description, `site/dcat-ap.jsonld`, now validates against SEMIC's shapes (#1111); registration in a portal remains. | #1103, #1111 |
 
 ## Accessible
 

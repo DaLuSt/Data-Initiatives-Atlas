@@ -2,5 +2,5 @@ date: "2026-12-09"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   FAIR scan of the Atlas against the 15 FAIR Guiding Principles (docs/fair-scan-2026-12.md) at the owner's request; seven roadmap items filed (#1107–#1113) and listed in docs/roadmap.md.
-prs: []
-outcome: in-progress
+prs: [1114]
+outcome: merged

@@ -484,6 +484,13 @@ as `graph.json` and `details.json`, so the two never disagree:
 - **No `sameAs`** to Wikidata or other identifiers yet: a match is added only when a source states
   it, in the entity file first.
 
+The Atlas itself is also described for data portals, as a **DCAT-AP 3.0.1** catalogue with one dataset and
+one distribution per data file: <https://dalust.github.io/Data-Initiatives-Atlas/dcat-ap.jsonld>, linked
+from the page's `<head>` and footer (roadmap #1111). It is written by `tools/build_dcat_ap.py` from the built
+files, so its release, dates, counts and file sizes are never typed by hand, and `tools/test_dcat_ap.py`
+checks it against SEMIC's DCAT-AP shapes, kept in `validation/dcat-ap/` with the warnings left on purpose.
+Registering it in a portal is the owner's step.
+
 The graph must always be reproducible from the repository.
 The generated files are not committed; `tools/test_build_graph.py` asserts
 that two builds of the same data are identical, and the deployment workflow
