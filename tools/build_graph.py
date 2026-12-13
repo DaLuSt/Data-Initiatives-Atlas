@@ -105,6 +105,23 @@ def git_default_branch() -> str:
     return "main"
 
 
+LICENCE = {"name": "CC0 1.0 Universal", "url": "https://creativecommons.org/publicdomain/zero/1.0/"}
+
+
+def git_commit() -> str:
+    """The commit the data was built from (FAIR R1.2, roadmap #1107): GITHUB_SHA on a runner,
+    otherwise the checked-out HEAD; empty if neither is known."""
+    sha = os.environ.get("GITHUB_SHA", "").strip()
+    if sha:
+        return sha
+    try:
+        out = subprocess.run(["git", "rev-parse", "HEAD"], cwd=REPO_ROOT,
+                             capture_output=True, text=True, timeout=10)
+    except (OSError, subprocess.SubprocessError):
+        return ""
+    return out.stdout.strip() if out.returncode == 0 else ""
+
+
 def git_remote_slug() -> tuple[str, str]:
     """(owner, repo) from the git remote, so GitHub links are never hard-coded."""
     try:
@@ -230,6 +247,7 @@ def build(strict_wikilinks: bool = True) -> tuple[dict, list[str], list[str]]:
                     "title": s.get("title"),
                     "url": s.get("url"),
                     "publisher": s.get("publisher"),
+                    "accessed": str(s["accessed"]) if s.get("accessed") else None,
                 }))
         nodes.append(compact({
             "id": eid,
@@ -548,8 +566,9 @@ def build(strict_wikilinks: bool = True) -> tuple[dict, list[str], list[str]]:
         "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "generator": "tools/build_graph.py",
         "source_of_truth": "Markdown + YAML in this repository — do not hand-edit this file",
+        "license": LICENCE,
         "repository": compact({
-            "owner": owner, "name": repo, "branch": git_default_branch(),
+            "owner": owner, "name": repo, "branch": git_default_branch(), "commit": git_commit(),
         }),
         "release": release_info(schema),
         "vocabularies": {
@@ -567,6 +586,8 @@ def build(strict_wikilinks: bool = True) -> tuple[dict, list[str], list[str]]:
     }
     detail_payload = {
         "generated_at": graph["generated_at"],
+        "license": LICENCE,
+        "repository": graph["repository"],
         "nodes": details,
         "edges": edge_details,
     }

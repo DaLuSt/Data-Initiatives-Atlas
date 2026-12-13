@@ -338,6 +338,16 @@ class TestGraphGeneration(unittest.TestCase):
         )
         self.assertEqual(s["countries"], len(self.graph["facets"]["countries"]))
 
+    def test_both_files_carry_the_licence_and_the_commit(self):
+        # FAIR R1.1 and R1.2 (roadmap #1107): a file downloaded on its own says it may be reused,
+        # and which state of the repository it was built from.
+        cc0 = "https://creativecommons.org/publicdomain/zero/1.0/"
+        self.assertEqual(self.graph["license"]["url"], cc0)
+        self.assertEqual(self.details["license"]["url"], cc0)
+        self.assertEqual(self.details["repository"], self.graph["repository"])
+        self.assertIn("commit", self.graph["repository"])
+        self.assertRegex(self.graph["repository"]["commit"], r"^[0-9a-f]{40}$")
+
     def test_generated_at_present_and_iso(self):
         """§26 — generation date is produced, not hard-coded."""
         from datetime import datetime

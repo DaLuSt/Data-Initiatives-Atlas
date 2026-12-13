@@ -1857,7 +1857,8 @@
       h.push(sec("Sources", "<ul>" + d.sources.map(function (s) {
         var label = esc(s.title || s.url || "Source");
         var body = safeHref(s.url) ? '<a href="' + esc(safeHref(s.url)) + '" rel="noopener nofollow">' + label + "</a>" : label;
-        return "<li>" + body + (s.publisher ? ' <span class="rel-dir">— ' + esc(s.publisher) + "</span>" : "") + "</li>";
+        return "<li>" + body + (s.publisher ? ' <span class="rel-dir">— ' + esc(s.publisher) + "</span>" : "") +
+          (s.accessed ? ' <span class="rel-dir">(read ' + esc(s.accessed) + ")</span>" : "") + "</li>";
       }).join("") + "</ul>"));
     }
 
@@ -2232,11 +2233,12 @@
     var rows = listRows();
     var csv = AtlasCsv.toCsv(
       ["ID", "Official name", "English name", "Type", "Level", "Country", "Scope",
-       "Status", "Typed relationships", "Source file"],
+       "Status", "Typed relationships", "Source file", "Licence"],
       rows.map(function (n) {
+        // The licence on every row, so a copied or filtered sheet still says it (roadmap #1107).
         return [n.id, n.official || n.label, n.name_en || "", n.type, n.level,
                 n.country || "", n.scope || "", n.status, n.rel_degree || 0,
-                entityUrl(n) || ""];
+                entityUrl(n) || "", "CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)"];
       }));
     var blob = new Blob([csv], { type: "text/csv;charset=utf-8" });
     var url = URL.createObjectURL(blob);

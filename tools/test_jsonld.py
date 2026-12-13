@@ -70,5 +70,18 @@ class TestExport(unittest.TestCase):
         self.assertEqual(doc["atlas:schemaVersion"], self.graph["release"]["schema_version"])
 
 
+    def test_the_dataset_states_its_licence_and_commit(self):
+        self.assertEqual(self.doc["license"], "https://creativecommons.org/publicdomain/zero/1.0/")
+        commit = (self.graph.get("repository") or {}).get("commit")
+        if commit:
+            self.assertEqual(self.doc["atlas:sourceCommit"], commit)
+
+    def test_citations_keep_the_date_the_source_was_read(self):
+        cites = [c for n in self.doc["@graph"] for c in n.get("citation", [])]
+        dated = [c for c in cites if c.get("atlas:accessed")]
+        # 4,096 of 4,570 sources had an `accessed` date on 2026-12-13; most without are country-anchor sources.
+        self.assertGreater(len(dated), len(cites) * 0.85)
+        self.assertRegex(dated[0]["atlas:accessed"], r"^\d{4}-\d{2}-\d{2}")
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
