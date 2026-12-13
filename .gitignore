@@ -13,3 +13,4 @@ site/layout.json
 site/atlas.jsonld
 site/dcat-ap.jsonld
 site/dcat-ap.ttl
+site/entities/

@@ -48,9 +48,10 @@ DISTRIBUTIONS = [
     ("graph.json", "The graph: entities and relationships",
      "Every entity with its type, level, scope and status, and every typed relationship, as JSON.",
      "JSON", "application/json"),
-    ("details.json", "The details: descriptions, evidence and sources",
-     "Each entity's description, sources, confidence and dates, and each relationship's evidence, "
-     "as JSON keyed by entity ID.", "JSON", "application/json"),
+    ("details.json", "The details: descriptions, dates and confidence",
+     "Each entity's description, dates, confidence and research depth, and each relationship's dates, "
+     "as JSON keyed by entity ID. Each entity's sources, relationship evidence and research notes are in "
+     "its own file, entities/<ID>.json.", "JSON", "application/json"),
     ("atlas.jsonld", "The whole Atlas as linked data",
      "Every entity and relationship as JSON-LD, with schema.org terms and the Atlas's own "
      "vocabulary; qualified relationships keep provenance, confidence, evidence and dates.",

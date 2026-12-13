@@ -1,0 +1,6 @@
+date: "2026-12-09"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  #1100 (and the size limit found in #1090): each entity's sources, relationship evidence and research notes move to site/entities/<ID>.json, fetched when the entity opens; the detail panel shows the notes (rendered at build time from a safe Markdown subset) and each source's reading date; details.json falls from 836 KB to 239 KB gzipped.
+prs: []
+outcome: in-progress

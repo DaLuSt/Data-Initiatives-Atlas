@@ -5,7 +5,7 @@ Built from the same payload as site/graph.json and site/details.json, so it neve
 them. tools/build_graph.py calls `write()` after it writes those two files; it can also be run on
 its own against files already built:
 
-    python tools/build_jsonld.py            # reads site/graph.json and site/details.json
+    python tools/build_jsonld.py            # builds the payload with tools/build_graph.py
 
 What it contains
 - One node per entity. Its `@id` is the entity's stable URI, the site's own deep link:
@@ -152,9 +152,15 @@ def write(graph: dict, details: dict, out: Path) -> Path:
 
 
 def main() -> int:
-    graph = json.loads((SITE / "graph.json").read_text(encoding="utf-8"))
-    details = json.loads((SITE / "details.json").read_text(encoding="utf-8"))
-    out = write(graph, details, SITE / "atlas.jsonld")
+    # details.json no longer carries sources and evidence (they are in site/entities/, roadmap
+    # #1100), so the export is built from the full payload, not from the written files.
+    sys.path.insert(0, str(REPO_ROOT / "tools"))
+    import build_graph
+    payload, errors, _ = build_graph.build()
+    if errors:
+        print("build_jsonld: the build has errors; run tools/build_graph.py", file=sys.stderr)
+        return 1
+    out = write(payload["graph"], payload["details_full"], SITE / "atlas.jsonld")
     print(f"build_jsonld: wrote {out.relative_to(REPO_ROOT)} ({out.stat().st_size / 1024:.0f} KB)")
     return 0
 

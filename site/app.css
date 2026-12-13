@@ -488,6 +488,16 @@ a:hover { text-decoration: none; }
   border-left: 3px solid var(--focus); padding: .35rem .6rem; background: var(--surface-2);
 }
 
+/* Research notes in the detail panel (roadmap #1100). */
+.notes > summary { cursor: pointer; color: var(--accent); font-size: .85rem; padding-block: .2rem; }
+.notes-body { font-size: .86rem; line-height: 1.45; }
+.notes-body h4 { margin: .8rem 0 .3rem; font-size: .86rem; }
+.notes-body ul { padding-left: 1.1rem; }
+.notes-body .table-wrap { overflow-x: auto; }
+.notes-body table { border-collapse: collapse; font-size: .8rem; }
+.notes-body th, .notes-body td { border: 1px solid var(--border); padding: .2rem .35rem; text-align: left; vertical-align: top; }
+.notes-body code { font-size: .8rem; }
+
 /* ───────────────────────── footer ───────────────────────── */
 
 .footer {

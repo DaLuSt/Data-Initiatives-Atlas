@@ -591,7 +591,14 @@ def build(strict_wikilinks: bool = True) -> tuple[dict, list[str], list[str]]:
         "nodes": details,
         "edges": edge_details,
     }
-    return ({"graph": graph, "details": detail_payload}, errors, warnings)
+    # Sources, evidence and the research notes go to one file per entity, fetched when the entity is
+    # opened; details.json keeps the rest (roadmaps #1090, #1100). The JSON-LD export still gets the
+    # full payload ("details_full").
+    import build_entities
+    slim, entity_docs = build_entities.split(
+        detail_payload, {eid: e.body for eid, e in by_id.items()}, ids)
+    return ({"graph": graph, "details": slim, "details_full": detail_payload,
+             "entities": entity_docs}, errors, warnings)
 
 
 def main() -> int:
@@ -626,6 +633,7 @@ def main() -> int:
         return 1
 
     graph, detail_payload = payload["graph"], payload["details"]
+    details_full, entity_docs = payload["details_full"], payload["entities"]
     s = graph["stats"]
     print(f"build_graph: {s['entities']} entities, {s['edges_total']} edges "
           f"({s['relationships']} relationship, {s['associations']} association, "
@@ -649,9 +657,13 @@ def main() -> int:
             f.write("\n")
         print(f"build_graph: wrote {path.relative_to(REPO_ROOT)} "
               f"({path.stat().st_size / 1024:.0f} KB)")
+    # One file per entity: sources, evidence and research notes (roadmaps #1090, #1100).
+    import build_entities
+    n_files = build_entities.write(entity_docs, args.out.with_name("entities"))
+    print(f"build_graph: wrote {n_files} files in site/entities/")
     # The same data as JSON-LD, for linked-data use (roadmap #512).
     import build_jsonld
-    ld = build_jsonld.write(graph, detail_payload, args.out.with_name("atlas.jsonld"))
+    ld = build_jsonld.write(graph, details_full, args.out.with_name("atlas.jsonld"))
     print(f"build_graph: wrote {ld.relative_to(REPO_ROOT)} ({ld.stat().st_size / 1024:.0f} KB)")
     # The Atlas described as a DCAT-AP 3.0.1 catalogue, for data portals (roadmap #1111).
     import build_dcat_ap

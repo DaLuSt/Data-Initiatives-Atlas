@@ -65,7 +65,7 @@ each country add more over time.
 |---|---|---|
 | First graph, Slow 4G + 4x CPU | 5 s | 3.9 s (overview, 1,585 entities, 2026-12-13) |
 | `graph.json`, gzipped | 250 KB | 198 KB |
-| `details.json`, gzipped | 1 MB | 836 KB |
+| `details.json`, gzipped | 1 MB | 239 KB (sources, evidence and notes moved to `site/entities/`, #1100) |
 | Page + scripts + `graph.json`, gzipped | 450 KB | about 387 KB |
 
 The three size lines are enforced by `TestLoadBudget` in
@@ -140,6 +140,10 @@ The time budget still has about 1.1 s of room. **The size budgets are now the li
 entity has added about 0.67 KB gzipped to `details.json`, 0.15 KB to `graph.json` and 0.17 KB to the first-graph
 path. At that rate `details.json` passes 1 MB at about **1,830 entities**, the first-graph path its 450 KB at about
 1,950 and `graph.json` its 250 KB at about 1,935; `TestLoadBudget` then fails the build.
+
+**Done the same day (#1100):** sources, evidence and research notes now live in `site/entities/<ID>.json`, fetched when
+an entity opens; `details.json` fell from **836 KB to 239 KB** gzipped (24% of its budget). The largest entity file is
+the UN's, 63 KB uncompressed.
 
 **Next step chosen:** move the heavy per-entity fields (sources, evidence, and later the research notes of #1100)
 out of `details.json` into one small file per entity, fetched when an entity is opened, and keep in `details.json`
