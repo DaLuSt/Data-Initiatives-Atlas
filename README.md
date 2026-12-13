@@ -485,7 +485,8 @@ as `graph.json` and `details.json`, so the two never disagree:
   it, in the entity file first.
 
 The Atlas itself is also described for data portals, as a **DCAT-AP 3.0.1** catalogue with one dataset and
-one distribution per data file: <https://dalust.github.io/Data-Initiatives-Atlas/dcat-ap.jsonld>, linked
+one distribution per data file: <https://dalust.github.io/Data-Initiatives-Atlas/dcat-ap.jsonld> (and as Turtle,
+`dcat-ap.ttl`, the form data.europa.eu harvests; `docs/data-europa-eu.md`), linked
 from the page's `<head>` and footer (roadmap #1111). It is written by `tools/build_dcat_ap.py` from the built
 files, so its release, dates, counts and file sizes are never typed by hand, and `tools/test_dcat_ap.py`
 checks it against SEMIC's DCAT-AP shapes, kept in `validation/dcat-ap/` with the warnings left on purpose.

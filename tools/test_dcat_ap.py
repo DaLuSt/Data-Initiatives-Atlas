@@ -95,9 +95,25 @@ class TestDescription(unittest.TestCase):
             for name, conforms, report in validate_dcat_ap.validate(out):
                 self.assertTrue(conforms, f"{name}\n{report}")
 
+    def test_the_turtle_copy_holds_the_same_triples(self):
+        try:
+            import rdflib
+            from rdflib.compare import isomorphic
+        except ImportError:
+            self.skipTest("rdflib is not installed (validation/requirements.txt)")
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp) / "dcat-ap.jsonld"
+            out.write_text(json.dumps(self.doc), encoding="utf-8")
+            ttl = dcat.write_turtle(out)
+            a = rdflib.Graph().parse(str(out), format="json-ld")
+            b = rdflib.Graph().parse(str(ttl), format="turtle")
+            self.assertTrue(isomorphic(a, b))
+            self.assertGreater(len(b), 80)
+
     def test_the_site_links_the_description(self):
         html = (REPO_ROOT / "site" / "index.html").read_text(encoding="utf-8")
         self.assertIn('<link rel="alternate" type="application/ld+json" href="dcat-ap.jsonld"', html)
+        self.assertIn('<link rel="alternate" type="text/turtle" href="dcat-ap.ttl"', html)
         self.assertIn('href="dcat-ap.jsonld"', html.split("<footer", 1)[1])
 
     def test_the_shapes_are_kept_with_their_source(self):
