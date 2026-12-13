@@ -81,6 +81,9 @@ it asks for the entity ID, the claim, and the page that contradicts it.
 - Never change an `id` once an entity has been committed. If an ID was
   minted wrong, add a note to `discovery/unresolved.md` rather than
   silently renaming — renames break every inbound wikilink and relationship.
+- If an entity file is removed (merged into another, withdrawn, or replaced), list its ID in
+  `metadata/retired-ids.yaml` with the date, the reason and the successor. Its address then keeps
+  answering with a notice, and the build fails if the ID is ever used again (roadmap #1110).
 
 ## Relationship provenance
 

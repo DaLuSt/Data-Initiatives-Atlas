@@ -1,0 +1,17 @@
+# Entity IDs that no longer have an entity file (roadmap #1110, FAIR A2).
+#
+# An ID is never reused (metadata/metadata-schema.md). When an entity is merged into another, withdrawn,
+# or was minted wrong and replaced, its file is removed and its ID is listed here, so that its address
+# keeps answering: the build writes site/entity/<ID>.html and site/entities/<ID>.json saying what
+# happened and where to go, and the site shows the same notice for #<ID>. tools/test_entities.py checks
+# that no retired ID is in use and that every successor exists.
+#
+# Entry format:
+#   - id: XX-OLD-ID
+#     retired: 2027-01-05          # the date the file was removed
+#     reason: merged               # merged | withdrawn | replaced
+#     successor: XX-NEW-ID         # optional: the entity to go to instead
+#     note: "One sentence on why, with the pull request."
+#
+# Empty on 2026-12-13: git history shows no entity file removed and no ID changed.
+retired: []

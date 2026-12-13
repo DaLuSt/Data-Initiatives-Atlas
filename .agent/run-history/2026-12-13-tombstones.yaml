@@ -1,0 +1,6 @@
+date: "2026-12-09"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  #1110 (part, FAIR A2): retired IDs keep answering — metadata/retired-ids.yaml (empty: no entity file has ever been removed), a build check that no retired ID is reused and every successor exists, a notice page and file per retired ID, and the site's notice for #<retired ID>; CONTRIBUTING.md says when to use it.
+prs: []
+outcome: in-progress

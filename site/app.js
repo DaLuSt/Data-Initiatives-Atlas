@@ -2788,6 +2788,29 @@
     try { return decodeURIComponent(s); } catch (e) { return s; }
   }
 
+  /** An address with an ID that is no longer an entity: if the ID was retired
+   *  (metadata/retired-ids.yaml, roadmap #1110), say what happened and where to go. */
+  function showRetired(id) {
+    if (!/^[A-Z0-9][A-Z0-9_-]*$/.test(id)) return;
+    fetch("entities/" + encodeURIComponent(id) + ".json", { cache: "no-cache" })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (doc) {
+        if (!doc || !doc.retired) return;
+        var succ = doc.successor && nodeById[doc.successor] ? doc.successor : null;
+        $("detail-body").innerHTML =
+          '<h2 class="d-title" id="detail-title">' + esc(id) + " is no longer an entity</h2>" +
+          "<p>It was " + esc(doc.reason || "retired") + " on " + esc(doc.retired || "an unrecorded date") + ". " +
+          esc(doc.note || "") + "</p>" +
+          (succ ? '<p>Go to <button class="rel-target" data-goto="' + esc(succ) + '">' +
+                  esc(nodeById[succ].label) + "</button>.</p>" : "");
+        $("detail").hidden = false;
+        $("detail-body").querySelectorAll("[data-goto]").forEach(function (b) {
+          b.addEventListener("click", function () { selectEntity(b.dataset.goto, false); focusDetailTitle(); });
+        });
+      })
+      .catch(function () {});
+  }
+
   function applyRoute() {
     var raw = safeDecode(location.hash.slice(1));
     if (!raw) { refresh(); return; }
@@ -2798,6 +2821,7 @@
         selectEntity(raw, false);
       } else {
         refresh();
+        showRetired(raw);
       }
       return;
     }

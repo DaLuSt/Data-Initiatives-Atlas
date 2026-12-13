@@ -119,5 +119,33 @@ class TestPages(unittest.TestCase):
         self.assertNotIn('href="javascript', out)
 
 
+class TestRetired(unittest.TestCase):
+    def test_the_register_is_valid_and_no_retired_id_is_reused(self):
+        payload, errors, _ = build_graph.build()
+        assert not errors
+        live = {n["id"] for n in payload["graph"]["nodes"]}
+        self.assertEqual(be.retired_problems(be.load_retired(), live), [])
+
+    def test_problems_are_found(self):
+        live = {"NEW", "KEEP"}
+        probs = be.retired_problems([{"id": "KEEP", "reason": "merged"},
+                                     {"id": "OLD", "reason": "merged", "successor": "GONE"},
+                                     {"id": "OLD2", "reason": "lost"}], live)
+        self.assertEqual(len(probs), 3)
+
+    def test_a_retired_id_gets_a_page_and_a_file(self):
+        import json, tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            site = Path(tmp)
+            be.write_retired([{"id": "OLD-1", "retired": "2027-01-05", "reason": "merged", "successor": "NEW",
+                               "note": "<b>x</b>"}], {"NEW": {"id": "NEW", "label": "New one"}}, site)
+            doc = json.loads((site / "entities" / "OLD-1.json").read_text(encoding="utf-8"))
+            self.assertEqual(doc["successor"], "NEW")
+            page = (site / "entity" / "OLD-1.html").read_text(encoding="utf-8")
+            self.assertIn('href="NEW.html"', page)
+            self.assertIn("noindex", page)
+            self.assertNotIn("<b>x</b>", page)
+
+
 if __name__ == "__main__":
     unittest.main()
