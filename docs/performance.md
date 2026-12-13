@@ -63,15 +63,15 @@ each country add more over time.
 
 | Measure | Budget | Now |
 |---|---|---|
-| First graph, Slow 4G + 4x CPU | 5 s | 3.8 s (overview, 1,350 entities, 2026-11-29) |
-| `graph.json`, gzipped | 250 KB | 163 KB |
-| `details.json`, gzipped | 1 MB | 679 KB |
-| Page + scripts + `graph.json`, gzipped | 450 KB | 347 KB |
+| First graph, Slow 4G + 4x CPU | 5 s | 3.9 s (overview, 1,585 entities, 2026-12-13) |
+| `graph.json`, gzipped | 250 KB | 198 KB |
+| `details.json`, gzipped | 1 MB | 836 KB |
+| Page + scripts + `graph.json`, gzipped | 450 KB | about 387 KB |
 
 The three size lines are enforced by `TestLoadBudget` in
 `tools/test_build_graph.py`; they were set at about twice the sizes of 2026-10, and on 2026-11-29 the
 sizes stand at 65–77% of them. The time line is not a CI check (timings depend on the machine); re-measure with
-`tools/measure_load.mjs` at each further 250 entities (last done at 1,350 on 2026-11-29; next at about 1,600).
+`tools/measure_load.mjs` at each further 250 entities (last done at 1,585 on 2026-12-13; next at about 1,800).
 
 **The time budget is met, with little room** (written at 855 entities; the overview of 2026-10-16 below moved the first graph from 4.7 s to about 3.3 s, and 1,032 entities measure 3.5 s). The size budget leaves room to
 double, but reading the table above, the time budget is reached at about 1,000
@@ -128,6 +128,24 @@ unthrottled and **3.8 s** on Slow 4G with the 4x CPU slowdown (`details.json` ar
 (`#all=1`) took **4.5 s** (`details.json` at 8.1 s). Gzipped: `graph.json` 163 KB, `details.json` 679 KB, the page and its
 scripts with `graph.json` 347 KB. Entities grew 31% since 2026-10-24 and the overview's first graph about 9% (3.5 s to
 3.8 s), so the 5 s budget still has about 1.2 s of room; of the size budgets the first-graph path is the closest, at 77%.
+
+### Re-measured at 1,585 entities (2026-12-13)
+
+Roadmap #1090. Median of 3, `tools/measure_load.mjs`, cloud container: the overview's first graph took **0.4 s**
+unthrottled and **3.9 s** on Slow 4G with the 4x CPU slowdown (`details.json` at 0.6 s and 8.4 s); every entity
+(`#all=1`) **4.7 s** on Slow 4G (`details.json` at 9.1 s). Gzipped: `graph.json` 198 KB (79%), `details.json`
+836 KB (84%), the page and its scripts with `graph.json` about 387 KB (86%).
+
+The time budget still has about 1.1 s of room. **The size budgets are now the limit.** Since 1,350 entities, each
+entity has added about 0.67 KB gzipped to `details.json`, 0.15 KB to `graph.json` and 0.17 KB to the first-graph
+path. At that rate `details.json` passes 1 MB at about **1,830 entities**, the first-graph path its 450 KB at about
+1,950 and `graph.json` its 250 KB at about 1,935; `TestLoadBudget` then fails the build.
+
+**Next step chosen:** move the heavy per-entity fields (sources, evidence, and later the research notes of #1100)
+out of `details.json` into one small file per entity, fetched when an entity is opened, and keep in `details.json`
+only what the list, search and hover card need. It must land before about 1,800 entities; the same per-entity files
+serve #1100 (notes in the panel) and #1103 (indexable pages). For `graph.json` and the first-graph path, the next
+step after that is the one already listed below: collapse each country into one node in the overview.
 
 ## What to do when the budget is missed
 
