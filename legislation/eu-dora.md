@@ -59,6 +59,9 @@ relationships:
     valid_from: null
     valid_until: null
 
+identifiers:
+  celex: "32022R2554"
+  eli: "http://data.europa.eu/eli/reg/2022/2554/oj"
 sources:
   - title: "Regulation (EU) 2022/2554 (Digital Operational Resilience Act), Official Journal text"
     url: "https://publications.europa.eu/resource/celex/32022R2554"

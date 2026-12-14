@@ -48,6 +48,9 @@ relationships:
     valid_from: 2024-08-21
     valid_until: null
 
+identifiers:
+  celex: "32020R1056"
+  eli: "http://data.europa.eu/eli/reg/2020/1056/oj"
 sources:
   - title: "CELEX 32020R1056 — Publications Office metadata (CELLAR), date of document and date of entry into force"
     url: "https://publications.europa.eu/resource/celex/32020R1056"

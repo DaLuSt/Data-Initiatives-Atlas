@@ -13,7 +13,8 @@ import csv
 from pathlib import Path
 
 ENTITY_COLUMNS = ["id", "name", "name_en", "type", "level", "country", "region", "status", "start_date",
-                  "end_date", "confidence", "coverage", "verification", "last_verified", "source_file", "licence"]
+                  "end_date", "confidence", "coverage", "verification", "last_verified", "celex", "eli", "iso3166",
+                  "source_file", "licence"]
 REL_COLUMNS = ["source", "target", "type", "provenance", "confidence", "valid_from", "valid_until", "evidence", "licence"]
 LICENCE = "CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)"
 
@@ -34,7 +35,8 @@ def write(graph: dict, details_full: dict, site: Path) -> list[Path]:
             w.writerow([_safe(x) for x in (
                 n["id"], n.get("label"), n.get("name_en"), n.get("type"), n.get("level"), n.get("country"),
                 n.get("region"), n.get("status"), d.get("start_date"), d.get("end_date"), d.get("confidence"),
-                d.get("coverage"), d.get("verification"), d.get("last_verified"), n.get("path"), LICENCE)])
+                d.get("coverage"), d.get("verification"), d.get("last_verified"),
+                *((d.get("identifiers") or {}).get(k) for k in ("celex", "eli", "iso3166")), n.get("path"), LICENCE)])
     rel = site / "atlas-relationships.csv"
     with open(rel, "w", encoding="utf-8-sig", newline="") as f:
         w = csv.writer(f)

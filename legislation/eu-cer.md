@@ -110,6 +110,9 @@ relationships:
     valid_from: null
     valid_until: null
 
+identifiers:
+  celex: "32022L2557"
+  eli: "http://data.europa.eu/eli/dir/2022/2557/oj"
 sources:
   - title: "Directive (EU) 2022/2557 (CER) — Official Journal"
     url: "https://eur-lex.europa.eu/eli/dir/2022/2557/oj/eng"

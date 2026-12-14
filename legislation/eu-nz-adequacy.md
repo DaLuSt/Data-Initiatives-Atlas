@@ -41,6 +41,9 @@ relationships:
     valid_from: 2012-12-20
     valid_until: null
 
+identifiers:
+  celex: "32013D0065"
+  eli: "http://data.europa.eu/eli/dec_impl/2013/65/oj"
 sources:
   - title: "2013/65/EU: Commission Implementing Decision of 19 December 2012 on the adequate protection of personal data by New Zealand (mirror)"
     url: "https://www.legislation.gov.uk/eudn/2013/65/adopted"

@@ -119,6 +119,37 @@ def check_rank(rel_path: str, entity_type, rank, schema: dict,
         )
 
 
+CELEX_RE = re.compile(r"^[0-9CE][0-9]{4}[A-Z]{1,2}[0-9]{4}(\([0-9]+\))?$")
+ELI_RE = re.compile(r"^https?://\S+/eli/\S+$")
+IDENTIFIER_SCHEMES = {"celex": CELEX_RE, "eli": ELI_RE}
+LEGAL_TYPES = {"act", "regulation", "directive", "decision", "subordinate-legislation", "agreement"}
+
+
+def check_identifiers(rel_path, fm, report) -> None:
+    """`identifiers` (schema 1.3.0, roadmap #1112): known schemes only, valid formats, legal types only,
+    and a CELEX number must appear in one of the entity's own sources, so it is sourced, not typed."""
+    ids = fm.get("identifiers")
+    if ids is None:
+        return
+    if not isinstance(ids, dict) or not ids:
+        report.error(f"{rel_path}: 'identifiers' must be a mapping of scheme to value")
+        return
+    if fm.get("type") not in LEGAL_TYPES:
+        report.error(f"{rel_path}: 'identifiers' is only defined for legal instruments, not type '{fm.get('type')}'")
+    for scheme, value in ids.items():
+        rx = IDENTIFIER_SCHEMES.get(scheme)
+        if rx is None:
+            report.error(f"{rel_path}: unknown identifier scheme '{scheme}' (known: {', '.join(sorted(IDENTIFIER_SCHEMES))})")
+        elif not isinstance(value, str) or not rx.match(value):
+            report.error(f"{rel_path}: identifier {scheme} '{value}' is not in the expected format")
+    celex = ids.get("celex")
+    if isinstance(celex, str):
+        cited = " ".join(f"{s.get('url', '')} {s.get('title', '')}" for s in fm.get("sources") or []
+                         if isinstance(s, dict))
+        if celex not in cited.replace("%3A", ":") and celex.replace("(", "%28").replace(")", "%29") not in cited:
+            report.error(f"{rel_path}: identifier celex '{celex}' does not appear in any source URL or title")
+
+
 def check_name_en(rel_path: str, name, name_en, alternative_names,
                   report: common.Report) -> None:
     """`name_en` is an optional short English display name. Where it is set it
@@ -230,6 +261,8 @@ def main() -> int:
                 report.error(
                     f"{e.rel_path}: invalid organisation_role '{organisation_role}'"
                 )
+
+        check_identifiers(e.rel_path, fm, report)
 
         # An entity may only claim high confidence if a human/agent actually
         # read a primary source for it.

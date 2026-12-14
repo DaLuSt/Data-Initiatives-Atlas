@@ -45,6 +45,9 @@ relationships:
     valid_from: 2011-02-01
     valid_until: null
 
+identifiers:
+  celex: "32011D0061"
+  eli: "http://data.europa.eu/eli/dec/2011/61(1)/oj"
 sources:
   - title: "2011/61/EU: Commission Decision of 31 January 2011 on the adequate protection of personal data by the State of Israel with regard to automated processing of personal data (mirror)"
     url: "https://www.legislation.gov.uk/eudn/2011/61/adopted"

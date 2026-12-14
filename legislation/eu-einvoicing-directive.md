@@ -44,6 +44,9 @@ relationships:
     valid_from: null
     valid_until: null
 
+identifiers:
+  celex: "32014L0055"
+  eli: "http://data.europa.eu/eli/dir/2014/55/oj"
 sources:
   - title: "Directive 2014/55/EU on electronic invoicing in public procurement"
     url: "https://eur-lex.europa.eu/eli/dir/2014/55/oj"

@@ -483,8 +483,10 @@ as `graph.json` and `details.json`, so the two never disagree:
   `metadata/schema.json` (roadmap #1109).
 - **Relationships twice.** As plain links (`atlas:member-of`, `atlas:implements`, …) and as
   qualified `atlas:relationship` statements that keep provenance, confidence, evidence and dates.
-- **No `sameAs`** to Wikidata or other identifiers yet: a match is added only when a source states
-  it, in the entity file first.
+- **Official identifiers** (schema 1.3.0): 66 EU acts carry their CELEX number and, as `sameAs`, their
+  European Legislation Identifier (ELI) from the EU Publications Office; every country anchor the UN M49
+  table lists carries its ISO 3166-1 code. No `sameAs` to Wikidata or other identifiers yet: a match is
+  added only when a source states it, in the entity file first.
 
 The Atlas itself is also described for data portals, as a **DCAT-AP 3.0.1** catalogue with one dataset and
 one distribution per data file: <https://dalust.github.io/Data-Initiatives-Atlas/dcat-ap.jsonld> (and as Turtle,

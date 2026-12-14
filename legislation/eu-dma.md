@@ -53,6 +53,9 @@ relationships:
     valid_from: null
     valid_until: null
 
+identifiers:
+  celex: "32022R1925"
+  eli: "http://data.europa.eu/eli/reg/2022/1925/oj"
 sources:
   - title: "Regulation (EU) 2022/1925 (Digital Markets Act), Official Journal text"
     url: "https://publications.europa.eu/resource/celex/32022R1925"

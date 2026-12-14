@@ -53,6 +53,9 @@ relationships:
     valid_from: null
     valid_until: null
 
+identifiers:
+  celex: "32023R1543"
+  eli: "http://data.europa.eu/eli/reg/2023/1543/oj"
 sources:
   - title: "Regulation (EU) 2023/1543 on European Production Orders and European Preservation Orders for electronic evidence"
     url: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1543"

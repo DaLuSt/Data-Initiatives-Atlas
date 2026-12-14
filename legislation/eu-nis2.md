@@ -137,6 +137,9 @@ relationships:
     valid_from: 2026-04-03
     valid_until: null
 
+identifiers:
+  celex: "32022L2555"
+  eli: "http://data.europa.eu/eli/dir/2022/2555/oj"
 sources:
   - title: "Directive - 2022/2555 - EN"
     url: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022L2555"

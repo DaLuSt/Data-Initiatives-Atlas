@@ -6,5 +6,5 @@ summary: >
   strategies, cybersecurity law and body, supra-national instruments that apply) and writes
   site/profiles.json; the site shows up to four countries side by side, with "Not in the Atlas yet" for
   empty cells. Unit tests, browser checks and axe in both colour schemes.
-prs: []
-outcome: in-progress
+prs: [1141]
+outcome: merged

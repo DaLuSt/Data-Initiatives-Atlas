@@ -51,6 +51,7 @@ NODE_DETAIL_FIELDS = (
     "description", "organisations", "sources",
     "confidence", "coverage", "verification", "organisation_role", "rank",
     "last_verified", "start_date", "end_date", "previous_version", "successor", "added",
+    "identifiers",
 )
 
 # Frontmatter fields holding lists of entity IDs. These are associations the
@@ -237,9 +238,15 @@ def build(strict_wikilinks: bool = True) -> tuple[dict, list[str], list[str]]:
     ids = set(by_id)
 
     # --- nodes -----------------------------------------------------------
+    # A country anchor's ISO 3166-1 alpha-2 code comes from the UN M49 table, which lists it; an
+    # anchor the table does not list (Kosovo) gets none (roadmap #1112).
+    m49_iso = set(load_m49())
     nodes = []
     for eid, e in sorted(by_id.items()):
         fm = e.frontmatter
+        identifiers = dict(fm.get("identifiers") or {})
+        if fm.get("type") == "country" and eid in m49_iso:
+            identifiers["iso3166"] = eid
         sources = []
         for s in fm.get("sources") or []:
             if isinstance(s, dict):
@@ -273,6 +280,7 @@ def build(strict_wikilinks: bool = True) -> tuple[dict, list[str], list[str]]:
             "end_date": str(fm.get("end_date")) if fm.get("end_date") else None,
             "previous_version": fm.get("previous_version"),
             "successor": fm.get("successor"),
+            "identifiers": identifiers or None,
             "sources": sources,
             "path": e.rel_path.replace("\\", "/"),
         }))

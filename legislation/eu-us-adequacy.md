@@ -46,6 +46,9 @@ relationships:
     valid_from: 2023-07-10
     valid_until: null
 
+identifiers:
+  celex: "32023D1795"
+  eli: "http://data.europa.eu/eli/dec_impl/2023/1795/oj"
 sources:
   - title: "Commission Implementing Decision (EU) 2023/1795 of 10 July 2023 (EU-US Data Privacy Framework)"
     url: "https://eur-lex.europa.eu/eli/dec_impl/2023/1795/oj"

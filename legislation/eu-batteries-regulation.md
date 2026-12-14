@@ -39,6 +39,9 @@ relationships:
     valid_from: null
     valid_until: null
 
+identifiers:
+  celex: "32023R1542"
+  eli: "http://data.europa.eu/eli/reg/2023/1542/oj"
 sources:
   - title: "Regulation (EU) 2023/1542 concerning batteries and waste batteries"
     url: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1542"

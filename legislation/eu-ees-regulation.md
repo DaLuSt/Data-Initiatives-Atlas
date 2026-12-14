@@ -47,6 +47,9 @@ relationships:
     valid_from: null
     valid_until: null
 
+identifiers:
+  celex: "32017R2226"
+  eli: "http://data.europa.eu/eli/reg/2017/2226/oj"
 sources:
   - title: "Regulation (EU) 2017/2226 establishing an Entry/Exit System (EES)"
     url: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32017R2226"

@@ -27,6 +27,15 @@ class TestExport(unittest.TestCase):
         cls.doc = ld.build(cls.graph, cls.details)
         cls.by_id = {n["identifier"]: n for n in cls.doc["@graph"]}
 
+    def test_official_identifiers(self):
+        """Roadmap #1112: CELEX and ISO 3166 as PropertyValues, the ELI as sameAs."""
+        gdpr = self.by_id["EU-GDPR"]
+        self.assertIn({"@type": "PropertyValue", "propertyID": "CELEX", "value": "32016R0679"},
+                      gdpr["atlas:externalIdentifier"])
+        self.assertEqual(gdpr["sameAs"], "http://data.europa.eu/eli/reg/2016/679/oj")
+        self.assertIn({"@type": "PropertyValue", "propertyID": "ISO 3166-1 alpha-2", "value": "NL"},
+                      self.by_id["NL"]["atlas:externalIdentifier"])
+
     def test_one_node_per_entity_with_a_stable_uri(self):
         self.assertEqual(set(self.by_id), {n["id"] for n in self.graph["nodes"]})
         for i, n in self.by_id.items():
@@ -35,7 +44,8 @@ class TestExport(unittest.TestCase):
     def test_every_relationship_is_a_link_and_a_qualified_statement(self):
         rels = [e for e in self.graph["edges"] if e["class"] == "relationship"]
         links = sum(len(v) for n in self.doc["@graph"] for k, v in n.items()
-                    if k.startswith("atlas:") and isinstance(v, list) and k != "atlas:relationship")
+                    if k.startswith("atlas:") and isinstance(v, list)
+                    and k not in ("atlas:relationship", "atlas:externalIdentifier"))
         quals = sum(len(n.get("atlas:relationship", [])) for n in self.doc["@graph"])
         self.assertEqual(links, len(rels))
         self.assertEqual(quals, len(rels))
@@ -59,8 +69,13 @@ class TestExport(unittest.TestCase):
         self.assertIn("Legislation", self.by_id["EU-GDPR"]["@type"])
         self.assertIn("atlas:regulation", self.by_id["EU-GDPR"]["@type"])
 
-    def test_no_same_as_without_a_source(self):
-        self.assertFalse(any("sameAs" in n for n in self.doc["@graph"]))
+    def test_same_as_only_for_an_official_eli(self):
+        """sameAs is used only for the ELI the EU Publications Office gives an act (roadmap #1112),
+        never for a Wikidata or other match no source states."""
+        same = {n["identifier"]: n["sameAs"] for n in self.doc["@graph"] if "sameAs" in n}
+        self.assertTrue(same)
+        for i, v in same.items():
+            self.assertTrue(v.startswith("http://data.europa.eu/eli/"), (i, v))
 
     def test_written_file_is_json_and_names_the_release(self):
         with tempfile.TemporaryDirectory() as d:

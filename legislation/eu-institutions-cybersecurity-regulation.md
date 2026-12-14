@@ -46,6 +46,9 @@ relationships:
     valid_from: null
     valid_until: null
 
+identifiers:
+  celex: "32023R2841"
+  eli: "http://data.europa.eu/eli/reg/2023/2841/oj"
 sources:
   - title: "Regulation (EU, Euratom) 2023/2841 on cybersecurity at the Union institutions, bodies, offices and agencies"
     url: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R2841"

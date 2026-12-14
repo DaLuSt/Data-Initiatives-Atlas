@@ -40,6 +40,9 @@ domains:               # optional — list of domain entity ids
 organisations:         # optional — list of organisation entity ids (lightweight ref, §relationship-types.md)
 related_entities:      # optional — list of entity ids (lightweight ref)
 relationships:         # optional — list of provenanced relationship objects, see relationship-types.md
+identifiers:           # optional — official identifiers other systems use (schema 1.3.0, roadmap #1112)
+  celex:               # EU act's CELEX number, e.g. 32016R0679; must appear in one of the sources
+  eli:                 # its European Legislation Identifier URI, e.g. http://data.europa.eu/eli/reg/2016/679/oj
 
 sources:               # required for any entity making factual claims
   - title:
@@ -151,6 +154,14 @@ sources:               # required for any entity making factual claims
   set/mirror standards (`regulatory`, `standards-body`) from bodies that
   execute/publish/operate directly (`executive`). Optional and additive —
   omit it rather than guess; see `ontology.md` §1.1.
+- **identifiers**: identifiers the official source itself assigns, so other
+  data can be joined to the Atlas without matching names (roadmap #1112,
+  FAIR I3). `celex` is the CELEX number of an EU act and must appear in one of
+  the entity's source URLs or titles (the act's own record, not one it cites);
+  `eli` is the European Legislation Identifier the EU Publications Office gives
+  that act, or a national ELI URI. Country anchors need none: the build gives
+  each the ISO 3166-1 alpha-2 code that the UN M49 table lists for it. Other
+  schemes are added to the schema when needed, never as free-form keys.
 - **domains / organisations / related_entities / relationships**: see
   `metadata/relationship-types.md`.
 - **sources**: each entry needs `title`, `url`, `publisher`. `accessed` (ISO

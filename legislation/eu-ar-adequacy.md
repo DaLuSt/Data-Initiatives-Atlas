@@ -38,6 +38,9 @@ relationships:
     valid_from: 2003-07-05
     valid_until: null
 
+identifiers:
+  celex: "32003D0490"
+  eli: "http://data.europa.eu/eli/dec/2003/490/oj"
 sources:
   - title: "2003/490/EC: Commission Decision of 30 June 2003 on the adequate protection of personal data in Argentina"
     url: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32003D0490"

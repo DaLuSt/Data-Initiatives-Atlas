@@ -41,6 +41,9 @@ relationships:
     valid_from: 2003-11-21
     valid_until: null
 
+identifiers:
+  celex: "32003D0821"
+  eli: "http://data.europa.eu/eli/dec/2003/821/oj"
 sources:
   - title: "Commission Decision of 21 November 2003 on the adequate protection of personal data in Guernsey (2003/821/EC)"
     url: "https://publications.europa.eu/resource/celex/32003D0821"

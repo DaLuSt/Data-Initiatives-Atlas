@@ -56,6 +56,9 @@ relationships:
     valid_from: 2019-01-23
     valid_until: null
 
+identifiers:
+  celex: "32019D0419"
+  eli: "http://data.europa.eu/eli/dec_impl/2019/419/oj"
 sources:
   - title: "Commission Implementing Decision (EU) 2019/419 of 23 January 2019 on the adequate protection of personal data by Japan (mirror)"
     url: "https://www.legislation.gov.uk/eudn/2019/419/adopted"

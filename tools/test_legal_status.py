@@ -18,13 +18,16 @@ GRAPH = {"nodes": [
     {"id": "EU-A", "type": "regulation", "status": "active"},
     {"id": "EU-B", "type": "directive", "status": "superseded"},
     {"id": "EU-C", "type": "regulation", "status": "adopted"},
+    {"id": "EU-D", "type": "directive", "status": "active"},
     {"id": "EU-ORG", "type": "organisation", "status": "active"},
     {"id": "BR-X", "type": "act", "status": "active", "country": "BR"},
 ]}
 DETAILS = {"nodes": {
-    "EU-A": {"sources": [{"url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679"}]},
-    "EU-B": {"sources": [{"url": "https://publications.europa.eu/resource/celex/31995L0046"}]},
-    "EU-C": {"sources": [{"title": "Official Journal (CELEX 32024R2847)", "url": "x"}]},
+    "EU-A": {"identifiers": {"celex": "32016R0679"}},
+    "EU-B": {"identifiers": {"celex": "31995L0046"}},
+    "EU-C": {"identifiers": {"celex": "32024R2847", "eli": "http://data.europa.eu/eli/reg/2024/2847/oj"}},
+    # A CELEX number in the sources alone is not enough: it may be another act the source cites.
+    "EU-D": {"sources": [{"url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679"}]},
     "EU-ORG": {"sources": [{"url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32018R1725"}]},
     "BR-X": {"sources": [{"url": "https://legis.senado.leg.br/norma/31566943"}]},
 }}

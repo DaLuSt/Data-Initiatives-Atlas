@@ -228,6 +228,9 @@ relationships:
     valid_from: null
     valid_until: null
 
+identifiers:
+  celex: "32023R2854"
+  eli: "http://data.europa.eu/eli/reg/2023/2854/oj"
 sources:
   - title: "Regulation (EU) 2023/2854 (Data Act) — Official Journal"
     url: "https://eur-lex.europa.eu/eli/reg/2023/2854/oj/eng"

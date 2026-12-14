@@ -35,6 +35,9 @@ related_entities:
   - EU-BRIS
 relationships: []
 
+identifiers:
+  celex: "32017L1132"
+  eli: "http://data.europa.eu/eli/dir/2017/1132/oj"
 sources:
   - title: "CELEX 32017L1132 — Publications Office metadata (CELLAR), date of document and date of entry into force"
     url: "https://publications.europa.eu/resource/celex/32017L1132"

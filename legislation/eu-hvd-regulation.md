@@ -46,6 +46,9 @@ relationships:
     valid_from: 2023-02-09
     valid_until: null
 
+identifiers:
+  celex: "32023R0138"
+  eli: "http://data.europa.eu/eli/reg_impl/2023/138/oj"
 sources:
   - title: "Commission Implementing Regulation (EU) 2023/138 of 21 December 2022 laying down a list of specific high-value datasets and the arrangements for their publication and re-use"
     url: "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0138"

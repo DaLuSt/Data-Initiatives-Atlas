@@ -59,6 +59,9 @@ relationships:
     valid_from: 2024-01-15
     valid_until: null
 
+identifiers:
+  celex: "32000D0518"
+  eli: "http://data.europa.eu/eli/dec/2000/518/oj"
 sources:
   - title: "2000/518/EC: Commission Decision of 26 July 2000 pursuant to Directive 95/46/EC on the adequate protection of personal data provided in Switzerland"
     url: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32000D0518"

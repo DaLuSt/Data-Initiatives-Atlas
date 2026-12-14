@@ -47,6 +47,9 @@ relationships:
     valid_from: null
     valid_until: null
 
+identifiers:
+  celex: "32018R1240"
+  eli: "http://data.europa.eu/eli/reg/2018/1240/oj"
 sources:
   - title: "Regulation (EU) 2018/1240 establishing a European Travel Information and Authorisation System (ETIAS)"
     url: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32018R1240"

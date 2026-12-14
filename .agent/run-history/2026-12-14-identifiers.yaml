@@ -1,0 +1,10 @@
+date: "2026-12-14"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  Roadmap #1112 (part): an optional `identifiers` field (schema 1.3.0). 66 EU acts carry their CELEX number
+  and ELI, read from the EU Publications Office's linked-data endpoint and checked against each act's title;
+  country anchors listed in the UN M49 table get their ISO 3166-1 code at build time. Shown in the entity
+  panel and pages, the CSV and the JSON-LD (atlas:externalIdentifier, sameAs for the ELI). The legal-status
+  check now uses the recorded CELEX numbers: its old rule had picked another act's number for five entities.
+prs: []
+outcome: in-progress

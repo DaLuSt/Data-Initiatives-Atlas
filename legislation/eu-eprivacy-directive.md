@@ -52,6 +52,9 @@ relationships:
     valid_from: null
     valid_until: null
 
+identifiers:
+  celex: "32002L0058"
+  eli: "http://data.europa.eu/eli/dir/2002/58/oj"
 sources:
   - title: "Regulation (EU) 2016/679 (GDPR), Articles 94 and 95, Official Journal text"
     url: "https://publications.europa.eu/resource/celex/32016R0679"

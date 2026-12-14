@@ -43,6 +43,9 @@ relationships:
     valid_from: 2018-12-11
     valid_until: null
 
+identifiers:
+  celex: "32018R1725"
+  eli: "http://data.europa.eu/eli/reg/2018/1725/oj"
 sources:
   - title: "Regulation (EU) 2018/1725 of the European Parliament and of the Council of 23 October 2018"
     url: "https://publications.europa.eu/resource/celex/32018R1725"

@@ -221,6 +221,23 @@ def page_html(node: dict, detail: dict, doc: dict, nodes: dict[str, dict], rel_o
           "identifier": i, "name": title, "description": desc,
           "isPartOf": {"@type": "Dataset", "name": "Data Initiatives Atlas", "url": SITE_URL},
           "license": "https://creativecommons.org/publicdomain/zero/1.0/"}
+    # Official identifiers (roadmap #1112): as PropertyValues and sameAs, and as a line on the page.
+    xid = detail.get("identifiers") or {}
+    pv = [{"@type": "PropertyValue", "propertyID": name, "value": xid[k]}
+          for k, name in (("celex", "CELEX"), ("iso3166", "ISO 3166-1 alpha-2")) if xid.get(k)]
+    if pv:
+        ld["identifier"] = [i, *pv]
+    if str(xid.get("eli", "")).startswith(("http://", "https://")):
+        ld["sameAs"] = xid["eli"]
+    id_parts = []
+    if xid.get("celex"):
+        id_parts.append(f'CELEX <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:{e(xid["celex"])}" '
+                        f'rel="noopener">{e(xid["celex"])}</a>')
+    if "sameAs" in ld:
+        id_parts.append(f'ELI <a href="{e(xid["eli"])}" rel="noopener">{e(xid["eli"])}</a>')
+    if xid.get("iso3166"):
+        id_parts.append(f'ISO 3166-1 {e(xid["iso3166"])}')
+    ids_html = f'<p class="meta">Identifiers: {" · ".join(id_parts)}</p>' if id_parts else ""
     notes = doc.get("notes_html") or ""
     # Buttons in the notes open entities inside the interactive site; on a static page they become links.
     notes = re.sub(r'<button class="rel-target" data-goto="([A-Za-z0-9_-]+)">(.*?)</button>',
@@ -254,6 +271,7 @@ def page_html(node: dict, detail: dict, doc: dict, nodes: dict[str, dict], rel_o
 <h1>{e(title)}</h1>
 {official_html}
 <p class="chips">{chip_html}</p>
+{ids_html}
 <p>{e(desc)}</p>
 <a class="open" href="../#{e(i)}">Open in the interactive Atlas →</a>
 {out_html}

@@ -350,6 +350,35 @@ class TestSuccession(Base):
         self.assertIn("does not resolve to a known entity", (Path(__file__).resolve().parent / "validate_relationships.py").read_text(encoding="utf-8"))
 
 
+class TestIdentifiers(Base):
+    """`identifiers` (schema 1.3.0, roadmap #1112): known schemes, valid formats, a sourced CELEX."""
+
+    def add(self, block):
+        self.edit("legislation/xx-act.md", "previous_version: null", "previous_version: null\n" + block)
+
+    def test_a_celex_in_the_sources_passes(self):
+        self.edit("legislation/xx-act.md", "https://example.org/b", "https://eur-lex.europa.eu/eli/x?uri=CELEX:32016R0679")
+        self.add('identifiers:\n  celex: "32016R0679"\n  eli: "http://data.europa.eu/eli/reg/2016/679/oj"')
+        code, text = self.run_all()
+        self.assertEqual(code, 0, text)
+
+    def test_a_celex_not_in_the_sources_fails(self):
+        self.add('identifiers:\n  celex: "32016R0679"')
+        self.assertFails("identifier celex '32016R0679' does not appear in any source URL or title")
+
+    def test_a_malformed_value_fails(self):
+        self.add('identifiers:\n  eli: "not a uri"')
+        self.assertFails("identifier eli 'not a uri' is not in the expected format")
+
+    def test_an_unknown_scheme_fails(self):
+        self.add('identifiers:\n  wikidata: "Q1"')
+        self.assertFails("unknown identifier scheme 'wikidata'")
+
+    def test_only_legal_instruments(self):
+        self.edit("organisations/xx-org.md", "successor: null", 'successor: null\nidentifiers:\n  eli: "http://data.europa.eu/eli/x"')
+        self.assertFails("'identifiers' is only defined for legal instruments")
+
+
 class TestCountryAnchor(Base):
     """An entity's `country` must be a country the Atlas has an anchor for."""
 

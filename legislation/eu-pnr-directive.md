@@ -38,6 +38,9 @@ relationships:
     valid_from: null
     valid_until: null
 
+identifiers:
+  celex: "32016L0681"
+  eli: "http://data.europa.eu/eli/dir/2016/681/oj"
 sources:
   - title: "Directive (EU) 2016/681 on the use of passenger name record (PNR) data"
     url: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016L0681"

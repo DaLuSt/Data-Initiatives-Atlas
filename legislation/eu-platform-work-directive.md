@@ -46,6 +46,9 @@ relationships:
     valid_from: null
     valid_until: null
 
+identifiers:
+  celex: "32024L2831"
+  eli: "http://data.europa.eu/eli/dir/2024/2831/oj"
 sources:
   - title: "Directive (EU) 2024/2831 on improving working conditions in platform work"
     url: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024L2831"

@@ -38,6 +38,9 @@ relationships:
     valid_from: 2010-10-21
     valid_until: null
 
+identifiers:
+  celex: "32010D0625"
+  eli: "http://data.europa.eu/eli/dec/2010/625/oj"
 sources:
   - title: "2010/625/EU: Commission Decision of 19 October 2010 on the adequate protection of personal data in Andorra (mirror)"
     url: "https://www.legislation.gov.uk/eudn/2010/625/adopted"

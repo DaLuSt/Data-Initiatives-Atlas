@@ -47,6 +47,9 @@ relationships:
     valid_from: null
     valid_until: null
 
+identifiers:
+  celex: "32018R1861"
+  eli: "http://data.europa.eu/eli/reg/2018/1861/oj"
 sources:
   - title: "Regulation (EU) 2018/1861 on the establishment, operation and use of the Schengen Information System (SIS) in the field of border checks"
     url: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32018R1861"

@@ -30,23 +30,24 @@ from pathlib import Path
 REPO_ROOT = Path(__file__).resolve().parent.parent
 SPARQL = "https://publications.europa.eu/webapi/rdf/sparql"
 UA = {"User-Agent": "data-initiatives-atlas-legal-status"}
-CELEX = re.compile(r"(?:CELEX(?:[:=\s]|%3A)+|/celex/)(3[0-9]{4}[A-Z]{1,2}[0-9]{4}(?:\([0-9]+\))?)", re.I)
 SENADO = re.compile(r"legis\.senado\.leg\.br/norma/(\d+)")
 LEGAL_TYPES = {"act", "regulation", "directive", "decision", "subordinate-legislation", "agreement"}
 LIVE = {"active", "adopted", "implemented", "planned", "proposed"}
 
 
 def eu_candidates(graph: dict, details: dict) -> dict[str, str]:
-    """{entity id: its CELEX number}: EU-level legal instruments, the first CELEX cited in their sources."""
+    """{entity id: its CELEX number}: EU-level legal instruments with a recorded `identifiers.celex`.
+
+    Until 2026-12-14 this took the first CELEX number cited in an entity's sources, which for five
+    entities was another act's (the ePrivacy Directive's first source cites the GDPR). The number
+    is now recorded per entity and checked against its sources (schema 1.3.0, roadmap #1112)."""
     out = {}
     for n in graph["nodes"]:
         if n.get("type") not in LEGAL_TYPES or n.get("country"):
             continue
-        for s in details["nodes"].get(n["id"], {}).get("sources", []) or []:
-            m = CELEX.search(str(s.get("url", "")) + " " + str(s.get("title", "")))
-            if m:
-                out[n["id"]] = m.group(1).upper()
-                break
+        celex = (details["nodes"].get(n["id"], {}).get("identifiers") or {}).get("celex")
+        if celex:
+            out[n["id"]] = celex.upper()
     return out
 
 

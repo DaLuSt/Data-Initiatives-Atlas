@@ -40,6 +40,9 @@ related_entities:
   - EU-FINANCIAL-DATA-SPACE
 relationships: []
 
+identifiers:
+  celex: "32015L2366"
+  eli: "http://data.europa.eu/eli/dir/2015/2366/oj"
 sources:
   - title: "CELEX 32015L2366 — Publications Office metadata (CELLAR), date of document and date of entry into force"
     url: "https://publications.europa.eu/resource/celex/32015L2366"

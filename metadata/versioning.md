@@ -101,7 +101,7 @@ Three data releases were made in the first week and a half: 2026.10.1 (6 October
 ## No schema 2.0 for now (decided 2026-12-04, roadmap #513)
 
 Every model change since versioning began has been an addition: `member-of` (1.1.0, 2026-12-03) and `subject-to`
-(1.2.0, 2026-12-04). The vocabulary questions of roadmap #457 and the multilingual-names question (#506) were
+(1.2.0, 2026-12-04) and the optional `identifiers` field (1.3.0, 2026-12-14). The vocabulary questions of roadmap #457 and the multilingual-names question (#506) were
 decided without removing or renaming anything. So the schema stays on 1.x. A MAJOR version is cut only when a
 change actually removes or renames a value or field, with a migration note at that time.
 
