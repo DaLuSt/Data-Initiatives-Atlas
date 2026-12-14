@@ -36,11 +36,19 @@ domains:
   - DOMAIN-GOVERNMENT
 organisations: []
 related_entities:
+  - ES-LEY-12-1989
   - ES
   - EU-EUROSTAT
   - EU-ESS
   - ES-INDICADORES-ODS
 relationships:
+  - type: governed-by
+    target: ES-LEY-12-1989
+    source: fact
+    evidence: "Ley 12/1989 (BOE-A-1989-10767), consolidated text read 2026-12-14 on the BOE: Artículo 26, 'Corresponderá al Instituto Nacional de Estadística: a) La coordinación general de los servicios estadísticos de la Administración Estatal y la vigilancia, control o supervisión de las competencias de carácter técnico de los servicios estadísticos estatales ...'."
+    confidence: high
+    valid_from: 1989-05-12
+    valid_until: null
   - type: part-of
     target: ES
     source: fact

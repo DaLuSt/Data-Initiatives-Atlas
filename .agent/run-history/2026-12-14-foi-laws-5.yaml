@@ -5,5 +5,5 @@ summary: >
   consolidation; the FDPIC applies-to it) and Luxembourg's 2018 law on a transparent and open administration with
   its Commission d'accès aux documents (Legilux linked data and Journal officiel text). The Countries view's name
   rule now also recognises "administration transparente".
-prs: []
-outcome: in-progress
+prs: [1147]
+outcome: merged

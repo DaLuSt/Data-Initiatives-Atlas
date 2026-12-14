@@ -32,9 +32,17 @@ domains:
   - DOMAIN-GOVERNMENT
 organisations: []
 related_entities:
+  - NO-STATISTIKKLOVEN
   - "NO"
   - EU-ESS
 relationships:
+  - type: governed-by
+    target: NO-STATISTIKKLOVEN
+    source: fact
+    evidence: "Statistics Act LOV-2019-06-21-32, read 2026-12-14 on Lovdata: 'Statistisk sentralbyrå er den sentrale myndigheten for utvikling, utarbeiding og formidling av offisiell statistikk i Norge. (2) Statistisk sentralbyrå skal også drive med forskning og analyse.'"
+    confidence: high
+    valid_from: 2019-11-01
+    valid_until: null
   - type: part-of
     target: "NO"
     source: fact

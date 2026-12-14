@@ -34,8 +34,16 @@ domains:
   - DOMAIN-GOVERNMENT
 organisations: []
 related_entities:
+  - CH-BSTATG
   - CH-OPENDATA-SWISS
-relationships: []
+relationships:
+  - type: governed-by
+    target: CH-BSTATG
+    source: fact
+    evidence: "Federal Statistics Act (SR 431.01), English consolidation as of 1 January 2024, read 2026-12-14 on Fedlex: Article 10(1), 'The Federal Statistical Office (Federal Office) is the central statistical office of the Confederation. It provides statistical services for the administrative units of the Confederation, for other users of data produced by federal statistical bodies and for the general public.' (2) 'The Federal Office coordinates federal statistical bodies ...'. (The English text has no legal force.)"
+    confidence: high
+    valid_from: 1993-08-01
+    valid_until: null
 
 sources:
   - title: "Das Portal opendata.swiss"
