@@ -3,5 +3,5 @@ session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   Roadmap #1094 (part): the United States' census law, Title 13 of the US Code (sections 2, 4 and 9, govinfo.gov), and
   the Bureau of the Census, governed-by it; section 9 restricts census data to statistical purposes.
-prs: []
-outcome: in-progress
+prs: [1152]
+outcome: merged
