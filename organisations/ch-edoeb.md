@@ -35,7 +35,15 @@ domains:
 organisations: []
 related_entities:
   - CH-REVDSG
+  - CH-BGOE
 relationships:
+  - type: applies-to
+    target: CH-BGOE
+    source: fact
+    evidence: "Federal Act on Freedom of Information in the Administration (SR 152.3), English consolidation as of 1 November 2023, read 2026-12-14 on Fedlex: Article 18, 'The FDPIC shall, in particular, have the following duties and powers under this Act: a. He or she shall conduct mediation proceedings (Art. 13) and make a recommendation (Art. 14), if mediation does not succeed. b. He or she shall provide information, ex officio or at the request of individuals or authorities, on the modalities governing access to official documents.' (The English text has no legal force.)"
+    confidence: high
+    valid_from: 2006-07-01
+    valid_until: null
   - type: applies-to
     target: CH-REVDSG
     source: fact

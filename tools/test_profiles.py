@@ -33,6 +33,7 @@ GRAPH = {
         node("XX-SPY", "organisation", country="XX", label="Directorate-General for Internal Security"),
         node("XX-COMM", "organisation", country="XX", label="Communications Commission"),
         node("XX-FOI", "act", country="XX", label="Ley de acceso a la información pública"),
+        node("YY-LU", "act", country="YY", label="Loi relative à une administration transparente et ouverte"),
         node("XX-OGD", "act", country="XX", label="OPEN Government Data Act"),
         node("XX-ENV", "act", country="XX", label="Access to Information on the Environment Regulations"),
         node("XX-NSO", "organisation", country="XX", label="Statistics Examplia"),
@@ -88,10 +89,13 @@ class ProfilesTest(unittest.TestCase):
 
     def test_supra_from_applies_in_only(self):
         self.assertEqual(self.xx["supra"], ["REG-TREATY"])
-        self.assertEqual(self.p["countries"]["YY"], {"supra": ["REG-TREATY"]})
+        self.assertEqual(self.p["countries"]["YY"]["supra"], ["REG-TREATY"])
 
     def test_empty_categories_left_out(self):
         self.assertNotIn("dp_law", self.p["countries"]["YY"])
+
+    def test_a_transparent_administration_law_counts(self):
+        self.assertEqual(self.p["countries"]["YY"]["foi_law"], ["YY-LU"])
 
     def test_every_listed_id_is_a_node(self):
         ids = {n["id"] for n in GRAPH["nodes"]}

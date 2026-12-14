@@ -31,6 +31,7 @@ Anchor entity: [[LU]]
 
 ## Organisations
 
+- [[LU-CAD]] — Commission d'accès aux documents _(access to documents; added 2026-12-14)_
 - [[LU-CTIE]] — Centre des technologies de l'information de l'État _(runs
   government IT **and** implements the State's infrastructure security)_
 - [[LU-CNPD]] — data protection authority _(⚠ shares its acronym with
@@ -59,6 +60,7 @@ Anchor entity: [[LU]]
 
 ## Legislation
 
+- [[LU-LOI-2018-ADMINISTRATION-TRANSPARENTE]] — law of 14 September 2018 on a transparent and open administration _(right of access to documents; in force 1 January 2019; added 2026-12-14)_
 - [[LU-LOI-PROTECTION-DONNEES]] — Luxembourg's GDPR implementation act,
   1 August 2018
 - [[LU-LOI-NIS2]] — Luxembourg's NIS2 transposition, in force from
