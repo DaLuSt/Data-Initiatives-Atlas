@@ -26,7 +26,8 @@ successor: null
 
 domains:
   - DOMAIN-GOVERNMENT
-organisations: []
+organisations:
+  - KR-MODS
 related_entities:
   - KR
 relationships:

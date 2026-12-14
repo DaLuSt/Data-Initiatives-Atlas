@@ -9,6 +9,7 @@ Anchor entity: [[KR]]
 
 ## Organisations
 
+- [[KR-MODS]] — Ministry of Data and Statistics _(coordinates statistics under the Statistics Act as amended 1 October 2025; added 2026-12-14)_
 - [[KR-PIPC]]
 
 ## Legislation

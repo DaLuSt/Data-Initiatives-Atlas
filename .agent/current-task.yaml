@@ -8,6 +8,17 @@ description: null
 next_step: null
 
 notes: >
+  Later on 2026-12-14 (owner: "continue for 2 hours"): #1105 closed (an "In force on a date" filter, #asof=YYYY-MM-DD,
+  inForceOn/edgeInForceOn in site/app.js, and a Timeline section in the detail panel, timelineHtml). #1093: CH-BGOE
+  (Fedlex SPARQL https://fedlex.data.admin.ch/sparqlendpoint gives each act's dates and English consolidation file)
+  and LU-LOI-2018-ADMINISTRATION-TRANSPARENTE with LU-CAD (Legilux SPARQL https://data.legilux.public.lu/sparqlendpoint
+  gives dates and the Journal officiel HTML in its filestore); profiles' FOI rule also matches "administration
+  transparente". #1094: statistics laws of FI, SE, NO, AT, CH, ES, IE, GB, LU and DK linked to their offices,
+  US-TITLE-13 with US-CENSUS-BUREAU (govinfo.gov's US Code HTML is readable; uscode.house.gov is not), and KR-MODS
+  (Ministry of Data and Statistics, from the Statistics Act as amended 1 Oct 2025). Retsinformation's search API
+  (/api/documentsearch?t=...) works but ranks loosely. Not readable today: pisrs.si (script-built), planalto.gov.br
+  (no answer), Korea's Official Information Disclosure Act (KLRI shows only its title). Still without a statistics
+  office: BG HR CY GR HU LV LT MT RO SK SI IS LI and AR BR CN IN ID JP RU SA.
   Session of 2026-12-14 (owner: "continue for 2 hours"): closed #1104 (a Countries view, up to four countries side
   by side; tools/build_profiles.py writes site/profiles.json by rule, tested in tools/test_profiles.py). Part of
   #1112: schema 1.3.0 adds an optional `identifiers` field (celex, eli), validated in validate_frontmatter.py (a
