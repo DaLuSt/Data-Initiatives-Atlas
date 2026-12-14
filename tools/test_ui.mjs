@@ -1470,6 +1470,17 @@ if (runs('rest')) {
     focus: document.activeElement.id, clearHidden: document.getElementById('asof-clear').hidden }));
   check('as of: clearing removes the date from the URL and returns focus to the field',
     !/asof=/.test(a3.hash) && a3.value === '' && a3.focus === 'asof' && a3.clearHidden, JSON.stringify(a3));
+  await page.goto(BASE + '/index.html#NL', { waitUntil: 'networkidle' });
+  await page.waitForSelector('#detail:not([hidden])');
+  await page.waitForSelector('#detail .timeline', { state: 'attached', timeout: 15000 });
+  var tl = await page.evaluate(() => {
+    const t = document.querySelector('#detail .timeline');
+    const dates = Array.from(t.querySelectorAll('time')).map(x => x.getAttribute('datetime'));
+    return { n: dates.length, sorted: dates.every((d, i) => i === 0 || dates[i - 1] <= d),
+      note: (t.querySelector('.hint') || {}).textContent || '' };
+  });
+  check('timeline: a country panel lists its dated records in date order and counts the undated ones',
+    tl.n > 10 && tl.sorted && /no start or end date/.test(tl.note), JSON.stringify(tl));
   check('as of: no console errors', errors.length === 0, errors.slice(0, 3).join(' | '));
   } catch (e) { crash('as of a date', e); }
   await ctx.close();
