@@ -1,0 +1,104 @@
+#!/usr/bin/env python3
+"""Tests for the country profiles (tools/build_profiles.py, roadmap #1104)."""
+from __future__ import annotations
+
+import sys
+import unittest
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import build_profiles  # noqa: E402
+
+
+def node(i, t, **kw):
+    n = {"id": i, "type": t, "label": kw.pop("label", i), "level": kw.pop("level", "national")}
+    n.update(kw)
+    return n
+
+
+def edge(s, t, typ):
+    return {"source": s, "target": t, "class": "relationship", "type": typ}
+
+
+GRAPH = {
+    "generated_at": "2026-12-14T00:00:00Z",
+    "nodes": [
+        node("XX", "country", label="Examplia"),
+        node("YY", "country", label="Otherland"),
+        node("EU-GDPR", "regulation", level="regional"),
+        node("EU-EDPB", "organisation", level="regional"),
+        node("XX-DPA-LAW", "act", country="XX", label="Wet op de persoonsgegevens"),
+        node("XX-IMPL", "act", country="XX", label="Implementation Act"),
+        node("XX-REG", "organisation", country="XX", label="Datatilsynet"),
+        node("XX-SPY", "organisation", country="XX", label="Directorate-General for Internal Security"),
+        node("XX-COMM", "organisation", country="XX", label="Communications Commission"),
+        node("XX-FOI", "act", country="XX", label="Ley de acceso a la información pública"),
+        node("XX-OGD", "act", country="XX", label="OPEN Government Data Act"),
+        node("XX-ENV", "act", country="XX", label="Access to Information on the Environment Regulations"),
+        node("XX-NSO", "organisation", country="XX", label="Statistics Examplia"),
+        node("XX-STAT", "act", country="XX", label="Statistics Act"),
+        node("XX-STRAT", "strategy", country="XX", label="National Data Strategy"),
+        node("XX-CYB", "act", country="XX", label="Cyber Act", domains=["DOMAIN-CYBERSECURITY"]),
+        node("XX-CERT", "organisation", country="XX", label="CERT", domains=["DOMAIN-CYBERSECURITY"]),
+        node("XX-CITY", "act", country="XX", level="subnational", label="City Privacy By-law"),
+        node("REG-TREATY", "agreement", level="regional", label="Regional Treaty"),
+    ],
+    "edges": [
+        edge("XX-IMPL", "EU-GDPR", "implements-requirement-from"),
+        edge("XX-REG", "EU-EDPB", "participates-in"),
+        edge("XX-SPY", "XX-DPA-LAW", "governed-by"),
+        edge("XX-COMM", "XX-DPA-LAW", "governed-by"),
+        edge("REG-TREATY", "XX", "applies-in"),
+        edge("REG-TREATY", "YY", "applies-in"),
+        {"source": "EU-GDPR", "target": "YY", "class": "wikilink"},
+    ],
+}
+
+
+class ProfilesTest(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.p = build_profiles.build(GRAPH)
+        cls.xx = cls.p["countries"]["XX"]
+
+    def test_categories_listed_in_order(self):
+        keys = [c["key"] for c in self.p["categories"]]
+        self.assertEqual(keys[0], "dp_law")
+        self.assertEqual(keys[-1], "supra")
+
+    def test_dp_law_by_name_in_another_language_and_by_gdpr_edge(self):
+        self.assertIn("XX-DPA-LAW", self.xx["dp_law"])
+        self.assertIn("XX-IMPL", self.xx["dp_law"])
+        self.assertIn("XX-CITY", self.xx["dp_law"])  # subnational counts as the country's own
+
+    def test_dp_authority_rules(self):
+        self.assertIn("XX-REG", self.xx["dp_authority"])  # EDPB participant
+        self.assertIn("XX-COMM", self.xx["dp_authority"])  # governed by the law, named as a regulator
+        self.assertNotIn("XX-SPY", self.xx["dp_authority"])  # governed by it, but not a regulator
+
+    def test_foi_excludes_open_data_and_environment_only(self):
+        self.assertEqual(self.xx["foi_law"], ["XX-FOI"])
+
+    def test_statistics_strategy_cyber(self):
+        self.assertEqual(self.xx["stats_office"], ["XX-NSO"])
+        self.assertEqual(self.xx["stats_law"], ["XX-STAT"])
+        self.assertEqual(self.xx["strategy"], ["XX-STRAT"])
+        self.assertEqual(self.xx["cyber_law"], ["XX-CYB"])
+        self.assertEqual(self.xx["cyber_body"], ["XX-CERT"])
+
+    def test_supra_from_applies_in_only(self):
+        self.assertEqual(self.xx["supra"], ["REG-TREATY"])
+        self.assertEqual(self.p["countries"]["YY"], {"supra": ["REG-TREATY"]})
+
+    def test_empty_categories_left_out(self):
+        self.assertNotIn("dp_law", self.p["countries"]["YY"])
+
+    def test_every_listed_id_is_a_node(self):
+        ids = {n["id"] for n in GRAPH["nodes"]}
+        for cats in self.p["countries"].values():
+            for v in cats.values():
+                self.assertTrue(set(v) <= ids)
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=1)

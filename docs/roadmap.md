@@ -212,6 +212,9 @@ monthly check of EU and Brazilian legal status against the Atlas; first run foun
 ORG and DCMI Terms). FAIR-Checker still scores 18/24: its two zeros wait on a persistent identifier or DOI and on
 external identifiers (#1112).
 
+**Done on 2026-12-14, ahead of 2027.04:** #1104 (a Countries view: up to four countries side by side, by category,
+sorted by rule in `tools/build_profiles.py` into `site/profiles.json`; an empty cell says "Not in the Atlas yet").
+
 **Dependencies worth knowing.** Problems reported by visitors update `ACCESSIBILITY.md`. The world map layout was
 removed on 2026-11-28 (#645 closed, the owner's call). The regional layer (#539) needs the owner's
 answer on whether regions are blocs only (the recommendation) before #540 starts; #511 (UN system) holds the UN

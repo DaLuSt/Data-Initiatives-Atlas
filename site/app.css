@@ -418,6 +418,25 @@ a:hover { text-decoration: none; }
 .row-note { display: block; font-weight: 400; font-size: .75rem; color: var(--text-dim); margin-top: .15rem; }
 .row-id { display: block; font-weight: 400; font-size: .72rem; color: var(--text-dim); }
 
+/* ───────────────────────── country profiles (#1104) ───────────────────────── */
+
+.profile-pick { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .6rem; margin: .6rem 0; }
+.profile-pick label { font-size: .85rem; font-weight: 600; }
+.profile-chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .3rem; }
+.profile-chips li {
+  display: inline-flex; align-items: center; gap: .3rem; font-size: .82rem;
+  border: 1px solid var(--border-strong); border-radius: 999px; padding: .1rem .2rem .1rem .6rem;
+  background: var(--surface);
+}
+.profile-chips button {
+  background: none; border: none; cursor: pointer; font: inherit; color: var(--text-dim);
+  min-width: 24px; min-height: 24px; border-radius: 999px;
+}
+.profile-chips button:hover { color: var(--accent); }
+.profile-table td { min-width: 12rem; }
+.profile-table td.is-empty { background: var(--surface-2); }
+.profile-supra summary { cursor: pointer; font-size: .82rem; }
+
 /* ───────────────────────── detail panel ───────────────────────── */
 
 .detail {

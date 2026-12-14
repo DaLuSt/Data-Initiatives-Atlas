@@ -1379,6 +1379,60 @@ if (runs('rest')) {
   await ctx.close();
 }
 
+// ──────────────── country profiles (roadmap #1104) ────────────────
+if (runs('rest')) {
+  var { ctx, page, errors } = await newPage({ width: 1280, height: 800 });
+  try {
+  await page.goto(BASE + '/index.html#view=profiles&countries=NL,DE', { waitUntil: 'networkidle' });
+  await page.waitForFunction(() => document.getElementById('loading').hidden, null, { timeout: 15000 });
+  await page.click('#start-close').catch(() => {});
+  await page.waitForSelector('#profile-body tr');
+  var prof = await page.evaluate(() => ({
+    pressed: document.getElementById('view-profiles').getAttribute('aria-pressed'),
+    stageHidden: document.getElementById('stage').hidden,
+    heads: Array.from(document.querySelectorAll('#profile-head th')).map(th => th.textContent),
+    rows: document.querySelectorAll('#profile-body tr').length,
+    nlAuthority: (() => {
+      const row = Array.from(document.querySelectorAll('#profile-body tr'))
+        .find(r => r.querySelector('th').textContent === 'Data protection authority');
+      return row ? row.querySelectorAll('td')[0].textContent : '';
+    })(),
+    title: document.title
+  }));
+  check('countries: the view opens from the URL with its countries', prof.pressed === 'true' && prof.stageHidden &&
+    prof.heads.join('|') === 'Category|Netherlands|Germany', JSON.stringify(prof));
+  check('countries: one row per category', prof.rows === 9, String(prof.rows));
+  check('countries: the Dutch data protection authority is listed', /Dutch Data Protection Authority/.test(prof.nlAuthority), prof.nlAuthority);
+  check('countries: the tab title names the view', /^Countries/.test(prof.title), prof.title);
+  await page.selectOption('#profile-add', 'FR');
+  await page.waitForTimeout(200);
+  var afterAdd = await page.evaluate(() => ({ hash: location.hash,
+    heads: document.querySelectorAll('#profile-head th').length }));
+  check('countries: adding a country adds a column and updates the URL',
+    afterAdd.heads === 4 && /countries=NL%2CDE%2CFR|countries=NL,DE,FR/.test(afterAdd.hash), JSON.stringify(afterAdd));
+  await page.selectOption('#profile-add', 'BE');
+  await page.waitForTimeout(200);
+  check('countries: at four countries the picker is disabled', await page.isDisabled('#profile-add'));
+  await page.click('#profile-chips [data-remove="DE"]');
+  await page.waitForTimeout(200);
+  var afterRemove = await page.evaluate(() => ({
+    heads: Array.from(document.querySelectorAll('#profile-head th')).map(th => th.textContent).join('|'),
+    focusInChips: !!document.activeElement.closest('#profile-chips') }));
+  check('countries: removing a country drops its column and keeps focus in the chips',
+    afterRemove.heads === 'Category|Netherlands|France|Belgium' && afterRemove.focusInChips, JSON.stringify(afterRemove));
+  var empty = await page.evaluate(() => document.querySelectorAll('#profile-body td.is-empty').length);
+  var emptyText = await page.evaluate(() => (document.querySelector('#profile-body td.is-empty') || {}).textContent || '');
+  check('countries: an empty cell says "Not in the Atlas yet"', empty === 0 || emptyText === 'Not in the Atlas yet', emptyText);
+  await page.click('#profile-body [data-goto="NL-AP"]');
+  await page.waitForSelector('#detail:not([hidden])');
+  check('countries: an entity opens in the Explorer', await page.evaluate(() =>
+    document.getElementById('view-explorer').getAttribute('aria-pressed') === 'true' &&
+    /Dutch Data Protection Authority/.test(document.getElementById('detail-title').textContent)));
+  check('countries: no console errors', errors.length === 0, errors.slice(0, 3).join(' | '));
+  } catch (e) { crash('country profiles', e); }
+  await ctx.close();
+}
+
 // ──────────────── axe-core accessibility rules (roadmap #497) ────────────────
 // WCAG 2.0-2.2 A and AA rules on the main views, light and dark, every filter group open. Zero
 // violations is the baseline set by the audits of 2026-10-09 and 2026-12-04 (docs/). Skipped when
@@ -1390,7 +1444,8 @@ if (runs('rest')) {
     if (!axeSource && process.env.REQUIRE_AXE === '1') throw new Error('axe-core is not installed');
     if (!axeSource) console.log('SKIP  axe-core accessibility rules: axe-core is not installed (npm install axe-core)');
     const views = [['overview', ''], ['list', '#view=list'], ['compare by region', '#view=compare&byregion=1'],
-                   ['explorer', '#view=explorer&focus=NL-NORA'], ['path', '#view=explorer&focus=NL-NORA&path=EU-GDPR']];
+                   ['explorer', '#view=explorer&focus=NL-NORA'], ['path', '#view=explorer&focus=NL-NORA&path=EU-GDPR'],
+                   ['countries', '#view=profiles&countries=NL,DE']];
     for (const scheme of axeSource ? ['light', 'dark'] : []) {
       const ctx = await browser.newContext({ viewport: { width: 1400, height: 900 }, colorScheme: scheme, reducedMotion: 'reduce' });
       const page = await ctx.newPage();

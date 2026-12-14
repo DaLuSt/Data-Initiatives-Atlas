@@ -41,7 +41,7 @@ hand-maintained.
 | **Licence** | CC0 1.0 |
 | **✅ Sourcing** | **All 1,585 entities are `verification: primary-source`** — every cited source has been opened, read and confirmed |
 
-*Figures as of 2026-12-13. The live counts are always on the site itself.*
+*Figures as of 2026-12-14. The live counts are always on the site itself.*
 
 ### Read this before you cite anything
 
@@ -104,7 +104,7 @@ before you rely on it.
 
 | Where | What you get |
 |---|---|
-| **[The interactive graph](https://dalust.github.io/Data-Initiatives-Atlas/)** | Search by name, ID, country, type or domain. Filter by level, country, region, **domain**, type, status, relationship type — and by **provenance and confidence**, so you can isolate what a source states from what the Atlas concludes. A sidebar control switches the Global Atlas between a **grouped** arrangement (bands by level, blocks by country) and a **force-directed** one that pulls connected entities together. The **Compare** view puts one supra-national instrument per row and one country per column, so you can see who implemented what — generated from the graph, not hand-written. Click any entity for its metadata, sourced relationships and citations, and a link to the underlying Markdown. Names show in English by default, with the official name alongside. The filtered list can be downloaded as **CSV**, and the address bar holds the whole view, so a link shares it. |
+| **[The interactive graph](https://dalust.github.io/Data-Initiatives-Atlas/)** | Search by name, ID, country, type or domain. Filter by level, country, region, **domain**, type, status, relationship type — and by **provenance and confidence**, so you can isolate what a source states from what the Atlas concludes. A sidebar control switches the Global Atlas between a **grouped** arrangement (bands by level, blocks by country) and a **force-directed** one that pulls connected entities together. The **Compare** view puts one supra-national instrument per row and one country per column, so you can see who implemented what — generated from the graph, not hand-written. The **Countries** view puts up to four countries side by side: data protection law and authority, access-to-information law, statistics office and law, strategies, cybersecurity, and the supra-national instruments that apply there, with “Not in the Atlas yet” where nothing is recorded. Click any entity for its metadata, sourced relationships and citations, and a link to the underlying Markdown. Names show in English by default, with the official name alongside. The filtered list can be downloaded as **CSV**, and the address bar holds the whole view, so a link shares it. |
 | **This repository** | The source of truth. Browse `countries/`, `legislation/`, `organisations/` and the rest directly. |
 | **As an Obsidian vault** | Open the repository folder in Obsidian and the `[[wikilinks]]` become a local graph. |
 

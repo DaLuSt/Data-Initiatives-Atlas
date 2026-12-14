@@ -17,9 +17,9 @@
   // otherwise the official name. "official": always `name`. n.official keeps
   // the repository's `name`; n.label is whatever is currently shown.
   var nameMode = "en";
-  var VIEWS = ["atlas", "explorer", "compare", "list"];
+  var VIEWS = ["atlas", "explorer", "compare", "list", "profiles"];
   var LAYOUT_MODES = ["grouped", "force"];
-  var view = "atlas";      // atlas | explorer | compare | list
+  var view = "atlas";      // atlas | explorer | compare | list | profiles
   var focusId = null;
   var depth = 2;
   // null = the visitor has not chosen a depth, so the Explorer picks one that
@@ -33,6 +33,11 @@
   // alphabetical front of the table was a wall of dashes.
   var compareShowEmpty = false;
   var compareByRegion = false;  // group the Compare columns by UN M49 region (#508)
+  // Country profiles (#1104): the countries shown, in the order chosen, and
+  // site/profiles.json once fetched (it is only needed when the view opens).
+  var PROFILE_MAX = 4;
+  var profileCountries = [];
+  var profilesData = null, profilesLoading = false, profilesFailed = false;
   // 4 is the ceiling on purpose. Every chain the Atlas is built to show
   // completes inside it — Convention 108+ to a national data protection
   // authority is exactly 4 hops, and it is the longest of them. Past 4 the
@@ -484,6 +489,16 @@
     $("view-explorer").addEventListener("click", function () { setView("explorer"); syncUrl(); });
     $("view-compare").addEventListener("click", function () { setView("compare"); syncUrl(); });
     $("view-list").addEventListener("click", function () { setView("list"); syncUrl(); });
+    $("view-profiles").addEventListener("click", function () { setView("profiles"); syncUrl(); });
+    $("profile-add").addEventListener("change", function (e) {
+      var cc = e.target.value;
+      e.target.value = "";
+      if (cc && nodeById[cc] && profileCountries.indexOf(cc) < 0 && profileCountries.length < PROFILE_MAX) {
+        profileCountries.push(cc);
+        syncUrl();
+        renderProfiles();
+      }
+    });
 
     $("depth").addEventListener("change", function (e) {
       depth = Math.min(MAX_DEPTH, Math.max(1, parseInt(e.target.value, 10) || 2));
@@ -1521,6 +1536,7 @@
     updateDepthLabels();
     if (view === "list") { renderList(); return; }
     if (view === "compare") { renderCompare(); return; }
+    if (view === "profiles") { renderProfiles(); return; }
 
     hideCardNow();
     var els = currentElements();
@@ -2281,15 +2297,17 @@
     view = v;
     showStart(false);
     [["view-atlas", "atlas"], ["view-explorer", "explorer"],
-     ["view-compare", "compare"], ["view-list", "list"]]
+     ["view-compare", "compare"], ["view-list", "list"], ["view-profiles", "profiles"]]
       .forEach(function (p) {
         var b = $(p[0]), on = p[1] === v;
         b.classList.toggle("is-active", on);
         b.setAttribute("aria-pressed", String(on));
       });
-    $("stage").hidden = v === "list" || v === "compare";
+    var noCanvas = v === "list" || v === "compare" || v === "profiles";
+    $("stage").hidden = noCanvas;
     $("listview").hidden = v !== "list";
     $("compareview").hidden = v !== "compare";
+    $("profileview").hidden = v !== "profiles";
     $("explorer-panel").hidden = v !== "explorer";
     // The switcher governs the Global Atlas only — the Explorer's rings by
     // hop distance are the whole point of that view, and Compare/List have
@@ -2297,7 +2315,7 @@
     $("layout-panel").hidden = v !== "atlas";
     updateExplorerHint();
     refresh();
-    if (v !== "list" && v !== "compare" && cy) cy.resize();
+    if (!noCanvas && cy) cy.resize();
   }
 
   /** The rows the List view shows: search and sidebar filters applied, sorted
@@ -2635,6 +2653,111 @@
     });
   }
 
+  // ── country profiles (#1104) ─────────────────────────────────────────
+  //
+  // Categories as rows, the chosen countries as columns. The sorting into
+  // categories is done at build time (tools/build_profiles.py); this only
+  // draws it. An empty cell says "Not in the Atlas yet", never "none".
+  function renderProfiles() {
+    if (!profilesData) {
+      if (profilesFailed) {
+        $("profile-count").textContent = "The country profiles could not be loaded.";
+        return;
+      }
+      $("profile-count").textContent = "Loading the country profiles\u2026";
+      if (!profilesLoading) {
+        profilesLoading = true;
+        fetch("profiles.json", { cache: "no-cache" })
+          .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+          .then(function (d) { profilesData = d; })
+          .catch(function () { profilesFailed = true; })
+          .then(function () { profilesLoading = false; if (view === "profiles") renderProfiles(); });
+      }
+      return;
+    }
+    if (!profileCountries.length && filters.country.size) {
+      profileCountries = Array.from(filters.country).filter(function (cc) {
+        return nodeById[cc] && nodeById[cc].type === "country";
+      }).slice(0, PROFILE_MAX);
+    }
+
+    var sel = $("profile-add");
+    var countries = G.nodes.filter(function (n) { return n.type === "country"; })
+      .sort(function (a, b) { return a.label.localeCompare(b.label); });
+    var full = profileCountries.length >= PROFILE_MAX;
+    sel.innerHTML = '<option value="">' + (full ? "Four countries shown \u2014 remove one first" : "Choose\u2026") +
+      "</option>" + countries.map(function (c) {
+        var on = profileCountries.indexOf(c.id) >= 0;
+        return '<option value="' + esc(c.id) + '"' + (on ? " disabled" : "") + ">" + esc(c.label) + "</option>";
+      }).join("");
+    sel.disabled = full;
+
+    var chips = $("profile-chips");
+    chips.innerHTML = profileCountries.map(function (cc) {
+      var lab = nodeById[cc].label;
+      return '<li><span>' + esc(lab) + '</span><button type="button" data-remove="' + esc(cc) +
+        '" aria-label="Remove ' + esc(lab) + '">\u2715</button></li>';
+    }).join("");
+    chips.querySelectorAll("[data-remove]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var i = profileCountries.indexOf(b.dataset.remove);
+        if (i >= 0) profileCountries.splice(i, 1);
+        syncUrl();
+        renderProfiles();
+        var next = chips.querySelector("[data-remove]");
+        (next || $("profile-add")).focus();
+      });
+    });
+
+    var wrap = $("profile-wrap");
+    if (!profileCountries.length) {
+      wrap.hidden = true;
+      $("profile-count").textContent = "Choose up to four countries to compare.";
+      return;
+    }
+    wrap.hidden = false;
+    var cats = profilesData.categories || [];
+    $("profile-head").innerHTML = '<th scope="col">Category</th>' + profileCountries.map(function (cc) {
+      return '<th scope="col">' + esc(nodeById[cc].label) + "</th>";
+    }).join("");
+
+    function entityBtn(id) {
+      var e = nodeById[id];
+      if (!e) return "";
+      return '<button class="namebtn cell-entity" data-goto="' + esc(id) + '">' + esc(e.label) +
+        (e.status && e.status !== "active" ? '<span class="cell-status">' + esc(titly(e.status)) + "</span>" : "") +
+        "</button>";
+    }
+    var filled = 0, total = 0;
+    $("profile-body").innerHTML = cats.map(function (c) {
+      return '<tr><th scope="row">' + esc(c.label) + "</th>" + profileCountries.map(function (cc) {
+        var ids = (((profilesData.countries || {})[cc] || {})[c.key] || []).filter(function (id) {
+          return nodeById[id];
+        });
+        total++;
+        if (!ids.length) return '<td class="is-empty"><span class="cell-none">Not in the Atlas yet</span></td>';
+        filled++;
+        if (c.key === "supra") {
+          return '<td><details class="profile-supra"><summary>' + ids.length + " instrument" +
+            (ids.length === 1 ? "" : "s") + "</summary>" + ids.map(entityBtn).join("") + "</details></td>";
+        }
+        return "<td>" + ids.map(entityBtn).join("") + "</td>";
+      }).join("") + "</tr>";
+    }).join("");
+    $("profile-count").textContent = profileCountries.length + " countr" +
+      (profileCountries.length === 1 ? "y" : "ies") + " \u00b7 " + filled + " of " + total +
+      " cells have something recorded.";
+
+    $("profile-body").querySelectorAll("[data-goto]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        detailOpener = $("view-profiles");
+        setView("explorer");
+        selectEntity(b.dataset.goto, false);
+        focusDetailTitle();
+      });
+    });
+  }
+
   // ── deep links + shareable state ─────────────────────────────────────
   //
   // Two hash formats are understood, and both are written back exactly as
@@ -2698,6 +2821,9 @@
     pathTargetId = (to && nodeById[to]) ? to : null;
     $("path-target").value = pathTargetId ? nodeById[pathTargetId].label : "";
 
+    profileCountries = (params.get("countries") || "").split(",").filter(function (cc, i, a) {
+      return nodeById[cc] && nodeById[cc].type === "country" && a.indexOf(cc) === i;
+    }).slice(0, PROFILE_MAX);
     var explicitView = params.get("view");
     var focus = params.get("focus");
     // No explicit view, but a focus is present: default to Explorer, the
@@ -2707,6 +2833,7 @@
     setView(VIEWS.indexOf(explicitView) >= 0 ? explicitView : (focus ? "explorer" : "atlas"));
 
     if (focus && nodeById[focus]) selectEntity(focus, false);
+    updateTitle();
   }
 
   /** Everything that is not at its default, as a URLSearchParams — the
@@ -2735,6 +2862,7 @@
       p.set(k, vals.join(","));
     });
     if (pathTargetId) p.set("to", pathTargetId);
+    if (view === "profiles" && profileCountries.length) p.set("countries", profileCountries.join(","));
     return p;
   }
 
@@ -2770,7 +2898,7 @@
    *  are (WCAG 2.4.2; docs/accessibility-audit-2026-10.md, roadmap #497). The
    *  Global Atlas keeps the page's own title from index.html. */
   var BASE_TITLE = "Data Initiatives Atlas";
-  var VIEW_TITLES = { explorer: "Explorer", compare: "Compare", list: "List" };
+  var VIEW_TITLES = { explorer: "Explorer", compare: "Compare", list: "List", profiles: "Countries" };
   function updateTitle() {
     var parts = [];
     if (view === "explorer" && focusId && nodeById[focusId]) parts.push(nodeById[focusId].label);

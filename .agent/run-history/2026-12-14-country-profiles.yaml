@@ -1,0 +1,10 @@
+date: "2026-12-14"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  Roadmap #1104: a Countries view. tools/build_profiles.py sorts each country's entities by rule into nine
+  categories (data protection law and authority, access-to-information law, statistics office and law,
+  strategies, cybersecurity law and body, supra-national instruments that apply) and writes
+  site/profiles.json; the site shows up to four countries side by side, with "Not in the Atlas yet" for
+  empty cells. Unit tests, browser checks and axe in both colour schemes.
+prs: []
+outcome: in-progress

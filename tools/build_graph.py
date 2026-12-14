@@ -694,6 +694,10 @@ def main() -> int:
     fp = build_feed.write(graph, details_full, args.out.parent)
     print(f"build_graph: wrote {fp.relative_to(REPO_ROOT)}" if fp else
           "build_graph: no git history (shallow clone), feed.xml not written")
+    # What the Atlas holds per country, by category, for the Countries view (roadmap #1104).
+    import build_profiles
+    pp = build_profiles.write(graph, args.out.with_name("profiles.json"))
+    print(f"build_graph: wrote {pp.relative_to(REPO_ROOT)} ({pp.stat().st_size / 1024:.0f} KB)")
     # The atlas: vocabulary at its own namespace (roadmap #1109).
     import build_vocab
     for vp in build_vocab.write(args.out.parent, (graph.get("release") or {}).get("schema_version")):
