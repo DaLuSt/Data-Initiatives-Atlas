@@ -6,5 +6,5 @@ summary: >
   country anchors listed in the UN M49 table get their ISO 3166-1 code at build time. Shown in the entity
   panel and pages, the CSV and the JSON-LD (atlas:externalIdentifier, sameAs for the ELI). The legal-status
   check now uses the recorded CELEX numbers: its old rule had picked another act's number for five entities.
-prs: []
-outcome: in-progress
+prs: [1142]
+outcome: merged

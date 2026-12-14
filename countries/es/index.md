@@ -32,6 +32,7 @@ Anchor entity: [[ES]]
 - [[ES-AEAD]] — Agencia Estatal de Administración Digital _(since Feb 2025)_
   - [[ES-SGAD]] — its predecessor _(`status: superseded`)_
 - [[ES-AEPD]] — data protection authority
+- [[ES-CTBG]] — Consejo de Transparencia y Buen Gobierno _(transparency and access to public information; added 2026-12-14)_
 - [[ES-AESIA]] — **AI supervisory agency — the first in the EU**
 - [[ES-INCIBE]] — cybersecurity institute _(society-facing)_
 - [[ES-CCN]] — Centro Criptológico Nacional _(public sector)_
@@ -68,6 +69,8 @@ Anchor entity: [[ES]]
   e-government law; added 2026-09-04)_
 - [[ES-LEY-40-2015]] — public sector legal regime _(legal form behind
   [[ES-AEAD]]; added 2026-09-04)_
+- [[ES-LEY-19-2013]] — transparency, access to public information and good governance _(access provisions in
+  force 10 December 2014; added 2026-12-14)_
 - [[ES-LEY-27-2006]] — environmental information, participation and access to
   justice _(implements [[EU-ENVIRONMENTAL-INFORMATION-DIRECTIVE]]; added 2026-10-09)_
 - [[ES-RDL-19-2018]] — payment services _(implements [[EU-PSD2]]; added

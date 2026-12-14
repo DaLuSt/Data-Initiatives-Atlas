@@ -53,6 +53,8 @@ Anchor entity: [[PL]]
 - [[PL-EWIDENCJA-LUDNOSCI]] — Ustawa o ewidencji ludności, 2010 _(legal
   basis for [[PL-PESEL]] since 1 March 2015; ⚠ ISAP unreadable, so only
   the consolidated-text Dz.U. citation is asserted)_
+- [[PL-USTAWA-DIP-2001]] — Ustawa o dostępie do informacji publicznej, 2001 _(access to public information; in
+  force 1 January 2002; added 2026-12-14)_
 - [[PL-USTAWA-STATYSTYCE-1995]] — Ustawa o statystyce publicznej, 1995
   _(legal basis for [[PL-GUS]]; added 2026-09-04)_
 - [[PL-USTAWA-SIOZ-2011]] — Ustawa o systemie informacji w ochronie zdrowia, 2011

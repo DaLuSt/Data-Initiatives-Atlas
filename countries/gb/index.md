@@ -74,6 +74,8 @@ Kingdom. See [[GB]].
 - [[GB-NDG-ACT-2018]] — Health and Social Care (National Data Guardian) Act 2018 _(in force 1 April 2019; added 2026-12-09)_
 - [[GB-DPA-2018]] — Data Protection Act 2018 _(⚠ no legislation.gov.uk
   citation found)_
+- [[GB-FOIA-2000]] — Freedom of Information Act 2000 _(the right of access to information held by public
+  authorities; fully in force 1 January 2005; added 2026-12-14)_
 - [[GB-DUAA]] — Data (Use and Access) Act 2025 _(amends **both** of the
   above; main provisions in force 5 Feb 2026)_
 - [[GB-NIS-REGULATIONS]] — NIS Regulations 2018 _(`implements-requirement-from`
