@@ -30,6 +30,7 @@ Anchor entity: [[AT]]
 
 ## Legislation
 
+- [[AT-IFG]] — Informationsfreiheitsgesetz _(freedom of information; in force 1 September 2025; the Data Protection Authority advises and evaluates; added 2026-12-14)_
 - [[AT-DSG]] — Data Protection Act (Austria) _(added 2026-12-10)_
 - [[AT-EGOVG]] — E-Government-Gesetz _(the E-ID legal basis for
   [[AT-ID-AUSTRIA]]; added 2026-09-04)_
