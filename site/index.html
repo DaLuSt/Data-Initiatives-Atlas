@@ -104,6 +104,7 @@
     <button id="view-atlas" class="view-btn is-active" aria-pressed="true">Global Atlas</button>
     <button id="view-explorer" class="view-btn" aria-pressed="false">Entity Explorer</button>
     <button id="view-compare" class="view-btn" aria-pressed="false">Compare</button>
+    <button id="view-profiles" class="view-btn" aria-pressed="false">Countries</button>
     <button id="view-list" class="view-btn" aria-pressed="false">List</button>
   </nav>
 
@@ -377,6 +378,39 @@
         </table>
       </div>
       <p class="hint" id="compare-note"></p>
+    </div>
+  </main>
+
+  <main class="listview" id="profileview" hidden aria-labelledby="profile-h">
+    <div class="listview-inner compare-inner">
+      <h2 id="profile-h">Country profiles</h2>
+      <p class="hint">
+        What the Atlas holds for up to four countries, side by side: the data
+        protection law and authority, the access-to-information law, the
+        statistics office and law, strategies, cybersecurity, and the
+        supra-national instruments recorded as applying there. Sorted by rule
+        from names, types and links (see <code>tools/build_profiles.py</code>),
+        so an entity with an unusual name can be missed.
+        <strong>"Not in the Atlas yet"</strong> means nothing is recorded, not
+        that the country has none.
+      </p>
+      <div class="profile-pick">
+        <label for="profile-add">Add a country</label>
+        <select id="profile-add"><option value="">Choose…</option></select>
+        <ul class="profile-chips" id="profile-chips" aria-label="Countries shown"></ul>
+      </div>
+      <p class="list-count" id="profile-count" role="status" aria-live="polite"></p>
+      <div class="table-wrap" id="profile-wrap" hidden>
+        <table class="entity-table matrix profile-table">
+          <caption class="sr-only">
+            Country profiles. Each row is a category, each column a country;
+            a cell lists the entities the Atlas records, or says that none is
+            recorded yet.
+          </caption>
+          <thead><tr id="profile-head"></tr></thead>
+          <tbody id="profile-body"></tbody>
+        </table>
+      </div>
     </div>
   </main>
 
