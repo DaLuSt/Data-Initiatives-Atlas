@@ -3,5 +3,5 @@ session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   Roadmap #1094 (part): Malta's Statistics Authority Act (Cap. 422, legislation.mt) with the National Statistics Office,
   and Slovakia's State Statistics Act (540/2001 Z. z., Slov-Lex static version) with the Statistical Office.
-prs: []
-outcome: in-progress
+prs: [1155]
+outcome: merged

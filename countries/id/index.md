@@ -9,9 +9,11 @@ Anchor entity: [[ID]]
 
 ## Organisations
 
+- [[ID-BPS]] — Badan Pusat Statistik (Statistics Indonesia) _(added 2026-12-14)_
 - [[ID-KOMDIGI]]
 
 ## Legislation
 
+- [[ID-UU-16-1997]] — Law No. 16 of 1997 on Statistics _(in effect 19 May 1997; added 2026-12-14)_
 - [[ID-UU-PDP-2022]] — Law No. 27 of 2022 on Personal Data Protection _(added 2026-12-13)_
 - [[ID-PERMEN-KOMINFO-20-2016]]
