@@ -4,5 +4,5 @@ summary: >
   Roadmap #1105 (part): an "In force on a date" filter in the sidebar (#asof=YYYY-MM-DD) that keeps only the records
   and links in force on that day, from start and end dates, statuses and link validity; records with no start date
   stay visible and are counted in the note. Browser checks and axe in both colour schemes.
-prs: []
-outcome: in-progress
+prs: [1150]
+outcome: merged

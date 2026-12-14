@@ -418,6 +418,13 @@ a:hover { text-decoration: none; }
 .row-note { display: block; font-weight: 400; font-size: .75rem; color: var(--text-dim); margin-top: .15rem; }
 .row-id { display: block; font-weight: 400; font-size: .72rem; color: var(--text-dim); }
 
+/* ───────────────────────── timeline in the detail panel (#1105) ───────────────────────── */
+
+.timeline summary { cursor: pointer; }
+.tl { list-style: none; margin: .4rem 0 0; padding: 0 0 0 .7rem; border-left: 2px solid var(--border-strong); }
+.tl li { margin: 0 0 .35rem; font-size: .85rem; }
+.tl time { font-variant-numeric: tabular-nums; color: var(--text-dim); margin-right: .3rem; }
+
 /* ───────────────────────── country profiles (#1104) ───────────────────────── */
 
 .profile-pick { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .6rem; margin: .6rem 0; }

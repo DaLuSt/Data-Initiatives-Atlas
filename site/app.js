@@ -1996,6 +1996,9 @@
         return "<li>" + link(x) + "</li>";
       }).join("") + "</ul>"));
     }
+    var tl = timelineHtml(id, n);
+    if (tl) h.push(tl);
+
     if (d.previous_version || d.successor) {
       var t = [];
       if (d.previous_version) t.push("<li>Previous version: " + link(d.previous_version) + "</li>");
@@ -2107,6 +2110,49 @@
         cy.elements().difference(edge.connectedNodes().closedNeighborhood()).addClass("dim");
       }
     });
+  }
+
+  /** Timeline (#1105): for a country, the dated starts and ends of its own
+   *  records; for anything else, its own dates, the acts recorded as amending
+   *  it and its successor. Only dates the records carry are used; how many
+   *  records have none is said, not hidden. Needs details.json for the dates. */
+  function timelineHtml(id, n) {
+    if (!D) return "";
+    var ev = [], undated = 0;
+    function add(date, what, otherId) { if (date) ev.push({ d: String(date), what: what, id: otherId }); }
+    if (n.type === "country") {
+      G.nodes.forEach(function (x) {
+        if (x.country !== id || x.id === id) return;
+        if (!x.start_date && !x.end_date) { undated++; return; }
+        add(x.start_date, x.type === "organisation" ? "Established or started" : "Came into force or started", x.id);
+        add(x.end_date, "Ended", x.id);
+      });
+    } else {
+      add(n.start_date, "Start", null);
+      add(n.end_date, "End", null);
+      relationsOf(id).in.forEach(function (e) {
+        if (e.type === "amends") {
+          var s = nodeById[e.source];
+          if (s && s.start_date) add(s.start_date, "Amended by", s.id);
+        }
+      });
+      var succ = n.successor && nodeById[n.successor];
+      if (succ && succ.start_date) add(succ.start_date, "Successor started", succ.id);
+      if (ev.length < 2) return "";
+    }
+    if (!ev.length) return "";
+    ev.sort(function (a, b) { return a.d < b.d ? -1 : a.d > b.d ? 1 : 0; });
+    var items = ev.map(function (x) {
+      return '<li><time datetime="' + esc(x.d) + '">' + esc(x.d) + "</time> " + esc(x.what) +
+        (x.id ? ": " + link(x.id) : "") + "</li>";
+    }).join("");
+    var note = n.type === "country" && undated
+      ? '<p class="hint">' + undated.toLocaleString() + " more record" + (undated === 1 ? "" : "s") +
+        " of this country " + (undated === 1 ? "has" : "have") + " no start or end date in the Atlas.</p>"
+      : "";
+    return '<div class="d-sec"><h3>Timeline</h3><details class="timeline"><summary>Show ' +
+      ev.length + " dated event" + (ev.length === 1 ? "" : "s") + "</summary>" +
+      '<ol class="tl">' + items + "</ol>" + note + "</details></div>";
   }
 
   function sec(title, inner) {
