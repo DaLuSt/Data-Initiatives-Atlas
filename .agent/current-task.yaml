@@ -8,6 +8,11 @@ description: null
 next_step: null
 
 notes: >
+  Evening of 2026-12-14 (owner: "continue for 1 hour"): #1094 gained MT-CAP-422 with MT-NSO (legislation.mt serves
+  each chapter as PDF at /eli/cap/<n>/eng/pdf), SK-ZAKON-540-2001 with SK-SUSR (Slov-Lex's static version,
+  static.slov-lex.sk/static/SK/ZZ/<year>/<number>/, is readable where the main portal is script-built), and
+  ID-UU-16-1997 with ID-BPS (JDIH BPS lists laws with English translations; its document links are long encrypted
+  tokens). Not readable: althingi.is (403), narodne-novine search (does not filter), peraturan.bpk.go.id (403).
   Later on 2026-12-14 (owner: "continue for 2 hours"): #1105 closed (an "In force on a date" filter, #asof=YYYY-MM-DD,
   inForceOn/edgeInForceOn in site/app.js, and a Timeline section in the detail panel, timelineHtml). #1093: CH-BGOE
   (Fedlex SPARQL https://fedlex.data.admin.ch/sparqlendpoint gives each act's dates and English consolidation file)
