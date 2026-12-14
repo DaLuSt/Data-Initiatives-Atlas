@@ -34,6 +34,7 @@ Anchor entity: [[IE]]
 
 ## Legislation
 
+- [[IE-STATISTICS-ACT-1993]] — Statistics Act, 1993 (the Central Statistics Office's functions and independence; enacted 14 July 1993) _(added 2026-12-14)_
 - [[IE-DPA-2018]] — Data Protection Act 2018 _(a national procedural
   statute doing work in twenty-seven member states, through Article 60)_
 - [[IE-FOI-ACT-2014]] — Freedom of Information Act 2014 _(the right of access to records of FOI bodies; the

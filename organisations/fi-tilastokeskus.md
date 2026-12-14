@@ -29,9 +29,17 @@ domains:
   - DOMAIN-GOVERNMENT
 organisations: []
 related_entities:
+  - FI-TILASTOLAKI
   - FI
   - EU-ESS
 relationships:
+  - type: governed-by
+    target: FI-TILASTOLAKI
+    source: fact
+    evidence: "Statistics Act 280/2004, read 2026-12-14 in Finlex open data (as issued): chapter 5, 'Tilastokeskuksen tilastotointa koskevat säännökset' (provisions on Statistics Finland's statistical activity); section 14, 'Tilastokeskuksen oikeus kerätä tietoja tiedonantovelvollisuuden nojalla' — state authorities must give Statistics Finland the data needed for statistics notwithstanding secrecy provisions."
+    confidence: high
+    valid_from: 2004-05-01
+    valid_until: null
   - type: part-of
     target: FI
     source: fact

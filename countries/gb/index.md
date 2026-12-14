@@ -69,6 +69,7 @@ Kingdom. See [[GB]].
 
 ## Legislation
 
+- [[GB-SRSA-2007]] — Statistics and Registration Service Act 2007 (establishes the Statistics Board, the UK Statistics Authority; passed 26 July 2007) _(added 2026-12-14)_
 - [[GB-UK-GDPR]] — UK GDPR _(`derived-from` [[EU-GDPR]] — **assimilated
   law**, not a transposition)_
 - [[GB-NDG-ACT-2018]] — Health and Social Care (National Data Guardian) Act 2018 _(in force 1 April 2019; added 2026-12-09)_

@@ -33,11 +33,19 @@ domains:
   - DOMAIN-GOVERNMENT
 organisations: []
 related_entities:
+  - GB-SRSA-2007
   - GB-ONS
   - GB-OSR
   - UN-CES
   - INTL-OECD-CSSP
 relationships:
+  - type: governed-by
+    target: GB-SRSA-2007
+    source: fact
+    evidence: "Statistics and Registration Service Act 2007, section 1 (as enacted), read 2026-12-14 on legislation.gov.uk: '(1) There is to be a body corporate to be known as the Statistics Board (in this Part called “the Board”).' The Board operates as the UK Statistics Authority."
+    confidence: high
+    valid_from: null
+    valid_until: null
   - type: participates-in
     target: UN-CES
     source: fact

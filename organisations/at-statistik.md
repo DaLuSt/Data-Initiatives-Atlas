@@ -28,9 +28,17 @@ domains:
   - DOMAIN-GOVERNMENT
 organisations: []
 related_entities:
+  - AT-BSTATG-2000
   - AT
   - EU-ESS
 relationships:
+  - type: governed-by
+    target: AT-BSTATG-2000
+    source: fact
+    evidence: "Bundesstatistikgesetz 2000, § 22(1), read 2026-12-14 in RIS: 'Das Österreichische Statistische Zentralamt wird mit dem Inkrafttreten dieses Bundesgesetzes als Anstalt öffentlichen Rechts des Bundes mit dem Namen Bundesanstalt „Statistik Österreich“ errichtet.' § 22(3): it is seated in Vienna and has legal personality. RIS gives § 22 the in-force date 1 January 2000."
+    confidence: high
+    valid_from: 2000-01-01
+    valid_until: null
   - type: part-of
     target: AT
     source: fact

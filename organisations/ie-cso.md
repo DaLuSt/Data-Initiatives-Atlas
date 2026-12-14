@@ -29,8 +29,16 @@ domains:
   - DOMAIN-GOVERNMENT
 organisations: []
 related_entities:
+  - IE-STATISTICS-ACT-1993
   - EU-ESS
 relationships:
+  - type: governed-by
+    target: IE-STATISTICS-ACT-1993
+    source: fact
+    evidence: "Statistics Act, 1993, read 2026-12-14 on irishstatutebook.ie, as enacted: section 10(1), 'The functions of the Office shall be the collection, compilation, extraction and dissemination for statistical purposes of information relating to economic, social and general activities and conditions in the State'; 10(2), the Office 'shall have authority to co-ordinate official statistics compiled by public authorities'; section 13, the Director General has 'the sole responsibility for and be independent in the exercise of the functions' on methodology, content and timing of releases."
+    confidence: high
+    valid_from: null
+    valid_until: null
   - type: part-of
     target: EU-ESS
     source: fact

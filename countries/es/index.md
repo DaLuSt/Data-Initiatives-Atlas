@@ -56,6 +56,7 @@ Anchor entity: [[ES]]
 
 ## Legislation
 
+- [[ES-LEY-12-1989]] — Ley 12/1989 de la Función Estadística Pública (public statistics; in force 12 May 1989) _(added 2026-12-14)_
 - [[ES-LOPDGDD]] — Ley Orgánica 3/2018 _(implements [[EU-GDPR]]; adds a
   digital-rights title with no EU counterpart)_
 - [[ES-LEY-37-2007]] — public sector information re-use, **as amended in
