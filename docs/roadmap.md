@@ -219,7 +219,7 @@ Publications Office, and every country anchor in the UN M49 table its ISO 3166-1
 pages, the CSV and the JSON-LD. The monthly legal-status check (#1092) now uses these numbers: it had taken the
 first CELEX number in each entity's sources, which for five entities was another act's. National ELIs and
 source-stated Wikidata matches remain. #1093 started: the access-to-information laws of the United Kingdom, Ireland,
-Spain, Poland, Finland, Sweden, Denmark, Austria and Norway, and Spain's Consejo de Transparencia y Buen Gobierno, each read in its official legal database.
+Spain, Poland, Finland, Sweden, Denmark, Austria, Norway, Switzerland and Luxembourg, Spain's Consejo de Transparencia y Buen Gobierno and Luxembourg's Commission d'accès aux documents, each read in its official legal database.
 
 **Dependencies worth knowing.** Problems reported by visitors update `ACCESSIBILITY.md`. The world map layout was
 removed on 2026-11-28 (#645 closed, the owner's call). The regional layer (#539) needs the owner's

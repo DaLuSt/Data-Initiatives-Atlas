@@ -41,6 +41,7 @@ Anchor entity: [[CH]]
 
 ## Legislation
 
+- [[CH-BGOE]] — Öffentlichkeitsgesetz (SR 152.3) _(freedom of information in the federal administration; in force 1 July 2006; the FDPIC mediates; added 2026-12-14)_
 - [[CH-REVDSG]] — revised Federal Act on Data Protection, in force
   1 September 2023 _(`aligned-with` [[EU-GDPR]] — **not**
   `implements-requirement-from`)_
