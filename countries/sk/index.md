@@ -12,10 +12,12 @@ Anchor entity: [[SK]]
 
 ## Organisations
 
+- [[SK-SUSR]] — Statistical Office of the Slovak Republic _(added 2026-12-14)_
 - [[SK-UOOU]]
 
 ## Legislation
 
+- [[SK-ZAKON-540-2001]] — Act 540/2001 on State Statistics _(in force 1 January 2002; added 2026-12-14)_
 - [[SK-ACT-18-2018]]
 
 ## Frameworks and standards

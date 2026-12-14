@@ -12,10 +12,12 @@ Anchor entity: [[MT]]
 
 ## Organisations
 
+- [[MT-NSO]] — National Statistics Office _(added 2026-12-14)_
 - [[MT-IDPC]]
 
 ## Legislation
 
+- [[MT-CAP-422]] — Malta Statistics Authority Act (Chapter 422) _(the Statistics Authority and the National Statistics Office; added 2026-12-14)_
 - [[MT-DATA-PROTECTION-ACT-2018]]
 
 ## Frameworks and standards
