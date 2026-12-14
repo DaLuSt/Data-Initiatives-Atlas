@@ -31,6 +31,7 @@ domains:
   - DOMAIN-GOVERNMENT
 organisations: []
 related_entities:
+  - IE-FOI-ACT-2014
   - IE
   - IE-SI-133-2007
   - IE-PSI-REGULATIONS-2021
@@ -39,6 +40,13 @@ relationships:
     target: IE
     source: fact
     evidence: "Scope anchor under metadata/relationship-types.md §2.3. An Irish statutory office: S.I. No. 376 of 2021 defines the 'Appeal Commissioner' as 'the person who, for the time being, holds the office of Information Commissioner under the Freedom of Information Act 2014 (No. 30 of 2014)', and S.I. No. 133 of 2007, regulation 12(2), makes that person the Commissioner for Environmental Information (both read directly 2026-11-23 on irishstatutebook.ie)."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: governed-by
+    target: IE-FOI-ACT-2014
+    source: fact
+    evidence: "Freedom of Information Act 2014 (No. 30 of 2014), read directly 2026-12-14 on irishstatutebook.ie, as enacted: section 2 defines 'Commissioner' as 'the office of Information Commissioner continued in being by section 43 or the holder of that office'; section 22 sets out the decisions to which review by the Commissioner applies, starting with '(a) a decision to refuse to grant an FOI request'."
     confidence: high
     valid_from: null
     valid_until: null

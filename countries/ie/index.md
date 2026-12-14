@@ -36,6 +36,8 @@ Anchor entity: [[IE]]
 
 - [[IE-DPA-2018]] — Data Protection Act 2018 _(a national procedural
   statute doing work in twenty-seven member states, through Article 60)_
+- [[IE-FOI-ACT-2014]] — Freedom of Information Act 2014 _(the right of access to records of FOI bodies; the
+  Information Commissioner reviews decisions; added 2026-12-14)_
 - [[IE-SI-133-2007]] — access to information on the environment _(implements
   [[EU-ENVIRONMENTAL-INFORMATION-DIRECTIVE]]; added 2026-10-09)_
 - [[IE-NCS-BILL]] — National Cyber Security Bill _(`proposed`; the NIS2
