@@ -57,6 +57,9 @@ def context(rel_types: list[str]) -> dict:
     return ctx
 
 
+EXTERNAL_ID_NAMES = {"celex": "CELEX", "iso3166": "ISO 3166-1 alpha-2"}
+
+
 def build(graph: dict, details: dict) -> dict:
     dn, de = details.get("nodes", {}), details.get("edges", {})
     ids = {n["id"] for n in graph["nodes"]}
@@ -79,6 +82,15 @@ def build(graph: dict, details: dict) -> dict:
         }
         if n.get("aliases"):
             node["alternateName"] = n["aliases"]
+        # Official identifiers other data uses (roadmap #1112, FAIR I3): CELEX and ISO 3166 as
+        # PropertyValues, the ELI URI as sameAs. The Atlas ID stays in `identifier` as before.
+        xids = d.get("identifiers") or {}
+        if xids:
+            node["atlas:externalIdentifier"] = [
+                {"@type": "PropertyValue", "propertyID": EXTERNAL_ID_NAMES.get(k, k), "value": v}
+                for k, v in sorted(xids.items()) if k != "eli"]
+            if xids.get("eli"):
+                node["sameAs"] = xids["eli"]
         if d.get("description"):
             node["description"] = d["description"]
         for k in ("level", "status"):

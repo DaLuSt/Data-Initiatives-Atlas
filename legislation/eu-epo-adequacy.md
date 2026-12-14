@@ -49,6 +49,9 @@ relationships:
     valid_from: 2025-07-15
     valid_until: null
 
+identifiers:
+  celex: "32025D1382"
+  eli: "http://data.europa.eu/eli/dec_impl/2025/1382/oj"
 sources:
   - title: "Commission Implementing Decision (EU) 2025/1382 of 15 July 2025 on the adequate protection of personal data by the European Patent Organisation (notified under document C(2025) 4626)"
     url: "http://publications.europa.eu/resource/celex/32025D1382"

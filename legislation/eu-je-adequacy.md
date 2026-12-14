@@ -41,6 +41,9 @@ relationships:
     valid_from: 2008-05-26
     valid_until: null
 
+identifiers:
+  celex: "32008D0393"
+  eli: "http://data.europa.eu/eli/dec/2008/393/oj"
 sources:
   - title: "Commission Decision of 8 May 2008 pursuant to Directive 95/46/EC on the adequate protection of personal data in Jersey (2008/393/EC)"
     url: "https://publications.europa.eu/resource/celex/32008D0393"

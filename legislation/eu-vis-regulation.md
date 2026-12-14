@@ -47,6 +47,9 @@ relationships:
     valid_from: null
     valid_until: null
 
+identifiers:
+  celex: "32008R0767"
+  eli: "http://data.europa.eu/eli/reg/2008/767/oj"
 sources:
   - title: "Regulation (EC) No 767/2008 concerning the Visa Information System (VIS) and the exchange of data between Member States on short-stay visas"
     url: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32008R0767"

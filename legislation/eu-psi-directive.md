@@ -48,6 +48,9 @@ relationships:
     valid_from: 2003-11-17
     valid_until: null
 
+identifiers:
+  celex: "32003L0098"
+  eli: "http://data.europa.eu/eli/dir/2003/98/oj"
 sources:
   - title: "Directive 2013/37/EU amending Directive 2003/98/EC"
     url: "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32013L0037"

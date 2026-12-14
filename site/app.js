@@ -1895,6 +1895,16 @@
         '<dl class="kv">' + meta.join("") + "</dl>"));
     }
 
+    // Official identifiers other data uses (roadmap #1112): each links to the
+    // official record, so the number can be checked where it was issued.
+    var xid = d.identifiers || {}, xl = [];
+    if (xid.celex) xl.push("<dt>CELEX</dt><dd><a href=\"https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:" +
+      encodeURIComponent(xid.celex) + '" target="_blank" rel="noopener">' + esc(xid.celex) + "</a></dd>");
+    if (xid.eli && /^https?:\/\//.test(xid.eli)) xl.push('<dt>ELI</dt><dd><a href="' + esc(xid.eli) +
+      '" target="_blank" rel="noopener">' + esc(xid.eli.replace(/^https?:\/\//, "")) + "</a></dd>");
+    if (xid.iso3166) xl.push("<dt>ISO 3166-1</dt><dd>" + esc(xid.iso3166) + "</dd>");
+    if (xl.length) h.push(sec("Identifiers", '<dl class="kv">' + xl.join("") + "</dl>"));
+
     if (d.domains && d.domains.length) {
       h.push(sec("Domains", "<ul>" + d.domains.map(function (x) {
         return "<li>" + link(x) + "</li>";

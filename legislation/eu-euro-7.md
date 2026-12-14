@@ -255,6 +255,9 @@ relationships:
     valid_from: 2024-05-28
     valid_until: null
 
+identifiers:
+  celex: "32024R1257"
+  eli: "http://data.europa.eu/eli/reg/2024/1257/oj"
 sources:
   - title: "Regulation (EU) 2024/1257 — Official Journal text"
     url: "https://eur-lex.europa.eu/eli/reg/2024/1257/oj"

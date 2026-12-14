@@ -126,6 +126,9 @@ relationships:
     valid_from: 2005-02-14
     valid_until: null
 
+identifiers:
+  celex: "32003L0004"
+  eli: "http://data.europa.eu/eli/dir/2003/4/oj"
 sources:
   - title: "The Aarhus Convention and the EU"
     url: "https://environment.ec.europa.eu/law-and-governance/aarhus_en"

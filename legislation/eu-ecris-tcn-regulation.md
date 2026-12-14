@@ -47,6 +47,9 @@ relationships:
     valid_from: null
     valid_until: null
 
+identifiers:
+  celex: "32019R0816"
+  eli: "http://data.europa.eu/eli/reg/2019/816/oj"
 sources:
   - title: "Regulation (EU) 2019/816 establishing a centralised system for the identification of Member States holding conviction information on third-country nationals and stateless persons (ECRIS-TCN)"
     url: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32019R0816"

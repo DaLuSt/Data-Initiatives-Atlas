@@ -1428,6 +1428,11 @@ if (runs('rest')) {
   check('countries: an entity opens in the Explorer', await page.evaluate(() =>
     document.getElementById('view-explorer').getAttribute('aria-pressed') === 'true' &&
     /Dutch Data Protection Authority/.test(document.getElementById('detail-title').textContent)));
+  await page.goto(BASE + '/index.html#EU-GDPR', { waitUntil: 'networkidle' });
+  await page.waitForSelector('#detail:not([hidden])');
+  var ids = await page.evaluate(() => document.getElementById('detail').textContent);
+  check('identifiers: the GDPR panel shows its CELEX number and ELI (#1112)',
+    /CELEX\s*32016R0679/.test(ids) && /data\.europa\.eu\/eli\/reg\/2016\/679\/oj/.test(ids));
   check('countries: no console errors', errors.length === 0, errors.slice(0, 3).join(' | '));
   } catch (e) { crash('country profiles', e); }
   await ctx.close();

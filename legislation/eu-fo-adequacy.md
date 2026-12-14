@@ -41,6 +41,9 @@ relationships:
     valid_from: 2010-06-15
     valid_until: null
 
+identifiers:
+  celex: "32010D0146"
+  eli: "http://data.europa.eu/eli/dec/2010/146/oj"
 sources:
   - title: "Commission Decision of 5 March 2010 pursuant to Directive 95/46/EC on the adequate protection provided by the Faeroese Act on processing of personal data (2010/146/EU)"
     url: "https://publications.europa.eu/resource/celex/32010D0146"

@@ -36,6 +36,7 @@ PROPERTIES = [
     ("rank", "legal rank", "The legal rank of a legal instrument: constitutional, organic, ordinary or delegated.", "literal"),
     ("organisationRole", "organisation role", "What an organisation does: executive, consultative, regulatory, standards-body or advisory.", "literal"),
     ("lastVerified", "last verified", "The date the entity's sources were last read.", "literal"),
+    ("externalIdentifier", "external identifier", "An identifier an official source assigns to the entity, as a schema:PropertyValue: the CELEX number of an EU act, or a country's ISO 3166-1 alpha-2 code from the UN M49 table. The act's ELI is given as schema:sameAs.", "link"),
     ("country", "country", "The country anchor an entity is scoped to.", "link"),
     ("organisations", "organisations", "Organisations an entity names in its own frontmatter.", "link"),
     ("successor", "successor", "The entity that replaced this one.", "link"),

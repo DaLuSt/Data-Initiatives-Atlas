@@ -228,6 +228,9 @@ relationships:
     valid_from: null
     valid_until: null
 
+identifiers:
+  celex: "32024R0903"
+  eli: "http://data.europa.eu/eli/reg/2024/903/oj"
 sources:
   - title: "Regulation (EU) 2024/903 — Official Journal"
     url: "https://eur-lex.europa.eu/eli/reg/2024/903/oj"

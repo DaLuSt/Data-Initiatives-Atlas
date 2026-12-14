@@ -62,6 +62,9 @@ relationships:
     valid_from: null
     valid_until: null
 
+identifiers:
+  celex: "32025R0038"
+  eli: "http://data.europa.eu/eli/reg/2025/38/oj"
 sources:
   - title: "Regulation (EU) 2025/38 (Cyber Solidarity Act)"
     url: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R0038"

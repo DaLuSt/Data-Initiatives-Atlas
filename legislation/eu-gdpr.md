@@ -238,6 +238,9 @@ relationships:
     valid_from: null
     valid_until: null
 
+identifiers:
+  celex: "32016R0679"
+  eli: "http://data.europa.eu/eli/reg/2016/679/oj"
 sources:
   - title: "General data protection regulation (GDPR) — summary"
     url: "https://eur-lex.europa.eu/EN/legal-content/summary/general-data-protection-regulation-gdpr.html"

@@ -237,6 +237,9 @@ relationships:
     valid_from: null
     valid_until: null
 
+identifiers:
+  celex: "32022R0868"
+  eli: "http://data.europa.eu/eli/reg/2022/868/oj"
 sources:
   - title: "Data Governance Act"
     url: "https://digital-strategy.ec.europa.eu/en/policies/data-governance-act"

@@ -224,6 +224,9 @@ relationships:
     valid_from: null
     valid_until: null
 
+identifiers:
+  celex: "32018R1724"
+  eli: "http://data.europa.eu/eli/reg/2018/1724/oj"
 sources:
   - title: "The single digital gateway — summary"
     url: "https://eur-lex.europa.eu/EN/legal-content/summary/the-single-digital-gateway.html"

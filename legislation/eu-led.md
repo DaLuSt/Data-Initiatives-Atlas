@@ -51,6 +51,9 @@ relationships:
     valid_from: 2016-05-05
     valid_until: null
 
+identifiers:
+  celex: "32016L0680"
+  eli: "http://data.europa.eu/eli/dir/2016/680/oj"
 sources:
   - title: "Directive (EU) 2016/680, Article 9, Official Journal text"
     url: "https://publications.europa.eu/resource/celex/32016L0680"

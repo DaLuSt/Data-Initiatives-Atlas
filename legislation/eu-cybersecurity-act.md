@@ -228,6 +228,9 @@ relationships:
     valid_from: null
     valid_until: null
 
+identifiers:
+  celex: "32019R0881"
+  eli: "http://data.europa.eu/eli/reg/2019/881/oj"
 sources:
   - title: "Cybersecurity Act"
     url: "https://certification.enisa.europa.eu/about-eu-cyber-certification/eu-regulatory-context/cybersecurity-act_en"

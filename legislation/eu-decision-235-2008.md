@@ -42,6 +42,9 @@ relationships:
     valid_from: null
     valid_until: null
 
+identifiers:
+  celex: "32008D0235"
+  eli: "http://data.europa.eu/eli/dec/2008/235/oj"
 sources:
   - title: "Decision No 235/2008/EC of the European Parliament and of the Council of 11 March 2008 establishing the European Statistical Governance Advisory Board (OJ L 73, 15.3.2008, p. 17)"
     url: "https://publications.europa.eu/resource/celex/32008D0235"

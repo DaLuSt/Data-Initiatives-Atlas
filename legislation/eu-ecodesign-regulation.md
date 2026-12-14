@@ -47,6 +47,9 @@ relationships:
     valid_from: 2024-07-18
     valid_until: null
 
+identifiers:
+  celex: "32024R1781"
+  eli: "http://data.europa.eu/eli/reg/2024/1781/oj"
 sources:
   - title: "Regulation (EU) 2024/1781 on ecodesign requirements for sustainable products"
     url: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1781"

@@ -230,6 +230,9 @@ relationships:
     valid_from: null
     valid_until: null
 
+identifiers:
+  celex: "32024R1689"
+  eli: "http://data.europa.eu/eli/reg/2024/1689/oj"
 sources:
   - title: "Article 113: Entry into Force and Application"
     url: "https://artificialintelligenceact.eu/article/113/"

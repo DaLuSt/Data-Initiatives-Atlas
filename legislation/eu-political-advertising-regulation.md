@@ -63,6 +63,9 @@ relationships:
     valid_from: null
     valid_until: null
 
+identifiers:
+  celex: "32024R0900"
+  eli: "http://data.europa.eu/eli/reg/2024/900/oj"
 sources:
   - title: "Regulation (EU) 2024/900 on the transparency and targeting of political advertising"
     url: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R0900"

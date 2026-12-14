@@ -55,6 +55,9 @@ relationships:
     valid_from: null
     valid_until: null
 
+identifiers:
+  celex: "32024R1083"
+  eli: "http://data.europa.eu/eli/reg/2024/1083/oj"
 sources:
   - title: "CELEX 32024R1083 — Publications Office metadata (CELLAR), date of entry into force"
     url: "https://publications.europa.eu/resource/celex/32024R1083"

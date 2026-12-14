@@ -127,6 +127,9 @@ relationships:
     valid_from: null
     valid_until: null
 
+identifiers:
+  celex: "32007L0002"
+  eli: "http://data.europa.eu/eli/dir/2007/2/oj"
 sources:
   - title: "The EU's infrastructure for spatial information (Inspire)"
     url: "https://eur-lex.europa.eu/EN/legal-content/summary/the-eu-s-infrastructure-for-spatial-information-inspire.html"

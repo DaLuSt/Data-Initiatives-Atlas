@@ -56,6 +56,9 @@ relationships:
     valid_from: 2021-12-17
     valid_until: null
 
+identifiers:
+  celex: "32022D0254"
+  eli: "http://data.europa.eu/eli/dec_impl/2022/254/oj"
 sources:
   - title: "PERSONAL INFORMATION PROTECTION ACT (English translation, current to Act No. 21445, 10 March 2026)"
     url: "https://elaw.klri.re.kr/eng_service/lawView.do?hseq=75275&lang=ENG"

@@ -108,6 +108,9 @@ relationships:
     valid_from: null
     valid_until: null
 
+identifiers:
+  celex: "32010L0040"
+  eli: "http://data.europa.eu/eli/dir/2010/40/oj"
 sources:
   - title: "Directive 2010/40/EU"
     url: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32010L0040"

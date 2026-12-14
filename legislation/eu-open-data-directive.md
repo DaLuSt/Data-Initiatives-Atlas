@@ -147,6 +147,9 @@ relationships:
     valid_from: 2022-06-13
     valid_until: null
 
+identifiers:
+  celex: "32019L1024"
+  eli: "http://data.europa.eu/eli/dir/2019/1024/oj"
 sources:
   - title: "European legislation on open data"
     url: "https://digital-strategy.ec.europa.eu/en/policies/open-data"

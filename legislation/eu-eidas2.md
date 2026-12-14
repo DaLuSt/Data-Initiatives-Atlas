@@ -246,6 +246,9 @@ relationships:
     valid_from: null
     valid_until: null
 
+identifiers:
+  celex: "32024R1183"
+  eli: "http://data.europa.eu/eli/reg/2024/1183/oj"
 sources:
   - title: "Regulation (EU) 2024/1183 — Official Journal"
     url: "https://eur-lex.europa.eu/eli/reg/2024/1183/oj/eng"

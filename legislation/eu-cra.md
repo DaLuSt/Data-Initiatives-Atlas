@@ -58,6 +58,9 @@ relationships:
     valid_from: null
     valid_until: null
 
+identifiers:
+  celex: "32024R2847"
+  eli: "http://data.europa.eu/eli/reg/2024/2847/oj"
 sources:
   - title: "Regulation (EU) 2024/2847 (Cyber Resilience Act), Official Journal text"
     url: "https://publications.europa.eu/resource/celex/32024R2847"

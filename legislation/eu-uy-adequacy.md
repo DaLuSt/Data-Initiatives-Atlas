@@ -38,6 +38,9 @@ relationships:
     valid_from: 2012-08-22
     valid_until: null
 
+identifiers:
+  celex: "32012D0484"
+  eli: "http://data.europa.eu/eli/dec_impl/2012/484/oj"
 sources:
   - title: "2012/484/EU: Commission Implementing Decision of 21 August 2012 on the adequate protection of personal data by the Eastern Republic of Uruguay (mirror)"
     url: "https://www.legislation.gov.uk/eudn/2012/484/adopted"

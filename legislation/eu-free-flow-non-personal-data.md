@@ -53,6 +53,9 @@ relationships:
     valid_from: null
     valid_until: null
 
+identifiers:
+  celex: "32018R1807"
+  eli: "http://data.europa.eu/eli/reg/2018/1807/oj"
 sources:
   - title: "Regulation (EU) 2018/1807, Article 2, Official Journal text"
     url: "https://publications.europa.eu/resource/celex/32018R1807"

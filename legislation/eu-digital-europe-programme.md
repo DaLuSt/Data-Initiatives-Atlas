@@ -52,6 +52,9 @@ relationships:
     valid_from: null
     valid_until: null
 
+identifiers:
+  celex: "32021R0694"
+  eli: "http://data.europa.eu/eli/reg/2021/694/oj"
 sources:
   - title: "Regulation (EU) 2021/694 establishing the Digital Europe Programme"
     url: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R0694"

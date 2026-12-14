@@ -259,6 +259,9 @@ relationships:
     valid_from: null
     valid_until: null
 
+identifiers:
+  celex: "32014R0910"
+  eli: "http://data.europa.eu/eli/reg/2014/910/oj"
 sources:
   - title: "Regulation (EU) 2024/1183 — Official Journal (amending Regulation (EU) No 910/2014)"
     url: "https://eur-lex.europa.eu/eli/reg/2024/1183/oj/eng"

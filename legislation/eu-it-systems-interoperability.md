@@ -119,6 +119,9 @@ relationships:
     valid_from: null
     valid_until: null
 
+identifiers:
+  celex: "32019R0817"
+  eli: "http://data.europa.eu/eli/reg/2019/817/oj"
 sources:
   - title: "Regulation (EU) 2019/817 on interoperability between EU information systems (borders and visa)"
     url: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32019R0817"

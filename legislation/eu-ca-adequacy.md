@@ -47,6 +47,9 @@ relationships:
     valid_from: 2002-01-04
     valid_until: null
 
+identifiers:
+  celex: "32002D0002"
+  eli: "http://data.europa.eu/eli/dec/2002/2(1)/oj"
 sources:
   - title: "2002/2/EC: Commission Decision of 20 December 2001 on the adequate protection of personal data provided by the Canadian PIPEDA (mirror)"
     url: "https://www.legislation.gov.uk/eudn/2002/2/adopted"

@@ -41,6 +41,9 @@ relationships:
     valid_from: 2004-04-30
     valid_until: null
 
+identifiers:
+  celex: "32004D0411"
+  eli: "http://data.europa.eu/eli/dec/2004/411/oj"
 sources:
   - title: "Commission Decision of 28 April 2004 on the adequate protection of personal data in the Isle of Man (2004/411/EC)"
     url: "https://publications.europa.eu/resource/celex/32004D0411"

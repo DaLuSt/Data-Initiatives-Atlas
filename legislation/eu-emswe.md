@@ -58,6 +58,9 @@ relationships:
     valid_from: 2019-08-14
     valid_until: null
 
+identifiers:
+  celex: "32019R1239"
+  eli: "http://data.europa.eu/eli/reg/2019/1239/oj"
 sources:
   - title: "CELEX 32019R1239 — Publications Office metadata (CELLAR), date of document and date of entry into force"
     url: "https://publications.europa.eu/resource/celex/32019R1239"

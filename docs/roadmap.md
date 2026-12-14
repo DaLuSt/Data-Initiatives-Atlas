@@ -213,7 +213,12 @@ ORG and DCMI Terms). FAIR-Checker still scores 18/24: its two zeros wait on a pe
 external identifiers (#1112).
 
 **Done on 2026-12-14, ahead of 2027.04:** #1104 (a Countries view: up to four countries side by side, by category,
-sorted by rule in `tools/build_profiles.py` into `site/profiles.json`; an empty cell says "Not in the Atlas yet").
+sorted by rule in `tools/build_profiles.py` into `site/profiles.json`; an empty cell says "Not in the Atlas yet"). Part of #1112: an
+optional `identifiers` field (schema 1.3.0); 66 EU acts carry their CELEX number and ELI, read from the EU
+Publications Office, and every country anchor in the UN M49 table its ISO 3166-1 code, in the panel, the entity
+pages, the CSV and the JSON-LD. The monthly legal-status check (#1092) now uses these numbers: it had taken the
+first CELEX number in each entity's sources, which for five entities was another act's. National ELIs and
+source-stated Wikidata matches remain.
 
 **Dependencies worth knowing.** Problems reported by visitors update `ACCESSIBILITY.md`. The world map layout was
 removed on 2026-11-28 (#645 closed, the owner's call). The regional layer (#539) needs the owner's
