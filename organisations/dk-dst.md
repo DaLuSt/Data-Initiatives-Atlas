@@ -28,9 +28,17 @@ domains:
   - DOMAIN-GOVERNMENT
 organisations: []
 related_entities:
+  - DK-LOV-DANMARKS-STATISTIK
   - DK
   - EU-ESS
 relationships:
+  - type: governed-by
+    target: DK-LOV-DANMARKS-STATISTIK
+    source: fact
+    evidence: "Consolidated Act on Statistics Denmark (LBK nr. 610 af 30/05/2018), read 2026-12-14 on Retsinformation: § 1, 'Danmarks nationale statistikmyndighed er Danmarks Statistik. Danmarks Statistik er en fagligt uafhængig statslig myndighed, som hører under økonomi- og indenrigsministeren.' § 2: its management is a board 'med rigsstatistikeren som formand og 7 øvrige medlemmer'."
+    confidence: high
+    valid_from: null
+    valid_until: null
   - type: part-of
     target: DK
     source: fact

@@ -30,8 +30,16 @@ domains:
   - DOMAIN-GOVERNMENT
 organisations: []
 related_entities:
+  - LU-LOI-2011-STATEC
   - EU-ESS
 relationships:
+  - type: governed-by
+    target: LU-LOI-2011-STATEC
+    source: fact
+    evidence: "Loi du 10 juillet 2011, read 2026-12-14 on Legilux (Journal officiel text): Art. 1er, 'Il est institué sous l'autorité du ministre ayant l'Economie dans ses attributions un Institut national de la statistique et des études économiques, désigné ci-après par l'acronyme «STATEC».' Art. 2: 'Le STATEC a pour mission: 1. de constituer un système d'information statistique accessible au public ...; 2. d'établir les comptes nationaux, globaux ou sectoriels ...'."
+    confidence: high
+    valid_from: 2011-07-31
+    valid_until: null
   - type: part-of
     target: EU-ESS
     source: fact
