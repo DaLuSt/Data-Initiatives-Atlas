@@ -34,6 +34,7 @@ GRAPH = {
         node("XX-COMM", "organisation", country="XX", label="Communications Commission"),
         node("XX-FOI", "act", country="XX", label="Ley de acceso a la información pública"),
         node("YY-LU", "act", country="YY", label="Loi relative à une administration transparente et ouverte"),
+        node("YY-IT", "subordinate-legislation", country="YY", label="Diritto di accesso civico e obblighi di trasparenza"),
         node("XX-OGD", "act", country="XX", label="OPEN Government Data Act"),
         node("XX-ENV", "act", country="XX", label="Access to Information on the Environment Regulations"),
         node("XX-NSO", "organisation", country="XX", label="Statistics Examplia"),
@@ -95,7 +96,7 @@ class ProfilesTest(unittest.TestCase):
         self.assertNotIn("dp_law", self.p["countries"]["YY"])
 
     def test_a_transparent_administration_law_counts(self):
-        self.assertEqual(self.p["countries"]["YY"]["foi_law"], ["YY-LU"])
+        self.assertEqual(self.p["countries"]["YY"]["foi_law"], ["YY-IT", "YY-LU"])
 
     def test_every_listed_id_is_a_node(self):
         ids = {n["id"] for n in GRAPH["nodes"]}
