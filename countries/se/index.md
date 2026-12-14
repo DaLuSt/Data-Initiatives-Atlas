@@ -18,6 +18,7 @@ Anchor entity: [[SE]]
 
 ## Legislation
 
+- [[SE-OSL]] — Offentlighets- och sekretesslag (2009:400) _(handling, disclosure and secrecy of official documents; in force 30 June 2009; added 2026-12-14)_
 - [[SE-IMY-INSTRUKTION]] — Ordinance (2007:975) containing instructions for the Swedish Authority for Privacy Protection _(added 2026-12-13)_
 - [[SE-DATASKYDDSLAG]] — Act containing supplementary provisions to the EU General Data Protection Regulation (Sweden, SFS 2018:218) _(added 2026-12-10)_
 

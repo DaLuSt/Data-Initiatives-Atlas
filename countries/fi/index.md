@@ -30,6 +30,7 @@ Anchor entity: [[FI]]
 
 ## Legislation
 
+- [[FI-JULKISUUSLAKI]] — Laki viranomaisten toiminnan julkisuudesta (621/1999) _(openness of government activities; in force 1 December 1999; added 2026-12-14)_
 - [[FI-TIETOSUOJALAKI]] — Data Protection Act (Finland, 1050/2018) _(added 2026-12-10)_
 - [[FI-SECONDARY-USE-ACT]] — Act on the Secondary Use of Health and Social
   Data (552/2019) _(the statutory basis for [[FI-FINDATA]]; **not** applied to
