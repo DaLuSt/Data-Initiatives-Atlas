@@ -4,5 +4,5 @@ summary: >
   Roadmap #1094 (part): the statistics laws of Finland, Sweden, Norway, Austria, Switzerland, Spain, Ireland and the
   United Kingdom, each read in its official legal database; seven national statistics offices are now governed-by
   the law that names them (Sweden's act names no office).
-prs: []
-outcome: in-progress
+prs: [1148]
+outcome: merged

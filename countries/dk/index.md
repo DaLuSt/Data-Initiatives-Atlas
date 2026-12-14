@@ -23,6 +23,7 @@ Anchor entity: [[DK]]
 
 ## Legislation
 
+- [[DK-LOV-DANMARKS-STATISTIK]] — Lov om Danmarks Statistik (consolidated LBK 610/2018; Statistics Denmark's statute) _(added 2026-12-14)_
 - [[DK-OFFENTLIGHEDSLOVEN]] — Lov om offentlighed i forvaltningen (2013) _(access to documents of the public administration; in force 1 January 2014; added 2026-12-14)_
 - [[DK-DATABESKYTTELSESLOVEN]] — Danish Data Protection Act (Act No. 502 of 23 May 2018) _(added 2026-12-10)_
 

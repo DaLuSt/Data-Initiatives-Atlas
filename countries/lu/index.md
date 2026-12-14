@@ -60,6 +60,7 @@ Anchor entity: [[LU]]
 
 ## Legislation
 
+- [[LU-LOI-2011-STATEC]] — Loi du 10 juillet 2011 portant organisation du STATEC (statistics law; in force 31 July 2011) _(added 2026-12-14)_
 - [[LU-LOI-2018-ADMINISTRATION-TRANSPARENTE]] — law of 14 September 2018 on a transparent and open administration _(right of access to documents; in force 1 January 2019; added 2026-12-14)_
 - [[LU-LOI-PROTECTION-DONNEES]] — Luxembourg's GDPR implementation act,
   1 August 2018

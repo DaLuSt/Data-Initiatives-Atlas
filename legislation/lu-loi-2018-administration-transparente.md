@@ -48,7 +48,7 @@ sources:
     publisher: "Service central de législation, Ministère d'État (Legilux)"
     accessed: "2026-12-14"
   - title: "eli/etat/leg/loi/2018/09/14/a883/jo — Legilux linked-data record"
-    url: "http://data.legilux.public.lu/eli/etat/leg/loi/2018/09/14/a883/jo"
+    url: "https://data.legilux.public.lu/eli/etat/leg/loi/2018/09/14/a883/jo"
     publisher: "Service central de législation (Legilux SPARQL endpoint)"
     accessed: "2026-12-14"
 ---
