@@ -192,6 +192,17 @@
           <div class="checks" id="f-region"></div>
         </details>
 
+        <details class="sub" id="asof-group">
+          <summary>In force on a date <span class="count" id="asof-count"></span></summary>
+          <label class="field" for="asof">
+            <span>Show only what was in force on</span>
+            <input type="date" id="asof" min="1800-01-01" max="2099-12-31">
+          </label>
+          <button id="asof-clear" class="mini" type="button" hidden>Clear the date</button>
+          <p class="hint" id="asof-note" aria-live="polite">Uses each record&rsquo;s start and end dates and each
+          link&rsquo;s validity. Records with no start date stay visible, and are counted here.</p>
+        </details>
+
         <button id="reset-filters" class="secondary">Reset all filters</button>
       </section>
 

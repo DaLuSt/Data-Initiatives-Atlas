@@ -1438,6 +1438,43 @@ if (runs('rest')) {
   await ctx.close();
 }
 
+// ──────────────── the Atlas as of a date (roadmap #1105) ────────────────
+if (runs('rest')) {
+  var { ctx, page, errors } = await newPage({ width: 1280, height: 800 });
+  try {
+  await page.goto(BASE + '/index.html#view=list&asof=2010-01-01', { waitUntil: 'networkidle' });
+  await page.waitForFunction(() => document.getElementById('loading').hidden, null, { timeout: 15000 });
+  await page.click('#start-close').catch(() => {});
+  await page.waitForFunction(() => /records shown/.test(document.getElementById('asof-note').textContent), null, { timeout: 15000 });
+  var a1 = await page.evaluate(() => {
+    return {
+      open: document.getElementById('asof-group').open,
+      value: document.getElementById('asof').value,
+      note: document.getElementById('asof-note').textContent,
+      gdpr: Array.from(document.querySelectorAll('#listview [data-goto]')).some(b => b.dataset.goto === 'EU-GDPR'),
+      clearShown: !document.getElementById('asof-clear').hidden
+    };
+  });
+  check('as of: a date from the link opens the group and fills the field', a1.open && a1.value === '2010-01-01' && a1.clearShown, JSON.stringify(a1));
+  check('as of: an act that started later (the GDPR, 2018) is hidden on 2010-01-01', !a1.gdpr);
+  check('as of: the note counts the records kept without a start date', /have no start date/.test(a1.note), a1.note);
+  await page.fill('#asof', '2020-06-01');
+  await page.dispatchEvent('#asof', 'change');
+  await page.waitForTimeout(400);
+  var a2 = await page.evaluate(() => ({ hash: location.hash,
+    gdpr: Array.from(document.querySelectorAll('#listview [data-goto]')).some(b => b.dataset.goto === 'EU-GDPR') }));
+  check('as of: changing the date updates the URL and the rows', /asof=2020-06-01/.test(a2.hash) && a2.gdpr, JSON.stringify(a2));
+  await page.click('#asof-clear');
+  await page.waitForTimeout(300);
+  var a3 = await page.evaluate(() => ({ hash: location.hash, value: document.getElementById('asof').value,
+    focus: document.activeElement.id, clearHidden: document.getElementById('asof-clear').hidden }));
+  check('as of: clearing removes the date from the URL and returns focus to the field',
+    !/asof=/.test(a3.hash) && a3.value === '' && a3.focus === 'asof' && a3.clearHidden, JSON.stringify(a3));
+  check('as of: no console errors', errors.length === 0, errors.slice(0, 3).join(' | '));
+  } catch (e) { crash('as of a date', e); }
+  await ctx.close();
+}
+
 // ──────────────── axe-core accessibility rules (roadmap #497) ────────────────
 // WCAG 2.0-2.2 A and AA rules on the main views, light and dark, every filter group open. Zero
 // violations is the baseline set by the audits of 2026-10-09 and 2026-12-04 (docs/). Skipped when
@@ -1450,7 +1487,7 @@ if (runs('rest')) {
     if (!axeSource) console.log('SKIP  axe-core accessibility rules: axe-core is not installed (npm install axe-core)');
     const views = [['overview', ''], ['list', '#view=list'], ['compare by region', '#view=compare&byregion=1'],
                    ['explorer', '#view=explorer&focus=NL-NORA'], ['path', '#view=explorer&focus=NL-NORA&path=EU-GDPR'],
-                   ['countries', '#view=profiles&countries=NL,DE']];
+                   ['countries', '#view=profiles&countries=NL,DE'], ['as of a date', '#view=list&asof=2010-01-01']];
     for (const scheme of axeSource ? ['light', 'dark'] : []) {
       const ctx = await browser.newContext({ viewport: { width: 1400, height: 900 }, colorScheme: scheme, reducedMotion: 'reduce' });
       const page = await ctx.newPage();
