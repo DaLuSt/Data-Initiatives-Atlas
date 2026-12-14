@@ -33,6 +33,13 @@
   // alphabetical front of the table was a wall of dashes.
   var compareShowEmpty = false;
   var compareByRegion = false;  // group the Compare columns by UN M49 region (#508)
+  // The Atlas as of a date (#1105): "YYYY-MM-DD", or null for no date filter.
+  var asOf = null;
+  // Never filtered by date: the anchors everything else hangs on.
+  var ASOF_ALWAYS = { country: 1, domain: 1, region: 1 };
+  // Statuses that mean the instrument was never in force: without a start date
+  // they are hidden at any date, since nothing says when they would apply.
+  var ASOF_NOT_YET = { proposed: 1, planned: 1 };
   // Country profiles (#1104): the countries shown, in the order chosen, and
   // site/profiles.json once fetched (it is only needed when the view opens).
   var PROFILE_MAX = 4;
@@ -232,6 +239,8 @@
               });
             }
             if (focusId && !$("detail").hidden) showDetail(focusId);
+            // The date filter (#1105) needs the dates in details.json.
+            if (asOf) { updateAsOfNote(); refresh(); }
           })
           .catch(function () { /* detail panel degrades gracefully */ });
       })
@@ -489,6 +498,17 @@
     $("view-explorer").addEventListener("click", function () { setView("explorer"); syncUrl(); });
     $("view-compare").addEventListener("click", function () { setView("compare"); syncUrl(); });
     $("view-list").addEventListener("click", function () { setView("list"); syncUrl(); });
+    $("asof").addEventListener("change", function (e) {
+      setAsOf(/^\d{4}-\d{2}-\d{2}$/.test(e.target.value) ? e.target.value : null);
+      syncUrl();
+      refresh();
+    });
+    $("asof-clear").addEventListener("click", function () {
+      setAsOf(null);
+      syncUrl();
+      refresh();
+      $("asof").focus();
+    });
     $("view-profiles").addEventListener("click", function () { setView("profiles"); syncUrl(); });
     $("profile-add").addEventListener("change", function (e) {
       var cc = e.target.value;
@@ -641,6 +661,7 @@
     document.querySelectorAll('input[data-group]').forEach(function (i) {
       i.checked = i.dataset.group === "edgeClass" ? filters.edgeClass.has(i.value) : false;
     });
+    setAsOf(null);
     syncUrl();
     refresh();
   }
@@ -1041,7 +1062,66 @@
   // `ignoreCountry` exists for the comparison matrix, where country selects
   // the columns. Rows there are supra-national instruments with `country:
   // null`, so applying the country filter to them would empty the table.
+  /** Sets the date filter and the controls that show it. */
+  function setAsOf(v) {
+    asOf = v;
+    var input = $("asof");
+    if (input && input.value !== (v || "")) input.value = v || "";
+    if ($("asof-clear")) $("asof-clear").hidden = !v;
+    // A date that came from a link must be visible, not folded away.
+    if (v && $("asof-group")) $("asof-group").open = true;
+    updateAsOfNote();
+  }
+
+  /** States how many records the date filter keeps only because they carry
+   *  no start date, so an undated record is never silently treated as dated. */
+  function updateAsOfNote() {
+    var note = $("asof-note"), count = $("asof-count");
+    if (!note) return;
+    if (!asOf) {
+      if (count) count.textContent = "";
+      note.textContent = "Uses each record\u2019s start and end dates and each link\u2019s validity. " +
+        "Records with no start date stay visible, and are counted here.";
+      return;
+    }
+    if (count) count.textContent = "(" + asOf + ")";
+    if (!D) { note.textContent = "Loading the dates\u2026"; return; }
+    var kept = 0, undated = 0, hidden = 0;
+    G.nodes.forEach(function (n) {
+      if (ASOF_ALWAYS[n.type]) return;
+      if (inForceOn(n)) { kept++; if (!n.start_date) undated++; } else hidden++;
+    });
+    note.textContent = "On " + asOf + ": " + kept.toLocaleString() + " records shown, " +
+      hidden.toLocaleString() + " hidden. " + undated.toLocaleString() +
+      " of those shown have no start date in the Atlas, so whether they were in force then is not known.";
+  }
+
+  /** In force on asOf (#1105). Dates are ISO strings, so they compare as
+   *  text. Before details.json arrives no node has dates: everything passes,
+   *  and the view is redrawn once they load. An end date is the last day in
+   *  force, so a record that ended on the chosen day is still shown. */
+  function inForceOn(n) {
+    if (!asOf || ASOF_ALWAYS[n.type]) return true;
+    if (n.start_date) {
+      if (n.start_date > asOf) return false;
+    } else if (D && ASOF_NOT_YET[n.status]) {
+      return false;
+    }
+    if (n.end_date && n.end_date < asOf) return false;
+    return true;
+  }
+
+  function edgeInForceOn(e) {
+    if (!asOf || !D || !D.edges || e.class !== "relationship") return true;
+    var d = D.edges[e.source + "|" + e.target + "|" + e.type];
+    if (!d) return true;
+    if (d.valid_from && d.valid_from > asOf) return false;
+    if (d.valid_until && d.valid_until < asOf) return false;
+    return true;
+  }
+
   function passesNodeFilters(n, ignoreCountry) {
+    if (!inForceOn(n)) return false;
     if (filters.level.size && !filters.level.has(n.level)) return false;
     if (filters.type.size && !filters.type.has(n.type)) return false;
     if (filters.status.size && !filters.status.has(n.status)) return false;
@@ -1059,6 +1139,7 @@
 
   function passesEdgeFilters(e) {
     if (!filters.edgeClass.has(e.class)) return false;
+    if (!edgeInForceOn(e)) return false;
     if (e.class !== "relationship") return true;
     if (e.anchor && filters.anchor.has("hide")) return false;
     // Provenance and confidence exist only on relationship edges, so they
@@ -2834,6 +2915,8 @@
     profileCountries = (params.get("countries") || "").split(",").filter(function (cc, i, a) {
       return nodeById[cc] && nodeById[cc].type === "country" && a.indexOf(cc) === i;
     }).slice(0, PROFILE_MAX);
+    var asofParam = params.get("asof");
+    setAsOf(asofParam && /^\d{4}-\d{2}-\d{2}$/.test(asofParam) ? asofParam : null);
     var explicitView = params.get("view");
     var focus = params.get("focus");
     // No explicit view, but a focus is present: default to Explorer, the
@@ -2872,6 +2955,7 @@
       p.set(k, vals.join(","));
     });
     if (pathTargetId) p.set("to", pathTargetId);
+    if (asOf) p.set("asof", asOf);
     if (view === "profiles" && profileCountries.length) p.set("countries", profileCountries.join(","));
     return p;
   }
