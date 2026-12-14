@@ -14,10 +14,10 @@ notes: >
   CELEX must appear in the entity's own sources); 66 EU acts carry CELEX and ELI (ELIs read from the Publications
   Office SPARQL endpoint), country anchors get ISO 3166 from metadata/m49-regions.json at build time. The legal-status
   check (#1092) now uses identifiers.celex only: the old first-CELEX-in-sources rule had paired five entities with
-  another act. Part of #1093: access-to-information acts of GB, IE, ES (plus ES-CTBG), PL, FI, SE, DK and AT, each
+  another act. Part of #1093: access-to-information acts of GB, IE, ES (plus ES-CTBG), PL, FI, SE, DK, AT and NO, each
   from its official database (legislation.gov.uk, irishstatutebook.ie, BOE, Sejm ELI API, Finlex open data, Riksdag
   open data, Retsinformation XML, RIS API data.bka.gv.at). Setting `rank` needs a row for the country in
-  metadata/rank-basis.md (SE and DK have none). Next for #1093: Norway, Belgium, Czechia, Slovenia, Croatia if their
+  metadata/rank-basis.md (SE and DK have none). Next for #1093: Belgium, Czechia, Slovenia, Croatia if their
   databases are readable; Sweden's Freedom of the Press Act (the fundamental-law source of the right).
   Later on 2026-12-13 (owner: "continue for 2 hours"): closed #1109 (vocabulary, tools/build_vocab.py), #1103 (static
   entity pages, sitemap, robots; tools/build_entities.py write_pages), #1102 (CITATION.cff, tools/export_csv.py, release

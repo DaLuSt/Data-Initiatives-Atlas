@@ -52,6 +52,7 @@ Anchor entity: [[NO]]
 
 ## Legislation
 
+- [[NO-OFFENTLEGLOVA]] — offentleglova _(freedom of information; in force 1 January 2009; added 2026-12-14)_
 - [[NO-PERSONOPPLYSNINGSLOVEN]] — Personal Data Act, LOV-2018-06-15-38
 - [[NO-SIKKERHETSLOVEN]] — Security Act, LOV-2018-06-01-24, in force
   1 January 2019, added 2026-09-12
