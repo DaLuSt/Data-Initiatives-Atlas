@@ -56,7 +56,7 @@ FOI_NAME = _rx(
     r"access to (public |official )?documents", r"open government", r"openbaarheid", r"open overheid",
     r"acceso a la informacion", r"acesso a informacao", r"informationsfreiheit", r"informationszugang",
     r"offentlighet", r"julkisuu", r"acces aux documents", r"transparency and access",
-    r"transparencia y acceso", r"administration transparente", r"transparent and open administration", r"dostep\w* do informacji", r"public information act",
+    r"transparencia y acceso", r"administration transparente", r"accesso civico", r"civic access", r"transparent and open administration", r"dostep\w* do informacji", r"public information act",
     r"informacion publica", r"acesso a informacao",
 )
 # Not general access-to-information laws: open-data and data-sharing laws, environmental-only access.
