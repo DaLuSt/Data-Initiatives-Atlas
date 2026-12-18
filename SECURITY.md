@@ -115,10 +115,19 @@ does not have to rediscover it:
   state between visits.
 * **No analytics, no telemetry, no beacons, no third-party scripts or fonts.**
 * **No external network requests.** The only `fetch()` calls are same-origin
-  requests, for `graph.json` and `details.json`. The "Copy link" and CSV
+  requests, for `graph.json`, `details.json`, `layout.json`, `profiles.json`
+  and the per-entity files in `entities/`. The "Copy link" and CSV
   buttons run in the browser: the CSV is built in memory and handed to the
   browser as a download, and nothing is uploaded.
 * **No inline event handlers** in `index.html`.
+* **A strict Content Security Policy** (a `<meta>` tag in `site/index.html`,
+  since GitHub Pages cannot send headers): `default-src 'none'`,
+  `script-src 'self'`, `connect-src 'self'`, `object-src 'none'`,
+  `base-uri 'none'`, `form-action 'none'`. Inline styles are allowed because the
+  page sets style attributes; inline and third-party scripts are not. The
+  static entity pages, the retired-ID notices and the vocabulary page carry a
+  policy that allows no scripts at all. `tools/test_entities.py` checks the
+  policy stays strict, and the browser tests fail on any policy violation.
 * **No user input reaches a server**, because there is no server. The search
   box filters an already-downloaded JSON payload in memory.
 * **Dependencies are vendored, not fetched from a CDN.** Cytoscape.js is
@@ -136,11 +145,13 @@ unescaped, that is exactly the kind of report this policy is for.**
 
 Deliberately few, and all pinned or vendored:
 
-* **Python:** PyYAML (`validation/requirements.txt`). Nothing else.
+* **Python:** PyYAML and pyshacl, with what they install
+  (`validation/requirements.txt`).
 * **JavaScript, runtime:** Cytoscape.js 3.34.1, MIT, **vendored** in
   `site/vendor/`. See `docs/graph-development.md` for the upgrade procedure.
-* **JavaScript, test-only:** Playwright, installed with `--no-save` and never
-  committed. It is not part of CI and not shipped.
+* **JavaScript, test-only:** `playwright-core` and `axe-core`, pinned to exact
+  versions and installed with `--no-save` in the browser-test job; never
+  committed and not shipped.
 
 ## Data integrity — the other kind of report
 

@@ -2,6 +2,10 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<!-- Content Security Policy: the page runs only its own scripts and fetches only its own data.
+     Inline styles are allowed because the page sets style attributes. GitHub Pages cannot send
+     headers, so this is the meta form (frame-ancestors is not available in it). -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Data Initiatives Atlas — Interactive Knowledge Graph</title>
 <meta name="description" content="Interactive knowledge graph of international, EU and national data, digital, governance, standards and policy initiatives. Generated from the Data Initiatives Atlas repository.">

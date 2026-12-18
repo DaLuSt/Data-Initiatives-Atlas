@@ -1486,6 +1486,35 @@ if (runs('rest')) {
   await ctx.close();
 }
 
+// ──────────────── Content Security Policy ────────────────
+// The page declares a strict policy (site/index.html). Any script, style, fetch or image it
+// blocks fires a securitypolicyviolation event; none may fire in any view.
+if (runs('rest')) {
+  var { ctx, page, errors } = await newPage({ width: 1280, height: 800 });
+  try {
+  await page.addInitScript(() => {
+    window.__csp = [];
+    document.addEventListener('securitypolicyviolation', e => window.__csp.push(e.violatedDirective + ' ' + e.blockedURI));
+  });
+  const views = ['', '#view=explorer&focus=EU-GDPR', '#view=compare', '#view=list&asof=2010-01-01',
+                 '#view=profiles&countries=NL,DE', '#NL'];
+  const found = [];
+  for (const h of views) {
+    await page.goto(BASE + '/index.html' + h, { waitUntil: 'networkidle' });
+    await page.waitForFunction(() => document.getElementById('loading').hidden, null, { timeout: 15000 });
+    await page.waitForTimeout(800);
+    (await page.evaluate(() => window.__csp)).forEach(v => found.push((h || 'overview') + ': ' + v));
+  }
+  check('csp: the policy is in force', await page.evaluate(() =>
+    !!document.querySelector('meta[http-equiv="Content-Security-Policy"]')));
+  check('csp: no violations in any view', found.length === 0, found.slice(0, 5).join(' | '));
+  check('csp: no console errors in the views', errors.length === 0, errors.slice(0, 3).join(' | '));
+  await page.goto(BASE + '/entity/EU-GDPR.html', { waitUntil: 'networkidle' });
+  check('csp: an entity page loads with no violations', (await page.evaluate(() => window.__csp)).length === 0);
+  } catch (e) { crash('content security policy', e); }
+  await ctx.close();
+}
+
 // ──────────────── axe-core accessibility rules (roadmap #497) ────────────────
 // WCAG 2.0-2.2 A and AA rules on the main views, light and dark, every filter group open. Zero
 // violations is the baseline set by the audits of 2026-10-09 and 2026-12-04 (docs/). Skipped when
@@ -1500,7 +1529,8 @@ if (runs('rest')) {
                    ['explorer', '#view=explorer&focus=NL-NORA'], ['path', '#view=explorer&focus=NL-NORA&path=EU-GDPR'],
                    ['countries', '#view=profiles&countries=NL,DE'], ['as of a date', '#view=list&asof=2010-01-01']];
     for (const scheme of axeSource ? ['light', 'dark'] : []) {
-      const ctx = await browser.newContext({ viewport: { width: 1400, height: 900 }, colorScheme: scheme, reducedMotion: 'reduce' });
+      // bypassCSP: axe-core is injected as an inline script, which the site's policy rightly blocks.
+      const ctx = await browser.newContext({ viewport: { width: 1400, height: 900 }, colorScheme: scheme, reducedMotion: 'reduce', bypassCSP: true });
       const page = await ctx.newPage();
       for (const [name, hash] of views) {
         await page.goto(BASE + '/index.html' + hash, { waitUntil: 'networkidle' });
