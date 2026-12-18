@@ -51,6 +51,27 @@ class TestRenderer(unittest.TestCase):
         self.assertNotIn("---", out)
 
 
+class TestContentSecurityPolicy(unittest.TestCase):
+    """The site's pages declare a strict policy: no inline or outside scripts."""
+
+    def test_the_main_page_runs_only_its_own_scripts(self):
+        import re
+        html = (REPO_ROOT / "site" / "index.html").read_text(encoding="utf-8")
+        m = re.search(r'<meta http-equiv="Content-Security-Policy" content="([^"]+)"', html)
+        self.assertIsNotNone(m, "site/index.html has no Content-Security-Policy meta")
+        rules = dict((d.strip().split(" ", 1) + [""])[:2] for d in m.group(1).split(";") if d.strip())
+        self.assertEqual(rules.get("script-src"), "'self'")
+        self.assertEqual(rules.get("default-src"), "'none'")
+        self.assertEqual(rules.get("object-src"), "'none'")
+        self.assertEqual(rules.get("base-uri"), "'none'")
+        self.assertLess(html.index("Content-Security-Policy"), html.index("<script"))
+        self.assertIsNone(re.search(r'\son[a-z]+="', html), "an inline event handler would need unsafe-inline")
+
+    def test_static_pages_carry_a_policy_without_scripts(self):
+        self.assertNotIn("script-src", be.PAGE_CSP)
+        self.assertIn("default-src 'none'", be.PAGE_CSP)
+
+
 class TestSplit(unittest.TestCase):
     @classmethod
     def setUpClass(cls):

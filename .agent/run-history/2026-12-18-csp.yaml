@@ -1,0 +1,8 @@
+date: "2026-12-18"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  Security hardening after a vulnerability check: a strict Content Security Policy on the site (scripts only from the
+  site itself, no outside connections, no plugins, no base or form targets) and a no-script policy on the static
+  entity, retired-ID and vocabulary pages; tests that keep it strict and fail on any violation; SECURITY.md updated.
+prs: []
+outcome: in-progress

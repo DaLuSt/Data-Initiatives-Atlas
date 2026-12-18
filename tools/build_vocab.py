@@ -213,6 +213,7 @@ def page(doc: dict) -> str:
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Data Initiatives Atlas vocabulary</title>
 <link rel="alternate" type="application/ld+json" href="../vocab.jsonld">

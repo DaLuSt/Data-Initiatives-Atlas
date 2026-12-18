@@ -168,6 +168,8 @@ def write(docs: dict[str, dict], out_dir: Path) -> int:
 
 SITE_URL = "https://dalust.github.io/Data-Initiatives-Atlas/"
 
+# The static pages run no scripts; the JSON-LD block is data, which browsers do not execute.
+PAGE_CSP = "default-src 'none'; style-src 'unsafe-inline'; img-src 'self'; base-uri 'none'; form-action 'none'"
 _PAGE_CSS = """
 body{font:16px/1.5 system-ui,sans-serif;max-width:50rem;margin:0 auto;padding:1rem;color:#1b1f24;background:#fff}
 a{color:#0b57d0} .meta{color:#555} .chips span{display:inline-block;border:1px solid #ccd;border-radius:1rem;
@@ -255,6 +257,7 @@ def page_html(node: dict, detail: dict, doc: dict, nodes: dict[str, dict], rel_o
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="{PAGE_CSP}">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(title)} | Data Initiatives Atlas</title>
 <meta name="description" content="{e(desc[:300])}">
@@ -364,6 +367,7 @@ def write_retired(retired: list[dict], nodes: dict[str, dict], site: Path) -> in
         go = (f'<p>Go to <a href="{e(succ)}.html">{e(_label(nodes[succ]))}</a> '
               f'(<a href="../#{e(succ)}">in the interactive Atlas</a>).</p>') if succ and succ in nodes else ""
         page = (f'<!doctype html><html lang="en"><head><meta charset="utf-8">'
+                f'<meta http-equiv="Content-Security-Policy" content="{PAGE_CSP}">'
                 f'<meta name="viewport" content="width=device-width, initial-scale=1">'
                 f'<meta name="robots" content="noindex"><title>{e(i)} (retired) | Data Initiatives Atlas</title>'
                 f'<style>{_PAGE_CSS}</style></head><body>'
