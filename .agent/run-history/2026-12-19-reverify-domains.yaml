@@ -2,5 +2,5 @@ date: "2026-12-19"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   #1096 started: domain nodes that cite no sources are exempt from the age rule (tools/verification_age.py, docs/re-verification.md); DOMAIN-NATIONAL-SECURITY re-read and re-dated.
-prs: []
-outcome: in-progress
+prs: [1176]
+outcome: merged

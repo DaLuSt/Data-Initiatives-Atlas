@@ -20,7 +20,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-08-25"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -62,10 +62,12 @@ sources:
   - title: "European Data Protection Board - Members"
     url: "https://www.edpb.europa.eu/about-edpb/about-edpb/members_en"
     publisher: "European Data Protection Board"
-    accessed: "2026-08-25"
+    accessed: "2026-12-19"
 ---
 
 # Datatilsynet
+
+> **Re-checked 2026-12-19** (roadmap #1096): sources read again — datatilsynet.dk/english ('the independent authority that supervises compliance with the rules on protection of personal data') and the EDPB members page (Datatilsynet listed for Denmark); the entity still matches them.
 
 > **Verified 2026-08-25.** Both cited pages were read directly and
 > confirm Datatilsynet's identity and its place among the EDPB's

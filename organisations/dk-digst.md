@@ -20,7 +20,7 @@ coverage: medium
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-08-21"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -43,18 +43,20 @@ sources:
   - title: "Agency for Digital Government"
     url: "https://en.digst.dk/"
     publisher: "Digitaliseringsstyrelsen"
-    accessed: "2026-08-21"
+    accessed: "2026-12-19"
   - title: "Good basic data for everyone - a driver for growth and efficiency"
     url: "https://ec.europa.eu/isa2/sites/isa/files/isa-2-conference/3-berneke-background-info.pdf"
     publisher: "European Commission / ISA2"
-    accessed: "2026-08-21"
+    accessed: "2026-12-19"
   - title: "Digitaliseringsstyrelsen"
     url: "https://digst.dk/"
     publisher: "Digitaliseringsstyrelsen"
-    accessed: "2026-08-21"
+    accessed: "2026-12-19"
 ---
 
 # Agency for Digital Government
+
+> **Re-checked 2026-12-19** (roadmap #1096): sources read again — en.digst.dk, digst.dk and the ISA² background PDF on the Basic Data Programme (the Agency for Digitisation named for its data-model sub-programme); the entity still matches them.
 
 > **Verified 2026-08-21.** Every cited source was read and confirmed to
 > support what this entity says. `verification: primary-source`.

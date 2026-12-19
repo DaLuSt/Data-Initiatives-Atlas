@@ -20,7 +20,7 @@ organisation_role: executive
 
 start_date: null
 end_date: null
-last_verified: "2026-08-25"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -58,18 +58,20 @@ sources:
   - title: "Statistics Denmark"
     url: "https://www.dst.dk/en"
     publisher: "Danmarks Statistik"
-    accessed: "2026-08-25"
+    accessed: "2026-12-19"
   - title: "The role and mandate of Statistics Denmark"
     url: "https://www.dst.dk/en/OmDS/danmarks-statistiks-rolle-og-opgave"
     publisher: "Danmarks Statistik"
-    accessed: "2026-08-25"
+    accessed: "2026-12-19"
   - title: "European Statistical System (ESS)"
     url: "https://ec.europa.eu/eurostat/web/european-statistical-system"
     publisher: "Eurostat"
-    accessed: "2026-08-25"
+    accessed: "2026-12-19"
 ---
 
 # Statistics Denmark
+
+> **Re-checked 2026-12-19** (roadmap #1096): sources read again — dst.dk/en, its 'The role and mandate of Statistics Denmark' page ('Denmark's national statistical authority') and Eurostat's European Statistical System page; the entity still matches them.
 
 > **Verified 2026-08-25.** All three cited pages were read directly.
 > dst.dk's own page confirms its identity, its 1850 founding and a

@@ -20,7 +20,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-08-27"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -33,14 +33,16 @@ sources:
   - title: "United Nations — official website"
     url: "https://www.un.org/"
     publisher: "United Nations"
-    accessed: "2026-08-27"
+    accessed: "2026-12-19"
   - title: "About Us | United Nations"
     url: "https://www.un.org/en/about-us"
     publisher: "United Nations"
-    accessed: "2026-08-27"
+    accessed: "2026-12-19"
 ---
 
 # United Nations
+
+> **Re-checked 2026-12-19** (roadmap #1096): sources read again — un.org and its About us page ('Currently made up of 193 Member States'; founded in 1945); the entity still matches them.
 
 > **Verified 2026-08-27.** Both cited pages were read directly, closing
 > the Batch 6 audit finding that this entity's sole source URL had been
