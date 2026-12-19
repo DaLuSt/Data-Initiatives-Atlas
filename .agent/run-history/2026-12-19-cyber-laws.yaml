@@ -5,5 +5,5 @@ summary: >
   (2025:1506), Norway (digitalsikkerhetsloven), Denmark (NIS 2-loven), Italy (D.Lgs. 138/2024), Slovakia (69/2018) and
   Ukraine (2163-VIII); six implements-requirement-from NIS2 or NIS where the text says so; Finland's NCSC, Italy's ACN
   and Slovakia's NBÚ added as the bodies the laws name.
-prs: []
-outcome: in-progress
+prs: [1164]
+outcome: merged
