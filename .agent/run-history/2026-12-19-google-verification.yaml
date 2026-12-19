@@ -2,5 +2,5 @@ date: "2026-12-19"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   Added Google Search Console's ownership-verification file (supplied by the owner) to the site, so the sitemap can be submitted.
-prs: []
-outcome: in-progress
+prs: [1173]
+outcome: merged

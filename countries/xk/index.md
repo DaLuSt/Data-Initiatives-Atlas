@@ -11,10 +11,12 @@ Anchor entity: [[XK]]
 
 ## Organisations
 
+- [[XK-AIP]] — Information and Privacy Agency, supervisor for data protection and access to public documents _(added 2026-12-19)_
 - [[XK-ASK]]
 
 ## Legislation
 
+- [[XK-LAW-06-L-082]] — Law No. 06/L-082 on Protection of Personal Data (Official Gazette No. 6/2019), aligned with the GDPR _(added 2026-12-19)_
 - [[XK-LAW-04-L-036]]
 
 ## Frameworks and standards
