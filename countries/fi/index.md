@@ -18,6 +18,7 @@ Anchor entity: [[FI]]
 
 ## Organisations
 
+- [[FI-NCSC]] — National Cyber Security Centre (Traficom) (NIS 2 single point of contact) _(added 2026-12-19)_
 - [[FI-FINDATA]] — social and health data permit authority
 - [[FI-DVV]] — Digital and Population Data Services Agency
 - [[FI-TIETOSUOJA]] — Office of the Data Protection Ombudsman
@@ -30,6 +31,7 @@ Anchor entity: [[FI]]
 
 ## Legislation
 
+- [[FI-KYBERTURVALLISUUSLAKI]] — Kyberturvallisuuslaki 124/2025 (Cybersecurity Act; implements NIS2; in force 8 April 2025) _(added 2026-12-19)_
 - [[FI-TILASTOLAKI]] — Tilastolaki 280/2004 (Statistics Act; in force 1 May 2004) _(added 2026-12-14)_
 - [[FI-JULKISUUSLAKI]] — Laki viranomaisten toiminnan julkisuudesta (621/1999) _(openness of government activities; in force 1 December 1999; added 2026-12-14)_
 - [[FI-TIETOSUOJALAKI]] — Data Protection Act (Finland, 1050/2018) _(added 2026-12-10)_
