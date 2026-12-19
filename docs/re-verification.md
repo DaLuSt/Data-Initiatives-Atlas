@@ -47,6 +47,12 @@ an issue; `--asof 2027-06-01` shows who will be due by then, to plan a cycle. It
 changes nothing. `--fail-on-overdue` exits 1 if anything is overdue; it is deliberately not part of CI,
 since a calendar date passing would turn every pull request red at once.
 
+**Exempt: domain nodes without sources** (decided 2026-12-19, roadmap #1096). An entity of type `domain`
+that cites no sources is a classification node: there is nothing to open again, so its `last_verified`
+can never move by reading. `tools/verification_age.py` reports such nodes as `exempt` and leaves them out of
+the due and overdue counts. A domain that does cite sources (DOMAIN-NATIONAL-SECURITY cites TEU Article 4
+and the GDPR) ages like any other entity.
+
 **Who and when.** A session started by a person, oldest first, in the quarter the report shows entities
 as due soon. When this was written every entity had been verified between 2026-08 and 2026-10, so the first entities
 become due soon in 2027-05 and the first become overdue in 2027-08; the quarterly event re-checks

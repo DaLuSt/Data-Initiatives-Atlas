@@ -2,5 +2,5 @@ date: "2026-12-19"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   #1095: Algeria's Law 18-07 (2018) with its national data protection authority; #1088: Romania's GDPR implementing law 190/2018, which amends the authority's founding law.
-prs: []
-outcome: in-progress
+prs: [1175]
+outcome: merged

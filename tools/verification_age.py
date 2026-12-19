@@ -50,8 +50,16 @@ def months_between(start: date, end: date) -> int:
     return max(months, 0)
 
 
-def status(verified: date | None, asof: date) -> str:
-    """`ok`, `due-soon`, `overdue` or `undated`."""
+def exempt(fm: dict) -> bool:
+    """A domain node that cites no sources has nothing to read again (roadmap #1096): it is a
+    classification node, so the age rule does not apply to it."""
+    return fm.get("type") == "domain" and not (fm.get("sources") or [])
+
+
+def status(verified: date | None, asof: date, is_exempt: bool = False) -> str:
+    """`ok`, `due-soon`, `overdue`, `undated` or `exempt`."""
+    if is_exempt:
+        return "exempt"
     if verified is None:
         return "undated"
     age = months_between(verified, asof)
@@ -74,7 +82,7 @@ def rows(asof: date) -> list[dict]:
             "type": fm.get("type", ""),
             "verified": verified,
             "months": None if verified is None else months_between(verified, asof),
-            "status": status(verified, asof),
+            "status": status(verified, asof, exempt(fm)),
             "path": str(Path(e.path).relative_to(REPO_ROOT)) if getattr(e, "path", None) else "",
         })
     # Oldest first; undated entities lead, since they are the most overdue of all.
@@ -83,7 +91,7 @@ def rows(asof: date) -> list[dict]:
 
 
 def summary(items: list[dict]) -> dict[str, int]:
-    counts = {"ok": 0, "due-soon": 0, "overdue": 0, "undated": 0}
+    counts = {"ok": 0, "due-soon": 0, "overdue": 0, "undated": 0, "exempt": 0}
     for r in items:
         counts[r["status"]] += 1
     return counts
@@ -102,11 +110,13 @@ def render(items: list[dict], asof: date, due_only: bool, markdown: bool, limit:
     lines = [f"Entities by the age of `last_verified`, as of {asof.isoformat()} "
              f"(due soon from {DUE_SOON_MONTHS} months, due at {DUE_MONTHS}):", ""]
     lines.append(f"{len(items)} entities: {counts['ok']} ok, {counts['due-soon']} due soon, "
-                 f"{counts['overdue']} overdue, {counts['undated']} without a date.")
+                 f"{counts['overdue']} overdue, {counts['undated']} without a date, "
+                 f"{counts['exempt']} exempt (domain nodes with no sources).")
     lines.append("")
     lines.append("By month verified: " + ", ".join(f"{m} {n}" for m, n in by_month(items)))
     lines.append("")
-    shown = [r for r in items if r["status"] != "ok"] if due_only else items[:limit]
+    dated = [r for r in items if r["status"] != "exempt"]
+    shown = [r for r in dated if r["status"] != "ok"] if due_only else dated[:limit]
     if not shown:
         lines.append("Nothing is due." if due_only else "")
         return "\n".join(lines)
