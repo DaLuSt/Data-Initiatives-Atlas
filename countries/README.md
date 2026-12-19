@@ -171,6 +171,22 @@ in the M49 table, a member of the OIC and the Union for the Mediterranean. The C
 | Isle of Man | `IM` | [`im/`](im/) |
 | Jersey | `JE` | [`je/`](je/) |
 
+### Places with their own data protection law (owner's rule, 2026-12-19)
+
+**Rule (roadmap #1091):** a place that is not a UN member state gets a country anchor when it has its own data
+protection law in force and that law can be read at an official source. The anchor uses the place's ISO 3166-1
+alpha-2 code, records what the sources say and takes no position on its status. Bodies such as APEC and the Global
+CBPR Forum may name it differently ("Chinese Taipei"); those names are kept as alternative names.
+
+Taiwan was the first: its Ministry of Justice publishes the Personal Data Protection Act in English. **Hong Kong**
+(Personal Data (Privacy) Ordinance, Cap. 486) and **Macao** (Law 8/2005) meet the rule on paper but are not anchored
+yet: on 2026-12-19 Hong Kong's e-Legislation site was script-built and Macao's official gazette did not answer, so
+neither law could be read (candidate C17).
+
+| Place | Code | Folder |
+|---|---|---|
+| Taiwan | `TW` | [`tw/`](tw/) |
+
 ### Which states count as European
 
 There is no single authoritative list, so the Atlas states its rule instead
