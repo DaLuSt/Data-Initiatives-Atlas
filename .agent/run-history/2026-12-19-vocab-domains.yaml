@@ -1,0 +1,8 @@
+date: "2026-12-19"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  Roadmap #1113 (done): the domain list published as a SKOS concept scheme in the vocabulary, with 7 close and 7
+  related EuroVoc matches checked in the Publications Office's SPARQL endpoint; DCAT and PROV-O decided against for
+  entity types and provenance, with the reasons in metadata/relationship-types.md §2.9.
+prs: []
+outcome: in-progress
