@@ -43,6 +43,8 @@ relationships:
     valid_from: 2021-07-22
     valid_until: null
 
+identifiers:
+  eli: "https://www.irishstatutebook.ie/eli/2021/si/376/made/en/html"
 sources:
   - title: "S.I. No. 376/2021 — European Union (Open Data and Re-use of Public Sector Information) Regulations 2021"
     url: "https://www.irishstatutebook.ie/eli/2021/si/376/made/en/print"

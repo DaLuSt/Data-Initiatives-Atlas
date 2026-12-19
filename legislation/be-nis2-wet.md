@@ -70,6 +70,8 @@ relationships:
     valid_from: 2024-10-18
     valid_until: null
 
+identifiers:
+  eli: "https://www.ejustice.just.fgov.be/eli/wet/2024/04/26/2024202344/justel"
 sources:
   - title: "De NIS2-wet"
     url: "https://ccb.belgium.be/nl/nis2"

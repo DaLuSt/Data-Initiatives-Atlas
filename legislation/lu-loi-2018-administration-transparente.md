@@ -42,6 +42,8 @@ relationships:
     valid_from: 2019-01-01
     valid_until: null
 
+identifiers:
+  eli: "https://data.legilux.public.lu/eli/etat/leg/loi/2018/09/14/a883/jo"
 sources:
   - title: "Loi du 14 septembre 2018 relative à une administration transparente et ouverte (Journal officiel, HTML)"
     url: "https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2018/09/14/a883/jo/fr/html/eli-etat-leg-loi-2018-09-14-a883-jo-fr-html.html"

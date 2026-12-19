@@ -45,6 +45,8 @@ relationships:
     valid_from: null
     valid_until: null
 
+identifiers:
+  eli: "https://fedlex.data.admin.ch/eli/cc/2023/682"
 sources:
   - title: "Bundesgesetz über den Einsatz elektronischer Mittel zur Erfüllung von Behördenaufgaben (EMBAG)"
     url: "https://www.fedlex.admin.ch/eli/cc/2023/682/de"

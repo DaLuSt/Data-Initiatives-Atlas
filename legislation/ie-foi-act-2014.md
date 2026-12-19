@@ -36,6 +36,8 @@ related_entities:
   - IE-PSI-REGULATIONS-2021
 relationships: []
 
+identifiers:
+  eli: "https://www.irishstatutebook.ie/eli/2014/act/30/enacted/en/html"
 sources:
   - title: "Freedom of Information Act 2014 (No. 30 of 2014), as enacted"
     url: "https://www.irishstatutebook.ie/eli/2014/act/30/enacted/en/html"

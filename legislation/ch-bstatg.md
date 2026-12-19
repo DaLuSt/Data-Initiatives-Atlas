@@ -41,6 +41,8 @@ relationships:
     valid_from: 1993-08-01
     valid_until: null
 
+identifiers:
+  eli: "https://fedlex.data.admin.ch/eli/cc/1993/2080_2080_2080"
 sources:
   - title: "Federal Statistics Act (SR 431.01), English consolidation, status as of 1 January 2024"
     url: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2080_2080_2080/20240101/en/html/fedlex-data-admin-ch-eli-cc-1993-2080_2080_2080-20240101-en-html-3.html"

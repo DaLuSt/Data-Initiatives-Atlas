@@ -37,6 +37,8 @@ relationships:
     valid_from: null
     valid_until: null
 
+identifiers:
+  eli: "https://www.irishstatutebook.ie/eli/1993/act/21/enacted/en/html"
 sources:
   - title: "Statistics Act, 1993 (No. 21 of 1993), as enacted"
     url: "https://www.irishstatutebook.ie/eli/1993/act/21/enacted/en/html"

@@ -53,6 +53,8 @@ relationships:
     valid_from: 2018-12-07
     valid_until: null
 
+identifiers:
+  eli: "https://www.boe.es/eli/es/lo/2018/12/05/3"
 sources:
   - title: "BOE-A-2018-16673 Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales"
     url: "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673"

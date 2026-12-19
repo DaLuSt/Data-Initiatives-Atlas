@@ -39,6 +39,8 @@ relationships:
     valid_from: 2014-01-01
     valid_until: null
 
+identifiers:
+  eli: "https://www.retsinformation.dk/eli/lta/2013/606"
 sources:
   - title: "Lov om offentlighed i forvaltningen (lov nr. 606 af 12. juni 2013), XML"
     url: "https://www.retsinformation.dk/eli/lta/2013/606/xml"

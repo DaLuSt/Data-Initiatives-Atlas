@@ -51,6 +51,8 @@ relationships:
     valid_from: 2018-05-25
     valid_until: null
 
+identifiers:
+  eli: "https://www.irishstatutebook.ie/eli/2018/act/7/enacted/en/html"
 sources:
   - title: "S.I. No. 174/2018 — Data Protection Act 2018 (Commencement) Order 2018"
     url: "https://www.irishstatutebook.ie/eli/2018/si/174/made/en/print"

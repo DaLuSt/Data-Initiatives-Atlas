@@ -51,6 +51,8 @@ relationships:
     valid_from: 2018-08-20
     valid_until: null
 
+identifiers:
+  eli: "https://data.legilux.public.lu/eli/etat/leg/loi/2018/08/01/a686/jo"
 sources:
   - title: "Droit luxembourgeois — CNPD"
     url: "https://cnpd.public.lu/fr/legislation/droit-lux.html"

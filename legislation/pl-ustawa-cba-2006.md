@@ -37,6 +37,8 @@ related_entities:
   - PL-CBA
 relationships: []
 
+identifiers:
+  eli: "https://eli.gov.pl/eli/DU/2006/708/ogl"
 sources:
   - title: "Dz.U. 2006 nr 104 poz. 708 — Sejm ELI record and published text"
     url: "https://api.sejm.gov.pl/eli/acts/DU/2006/708"

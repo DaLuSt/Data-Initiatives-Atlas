@@ -72,6 +72,8 @@ relationships:
     valid_from: 2026-05-10
     valid_until: null
 
+identifiers:
+  eli: "https://data.legilux.public.lu/eli/etat/leg/loi/2026/05/05/a225/jo"
 sources:
   - title: "Cybersécurité: l'ILR présente la nouvelle loi NIS 2"
     url: "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/07-juillet/06-cybersecurite-nis-2.html"

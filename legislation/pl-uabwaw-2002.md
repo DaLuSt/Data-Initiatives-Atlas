@@ -45,6 +45,8 @@ relationships:
     valid_from: null
     valid_until: null
 
+identifiers:
+  eli: "https://eli.gov.pl/eli/DU/2002/676/ogl"
 sources:
   - title: "Dz.U. 2002 nr 74 poz. 676 — Sejm ELI record and published text"
     url: "https://api.sejm.gov.pl/eli/acts/DU/2002/676"

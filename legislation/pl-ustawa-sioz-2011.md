@@ -45,6 +45,8 @@ relationships:
     valid_from: 2012-01-01
     valid_until: null
 
+identifiers:
+  eli: "https://eli.gov.pl/eli/DU/2011/657/ogl"
 sources:
   - title: "Ustawa z dnia 28 kwietnia 2011 r. o systemie informacji w ochronie zdrowia — ELI record DU/2011/657"
     url: "https://api.sejm.gov.pl/eli/acts/DU/2011/657"
