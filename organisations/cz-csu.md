@@ -22,7 +22,7 @@ verification: primary-source
 organisation_role: executive
 start_date: null
 end_date: null
-last_verified: "2026-08-21"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -44,18 +44,20 @@ sources:
   - title: "Český statistický úřad"
     url: "https://www.czso.cz/"
     publisher: "Český statistický úřad (ČSÚ)"
-    accessed: "2026-08-21"
+    accessed: "2026-12-19"
   - title: "European Statistical System (ESS)"
     url: "https://ec.europa.eu/eurostat/web/european-statistical-system"
     publisher: "Eurostat / European Commission"
-    accessed: "2026-08-21"
+    accessed: "2026-12-19"
   - title: "Czech Statistical Office"
     url: "https://en.wikipedia.org/wiki/Czech_Statistical_Office"
     publisher: "Wikipedia"
-    accessed: "2026-08-21"
+    accessed: "2026-12-19"
 ---
 
 # Český statistický úřad
+
+> **Re-checked 2026-12-19** (roadmap #1096): sources read again — czso.cz (Český statistický úřad), Eurostat's European Statistical System page and the Wikipedia article; the entity still matches them.
 
 > **Verified 2026-08-21.** Every cited source was read and confirmed to
 > support what this entity says. `verification: primary-source`. ⚠
