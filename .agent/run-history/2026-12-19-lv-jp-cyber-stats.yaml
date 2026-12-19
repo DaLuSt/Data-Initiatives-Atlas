@@ -2,5 +2,5 @@ date: "2026-12-19"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   Added Latvia's National Cybersecurity Law with its National Cybersecurity Centre, and Japan's Statistics Act and Basic Act on Cybersecurity with the bodies they set up; session notes.
-prs: []
-outcome: in-progress
+prs: [1170]
+outcome: merged
