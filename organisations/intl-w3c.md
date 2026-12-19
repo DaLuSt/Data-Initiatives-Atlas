@@ -20,7 +20,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-08-28"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -42,14 +42,16 @@ sources:
   - title: "Data Catalog Vocabulary (DCAT) - Version 3"
     url: "https://www.w3.org/TR/vocab-dcat-3/"
     publisher: "World Wide Web Consortium (W3C)"
-    accessed: "2026-08-28"
+    accessed: "2026-12-19"
   - title: "Data Catalog Vocabulary (DCAT) - Version 3 is a W3C Recommendation"
     url: "https://www.w3.org/news/2024/data-catalog-vocabulary-dcat-version-3-is-a-w3c-recommendation/"
     publisher: "World Wide Web Consortium (W3C)"
-    accessed: "2026-08-28"
+    accessed: "2026-12-19"
 ---
 
 # W3C (World Wide Web Consortium)
+
+> **Re-checked 2026-12-19** (roadmap #1096): all 2 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Verified 2026-08-28.** Both cited pages were read directly, confirming
 > the DCAT 3 Recommendation and its publication date in W3C's own words.

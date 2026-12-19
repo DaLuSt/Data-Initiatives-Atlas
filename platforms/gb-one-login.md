@@ -27,7 +27,7 @@ coverage: medium
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-08-22"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -54,22 +54,24 @@ sources:
   - title: "GOV.UK One Login — technical documentation"
     url: "https://docs.sign-in.service.gov.uk/"
     publisher: "Government Digital Service (UK)"
-    accessed: "2026-08-22"
+    accessed: "2026-12-19"
   - title: "GOV.UK One Login for HMRC: how we made it happen and what comes next"
     url: "https://gds.blog.gov.uk/2026/04/28/gov-uk-one-login-for-hmrc-how-we-made-it-happen-and-what-comes-next/"
     publisher: "Government Digital Service (UK)"
-    accessed: "2026-08-22"
+    accessed: "2026-12-19"
   - title: "A single sign-on and digital identity solution for government"
     url: "https://gds.blog.gov.uk/2021/07/13/a-single-sign-on-and-digital-identity-solution-for-government"
     publisher: "Government Digital Service (UK)"
-    accessed: "2026-08-22"
+    accessed: "2026-12-19"
   - title: "UK government ID: the digital ID scheme and the wallet"
     url: "https://oneid.uk/news-and-events/uk-government-id-the-digital-id-scheme-and-the-wallet"
     publisher: "OneID"
-    accessed: "2026-08-22"
+    accessed: "2026-12-19"
 ---
 
 # GOV.UK One Login
+
+> **Re-checked 2026-12-19** (roadmap #1096): all 4 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Verified 2026-08-22.** oneid.uk, gds.blog.gov.uk's 2021 launch post and
 > its 2026 HMRC post were read directly and confirmed the claims below,

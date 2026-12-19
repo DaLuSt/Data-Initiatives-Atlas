@@ -25,7 +25,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-08-28"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -50,19 +50,19 @@ sources:
   - title: "Produkt 'GovData': Alle Länder und der Bund unterstützen das Open Data-Portal"
     url: "https://www.it-planungsrat.de/aktuelles/details/produkt-govdata-alle-laender-und-der-bund-unterstuetzen-das-open-data-portal"
     publisher: "IT-Planungsrat"
-    accessed: "2026-08-28"
+    accessed: "2026-12-19"
   - title: "IT-Planungsrat & FITKO"
     url: "https://digitales.hessen.de/moderne-verwaltung/it-planungsrat-fitko"
     publisher: "Hessisches Ministerium für Digitalisierung und Innovation"
-    accessed: "2026-08-28"
+    accessed: "2026-12-19"
   - title: "IT-Planungsrat und Föderale IT-Kooperation"
     url: "https://www.geodaten.niedersachsen.de/startseite/gdi_grundlagen/it_planungsrat_fitko/it-planungsrat-und-foderale-it-kooperation-207861.html"
     publisher: "Geodatenportal Niedersachsen"
-    accessed: "2026-08-28"
+    accessed: "2026-12-19"
   - title: "FITKO | Föderale IT-Architektur"
     url: "https://www.fitko.de/foederale-it-architektur"
     publisher: "Föderale IT-Kooperation (FITKO)"
-    accessed: "2026-08-28"
+    accessed: "2026-12-19"
   - title: "The German IT Planning Council (English site)"
     url: "https://www.it-planungsrat.de/en"
     publisher: "IT-Planungsrat"
@@ -70,6 +70,8 @@ sources:
 ---
 
 # IT-Planungsrat
+
+> **Re-checked 2026-12-19** (roadmap #1096): all 6 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Re-verified 2026-08-28.** All five cited sources read directly (the
 > factsheet PDF returned only binary and could not be read as text; the

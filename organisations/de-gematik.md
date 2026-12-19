@@ -22,7 +22,7 @@ coverage: medium
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-08-22"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -47,18 +47,20 @@ sources:
   - title: "Telematikinfrastruktur: Plattform für Gesundheitsanwendungen"
     url: "https://www.gematik.de/telematikinfrastruktur"
     publisher: "gematik GmbH"
-    accessed: "2026-08-22"
+    accessed: "2026-12-19"
   - title: "Telematikinfrastruktur"
     url: "https://www.bundesaerztekammer.de/themen/aerzte/digitalisierung/digitale-anwendungen/telematikinfrastruktur"
     publisher: "Bundesärztekammer"
-    accessed: "2026-08-22"
+    accessed: "2026-12-19"
   - title: "Digitalisierung im Gesundheitswesen"
     url: "https://www.bundesregierung.de/breg-de/aktuelles/digitalisierung-im-gesundheitswesen-2447110"
     publisher: "Die Bundesregierung"
-    accessed: "2026-08-22"
+    accessed: "2026-12-19"
 ---
 
 # gematik
+
+> **Re-checked 2026-12-19** (roadmap #1096): all 3 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Verified 2026-08-22.** Egress to gematik.de and bundesaerztekammer.de is
 > no longer blocked in this environment; both pages were read directly.

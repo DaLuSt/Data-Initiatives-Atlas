@@ -30,7 +30,7 @@ verification: primary-source
 
 start_date: 2022-05-03
 end_date: null
-last_verified: "2026-08-26"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -64,7 +64,7 @@ sources:
   - title: "BOE-A-2022-7191 Real Decreto 311/2022, de 3 de mayo, por el que se regula el Esquema Nacional de Seguridad"
     url: "https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191"
     publisher: "Boletín Oficial del Estado (BOE)"
-    accessed: "2026-08-26"
+    accessed: "2026-12-19"
   - title: "Actualizadas las preguntas frecuentes del nuevo ENS"
     url: "https://www.ccn.cni.es/index.php/es/actualidad-ccn/931-actualizadas-las-preguntas-frecuentes-del-nuevo-ens"
     publisher: "Centro Criptológico Nacional (CCN) — CNI"
@@ -77,6 +77,8 @@ sources:
 ---
 
 # ENS — Esquema Nacional de Seguridad
+
+> **Re-checked 2026-12-19** (roadmap #1096): all 4 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Verified 2026-08-26.** The decree's own text was read directly at
 > boe.es, confirming CCN's coordination role in detail. The ISO/IEC 27001

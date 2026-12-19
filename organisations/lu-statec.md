@@ -22,7 +22,7 @@ organisation_role: executive
 
 start_date: null
 end_date: null
-last_verified: "2026-08-25"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -52,18 +52,20 @@ sources:
   - title: "STATEC — Institut national de la statistique et des études économiques"
     url: "https://statistiques.public.lu/"
     publisher: "STATEC"
-    accessed: "2026-08-25"
+    accessed: "2026-12-19"
   - title: "A propos du site — STATEC"
     url: "https://statistiques.public.lu/fr/support/a-propos.html"
     publisher: "STATEC"
-    accessed: "2026-08-25"
+    accessed: "2026-12-19"
   - title: "European Statistical System (ESS)"
     url: "https://ec.europa.eu/eurostat/web/european-statistical-system"
     publisher: "Eurostat / European Commission"
-    accessed: "2026-08-25"
+    accessed: "2026-12-19"
 ---
 
 # Institut national de la statistique et des études économiques (Luxembourg)
+
+> **Re-checked 2026-12-19** (roadmap #1096): all 3 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Verified 2026-08-25.** Both pages were read directly and confirm
 > STATEC's identity and its role as editor of Luxembourg's statistics
