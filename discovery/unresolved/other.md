@@ -623,6 +623,8 @@ Roadmap #1088. Seven of the 13 authorities were linked on 2026-12-13 (#1122, #11
 Measured 2026-12-19 with `tools/reverify_quotes.py` over the 445 entities last verified in August or September 2026
 (country anchors included, domain nodes exempt); 94 were re-dated the same day (#1176–#1183). What is left falls in three groups.
 
+(Later the same evening, #1187: 12 of group A whose only unfound phrases are the Atlas's own notes were re-dated: AT-ID-AUSTRIA, BG-ZDOI, EU-INSIEME, EU-TOURISM-TRANSITION-PATHWAY, FR-CNIS, LV-IAL, NL-BELASTINGDIENST, NO-ETTERRETNINGSTJENESTELOVEN, NO-SIKKERHETSLOVEN, PT-DADOS-GOV, PT-GOV-PT, PT-LEI-43-2004.)
+
 **A. Every source read, but a quoted passage not found (89).** Most are not changed pages: the "quote" is the Atlas's
 own wording in quote marks (a gap note, another entity's text), or an early paraphrase written as a quotation (for example
 UN-WHO's 'The WHO is the United Nations agency dedicated to advancing global health', not on who.int/about). Each needs a

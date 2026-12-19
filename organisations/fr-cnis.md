@@ -31,7 +31,7 @@ organisation_role: consultative
 
 start_date: null
 end_date: null
-last_verified: "2026-09-26"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -61,14 +61,16 @@ sources:
   - title: "Le Cnis"
     url: "https://www.cnis.fr/"
     publisher: "Conseil national de l'information statistique"
-    accessed: "2026-09-26"
+    accessed: "2026-12-19"
   - title: "Le Conseil national de l'information statistique (Cnis)"
     url: "https://www.insee.fr/fr/information/2108287"
     publisher: "INSEE"
-    accessed: "2026-09-26"
+    accessed: "2026-12-19"
 ---
 
 # Conseil national de l'information statistique (Cnis)
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 2 cited sources opened again; every passage quoted from them was found again, unchanged. The phrases it does not find there are the Atlas's own earlier notes (a gap this entity closed, or another entity's wording), not source text.
 
 > **Created 2026-09-26**, closing a gap [[FR-INDICATEURS-ODD]]'s own
 > file had flagged (graph completion, not a numbered

@@ -29,7 +29,7 @@ verification: primary-source
 
 start_date: 2019-01-01
 end_date: null
-last_verified: "2026-09-17"
+last_verified: "2026-12-19"
 previous_version: NO-FOREBYGGENDE-SIKKERHETSTJENESTE-1998
 successor: null
 
@@ -60,11 +60,11 @@ sources:
   - title: "Lov om nasjonal sikkerhet (sikkerhetsloven) — LOV-2018-06-01-24"
     url: "https://lovdata.no/dokument/NL/lov/2018-06-01-24"
     publisher: "Lovdata"
-    accessed: "2026-09-12"
+    accessed: "2026-12-19"
   - title: "Lov om forebyggende sikkerhetstjeneste (sikkerhetsloven) — LOV-1998-03-20-10"
     url: "https://lovdata.no/lov/1998-03-20-10"
     publisher: "Lovdata"
-    accessed: "2026-09-17"
+    accessed: "2026-12-19"
   - title: "Act relating to national security (unofficial English translation)"
     url: "https://lovdata.no/dokument/NLE/lov/2018-06-01-24"
     publisher: "Lovdata"
@@ -72,6 +72,8 @@ sources:
 ---
 
 # Lov om nasjonal sikkerhet (sikkerhetsloven)
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 3 cited sources opened again; every passage quoted from them was found again, unchanged. The phrases it does not find there are the Atlas's own earlier notes (a gap this entity closed, or another entity's wording), not source text.
 
 > **Created 2026-09-12**, closing `discovery/unresolved.md` row #111:
 > [[NO-NSM]]'s own statutory basis was named and dated in its file's body

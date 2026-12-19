@@ -27,7 +27,7 @@ verification: primary-source
 
 start_date: 2022-02-04
 end_date: null
-last_verified: "2026-09-26"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -56,14 +56,16 @@ sources:
   - title: "Transition pathway for EU tourism"
     url: "https://transport.ec.europa.eu/tourism/transition-eu-tourism_en"
     publisher: "European Commission — Mobility and Transport"
-    accessed: "2026-09-26"
+    accessed: "2026-12-19"
   - title: "Transition pathway for tourism published today"
     url: "https://single-market-economy.ec.europa.eu/news/transition-pathway-tourism-published-today-2022-02-04_en"
     publisher: "European Commission — Internal Market, Industry, Entrepreneurship and SMEs"
-    accessed: "2026-09-26"
+    accessed: "2026-12-19"
 ---
 
 # Transition Pathway for Tourism
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 2 cited sources opened again; every passage quoted from them was found again, unchanged. The phrases it does not find there are the Atlas's own earlier notes (a gap this entity closed, or another entity's wording), not source text.
 
 > **Created 2026-09-26**, closing a gap [[EU-TOURISM-DATA-SPACE]]'s own
 > "Not modelled" section had flagged (graph completion, not a numbered

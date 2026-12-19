@@ -22,7 +22,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-04"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -60,22 +60,24 @@ sources:
   - title: "ID Austria - BRZ"
     url: "https://www.brz.gv.at/was-wir-tun/services-produkte/id-austria.html"
     publisher: "Bundesrechenzentrum (BRZ)"
-    accessed: "2026-08-26"
+    accessed: "2026-12-19"
   - title: "Startseite - oesterreich.gv.at"
     url: "https://www.oesterreich.gv.at/"
     publisher: "Bundeskanzleramt Österreich"
-    accessed: "2026-08-26"
+    accessed: "2026-12-19"
   - title: "Impressum - oesterreich.gv.at"
     url: "https://www.oesterreich.gv.at/de/ueber-oesterreichgvat/impressum"
     publisher: "Bundeskanzleramt Österreich"
-    accessed: "2026-08-26"
+    accessed: "2026-12-19"
   - title: "E-Government-Gesetz - Bundesrecht konsolidiert"
     url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003230"
     publisher: "Rechtsinformationssystem des Bundes (RIS)"
-    accessed: "2026-09-04"
+    accessed: "2026-12-19"
 ---
 
 # ID Austria
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 4 cited sources opened again; every passage quoted from them was found again, unchanged. The phrases it does not find there are the Atlas's own earlier notes (a gap this entity closed, or another entity's wording), not source text.
 
 > **Verified 2026-08-26; legal basis closed 2026-09-04.** All three
 > originally cited pages were read directly; BRZ's own page and
