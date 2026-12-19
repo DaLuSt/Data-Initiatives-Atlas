@@ -8,6 +8,14 @@ description: null
 next_step: null
 
 notes: >
+  Session of 2026-12-19 (owner: "continue for 2 hours"): #1113 closed (atlas:domains SKOS scheme with EuroVoc
+  matches checked in the Publications Office SPARQL endpoint, DOMAIN_MATCHES in tools/build_vocab.py; DCAT and PROV-O
+  decided against, metadata/relationship-types.md §2.9). #1112: national ELIs for 42 laws (BE, DK, IE, LU, MT, PL,
+  ES, CH); BOE pages give an ELI permalink (drop the /con suffix for the act). #1095: GE, UA (with UA-OMBUDSMAN) and MU
+  (with MU-DPO). #1093: UA, MT (MT-IDPC applies-to it), SK. #1094: GR (ELSTAT publishes Law 3832/2010 in English).
+  Readable today: matsne.gov.ge (English), zakon.rada.gov.ua (use --compressed and /print), regulators' PDFs
+  (dataprotection.govmu.org). Not readable: njt.hu and legislatie.just.ro (disconnect, also on a runner),
+  adilet.zan.kz (certificate fails on a runner), almeezan.qa and cdp.sn (script-built), Ghana's regulator (404).
   Evening of 2026-12-14 (owner: "continue for 1 hour"): #1094 gained MT-CAP-422 with MT-NSO (legislation.mt serves
   each chapter as PDF at /eli/cap/<n>/eng/pdf), SK-ZAKON-540-2001 with SK-SUSR (Slov-Lex's static version,
   static.slov-lex.sk/static/SK/ZZ/<year>/<number>/, is readable where the main portal is script-built), and
