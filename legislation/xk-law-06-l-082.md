@@ -1,0 +1,67 @@
+---
+id: XK-LAW-06-L-082
+type: act
+name: "Ligji Nr. 06/L-082 për Mbrojtjen e të Dhënave Personale"
+name_en: "Law No. 06/L-082 on Protection of Personal Data (Kosovo)"
+alternative_names:
+  - "Law No. 06/L-082 on Protection of Personal Data (Kosovo)"
+  - "Ligji Nr. 06/L-082"
+description: >
+  Kosovo's data protection law (No. 06/L-082), adopted by the Assembly on 30 January
+  2019 and published in the Official Gazette No. 6 of 25 February 2019. It sets out
+  rights, responsibilities, principles and sanctions on personal data protection and
+  privacy, states that it is in line with the GDPR, makes the Agjencia për Informim dhe
+  Privatësi the independent supervisory authority for data protection and access to
+  public documents, and repeals Law No. 03/L-172.
+
+level: national
+country: "XK"
+region: null
+
+status: active
+confidence: high
+coverage: low
+verification: primary-source
+start_date: null
+end_date: null
+last_verified: "2026-12-19"
+previous_version: null
+successor: null
+
+domains:
+  - DOMAIN-GOVERNMENT
+organisations:
+  - XK-AIP
+relationships:
+  - type: applies-in
+    target: XK
+    source: fact
+    evidence: "Read 2026-12-19 in the Official Gazette (gzk.rks-gov.net, ActID 18616): 'GAZETA ZYRTARE E REPUBLIKËS SË KOSOVËS / Nr. 6 / 25 SHKURT 2019'; 'Kuvendi i Republikës së Kosovës ... Miraton: LIGJ PËR MBROJTJEN E TË DHËNAVE PERSONALE'; 'Ligji Nr. 06/L-082 30 janar 2019 Shpallur me dekretin Nr. DL-59-2019, datë 14.02.2019'; Article 111, the law enters into force fifteen days after publication in the Official Gazette. Scope anchor under metadata/relationship-types.md §2.3."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: aligned-with
+    target: EU-GDPR
+    source: fact
+    evidence: "Law No. 06/L-082, Article 1(2), read 2026-12-19 in the Official Gazette: 'Ky ligj është në përputhje me Rregulloren (BE) 2016/679 të Parlamentit Evropian dhe të Këshillit të datës, 27 prill 2016 ... (Rregullorja për mbrojtjen e të dhënave të përgjithshme)' (this law is in line with Regulation (EU) 2016/679). Kosovo is not an EU Member State, so the GDPR does not apply there; the law aligns with it."
+    confidence: high
+    valid_from: null
+    valid_until: null
+
+sources:
+  - title: "Ligji Nr. 06/L-082 për Mbrojtjen e të Dhënave Personale (Gazeta Zyrtare e Republikës së Kosovës, Nr. 6/2019)"
+    url: "https://gzk.rks-gov.net/ActDocumentDetail.aspx?ActID=18616"
+    publisher: "Zyra e Kryeministrit, Gazeta Zyrtare e Republikës së Kosovës"
+    accessed: "2026-12-19"
+---
+
+# Ligji Nr. 06/L-082 për Mbrojtjen e të Dhënave Personale
+
+> **Read 2026-12-19** in the Official Gazette of the Republic of Kosovo (Albanian text): the heading, Article 1, the definitions (point 1.26), Article 57, Articles 105, 110 and 111 and the promulgation line. Later amendments, if any, were not checked.
+
+## Notes
+
+- **Dates:** adopted 30 January 2019; promulgated by decree DL-59-2019 of 14 February 2019; published in Official Gazette No. 6 of 25 February 2019. Article 111: 'Ky ligj hyn në fuqi pesëmbëdhjetë (15) ditë pas publikimit'. The resulting date is not stated in the text, so `start_date` is empty.
+- **GDPR (Article 1(2)):** the law states it is in line with Regulation (EU) 2016/679; fines in Article 105 follow the GDPR's turnover-based model (2% to 4% of annual turnover).
+- **Authority (Article 57):** the Agjencia për Informim dhe Privatësi ([[XK-AIP]]) is an independent authority answering to the Assembly of Kosovo.
+- **Repeal (Article 110):** Law No. 03/L-172 on Protection of Personal Data, which the Atlas does not hold; the staff of the former State Agency for the Protection of Personal Data transfer to the new Agency.

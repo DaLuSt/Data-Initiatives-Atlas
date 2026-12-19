@@ -13,4 +13,5 @@ Anchor entity: [[OM]]
 
 ## Legislation
 
+- [[OM-PDPL-2022]] — Personal Data Protection Law (Royal Decree 6/2022), amended by Royal Decree 68/2026 _(added 2026-12-19)_
 - [[OM-TELECOM-LAW-2002]]
