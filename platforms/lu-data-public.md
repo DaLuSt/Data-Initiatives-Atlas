@@ -20,7 +20,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-06"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -43,18 +43,20 @@ sources:
   - title: "data.public.lu — Portail Open Data"
     url: "https://data.public.lu/"
     publisher: "Le gouvernement du Grand-Duché de Luxembourg"
-    accessed: "2026-08-25"
+    accessed: "2026-12-19"
   - title: "Centre des technologies de l'information de l'État — Portail Open Data"
     url: "https://data.public.lu/en/organizations/centre-des-technologies-de-linformation-de-letat/"
     publisher: "data.public.lu"
-    accessed: "2026-08-25"
+    accessed: "2026-12-19"
   - title: "Governance of the Open data project"
     url: "https://data.public.lu/en/pages/governance/"
     publisher: "data.public.lu"
-    accessed: "2026-09-06"
+    accessed: "2026-12-19"
 ---
 
 # data.public.lu
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 3 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Verified 2026-08-25, custodian question answered 2026-09-06.** The
 > portal's own "Governance" page, read directly, names the actual

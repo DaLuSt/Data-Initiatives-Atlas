@@ -29,7 +29,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-26"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -60,14 +60,16 @@ sources:
   - title: "Europeana Data Model"
     url: "https://europeana.atlassian.net/wiki/spaces/EF/pages/2916974597/Europeana+Data+Model"
     publisher: "Europeana Foundation — Europeana Knowledge Base"
-    accessed: "2026-09-26"
+    accessed: "2026-12-19"
   - title: "Europeana Data Model (EDM)"
     url: "https://msi.dublincore.org/standards/europeana-data-model/"
     publisher: "Dublin Core Metadata Initiative — Metadata Standards Index"
-    accessed: "2026-09-26"
+    accessed: "2026-12-19"
 ---
 
 # Europeana Data Model (EDM)
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 2 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Created 2026-09-26**, closing a gap [[EU-CULTURAL-HERITAGE-DATA-SPACE]]'s
 > own file had flagged (graph completion, not a numbered

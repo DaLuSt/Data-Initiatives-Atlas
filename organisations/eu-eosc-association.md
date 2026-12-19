@@ -24,7 +24,7 @@ verification: primary-source
 
 start_date: 2020-07-29
 end_date: null
-last_verified: "2026-09-05"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -46,7 +46,7 @@ sources:
   - title: "The EOSC Association"
     url: "https://eosc.eu/eosc-association/"
     publisher: "EOSC Association"
-    accessed: "2026-09-05"
+    accessed: "2026-12-19"
   - title: "The European Open Science Cloud (about page)"
     url: "https://eosc.eu/eosc-about"
     publisher: "EOSC Association"
@@ -54,6 +54,8 @@ sources:
 ---
 
 # EOSC Association
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 2 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Created 2026-09-05**, closing the gap [[EU-EOSC]] itself had flagged:
 > "The EOSC Association, which is a distinct legal body from the

@@ -24,7 +24,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-05"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -54,10 +54,12 @@ sources:
   - title: "United Nations Development Programme (UNDP)"
     url: "https://sdgs.un.org/un-system-sdg-implementation/united-nations-development-programme-undp-24528"
     publisher: "United Nations (Department of Economic and Social Affairs — SDGs)"
-    accessed: "2026-09-05"
+    accessed: "2026-12-19"
 ---
 
 # United Nations Development Programme (UNDP)
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 1 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Added 2026-09-05, `verification: primary-source` from creation.**
 > `discovery/candidates.md` had named "UN DESA, UNDP, WHO" together as

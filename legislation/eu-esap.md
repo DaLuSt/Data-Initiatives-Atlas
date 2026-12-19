@@ -28,7 +28,7 @@ verification: primary-source
 
 start_date: 2024-01-09
 end_date: null
-last_verified: "2026-09-18"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -50,14 +50,16 @@ sources:
   - title: "European single access point — summary"
     url: "https://eur-lex.europa.eu/EN/legal-content/summary/european-single-access-point.html"
     publisher: "EUR-Lex (Publications Office of the European Union)"
-    accessed: "2026-09-18"
+    accessed: "2026-12-19"
   - title: "Strategy on supervisory data in EU financial services (2020 Digital Finance Strategy, COM(2020) 591)"
     url: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A52020DC0591"
     publisher: "EUR-Lex (Publications Office of the European Union)"
-    accessed: "2026-09-18"
+    accessed: "2026-12-19"
 ---
 
 # European single access point (ESAP)
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 2 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Created 2026-09-18**, closing two-thirds of `discovery/unresolved.md`
 > row #122: [[EU-FINANCIAL-DATA-SPACE]]'s own entity named FIDA as "one

@@ -28,7 +28,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-26"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -59,10 +59,12 @@ sources:
   - title: "Peppol BIS Billing 3.0"
     url: "https://docs.peppol.eu/poacc/billing/3.0/bis/"
     publisher: "OpenPeppol"
-    accessed: "2026-09-26"
+    accessed: "2026-12-19"
 ---
 
 # Peppol BIS Billing 3.0
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 1 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Created 2026-09-26**, closing the Peppol BIS half of
 > `discovery/unresolved.md` row #49's residual clause. Sourced from

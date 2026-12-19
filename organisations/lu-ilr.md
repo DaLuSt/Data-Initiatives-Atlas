@@ -28,7 +28,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-25"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -62,22 +62,24 @@ sources:
   - title: "What is the ILR"
     url: "https://www.myilr.lu/en/what-is-the-ilr/"
     publisher: "Institut Luxembourgeois de Régulation (ILR)"
-    accessed: "2026-09-06"
+    accessed: "2026-12-19"
   - title: "NIS 2"
     url: "https://www.ilr.lu/en/sectors/niss/nis-2/"
     publisher: "Institut Luxembourgeois de Régulation (ILR)"
-    accessed: "2026-09-06"
+    accessed: "2026-12-19"
   - title: "Frequently asked questions about NIS2 (FAQ)"
     url: "https://www.ilr.lu/en/sectors/niss/nis-2/frequently-asked-questions-about-nis2-faq/"
     publisher: "Institut Luxembourgeois de Régulation (ILR)"
-    accessed: "2026-09-05"
+    accessed: "2026-12-19"
   - title: "Cybersécurité: l'ILR présente la nouvelle loi NIS 2"
     url: "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/07-juillet/06-cybersecurite-nis-2.html"
     publisher: "Le gouvernement du Grand-Duché de Luxembourg"
-    accessed: "2026-09-06"
+    accessed: "2026-12-19"
 ---
 
 # Institut Luxembourgeois de Régulation
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 4 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Created 2026-09-06**, closing a gap flagged on [[LU-CTIE]] the
 > previous day: Luxembourg's NIS2 competent authority was named there but

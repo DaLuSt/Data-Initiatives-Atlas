@@ -33,7 +33,7 @@ organisation_role: regulatory
 
 start_date: null
 end_date: 2017-01-01
-last_verified: "2026-09-30"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -56,14 +56,16 @@ sources:
   - title: "Kamerstuk 34248, nr. 3 — Herpositionering zelfstandige bestuursorganen CBS"
     url: "https://zoek.officielebekendmakingen.nl/kst-34248-3.html"
     publisher: "Overheid.nl — Officiële bekendmakingen"
-    accessed: "2026-09-04"
+    accessed: "2026-12-19"
   - title: "Raad van advies"
     url: "https://www.cbs.nl/nl-nl/over-ons/organisatie/raad-van-advies"
     publisher: "Centraal Bureau voor de Statistiek (CBS)"
-    accessed: "2026-09-04"
+    accessed: "2026-12-19"
 ---
 
 # Centrale Commissie voor de Statistiek (CCS)
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 2 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Added 2026-09-04, `verification: primary-source` from creation.**
 > `discovery/research-queue.md` had flagged the CCS as [[NL-CBS]]'s

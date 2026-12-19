@@ -26,7 +26,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-26"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -59,17 +59,19 @@ sources:
   - title: "Centrum Cyberbezpieczeństwa NASK"
     url: "https://www.nask.pl/projekty/centrum-cyberbezpieczenstwa-nask"
     publisher: "NASK — Państwowy Instytut Badawczy"
-    accessed: "2026-08-26"
+    accessed: "2026-12-19"
   - title: "CSIRT NASK"
     url: "https://archiwum.nask.pl/pl/dzialalnosc/csirt-nask"
     publisher: "NASK — Państwowy Instytut Badawczy"
   - title: "O NASK — Kim jesteśmy"
     url: "https://archiwum.nask.pl/pl/o-nas/kim-jestesmy"
     publisher: "NASK — Państwowy Instytut Badawczy"
-    accessed: "2026-08-26"
+    accessed: "2026-12-19"
 ---
 
 # Naukowa i Akademicka Sieć Komputerowa (NASK)
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 3 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Verified 2026-08-26.** Two of three cited pages were read directly.
 > NASK's own page names its supervising ministry — a gap this entity

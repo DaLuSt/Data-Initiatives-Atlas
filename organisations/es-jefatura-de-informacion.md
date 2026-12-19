@@ -26,7 +26,7 @@ verification: primary-source
 
 start_date: 2013-03-15
 end_date: null
-last_verified: "2026-09-19"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -49,10 +49,12 @@ sources:
   - title: "Orden PRE/422/2013, de 15 de marzo, por la que se desarrolla la estructura orgánica de los Servicios Centrales de la Dirección General de la Guardia Civil"
     url: "https://www.boe.es/buscar/act.php?id=BOE-A-2013-2906"
     publisher: "Agencia Estatal Boletín Oficial del Estado (BOE)"
-    accessed: "2026-09-19"
+    accessed: "2026-12-19"
 ---
 
 # Jefatura de Información (Guardia Civil)
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 1 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Created 2026-09-19**, partially closing `discovery/unresolved.md` row
 > #193 (the National Police's and Guardia Civil's information services,

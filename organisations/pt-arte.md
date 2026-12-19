@@ -24,7 +24,7 @@ verification: primary-source
 
 start_date: 2025-08-22
 end_date: null
-last_verified: "2026-09-13"
+last_verified: "2026-12-19"
 previous_version: PT-AMA
 successor: null
 
@@ -52,18 +52,20 @@ sources:
   - title: "Agência para a Reforma Tecnológica do Estado, IP"
     url: "https://www.gov.pt/entidades/agencia-para-a-reforma-tecnologica-do-estado-ip"
     publisher: "Governo de Portugal"
-    accessed: "2026-08-26"
+    accessed: "2026-12-19"
   - title: "ARTE — Agência para a Reforma Tecnológica do Estado"
     url: "https://www.arte.gov.pt/"
     publisher: "Agência para a Reforma Tecnológica do Estado (ARTE)"
-    accessed: "2026-08-26"
+    accessed: "2026-12-19"
   - title: "AMA passa a chamar-se Agência para a Reforma Tecnológica do Estado"
     url: "https://eco.sapo.pt/2025/08/21/ama-passa-chamar-se-agencia-para-a-reforma-tecnologica-do-estado/"
     publisher: "ECO / Grupo Impresa"
-    accessed: "2026-08-26"
+    accessed: "2026-12-19"
 ---
 
 # Agência para a Reforma Tecnológica do Estado (ARTE)
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 3 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Verified 2026-08-26.** All three cited pages were read directly. This
 > is a newly created entity: [[PT-AMA]]'s own domain (`ama.gov.pt`) now

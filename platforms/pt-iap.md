@@ -26,7 +26,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-13"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -60,14 +60,16 @@ sources:
   - title: "Sobre a iAP"
     url: "https://www.iap.gov.pt/web/iap/sobre-a-iap"
     publisher: "iAP / Agência para a Reforma Tecnológica do Estado"
-    accessed: "2026-09-13"
+    accessed: "2026-12-19"
   - title: "iAP: a plataforma de interoperabilidade que liga a Administração Pública portuguesa"
     url: "https://digital.gov.pt/pt/noticias/iap-a-plataforma-de-interoperabilidade-que-liga-a-administracao-publica-portuguesa"
     publisher: "Digital.gov.pt"
-    accessed: "2026-09-13"
+    accessed: "2026-12-19"
 ---
 
 # Plataforma de Interoperabilidade da Administração Pública (iAP)
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 2 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Created 2026-09-13**, closing part of [[PT-AMA]]'s own flagged gap —
 > "the iAP, Portugal's public administration interoperability platform."

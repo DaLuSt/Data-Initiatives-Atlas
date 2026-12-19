@@ -23,7 +23,7 @@ verification: primary-source
 
 start_date: 2024-08-01
 end_date: null
-last_verified: "2026-09-25"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -237,21 +237,21 @@ sources:
   - title: "Article 113: Entry into Force and Application"
     url: "https://artificialintelligenceact.eu/article/113/"
     publisher: "EU Artificial Intelligence Act (artificialintelligenceact.eu)"
-    accessed: "2026-08-28"
+    accessed: "2026-12-19"
   - title: "The Act Texts"
     url: "https://artificialintelligenceact.eu/the-act/"
     publisher: "EU Artificial Intelligence Act (artificialintelligenceact.eu)"
   - title: "Artificial Intelligence Act"
     url: "https://en.wikipedia.org/wiki/Artificial_Intelligence_Act"
     publisher: "Wikipedia"
-    accessed: "2026-08-28"
+    accessed: "2026-12-19"
   - title: "Regulation (EU) 2026/1744 (Digital Omnibus on AI) — Official Journal"
     url: "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng"
     publisher: "EUR-Lex (Publications Office of the European Union)"
   - title: "Regulation (EU) 2024/1689 — Official Journal"
     url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
     publisher: "EUR-Lex (Publications Office of the European Union)"
-    accessed: "2026-09-05"
+    accessed: "2026-12-19"
   - title: "Regulation (EU) 2024/1689 of 13 June 2024 laying down harmonised rules on artificial intelligence (Official Journal L, 12.7.2024)"
     url: "https://publications.europa.eu/resource/celex/32024R1689"
     publisher: "Publications Office of the European Union (EUR-Lex / CELLAR)"
@@ -263,6 +263,8 @@ sources:
 ---
 
 # Artificial Intelligence Act (Regulation (EU) 2024/1689)
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 7 cited sources opened again; every passage this entity quotes from them was found again, unchanged. The quotes it does not find there come from sources read later and cited on other entities.
 
 > **Re-verified 2026-08-28.** Two of three original sources were read
 > directly, and a significant correction was made: the reported

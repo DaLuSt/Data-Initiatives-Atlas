@@ -30,7 +30,7 @@ verification: primary-source
 
 start_date: 1993-06-29
 end_date: null
-last_verified: "2026-09-20"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -55,14 +55,16 @@ sources:
   - title: "Presupuesto 2025 — Introducción"
     url: "https://www7.gipuzkoa.net/presupuestos/2025/Ppto2025/pdfs/3/IZFE/I1.pdf"
     publisher: "IZFE, S.A."
-    accessed: "2026-09-20"
+    accessed: "2026-12-19"
   - title: "Quiénes somos — IZFE"
     url: "https://www.izfe.eus/es/sobre-izfe/quienes-somos"
     publisher: "IZFE, S.A."
-    accessed: "2026-09-20"
+    accessed: "2026-12-19"
 ---
 
 # IZFE — Informatika Zerbitzuen Foru Elkartea
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 2 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Created 2026-09-20**, further narrowing `discovery/unresolved.md`
 > item #5 alongside [[ES-AOC]] and [[ES-EJIE]]. Sourced from IZFE's own

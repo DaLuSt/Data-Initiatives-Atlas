@@ -29,7 +29,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-19"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -52,14 +52,16 @@ sources:
   - title: "Real Decreto 734/2020, de 4 de agosto, por el que se desarrolla la estructura orgánica básica del Ministerio del Interior"
     url: "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2020-9138"
     publisher: "Agencia Estatal Boletín Oficial del Estado (BOE)"
-    accessed: "2026-09-19"
+    accessed: "2026-12-19"
   - title: "Orden INT/859/2023, de 21 de julio, por la que se desarrolla la estructura orgánica y funciones de los servicios centrales y territoriales de la Dirección General de la Policía"
     url: "https://www.boe.es/buscar/act.php?id=BOE-A-2023-17072"
     publisher: "Agencia Estatal Boletín Oficial del Estado (BOE)"
-    accessed: "2026-09-19"
+    accessed: "2026-12-19"
 ---
 
 # Comisaría General de Información (National Police)
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 2 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Created 2026-09-19**, partially closing `discovery/unresolved.md` row
 > #193 (the National Police's and Guardia Civil's information services,

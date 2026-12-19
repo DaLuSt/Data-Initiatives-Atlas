@@ -19,7 +19,7 @@ coverage: low
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-09-19"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -45,22 +45,24 @@ sources:
   - title: "ID-porten"
     url: "https://samarbeid.digdir.no/id-porten/id-porten/23"
     publisher: "Digitaliseringsdirektoratet (Digdir)"
-    accessed: "2026-08-22"
+    accessed: "2026-12-19"
   - title: "Kva er Digitaliseringsdirektoratet?"
     url: "https://www.digdir.no/digdir/kva-er-digitaliseringsdirektoratet/703"
     publisher: "Digitaliseringsdirektoratet (Digdir)"
-    accessed: "2026-08-22"
+    accessed: "2026-12-19"
   - title: "Kraftig vekst i bruk av digitale fellesløsningar"
     url: "https://www.digdir.no/digdir/kraftig-vekst-i-bruk-av-felleslosninger/1206"
     publisher: "Digitaliseringsdirektoratet (Digdir)"
-    accessed: "2026-08-22"
+    accessed: "2026-12-19"
   - title: "Overview of pre-notified and notified eID schemes under eIDAS"
     url: "https://ec.europa.eu/digital-building-blocks/sites/spaces/EIDCOMMUNITY/pages/48762251/Overview+of+pre-notified+and+notified+eID+schemes+under+eIDAS"
     publisher: "European Commission — eID User Community, Digital Building Blocks"
-    accessed: "2026-09-18"
+    accessed: "2026-12-19"
 ---
 
 # ID-porten
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 4 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Verified 2026-08-22.** All three cited pages were fetched; two were
 > read directly (`digdir.no`'s "Kva er Digitaliseringsdirektoratet?" and

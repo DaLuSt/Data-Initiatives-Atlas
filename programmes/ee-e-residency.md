@@ -22,7 +22,7 @@ verification: primary-source
 
 start_date: 2014-12-01
 end_date: null
-last_verified: "2026-09-13"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -51,14 +51,16 @@ sources:
   - title: "E-Residency of Estonia"
     url: "https://en.wikipedia.org/wiki/E-Residency_of_Estonia"
     publisher: "Wikipedia"
-    accessed: "2026-08-26"
+    accessed: "2026-12-19"
   - title: "case study — e-Estonia: digital society & open data"
     url: "https://urbact.eu/sites/default/files/2024-07/E-Estonia%20Case%20Study.pdf"
     publisher: "URBACT"
-    accessed: "2026-08-26"
+    accessed: "2026-12-19"
 ---
 
 # e-Residency of Estonia
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 3 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Updated 2026-09-13**: the Netherlands' [[NL-DIGID]] is now an Atlas
 > entity, closing the gap this entity's own comparison had flagged as

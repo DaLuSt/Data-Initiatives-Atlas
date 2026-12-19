@@ -25,7 +25,7 @@ verification: primary-source
 
 start_date: "2001-07-01"
 end_date: "2019-01-01"
-last_verified: "2026-09-17"
+last_verified: "2026-12-19"
 previous_version: null
 successor: NO-SIKKERHETSLOVEN
 
@@ -49,14 +49,16 @@ sources:
   - title: "Lov om forebyggende sikkerhetstjeneste (sikkerhetsloven) — LOV-1998-03-20-10"
     url: "https://lovdata.no/lov/1998-03-20-10"
     publisher: "Lovdata"
-    accessed: "2026-09-17"
+    accessed: "2026-12-19"
   - title: "Lov om forebyggende sikkerhetstjeneste (sikkerhetsloven) — Kapittel 3. Nasjonal sikkerhetsmyndighet"
     url: "https://lovdata.no/dokument/NLO/lov/1998-03-20-10/KAPITTEL_3"
     publisher: "Lovdata"
-    accessed: "2026-09-17"
+    accessed: "2026-12-19"
 ---
 
 # Lov om forebyggende sikkerhetstjeneste (sikkerhetsloven, 1998)
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 2 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Created 2026-09-17**, narrowing `discovery/unresolved.md` row #111
 > (previously closed on the successor act's own file, which named this

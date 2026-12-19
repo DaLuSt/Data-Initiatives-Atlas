@@ -25,7 +25,7 @@ coverage: medium
 verification: primary-source
 start_date: 2022-01-01
 end_date: null
-last_verified: "2026-09-13"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -49,15 +49,15 @@ sources:
   - title: "Digitale Verwaltung Schweiz"
     url: "https://www.digitale-verwaltung-schweiz.ch/"
     publisher: "Digitale Verwaltung Schweiz (DVS)"
-    accessed: "2026-08-22"
+    accessed: "2026-12-19"
   - title: "#16 EMBAG: Ein Enabling-Gesetz der Digitalisierung"
     url: "https://www.digitale-verwaltung-schweiz.ch/blog/16-embag-ein-enabling-gesetz-der-digitalisierung"
     publisher: "Digitale Verwaltung Schweiz (DVS)"
-    accessed: "2026-08-22"
+    accessed: "2026-12-19"
   - title: "Administration numérique suisse"
     url: "https://www.administration-numerique-suisse.ch/"
     publisher: "Administration numérique suisse (ANS)"
-    accessed: "2026-08-22"
+    accessed: "2026-12-19"
   - title: "Digital Public Services Switzerland"
     url: "https://www.digitale-verwaltung-schweiz.ch/en"
     publisher: "Digital Public Services Switzerland (DPSS)"
@@ -65,14 +65,16 @@ sources:
   - title: "Amministrazione digitale Svizzera"
     url: "https://www.digitale-verwaltung-schweiz.ch/it"
     publisher: "Amministrazione digitale Svizzera (ADS)"
-    accessed: "2026-08-22"
+    accessed: "2026-12-19"
   - title: "Digitale Verwaltung Schweiz"
     url: "https://www.efd.admin.ch/de/digitale-verwaltung"
     publisher: "Eidgenössisches Finanzdepartement (EFD)"
-    accessed: "2026-09-06"
+    accessed: "2026-12-19"
 ---
 
 # Digitale Verwaltung Schweiz (DVS)
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 6 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Verified 2026-08-22; legal form, governance and predecessor closed
 > 2026-09-06.** Both originally-cited pages were read directly, plus the

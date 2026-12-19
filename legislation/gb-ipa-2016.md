@@ -22,7 +22,7 @@ coverage: medium
 verification: primary-source
 start_date: 2016-11-29
 end_date: null
-last_verified: "2026-09-17"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -52,22 +52,24 @@ sources:
   - title: "Investigatory Powers Act 2016 — Schedule 10 Part 2"
     url: "https://www.legislation.gov.uk/ukpga/2016/25/schedule/10/part/2/crossheading/intelligence-services-act-1994"
     publisher: "The National Archives (legislation.gov.uk)"
-    accessed: "2026-08-22"
+    accessed: "2026-12-19"
   - title: "Investigatory Powers"
     url: "https://www.ipco.org.uk/investigatory-powers/"
     publisher: "Investigatory Powers Commissioner's Office (IPCO)"
-    accessed: "2026-08-22"
+    accessed: "2026-12-19"
   - title: "What we do"
     url: "https://www.ipco.org.uk/what-we-do/"
     publisher: "Investigatory Powers Commissioner's Office (IPCO)"
-    accessed: "2026-08-22"
+    accessed: "2026-12-19"
   - title: "Legal Framework"
     url: "https://www.gchq.gov.uk/section/governance/legal-framework"
     publisher: "Government Communications Headquarters (GCHQ)"
-    accessed: "2026-08-22"
+    accessed: "2026-12-19"
 ---
 
 # Investigatory Powers Act 2016
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 4 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Verified 2026-08-22.** The statute text at legislation.gov.uk and
 > IPCO's own pages were read directly and confirmed the claims below,

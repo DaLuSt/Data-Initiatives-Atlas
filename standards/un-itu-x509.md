@@ -27,7 +27,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-05"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -59,10 +59,12 @@ sources:
   - title: "Recommendation ITU-T X.509"
     url: "https://www.itu.int/ITU-T/recommendations/rec.aspx?rec=X.509"
     publisher: "International Telecommunication Union"
-    accessed: "2026-09-05"
+    accessed: "2026-12-19"
 ---
 
 # ITU-T Recommendation X.509 | ISO/IEC 9594-8
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 1 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Added 2026-09-05, `verification: primary-source` from creation.**
 > `discovery/candidates.md` §4 and [[UN-ITU]]'s own file had both flagged

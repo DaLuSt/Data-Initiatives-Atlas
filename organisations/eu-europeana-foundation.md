@@ -24,7 +24,7 @@ verification: primary-source
 
 start_date: 2008-11-20
 end_date: null
-last_verified: "2026-09-05"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -45,15 +45,17 @@ sources:
   - title: "Europeana"
     url: "https://en.wikipedia.org/wiki/Europeana"
     publisher: "Wikipedia"
-    accessed: "2026-09-05"
+    accessed: "2026-12-19"
   - title: "Europeana Foundation (Q20875125)"
     url: "https://www.wikidata.org/wiki/Q20875125"
     publisher: "Wikidata"
-    accessed: "2026-09-05"
+    accessed: "2026-12-19"
     note: "Used only for the inception date (20 November 2008), which independently matches the Europeana platform's own well-documented prototype launch date given by Wikipedia. pro.europeana.eu's own 'About us' page returned HTTP 403 to this pass's fetch tooling and was not read."
 ---
 
 # Europeana Foundation
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 2 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Created 2026-09-05**, closing the gap `discovery/unresolved.md` and
 > [[EU-CULTURAL-HERITAGE-DATA-SPACE]] itself had flagged as the batch's

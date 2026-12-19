@@ -34,7 +34,7 @@ verification: primary-source
 
 start_date: 2014-12-04
 end_date: null
-last_verified: "2026-09-20"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -66,14 +66,16 @@ sources:
   - title: "Vereinbarung des Bundes und der Länder zum gemeinsamen Betrieb von \"GovData - Das Datenportal für Deutschland\" (Verwaltungsvereinbarung GovData)"
     url: "https://www.govdata.de/fileadmin/Verwaltungsvereinbarung_GovData_finale_Fassung.pdf"
     publisher: "GovData"
-    accessed: "2026-09-20"
+    accessed: "2026-12-19"
   - title: "Bekanntmachung der Vereinbarung des Bundes und der Länder zum gemeinsamen Betrieb von \"GovData - Das Datenportal für Deutschland\""
     url: "https://bravors.brandenburg.de/verwaltungsvorschriften/govdata2014"
     publisher: "Land Brandenburg (Bravors — Brandenburgisches Vorschriftensystem)"
-    accessed: "2026-09-20"
+    accessed: "2026-12-19"
 ---
 
 # Verwaltungsvereinbarung GovData
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 2 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Created 2026-09-20**, closing `discovery/unresolved.md` ontology item
 > #6 ("Verwaltungsvereinbarungen — should these be entities?") alongside

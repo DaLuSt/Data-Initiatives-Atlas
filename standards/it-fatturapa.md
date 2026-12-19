@@ -26,7 +26,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-26"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -56,10 +56,12 @@ sources:
   - title: "eInvoicing in Italy"
     url: "https://ec.europa.eu/digital-building-blocks/sites/spaces/DIGITAL/pages/467108890/eInvoicing+in+Italy"
     publisher: "European Commission — Digital Building Blocks"
-    accessed: "2026-09-19"
+    accessed: "2026-12-19"
 ---
 
 # FatturaPA
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 1 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Created 2026-09-19**, partially closing `discovery/unresolved.md` row
 > #49 (other national CIUSes beyond [[DE-XRECHNUNG]] are not modelled).

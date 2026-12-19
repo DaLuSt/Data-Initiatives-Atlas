@@ -22,7 +22,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-26"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -52,14 +52,16 @@ sources:
   - title: "Common European data spaces"
     url: "https://digital-strategy.ec.europa.eu/en/policies/data-spaces"
     publisher: "European Commission — Shaping Europe's digital future"
-    accessed: "2026-09-05"
+    accessed: "2026-12-19"
   - title: "Introducing DS4Skills: Europe's first Data Space for Skills"
     url: "https://hadea.ec.europa.eu/news/introducing-ds4skills-europes-first-data-space-skills-2025-07-01_en"
     publisher: "European Health and Digital Executive Agency (HaDEA)"
-    accessed: "2026-09-05"
+    accessed: "2026-12-19"
 ---
 
 # Common European skills data space
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 3 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Verified 2026-08-21.** Every source this entity cites is on a domain the
 > repository owner confirmed read and correct — `europa.eu`. `verification:

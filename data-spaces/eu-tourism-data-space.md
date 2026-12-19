@@ -23,7 +23,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-26"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -54,14 +54,16 @@ sources:
   - title: "DEPLOYTOUR — official project site"
     url: "https://deploytour.eu/"
     publisher: "DEPLOYTOUR consortium"
-    accessed: "2026-09-19"
+    accessed: "2026-12-19"
   - title: "Deploytour: new project for the future of European tourism data"
     url: "https://data.europa.eu/en/news-events/news/deploytour-new-project-future-european-tourism-data"
     publisher: "data.europa.eu / Publications Office of the European Union"
-    accessed: "2026-09-19"
+    accessed: "2026-12-19"
 ---
 
 # Common European tourism data space
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 5 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Verified 2026-08-21.** Every source this entity cites is on a domain the
 > repository owner confirmed read and correct — `europa.eu`. `verification:

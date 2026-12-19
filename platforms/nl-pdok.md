@@ -21,7 +21,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-20"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -54,18 +54,20 @@ sources:
   - title: "Over PDOK"
     url: "https://www.pdok.nl/over-pdok"
     publisher: "PDOK"
-    accessed: "2026-08-27"
+    accessed: "2026-12-19"
   - title: "Home — PDOK"
     url: "https://www.pdok.nl/"
     publisher: "PDOK"
-    accessed: "2026-08-27"
+    accessed: "2026-12-19"
   - title: "Publieke Dienstverlening op de Kaart"
     url: "https://data.overheid.nl/community/organization/pdok"
     publisher: "Overheid.nl"
-    accessed: "2026-08-27"
+    accessed: "2026-12-19"
 ---
 
 # PDOK (Publieke Dienstverlening Op de Kaart)
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 3 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Verified 2026-08-27.** All three cited pages read directly. Founding
 > partners and the 2013 establishment are confirmed; PDOK's own pages also

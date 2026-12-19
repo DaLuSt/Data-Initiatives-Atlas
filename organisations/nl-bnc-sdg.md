@@ -23,7 +23,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-06"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -53,10 +53,12 @@ sources:
   - title: "Single Digital Gateway"
     url: "https://www.digitaleoverheid.nl/overzicht-van-alle-onderwerpen/europa/single-digitale-gateway/"
     publisher: "Digitale Overheid (Ministerie van BZK)"
-    accessed: "2026-09-06"
+    accessed: "2026-12-19"
 ---
 
 # bNC-SDG — Bureau Nationaal Coördinator Single Digital Gateway
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 1 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Created 2026-09-06**, closing part of a gap [[EU-SDG]] flagged: "the
 > Dutch implementation of the gateway is likewise unresearched." Reading
