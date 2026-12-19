@@ -9,7 +9,9 @@ alternative_names:
 description: >
   Ukraine's parliamentary Commissioner for Human Rights, which under the Law
   on Personal Data Protection (Articles 4 and 22, as amended in 2013)
-  supervises compliance with data protection law, alongside the courts.
+  supervises compliance with data protection law, alongside the courts, and
+  under the Law on Access to Public Information (Article 17) exercises
+  parliamentary oversight of the right of access to information.
 
 level: national
 country: UA
@@ -30,6 +32,7 @@ domains:
   - DOMAIN-GOVERNMENT
 related_entities:
   - UA-ZAKON-2297-VI
+  - UA-ZAKON-2939-VI
 relationships:
   - type: governed-by
     target: UA-ZAKON-2297-VI
