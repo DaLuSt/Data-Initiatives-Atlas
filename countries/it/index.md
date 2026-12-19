@@ -22,6 +22,7 @@ Anchor entity: [[IT]]
 
 ## Legislation
 
+- [[IT-DLGS-322-1989]] — Legislative Decree 322/1989 on the National Statistical System (Sistan) and ISTAT, in force 7 October 1989 _(added 2026-12-19)_
 - [[IT-DLGS-138-2024]] — Decreto legislativo 138/2024 (NIS 2 transposition; in force 16 October 2024) _(added 2026-12-19)_
 - [[IT-DLGS-33-2013]] — Decreto legislativo 33/2013 _(transparency and civic access; in force 20 April 2013; added 2026-12-14)_
 - [[IT-CODICE-PRIVACY]] — Personal Data Protection Code (Italy, Legislative Decree No. 196 of 30 June 2003) _(added 2026-12-10)_

@@ -58,5 +58,5 @@ sources:
 > **Read 2026-12-19** on the Riksdag's open data, the current text: header, chapter 1 section 1, the supervisory-authority provision and the transitional provisions.
 
 - **Chapter 1, section 1:** "Syftet med denna lag är att uppnå en hög nivå av cybersäkerhet i samhället. Bestämmelserna i lagen genomför delvis ... direktiv (EU) 2022/2555 ... (NIS 2-direktivet)." See [[EU-NIS2]].
-- **Supervision:** "Den eller de myndigheter som regeringen bestämmer ska vara tillsynsmyndighet"; which authorities was not read, so none is linked.
+- **Supervision:** "Den eller de myndigheter som regeringen bestämmer ska vara tillsynsmyndighet"; the government names them in the Cybersecurity Ordinance, [[SE-CYBERSAKERHETSFORORDNING]] (read 2026-12-19), which also makes [[SE-FRA]] the single point of contact and CSIRT.
 - **Transitional provisions:** in force 15 January 2026; it repeals the act (2018:1174) on information security for essential and digital services.

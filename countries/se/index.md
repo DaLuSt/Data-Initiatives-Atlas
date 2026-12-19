@@ -11,6 +11,7 @@ Anchor entity: [[SE]]
 
 ## Organisations
 
+- [[SE-FRA]] — National Defence Radio Establishment, NIS 2 single point of contact and CSIRT _(added 2026-12-19)_
 - [[SE-DIGG]] — Agency for Digital Government
 - [[SE-IMY]] — Swedish Authority for Privacy Protection
 - [[SE-SCB]] — Statistics Sweden
@@ -18,6 +19,7 @@ Anchor entity: [[SE]]
 
 ## Legislation
 
+- [[SE-CYBERSAKERHETSFORORDNING]] — Cybersecurity Ordinance (SFS 2025:1507), in force 15 January 2026; FRA is the NIS 2 single point of contact and CSIRT _(added 2026-12-19)_
 - [[SE-CYBERSAKERHETSLAG]] — Cybersäkerhetslag (2025:1506) (Cybersecurity Act; partly implements NIS2; in force 15 January 2026) _(added 2026-12-19)_
 - [[SE-LAG-OFFICIELL-STATISTIK]] — Lag (2001:99) om den officiella statistiken (Official Statistics Act; in force 1 April 2001) _(added 2026-12-14)_
 - [[SE-OSL]] — Offentlighets- och sekretesslag (2009:400) _(handling, disclosure and secrecy of official documents; in force 30 June 2009; added 2026-12-14)_
