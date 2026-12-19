@@ -16,6 +16,7 @@ Anchor entity: [[RO]]
 
 ## Legislation
 
+- [[RO-LEGE-190-2018]] — Law No. 190/2018 implementing the GDPR _(added 2026-12-19)_
 - [[RO-LEGE-102-2005]]
 
 ## Frameworks and standards

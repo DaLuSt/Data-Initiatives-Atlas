@@ -127,10 +127,18 @@ def build(graph: dict) -> dict:
                 if "DOMAIN-CYBERSECURITY" in doms:
                     cats["cyber_law"].append(nid)
             elif t in ORG:
-                if (targets(nid, {"participates-in", "member-of"}) & DP_FORA
-                        or DP_NAME.search(nm)
+                named_dpa = bool(targets(nid, {"participates-in", "member-of"}) & DP_FORA or DP_NAME.search(nm))
+                if (named_dpa
                         or (targets(nid, {"governed-by", "applies-to"}) & dp_laws and REGULATOR.search(nm))):
                     cats["dp_authority"].append(nid)
+                if named_dpa:
+                    # A law that a data protection authority (known by its name or its EDPB-type forum, not
+                    # by this very rule) is governed by is the country's data protection law, whatever its
+                    # title says: Benin's Code du numérique, for example.
+                    for law in targets(nid, {"governed-by"}):
+                        ln = nodes.get(law)
+                        if ln and ln["type"] in LEGAL and ln.get("country") == cc and ln.get("level") in NATIONAL:
+                            cats["dp_law"].append(law)
                 if STATS_NAME.search(nm):
                     cats["stats_office"].append(nid)
                 if "DOMAIN-CYBERSECURITY" in doms:

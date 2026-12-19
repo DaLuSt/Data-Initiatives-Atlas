@@ -25,6 +25,7 @@ GRAPH = {
     "nodes": [
         node("XX", "country", label="Examplia"),
         node("YY", "country", label="Otherland"),
+        node("ZZ", "country", label="Thirdland"),
         node("EU-GDPR", "regulation", level="regional"),
         node("EU-EDPB", "organisation", level="regional"),
         node("XX-DPA-LAW", "act", country="XX", label="Wet op de persoonsgegevens"),
@@ -44,6 +45,10 @@ GRAPH = {
         node("XX-CERT", "organisation", country="XX", label="CERT", domains=["DOMAIN-CYBERSECURITY"]),
         node("XX-CITY", "act", country="XX", level="subnational", label="City Privacy By-law"),
         node("REG-TREATY", "agreement", level="regional", label="Regional Treaty"),
+        node("ZZ-CODE", "act", country="ZZ", label="Code du numérique"),
+        node("ZZ-APDP", "organisation", country="ZZ", label="Autorité de protection des données personnelles"),
+        node("ZZ-TELCO-LAW", "act", country="ZZ", label="Telecommunications Act"),
+        node("ZZ-TELCO", "organisation", country="ZZ", label="Telecommunications Authority"),
     ],
     "edges": [
         edge("XX-IMPL", "EU-GDPR", "implements-requirement-from"),
@@ -51,6 +56,8 @@ GRAPH = {
         edge("XX-SPY", "XX-DPA-LAW", "governed-by"),
         edge("XX-COMM", "XX-DPA-LAW", "governed-by"),
         edge("REG-TREATY", "XX", "applies-in"),
+        edge("ZZ-APDP", "ZZ-CODE", "governed-by"),
+        edge("ZZ-TELCO", "ZZ-TELCO-LAW", "governed-by"),
         edge("REG-TREATY", "YY", "applies-in"),
         {"source": "EU-GDPR", "target": "YY", "class": "wikilink"},
     ],
@@ -77,6 +84,12 @@ class ProfilesTest(unittest.TestCase):
         self.assertIn("XX-REG", self.xx["dp_authority"])  # EDPB participant
         self.assertIn("XX-COMM", self.xx["dp_authority"])  # governed by the law, named as a regulator
         self.assertNotIn("XX-SPY", self.xx["dp_authority"])  # governed by it, but not a regulator
+
+    def test_the_law_a_named_dpa_is_governed_by_is_a_dp_law(self):
+        zz = self.p["countries"]["ZZ"]
+        self.assertIn("ZZ-CODE", zz["dp_law"])
+        self.assertIn("ZZ-APDP", zz["dp_authority"])
+        self.assertNotIn("ZZ-TELCO-LAW", zz["dp_law"])  # a regulator not named for data protection adds nothing
 
     def test_foi_excludes_open_data_and_environment_only(self):
         self.assertEqual(self.xx["foi_law"], ["XX-FOI"])
