@@ -36,6 +36,8 @@ related_entities:
   - ES-CIFAS
 relationships: []
 
+identifiers:
+  eli: "https://www.boe.es/eli/es/o/2005/04/19/def1076"
 sources:
   - title: "Orden DEF/1076/2005, de 19 de abril, por la que se desarrolla la estructura del Estado Mayor de la Defensa"
     url: "https://www.boe.es/buscar/act.php?id=BOE-A-2005-6655"

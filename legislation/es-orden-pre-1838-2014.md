@@ -41,6 +41,8 @@ related_entities:
   - ES-CLAVE
 relationships: []
 
+identifiers:
+  eli: "https://www.boe.es/eli/es/o/2014/10/08/pre1838"
 sources:
   - title: "Orden PRE/1838/2014, de 8 de octubre, por la que se publica el Acuerdo de Consejo de Ministros, de 19 de septiembre de 2014, por el que se aprueba Cl@ve"
     url: "https://www.boe.es/buscar/doc.php?id=BOE-A-2014-10264"

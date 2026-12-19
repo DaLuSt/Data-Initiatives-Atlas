@@ -49,6 +49,8 @@ relationships:
     valid_from: 2026-07-31
     valid_until: null
 
+identifiers:
+  eli: "https://www.irishstatutebook.ie/eli/2026/act/31/enacted/en/html"
 sources:
   - title: "Regulation of Artificial Intelligence Act 2026 (Number 31 of 2026), as enacted"
     url: "https://www.irishstatutebook.ie/eli/2026/act/31/enacted/en/pdf"

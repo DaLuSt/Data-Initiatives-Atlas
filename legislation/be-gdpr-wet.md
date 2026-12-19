@@ -47,6 +47,8 @@ relationships:
     valid_from: 2018-09-05
     valid_until: null
 
+identifiers:
+  eli: "https://www.ejustice.just.fgov.be/eli/wet/2018/07/30/2018040581/justel"
 sources:
   - title: "Wet van 30 juli 2018 betreffende de bescherming van natuurlijke personen met betrekking tot de verwerking van persoonsgegevens"
     url: "https://www.ejustice.just.fgov.be/eli/wet/2018/07/30/2018040581/justel"

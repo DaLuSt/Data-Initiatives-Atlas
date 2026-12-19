@@ -45,6 +45,8 @@ relationships:
     valid_from: null
     valid_until: null
 
+identifiers:
+  eli: "https://eli.gov.pl/eli/DU/2006/709/ogl"
 sources:
   - title: "Dz.U. 2006 nr 104 poz. 709 — Sejm ELI record and published text"
     url: "https://api.sejm.gov.pl/eli/acts/DU/2006/709"

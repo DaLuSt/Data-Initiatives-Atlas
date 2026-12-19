@@ -40,6 +40,8 @@ relationships:
     valid_from: 2011-07-31
     valid_until: null
 
+identifiers:
+  eli: "https://data.legilux.public.lu/eli/etat/leg/loi/2011/07/10/n5/jo"
 sources:
   - title: "Loi du 10 juillet 2011 portant organisation de l'Institut national de la statistique et des études économiques (Journal officiel, HTML)"
     url: "https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2011/07/10/n5/jo/fr/html/eli-etat-leg-loi-2011-07-10-n5-jo-fr-html.html"

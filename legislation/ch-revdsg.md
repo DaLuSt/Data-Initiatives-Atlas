@@ -54,6 +54,8 @@ relationships:
     valid_from: 2023-09-01
     valid_until: null
 
+identifiers:
+  eli: "https://fedlex.data.admin.ch/eli/cc/2022/491"
 sources:
   - title: "Neues Datenschutzgesetz (revDSG)"
     url: "https://www.kmu.admin.ch/de/neues-datenschutzgesetz-revdsg"

@@ -41,6 +41,8 @@ relationships:
     valid_from: null
     valid_until: null
 
+identifiers:
+  eli: "https://legislation.mt/eli/cap/422/eng"
 sources:
   - title: "Chapter 422, Malta Statistics Authority Act (consolidated, PDF)"
     url: "https://legislation.mt/eli/cap/422/eng/pdf"

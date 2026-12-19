@@ -50,6 +50,8 @@ relationships:
     valid_from: 2018-05-25
     valid_until: null
 
+identifiers:
+  eli: "https://eli.gov.pl/eli/DU/2018/1000/ogl"
 sources:
   - title: "Prezes UODO zamiast Generalnego Inspektora ODO"
     url: "https://www.politykabezpieczenstwa.pl/pl/a/puodo-zamiast-giodo"

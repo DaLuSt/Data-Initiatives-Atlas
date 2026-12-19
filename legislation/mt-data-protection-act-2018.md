@@ -49,6 +49,8 @@ relationships:
     valid_from: 2018-05-28
     valid_until: null
 
+identifiers:
+  eli: "https://legislation.mt/eli/act/2018/20/eng"
 sources:
   - title: "XX of 2018 – Data Protection Act, 2018 (Legislation Malta record)"
     url: "https://legislation.mt/eli/act/2018/20/eng"

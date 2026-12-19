@@ -41,6 +41,8 @@ relationships:
     valid_from: 2002-01-01
     valid_until: null
 
+identifiers:
+  eli: "https://eli.gov.pl/eli/DU/2001/1198/ogl"
 sources:
   - title: "Dz.U. 2001 nr 112 poz. 1198 — Sejm ELI record"
     url: "https://api.sejm.gov.pl/eli/acts/DU/2001/1198"

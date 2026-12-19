@@ -46,6 +46,8 @@ relationships:
     valid_from: null
     valid_until: null
 
+identifiers:
+  eli: "https://www.retsinformation.dk/eli/lta/2018/502"
 sources:
   - title: "Lov nr. 502 af 23. maj 2018 (databeskyttelsesloven), XML"
     url: "https://www.retsinformation.dk/eli/lta/2018/502"

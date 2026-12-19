@@ -49,6 +49,8 @@ relationships:
     valid_from: 2006-07-01
     valid_until: null
 
+identifiers:
+  eli: "https://fedlex.data.admin.ch/eli/cc/2006/355"
 sources:
   - title: "Federal Act on Freedom of Information in the Administration (SR 152.3), English consolidation, status as of 1 November 2023"
     url: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/355/20231101/en/html/fedlex-data-admin-ch-eli-cc-2006-355-20231101-en-html-6.html"

@@ -56,6 +56,8 @@ relationships:
     valid_from: "2018-08-20"
     valid_until: null
 
+identifiers:
+  eli: "https://data.legilux.public.lu/eli/etat/leg/loi/2018/08/01/a689/jo"
 sources:
   - title: "JOURNAL OFFICIEL DU GRAND-DUCHÉ DE LUXEMBOURG — MÉMORIAL A N° 689 du 16 août 2018"
     url: "https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2018/08/01/a689/jo/fr/pdfa/eli-etat-leg-loi-2018-08-01-a689-jo-fr-pdfa.pdf"

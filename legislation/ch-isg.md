@@ -50,6 +50,8 @@ relationships:
     valid_from: "2024-01-01"
     valid_until: null
 
+identifiers:
+  eli: "https://fedlex.data.admin.ch/eli/cc/2022/232"
 sources:
   - title: "Bundesgesetz über die Informationssicherheit beim Bund (Informationssicherheitsgesetz, ISG), SR 128 — consolidated text as of 1 January 2024"
     url: "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/232/20240101/de/html/fedlex-data-admin-ch-eli-cc-2022-232-20240101-de-html.html"

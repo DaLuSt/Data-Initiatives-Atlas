@@ -70,12 +70,14 @@ class TestExport(unittest.TestCase):
         self.assertIn("atlas:regulation", self.by_id["EU-GDPR"]["@type"])
 
     def test_same_as_only_for_an_official_eli(self):
-        """sameAs is used only for the ELI the EU Publications Office gives an act (roadmap #1112),
+        """sameAs is used only for an act's European Legislation Identifier (roadmap #1112),
         never for a Wikidata or other match no source states."""
         same = {n["identifier"]: n["sameAs"] for n in self.doc["@graph"] if "sameAs" in n}
         self.assertTrue(same)
         for i, v in same.items():
-            self.assertTrue(v.startswith("http://data.europa.eu/eli/"), (i, v))
+            # An EU act's ELI from the Publications Office, or a national ELI from the official gazette.
+            self.assertRegex(v, r"^https?://[^/]+/(.+/)?eli/", (i, v))
+            self.assertEqual(v, self.details["nodes"][i]["identifiers"]["eli"], i)
 
     def test_written_file_is_json_and_names_the_release(self):
         with tempfile.TemporaryDirectory() as d:

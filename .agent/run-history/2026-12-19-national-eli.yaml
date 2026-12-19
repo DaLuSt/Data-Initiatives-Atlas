@@ -1,0 +1,8 @@
+date: "2026-12-19"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  Roadmap #1112 (part): the European Legislation Identifier of 42 national laws (Belgium, Denmark, Ireland,
+  Luxembourg, Malta, Poland, Spain, Switzerland), each taken from the entity's own official-gazette source and checked
+  to resolve; the JSON-LD sameAs test now accepts national ELIs.
+prs: []
+outcome: in-progress

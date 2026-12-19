@@ -41,7 +41,7 @@ hand-maintained.
 | **Licence** | CC0 1.0 |
 | **✅ Sourcing** | **All 1,618 entities are `verification: primary-source`** — every cited source has been opened, read and confirmed |
 
-*Figures as of 2026-12-18. The live counts are always on the site itself.*
+*Figures as of 2026-12-19. The live counts are always on the site itself.*
 
 ### Read this before you cite anything
 
@@ -484,7 +484,8 @@ as `graph.json` and `details.json`, so the two never disagree:
 - **Relationships twice.** As plain links (`atlas:member-of`, `atlas:implements`, …) and as
   qualified `atlas:relationship` statements that keep provenance, confidence, evidence and dates.
 - **Official identifiers** (schema 1.3.0): 66 EU acts carry their CELEX number and, as `sameAs`, their
-  European Legislation Identifier (ELI) from the EU Publications Office; every country anchor the UN M49
+  European Legislation Identifier (ELI) from the EU Publications Office; 42 national laws (Belgium, Denmark,
+  Ireland, Luxembourg, Malta, Poland, Spain and Switzerland) carry the ELI their official gazette gives; every country anchor the UN M49
   table lists carries its ISO 3166-1 code. No `sameAs` to Wikidata or other identifiers yet: a match is
   added only when a source states it, in the entity file first.
 
