@@ -16,6 +16,7 @@ Anchor entity: [[JP]]
 
 ## Legislation
 
+- [[JP-INFORMATION-DISCLOSURE-ACT-1999]] — Act on Access to Information Held by Administrative Organs (Act No. 42 of 1999) _(added 2026-12-19)_
 - [[JP-BASIC-ACT-CYBERSECURITY]] — Basic Act on Cybersecurity (Act No. 104 of 2014), with the Cybersecurity Strategic Headquarters _(added 2026-12-19)_
 - [[JP-STATISTICS-ACT-2007]] — Statistics Act (Act No. 53 of 2007), with the Statistics Commission _(added 2026-12-19)_
 - [[JP-APPI]]
