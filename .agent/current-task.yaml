@@ -8,6 +8,20 @@ description: null
 next_step: null
 
 notes: >
+  Afternoon of 2026-12-19 (owner: "continue for 2 hours"): a cyber layer per country (#1164-#1170): AT-NISG-2026
+  with AT-BUNDESAMT-CYBERSICHERHEIT (RIS title records carry "[CELEX-Nr.: ...]", the Federal Law Gazette's
+  transposition reference), US-CISA-ACT-2018/US-CISA, SE-CYBERSAKERHETSFORORDNING/SE-FRA, MT-SL-460-41 with
+  MT-CIP-DEPARTMENT (legislation.mt serves subsidiary legislation at /eli/sl/<n>/eng/pdf), CA-CCSPA (adopted, not in
+  force; parl.ca Royal Assent text is readable, laws-lois.justice.gc.ca is 403), AU-CIRB, KR-KISA, DK-BEK-620-2025
+  with DK-SAMSIK, HR-ZAKON-KIBERNETICKA-SIGURNOST-2024 with HR-SOA (narodne-novine article pages are readable even
+  though its search does not filter), LV-NACIONALAS-KIBERDROSIBAS-LIKUMS with LV-NKC (likumi.lv), and Japan's
+  JP-BASIC-ACT-CYBERSECURITY with JP-CYBERSECURITY-STRATEGIC-HQ. Statistics: IT-DLGS-322-1989 (ISTAT), BR-LEI-5878-1973
+  with BR-IBGE (the Senate's open-data API legis.senado.leg.br/dadosabertos/legislacao/... gives the record and the
+  text as published), JP-STATISTICS-ACT-2007 with JP-STATISTICS-COMMISSION (the e-Gov Laws API v2,
+  laws.e-gov.go.jp/api/2/law_data/<law_id>?law_full_text_format=json, is readable and covers all Japanese law; JP still
+  needs an access-to-information law). MX-SABG is the authority under Mexico's 2025 data protection laws. Not readable:
+  indiacode.nic.in and mospi.gov.in (script-built), egazette.gov.in (no answer), diariodarepublica.pt (script-built),
+  normattiva.it (drops connections intermittently). Row 296's detail moved to discovery/unresolved/other.md.
   Session of 2026-12-19 (owner: "continue for 2 hours"): #1113 closed (atlas:domains SKOS scheme with EuroVoc
   matches checked in the Publications Office SPARQL endpoint, DOMAIN_MATCHES in tools/build_vocab.py; DCAT and PROV-O
   decided against, metadata/relationship-types.md §2.9). #1112: national ELIs for 42 laws (BE, DK, IE, LU, MT, PL,
