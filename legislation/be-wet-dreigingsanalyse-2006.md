@@ -24,7 +24,7 @@ verification: primary-source
 
 start_date: 2006-07-10
 end_date: null
-last_verified: "2026-09-06"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -40,14 +40,16 @@ sources:
   - title: "Wet van 10 juli 2006 betreffende de analyse van de dreiging"
     url: "https://etaamb.openjustice.be/nl/wet-van-10-juli-2006_n2006009570.html"
     publisher: "etaamb / OpenJustice (Belgisch Staatsblad)"
-    accessed: "2026-09-06"
+    accessed: "2026-12-19"
   - title: "Coördinatieorgaan voor de Dreigingsanalyse (OCAD)"
     url: "https://vsse.be/nl/coordinatieorgaan-voor-de-dreigingsanalyse-ocad"
     publisher: "Veiligheid van de Staat (VSSE)"
-    accessed: "2026-09-06"
+    accessed: "2026-12-19"
 ---
 
 # Wet van 10 juli 2006 betreffende de analyse van de dreiging
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify.py`): all 2 cited sources opened again; they still carry the entity's official name and identifiers. It quotes no passage, so no wording was compared. Not found there: 'loi du 10 juillet 2006 relative à l'analyse de la menace', 'belgian threat analysis act', translations of the official name.
 
 > **Created 2026-09-06**, closing a gap [[BE-COMITE-I]] flagged
 > explicitly: "The 1991 act was amended 10 July 2006, when OCAD... was

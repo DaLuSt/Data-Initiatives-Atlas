@@ -24,7 +24,7 @@ verification: primary-source
 
 start_date: 2016-01-01
 end_date: null
-last_verified: "2026-09-05"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -54,10 +54,12 @@ sources:
   - title: "Über das Informationstechnikzentrum Bund"
     url: "https://www.itzbund.de/DE/dasitzbund/ueber-uns/ueber-uns.html"
     publisher: "Informationstechnikzentrum Bund (ITZBund)"
-    accessed: "2026-09-05"
+    accessed: "2026-12-19"
 ---
 
 # Informationstechnikzentrum Bund (ITZBund)
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify.py`): all 1 cited sources opened again; they still carry the entity's official name and identifiers. It quotes no passage, so no wording was compared.
 
 > **Added 2026-09-05, `verification: primary-source` from creation.**
 > `discovery/research-queue.md` had named ITZBund alongside Bundesdruckerei

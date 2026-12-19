@@ -29,7 +29,7 @@ verification: primary-source
 
 start_date: 2016-07-23
 end_date: null
-last_verified: "2026-09-12"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -52,22 +52,24 @@ sources:
   - title: "Accueil — Haut-Commissariat à la protection nationale"
     url: "https://hcpn.gouvernement.lu/fr.html"
     publisher: "Le gouvernement du Grand-Duché de Luxembourg"
-    accessed: "2026-09-12"
+    accessed: "2026-12-19"
   - title: "Agence nationale de la sécurité des systèmes d'information (ANSSI)"
     url: "https://hcpn.gouvernement.lu/fr/service/attributions/missions-nationales/anssi.html"
     publisher: "Le gouvernement luxembourgeois"
-    accessed: "2026-09-12"
+    accessed: "2026-12-19"
   - title: "Création d'une Agence nationale de la sécurité des systèmes d'information (ANSSI)"
     url: "https://hcpn.gouvernement.lu/fr/actualites/articles0/2015/2015-01-27-creation-anssi.html"
     publisher: "Le gouvernement luxembourgeois"
-    accessed: "2026-09-12"
+    accessed: "2026-12-19"
   - title: "Structures gouvernementales en matière de cybersécurité"
     url: "https://infocrise.public.lu/fr/cyber/informations-generales/structures-gouvernementales.html"
     publisher: "Infocrise, Le gouvernement du Grand-Duché de Luxembourg"
-    accessed: "2026-09-12"
+    accessed: "2026-12-19"
 ---
 
 # Haut-Commissariat à la Protection Nationale
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify.py`): all 4 cited sources opened again; they still carry the entity's official name and identifiers. It quotes no passage, so no wording was compared. Not found there: 'high commission for national protection', translations of the official name.
 
 > **Created 2026-09-12**, closing part of a gap flagged on [[LU-CTIE]] and
 > tracked in `discovery/unresolved.md` row #181: GOVCERT.LU's parent body

@@ -25,7 +25,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-08-27"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -42,22 +42,24 @@ sources:
   - title: "Basisregistratie Personen | RvIG"
     url: "https://www.rvig.nl/basisregistratie-personen"
     publisher: "Rijksdienst voor Identiteitsgegevens (RvIG)"
-    accessed: "2026-08-27"
+    accessed: "2026-12-19"
   - title: "Toelichting — Koppeling BAG-BRP"
     url: "https://www.rvig.nl/bag-brp"
     publisher: "Rijksdienst voor Identiteitsgegevens (RvIG)"
-    accessed: "2026-08-27"
+    accessed: "2026-12-19"
   - title: "Koppeling BAG-GBA-BRP"
     url: "https://www.rvig.nl/hup/koppeling-bag-gba-brp"
     publisher: "Rijksdienst voor Identiteitsgegevens (RvIG)"
-    accessed: "2026-08-27"
+    accessed: "2026-12-19"
   - title: "Basisregistratie Personen (BRP) — Stelsel van basisregistraties"
     url: "https://www.digitaleoverheid.nl/overzicht-van-alle-onderwerpen/stelsel-van-basisregistraties/10-basisregistraties/brp/"
     publisher: "Digitale Overheid (Ministerie van BZK)"
-    accessed: "2026-08-27"
+    accessed: "2026-12-19"
 ---
 
 # RvIG — Rijksdienst voor Identiteitsgegevens
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify.py`): all 4 cited sources opened again; they still carry the entity's official name and identifiers. It quotes no passage, so no wording was compared. Not found there: 'netherlands identity data agency', translations of the official name.
 
 > **Verified 2026-08-27.** All four cited pages read directly. The
 > BAG–BRP coupling is confirmed to have hardened into a mandatory,

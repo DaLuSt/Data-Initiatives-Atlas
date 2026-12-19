@@ -23,7 +23,7 @@ verification: primary-source
 
 start_date: 2016-07-06
 end_date: 2024-10-18
-last_verified: "2026-08-28"
+last_verified: "2026-12-19"
 previous_version: null
 successor: EU-NIS2
 
@@ -40,17 +40,19 @@ sources:
   - title: "The Directive on security of network and information systems (NIS Directive)"
     url: "https://digital-strategy.ec.europa.eu/en/library/directive-security-network-and-information-systems-nis-directive"
     publisher: "European Commission — Shaping Europe's digital future"
-    accessed: "2026-08-28"
+    accessed: "2026-12-19"
   - title: "NIS2 Directive"
     url: "https://en.wikipedia.org/wiki/NIS2_Directive"
     publisher: "Wikipedia"
-    accessed: "2026-08-28"
+    accessed: "2026-12-19"
   - title: "Directive (EU) 2022/2555 (NIS2) — Official Journal, repealing Directive (EU) 2016/1148"
     url: "https://eur-lex.europa.eu/eli/dir/2022/2555/2022-12-27/eng"
     publisher: "EUR-Lex (Publications Office of the European Union)"
 ---
 
 # NIS Directive (Directive (EU) 2016/1148)
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify.py`): all 3 cited sources opened again; they still carry the entity's official name and identifiers. It quotes no passage, so no wording was compared. Not found there: 'network and information security directive', translations of the official name.
 
 > **Re-verified 2026-08-28.** A new Commission source was found and read
 > directly — the Commission's own library page on the original NIS

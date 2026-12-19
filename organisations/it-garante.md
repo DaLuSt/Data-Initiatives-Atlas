@@ -21,7 +21,7 @@ coverage: medium
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-08-21"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -59,11 +59,11 @@ sources:
   - title: "Garante per la protezione dei dati personali"
     url: "https://www.garanteprivacy.it/"
     publisher: "Garante per la protezione dei dati personali"
-    accessed: "2026-08-21"
+    accessed: "2026-12-19"
   - title: "European Data Protection Board - Members"
     url: "https://www.edpb.europa.eu/about-edpb/about-edpb/members_en"
     publisher: "European Data Protection Board"
-    accessed: "2026-08-21"
+    accessed: "2026-12-19"
   - title: "Garante per la protezione dei dati personali — English home page"
     url: "https://www.garanteprivacy.it/web/garante-privacy-en"
     publisher: "Garante per la protezione dei dati personali"
@@ -71,6 +71,8 @@ sources:
 ---
 
 # Garante per la protezione dei dati personali
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify.py`): all 3 cited sources opened again; they still carry the entity's official name and identifiers. It quotes no passage, so no wording was compared.
 
 > **Verified 2026-08-21.** Every cited source was read and confirmed to
 > support what this entity says. `verification: primary-source`.

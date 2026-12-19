@@ -29,7 +29,7 @@ verification: primary-source
 
 start_date: 2024-05-28
 end_date: null
-last_verified: "2026-08-28"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -262,26 +262,28 @@ sources:
   - title: "Regulation (EU) 2024/1257 — Official Journal text"
     url: "https://eur-lex.europa.eu/eli/reg/2024/1257/oj"
     publisher: "EUR-Lex (Publications Office of the European Union)"
-    accessed: "2026-08-28"
+    accessed: "2026-12-19"
   - title: "Regulation (EU) 2024/1257 — consolidated HTML text (CELEX:32024R1257)"
     url: "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1257"
     publisher: "EUR-Lex (Publications Office of the European Union)"
-    accessed: "2026-08-28"
+    accessed: "2026-12-19"
   - title: "Vehicle emissions and battery durability (Euro 7): technical requirements and certification rules"
     url: "https://eur-lex.europa.eu/EN/legal-content/summary/vehicle-emissions-and-battery-durability-euro-7-technical-requirements-and-certification-rules.html"
     publisher: "EUR-Lex (Publications Office of the European Union)"
-    accessed: "2026-08-28"
+    accessed: "2026-12-19"
   - title: "Type-approval of motor vehicles and engines with respect to their emissions and battery durability (Euro 7) — legislative file 2022/0365(COD)"
     url: "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1723260"
     publisher: "European Parliament — Legislative Observatory (OEIL)"
-    accessed: "2026-08-28"
+    accessed: "2026-12-19"
   - title: "Status of Euro 7"
     url: "https://www.aecc.eu/status-of-euro-7/"
     publisher: "Association for Emissions Control by Catalyst (AECC)"
-    accessed: "2026-08-28"
+    accessed: "2026-12-19"
 ---
 
 # Euro 7
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify.py`): all 5 cited sources opened again; they still carry the entity's official name and identifiers. It quotes no passage, so no wording was compared. Not found there: 'vehicle emissions and battery durability regulation', translations of the official name.
 
 > **Added 2026-08-28, `verification: primary-source` from creation.** Five
 > sources were read directly this pass — three on `eur-lex.europa.eu`, the
