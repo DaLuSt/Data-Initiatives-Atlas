@@ -2,5 +2,5 @@ date: "2026-12-19"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   Cyber layer for Canada (Critical Cyber Systems Protection Act, adopted), Australia (Cyber Incident Review Board), Korea (KISA) and Denmark (the order naming NIS 2 competent authorities, with Styrelsen for Samfundssikkerhed).
-prs: []
-outcome: in-progress
+prs: [1168]
+outcome: merged

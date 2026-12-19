@@ -12,10 +12,12 @@ Anchor entity: [[HR]]
 
 ## Organisations
 
+- [[HR-SOA]] — Security and Intelligence Agency, central state body for cybersecurity under the 2024 Act _(added 2026-12-19)_
 - [[HR-AZOP]]
 
 ## Legislation
 
+- [[HR-ZAKON-KIBERNETICKA-SIGURNOST-2024]] — Cybersecurity Act (NN 14/2024), transposing NIS 2, with SOA as central body for cybersecurity _(added 2026-12-19)_
 - [[HR-ZAKON-PROVEDBA-GDPR-2018]]
 
 ## Frameworks and standards
