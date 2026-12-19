@@ -18,6 +18,7 @@ Anchor entity: [[AT]]
 
 ## Organisations
 
+- [[AT-BUNDESAMT-CYBERSICHERHEIT]] — Federal Office for Cybersecurity, competent authority under the NISG 2026 _(added 2026-12-19)_
 - [[AT-BRZ]] — Bundesrechenzentrum
 - [[AT-DSB]] — Datenschutzbehorde
 - [[AT-STATISTIK]] — Statistics Austria
@@ -30,6 +31,7 @@ Anchor entity: [[AT]]
 
 ## Legislation
 
+- [[AT-NISG-2026]] — Network and Information Systems Security Act 2026 (NISG 2026, BGBl. I Nr. 94/2025), in force 1 October 2026 _(added 2026-12-19)_
 - [[AT-BSTATG-2000]] — Bundesstatistikgesetz 2000 (Federal Statistics Act; in force 1 January 2000; created Statistik Austria) _(added 2026-12-14)_
 - [[AT-IFG]] — Informationsfreiheitsgesetz _(freedom of information; in force 1 September 2025; the Data Protection Authority advises and evaluates; added 2026-12-14)_
 - [[AT-DSG]] — Data Protection Act (Austria) _(added 2026-12-10)_
