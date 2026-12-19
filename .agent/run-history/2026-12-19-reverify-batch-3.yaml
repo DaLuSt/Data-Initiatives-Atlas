@@ -2,5 +2,5 @@ date: "2026-12-19"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   #1096 third batch: 10 August entities re-dated with tools/reverify_quotes.py; the tool no longer mistakes a page's captcha settings in its scripts (Wikipedia) for a bot-check page.
-prs: []
-outcome: in-progress
+prs: [1181]
+outcome: merged

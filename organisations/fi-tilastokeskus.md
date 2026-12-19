@@ -21,7 +21,7 @@ organisation_role: executive
 
 start_date: null
 end_date: null
-last_verified: "2026-08-26"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -59,22 +59,24 @@ sources:
   - title: "Statistics Finland"
     url: "https://www.stat.fi/index_en.html"
     publisher: "Tilastokeskus / Statistics Finland"
-    accessed: "2026-08-26"
+    accessed: "2026-12-19"
   - title: "About us — Statistics Finland"
     url: "https://stat.fi/en/about-us"
     publisher: "Tilastokeskus / Statistics Finland"
-    accessed: "2026-08-26"
+    accessed: "2026-12-19"
   - title: "European Statistical System — Statistics Finland"
     url: "https://stat.fi/en/about-us/cooperation/european-statistical-system"
     publisher: "Tilastokeskus / Statistics Finland"
-    accessed: "2026-08-26"
+    accessed: "2026-12-19"
   - title: "European Statistical System (ESS)"
     url: "https://ec.europa.eu/eurostat/web/european-statistical-system"
     publisher: "Eurostat"
-    accessed: "2026-08-26"
+    accessed: "2026-12-19"
 ---
 
 # Statistics Finland
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 4 cited sources opened again and every passage quoted from them found again, unchanged. The quotes it does not find there come from laws read in December 2026 and cited on the laws' own entities.
 
 > **Verified 2026-08-26.** All four cited pages were read directly.
 > Statistics Finland's own "European Statistical System" page names its

@@ -26,7 +26,7 @@ verification: primary-source
 organisation_role: executive
 start_date: null
 end_date: null
-last_verified: "2026-08-22"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -49,30 +49,32 @@ sources:
   - title: "Das Portal opendata.swiss"
     url: "https://www.bfs.admin.ch/bfs/de/home/dienstleistungen/ogd/portal.html"
     publisher: "Bundesamt für Statistik (BFS)"
-    accessed: "2026-08-22"
+    accessed: "2026-12-19"
   - title: "Open Government Data (OGD)"
     url: "https://www.bfs.admin.ch/bfs/de/home/dienstleistungen/ogd.html"
     publisher: "Bundesamt für Statistik (BFS)"
-    accessed: "2026-08-22"
+    accessed: "2026-12-19"
   - title: "The opendata.swiss portal"
     url: "https://www.bfs.admin.ch/bfs/en/home/services/ogd/portal.html"
     publisher: "Federal Statistical Office (FSO)"
-    accessed: "2026-08-22"
+    accessed: "2026-12-19"
   - title: "Office fédéral de la statistique — Accueil"
     url: "https://www.bfs.admin.ch/bfs/fr/home.html"
     publisher: "Office fédéral de la statistique (OFS)"
-    accessed: "2026-08-22"
+    accessed: "2026-12-19"
   - title: "Ufficio federale di statistica — Pagina iniziale"
     url: "https://www.bfs.admin.ch/bfs/it/home.html"
     publisher: "Ufficio federale di statistica (UST)"
-    accessed: "2026-08-22"
+    accessed: "2026-12-19"
   - title: "Bundesamt für Statistik"
     url: "https://de.wikipedia.org/wiki/Bundesamt_f%C3%BCr_Statistik"
     publisher: "Wikipedia"
-    accessed: "2026-08-22"
+    accessed: "2026-12-19"
 ---
 
 # Bundesamt für Statistik (BFS)
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 6 cited sources opened again and every passage quoted from them found again, unchanged. The quotes it does not find there come from laws read in December 2026 and cited on the laws' own entities.
 
 > **Verified 2026-08-22.** All cited pages were read directly. The
 > French and Italian bfs.admin.ch homepages turned out to be

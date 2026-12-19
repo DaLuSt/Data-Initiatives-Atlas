@@ -26,7 +26,7 @@ verification: primary-source
 
 start_date: 2015-11-01
 end_date: null
-last_verified: "2026-08-25"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -34,13 +34,14 @@ domains:
   - DOMAIN-HEALTH
 organisations: []
 related_entities:
+  - DK-DIGITAL-SUNDHED-DANMARK
   - DK
   - EU-EHDS
 relationships:
   - type: part-of
     target: DK
     source: fact
-    evidence: "Confirmed verbatim by reading english.sundhedsdatastyrelsen.dk directly (2026-08-25): 'The Danish Health Data Authority is a part of the Ministry of the Interior and Health and was established in November 2015,' and, on its national-health-registers page, 'The Danish Health Data Authority is responsible for the national health registers that contain data related to the health of the entire Danish population and the services of the healthcare system' — matching this entity's evidence word for word."
+    evidence: "Confirmed verbatim by reading english.sundhedsdatastyrelsen.dk directly (2026-08-25): 'The Danish Health Data Authority is a part of the Ministry of the Interior and Health and was established in November 2015,' and, on its national-health-registers page, 'The Danish Health Data Authority is responsible for the national health registers that contain data related to the health of the entire Danish population and the services of the healthcare system' — matching this entity's evidence word for word. Re-read 2026-12-19: the registers page now reads 'Digital Health Denmark is responsible for the national health registers', and the site says it 'is no longer being updated' (see the re-check note)."
     confidence: medium
     valid_from: 2015-11-01
     valid_until: null
@@ -53,18 +54,27 @@ sources:
   - title: "About the Danish Health Data Authority"
     url: "https://english.sundhedsdatastyrelsen.dk/about-us"
     publisher: "Sundhedsdatastyrelsen — Danish Health Data Authority"
-    accessed: "2026-08-25"
+    accessed: "2026-12-19"
   - title: "National health registers"
     url: "https://english.sundhedsdatastyrelsen.dk/health-data-and-registers/national-health-registers"
     publisher: "Sundhedsdatastyrelsen — Danish Health Data Authority"
-    accessed: "2026-08-25"
+    accessed: "2026-12-19"
   - title: "Research Services"
     url: "https://english.sundhedsdatastyrelsen.dk/health-data-and-registers/research-services"
     publisher: "Sundhedsdatastyrelsen — Danish Health Data Authority"
-    accessed: "2026-08-25"
+    accessed: "2026-12-19"
 ---
 
 # Sundhedsdatastyrelsen
+
+> **Re-checked 2026-12-19** (roadmap #1096): the three cited pages read again. They have changed: the English site
+> now says 'this website is no longer being updated', that 'you can now find content from the danish health data
+> authority on digital health denmark's website' and that it 'will close permanently on 1 january 2027'; the
+> registers page now names Digital Health Denmark as responsible for the national health registers. The reason is
+> in Danish law: under BEK nr 591/2026 § 1, all assets, liabilities, rights, obligations and staff of
+> Sundhedsdatastyrelsen transfer on **1 January 2027** to [[DK-DIGITAL-SUNDHED-DANMARK]], established that day under
+> [[DK-LOV-DIGITAL-SUNDHED-DANMARK]]. The texts read do not say the Authority is abolished, so it stays `active`
+> until then; its role under the NIS 2 order ([[DK-BEK-620-2025]]) is unchanged in the text read.
 
 > **Verified 2026-08-25.** All three cited pages were read directly and
 > confirm the authority's identity, its November 2015 establishment,
