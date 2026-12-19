@@ -10,6 +10,7 @@ Anchor entity: [[MX]]
 
 ## Organisations
 
+- [[MX-SABG]] — Ministry of Anti-Corruption and Good Government, authority under the 2025 data protection laws _(added 2026-12-19)_
 - [[MX-INEGI]]
 
 ## Legislation

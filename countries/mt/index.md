@@ -12,11 +12,13 @@ Anchor entity: [[MT]]
 
 ## Organisations
 
+- [[MT-CIP-DEPARTMENT]] — Critical Infrastructure Protection Department, NIS 2 supervisory authority and single point of contact _(added 2026-12-19)_
 - [[MT-NSO]] — National Statistics Office _(added 2026-12-14)_
 - [[MT-IDPC]]
 
 ## Legislation
 
+- [[MT-SL-460-41]] — NIS 2 order (S.L. 460.41, L.N. 71 of 2025), with the CIP Department as supervisory authority _(added 2026-12-19)_
 - [[MT-CAP-496]] — Freedom of Information Act (Chapter 496) _(the right of access to public documents; added 2026-12-19)_
 - [[MT-CAP-422]] — Malta Statistics Authority Act (Chapter 422) _(the Statistics Authority and the National Statistics Office; added 2026-12-14)_
 - [[MT-DATA-PROTECTION-ACT-2018]]
