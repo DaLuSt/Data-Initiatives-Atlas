@@ -12,10 +12,12 @@ Anchor entity: [[GR]]
 
 ## Organisations
 
+- [[GR-ELSTAT]] — Hellenic Statistical Authority (ELSTAT) _(added 2026-12-19)_
 - [[GR-HDPA]]
 
 ## Legislation
 
+- [[GR-LAW-3832-2010]] — Law 3832/2010, the Greek Statistical Law _(established ELSTAT; added 2026-12-19)_
 - [[GR-LAW-4624-2019]]
 
 ## Frameworks and standards
