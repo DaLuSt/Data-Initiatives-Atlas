@@ -8,6 +8,13 @@ description: null
 next_step: null
 
 notes: >
+  Evening of 2026-12-19 (owner: "#1096 for 2 hours"): tools/reverify_quotes.py (#1179, #1180, #1181) re-reads an
+  entity's sources and checks its single-quoted passages; 94 August/September entities re-dated (#1176-#1183), and it
+  caught a real change (DK-SUNDHEDSDATASTYRELSEN hands everything to DK-DIGITAL-SUNDHED-DANMARK on 2027-01-01). The
+  worklist of what is left is discovery/unresolved.md row 299: group A (quote not found word for word, mostly Atlas
+  wording or early paraphrases in quote marks) and B (no quotes) need a manual read; group C waits on blocked hosts, and
+  the country anchors need an owner decision on replacement sources for iso.org, coe.int and consilium.europa.eu.
+  Run the checker at -P 4 at most; EUR-Lex and Wikipedia rate-limit, so re-run their misses one at a time.
   2026-12-19: site/googleb2473347d86fd8ba.html is Google Search Console's ownership-verification file for the URL-prefix
   property https://dalust.github.io/Data-Initiatives-Atlas/ (supplied by the owner). Keep it: Google re-checks it.
   Afternoon of 2026-12-19 (owner: "continue for 2 hours"): a cyber layer per country (#1164-#1170): AT-NISG-2026

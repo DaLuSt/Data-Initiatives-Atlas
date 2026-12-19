@@ -614,3 +614,40 @@ Each is a candidate for a pass with a browser, OCR or a runner; none needs its o
 Roadmap #1088. Seven of the 13 authorities were linked on 2026-12-13 (#1122, #1123). Left: Czechia (e-sbirka.cz resets the connection, here and on a runner), Estonia and Liechtenstein (riigiteataja.ee and gesetze.li are script-built), Belgium (the APD's founding Law of 3 December 2017 is not an entity; ejustice.just.fgov.be returned an empty page), Lithuania and Cyprus (no law in the Atlas; e-tar.lt and cylaw answer 403), Hungary's GDPR link (njt.hu does not answer, also on a runner; NAIH's English page loads by script); and the GDPR laws of Bulgaria, Cyprus, Lithuania and Romania. Re-checked 2026-12-19: NAIH's "Privacy Act" page links the English text on njt.hu (updated 1 March 2024), but njt.hu still disconnects, also on a runner; legislatie.just.ro disconnects on a runner too.
 
 **2026-12-19 (evening):** Romania's GDPR law is in: [[RO-LEGE-190-2018]], read in the supervisory authority's own copy on dataprotection.ro (legislatie.just.ro still does not answer). Belgium: ejustice.just.fgov.be now answers 'Request Rejected' to the ELI of the Law of 3 December 2017, so the APD's founding law stays unread. Bulgaria (cpdp.bg) and Cyprus (dataprotection.gov.cy 403) unchanged.
+
+<a id="row-299"></a>
+## Row 299 — re-verification worklist (August and September 2026 entities)
+
+*Area: Re-verification (#1096).*
+
+Measured 2026-12-19 with `tools/reverify_quotes.py` over the 445 entities last verified in August or September 2026
+(country anchors included, domain nodes exempt); 94 were re-dated the same day (#1176–#1183). What is left falls in three groups.
+
+**A. Every source read, but a quoted passage not found (89).** Most are not changed pages: the "quote" is the Atlas's
+own wording in quote marks (a gap note, another entity's text), or an early paraphrase written as a quotation (for example
+UN-WHO's 'The WHO is the United Nations agency dedicated to advancing global health', not on who.int/about). Each needs a
+person to read the page and either re-quote it word for word or drop the quote marks, then re-date. [[AT-ID-AUSTRIA]], [[BE-ADIV]], [[BE-CYFUN]], [[BE-KSZ]], [[BE-VL-BESTUURSDECREET-2021]], [[BE-VSSE]], [[BG-ZDOI]], [[DE-AEROSPACE-X]], [[DE-BFV]], [[DE-BMDS]], [[DE-CONSTRUCT-X]], [[DE-DCAT-AP-DE]], [[DE-DKE]], [[DE-FACTORY-X]], [[DE-GOVDATA]], [[DE-HEALTHTRACK-X]], [[DE-IT-ARCHITEKTURRICHTLINIEN]], [[DE-IT-NRW]], [[DE-NACHHALTIGKEITSINDIKATOREN]], [[DE-NFDI]], [[DE-NIS2UMSUCG]], [[DE-VDE]], [[ES-AGENCIA-DIGITAL-ANDALUCIA]], [[ES-CCN]], [[ES-DNIE]], [[EU-EGOV-BENCHMARK]], [[EU-EMDS]], [[EU-EOSC]], [[EU-ESCO]], [[EU-INSIEME]], [[EU-INTEROPERABLE-EUROPE-BOARD]], [[EU-LEGAL-DATA-SPACE]], [[EU-TOURISM-TRANSITION-PATHWAY]], [[FR-CIUS-FR]], [[FR-CNIS]], [[FR-FRANCE-IDENTITE]], [[FR-INDICATEURS-ODD]], [[FR-INSEE]], [[GB-DI]], [[GB-GCHQ]], [[GB-MI5]], [[GB-SIS]], [[INTL-DKIM]], [[INTL-DMARC]], [[INTL-EEA-JCD-55-2010]], [[INTL-IDS-CONNECTOR]], [[INTL-OECD-CSSP]], [[INTL-SPF]], [[IT-ISTAT]], [[LU-GOVCERT]], [[LV-IAL]], [[NL-API-STRATEGIE]], [[NL-BELASTINGDIENST]], [[NL-BOMOS]], [[NL-BRP]], [[NL-CBW]], [[NL-DATA-OVERHEID]], [[NL-DCAT-AP-NL]], [[NL-DIGID]], [[NL-DIGIGO]], [[NL-ENSIA]], [[NL-HDAB-NL]], [[NL-ISHARE]], [[NL-LOGIUS]], [[NL-MIVD]], [[NL-MONITOR-BREDE-WELVAART-SDG]], [[NL-NDW]], [[NL-SVB-BGT]], [[NO-ETTERRETNINGSTJENESTELOVEN]], [[NO-PST]], [[NO-SIKKERHETSLOVEN]], [[NO-SSB]], [[PL-COI]], [[PT-CARTAO-CIDADAO]], [[PT-CMD]], [[PT-CNPD]], [[PT-DADOS-GOV]], [[PT-DECRETO-LEI-125-2025]], [[PT-GOV-PT]], [[PT-LEI-43-2004]], [[UN-2-0]], [[UN-CCL]], [[UN-GLOBAL-PLATFORM]], [[UN-IMO]], [[UN-IMO-GISIS]], [[UN-UNSD]], [[UN-WHO]], [[UN-WHO-GHO]], [[XK]]
+
+**B. Every source read, but the entity quotes nothing (22).** The checker cannot judge these; read by hand. [[BE-AGG]], [[BE-KSZ-WET]], [[BE-OSLO]], [[BE-STATISTIEKWET-1962]], [[BE-WET-DREIGINGSANALYSE-2006]], [[DE-ITZBUND]], [[ES-SGAD]], [[EU-CYBERSECURITY-STRATEGY]], [[EU-DSSC]], [[EU-DSSC-BLUEPRINT]], [[EU-ETSI]], [[EU-EURO-7]], [[EU-NIS]], [[IE-DATA-GOV-IE]], [[IT-DATI-GOV-IT]], [[IT-GARANTE]], [[LU-HCPN]], [[NL-ACICT]], [[NL-BZK]], [[NL-CIO-RIJK]], [[NL-ICTU]], [[NL-RVIG]]
+
+**C. A cited source could not be read (247 entities).** By host, the most common:
+- `iso.org` (37)
+- `coe.int` (21)
+- `noraonline.nl` (17)
+- `wetten.overheid.nl` (14)
+- `consilium.europa.eu` (12)
+- `legifrance.gouv.fr` (11)
+- `digitaleoverheid.nl` (11)
+- `gdprhub.eu` (8)
+- `vng.nl` (8)
+- `ria.ee` (6)
+- `ejustice.just.fgov.be` (6)
+- `interoperable-europe.ec.europa.eu` (6)
+- `github.com` (6)
+- `datatracker.ietf.org` (5)
+
+`iso.org`, `coe.int` and `consilium.europa.eu` answer 403 and carry the country anchors' ISO codes, Council of Europe
+membership and EU-candidate status: while they stay blocked, no anchor can be re-dated unless the owner accepts readable
+replacements (for example the UN M49 table for the ISO code). Others (`noraonline.nl`, `wetten.overheid.nl`,
+`digitaleoverheid.nl`, `legifrance.gouv.fr`) are bot-checked or script-built; a few (`github.com`, `datatracker.ietf.org`,
+`interoperable-europe.ec.europa.eu`) may only have been rate-limited and are worth one slow re-run.
