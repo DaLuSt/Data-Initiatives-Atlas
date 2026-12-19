@@ -27,7 +27,7 @@ verification: primary-source
 
 start_date: 2021-01-01
 end_date: null
-last_verified: "2026-09-17"
+last_verified: "2026-12-19"
 previous_version: NO-ETTERRETNINGSTJENESTE-1998
 successor: null
 
@@ -58,18 +58,20 @@ sources:
   - title: "Lov om Etterretningstjenesten (etterretningstjenesteloven) — LOV-2020-06-19-77"
     url: "https://lovdata.no/dokument/NL/lov/2020-06-19-77"
     publisher: "Lovdata"
-    accessed: "2026-09-13"
+    accessed: "2026-12-19"
   - title: "Legal framework — EOS Committee"
     url: "https://eos-utvalget.no/en/home/about-the-eos-committee/legal-framework/"
     publisher: "EOS-utvalget (Norwegian Parliamentary Intelligence Oversight Committee)"
-    accessed: "2026-09-13"
+    accessed: "2026-12-19"
   - title: "Lov om Etterretningstjenesten — LOV-1998-03-20-11"
     url: "https://lovdata.no/dokument/NLO/lov/1998-03-20-11"
     publisher: "Lovdata"
-    accessed: "2026-09-17"
+    accessed: "2026-12-19"
 ---
 
 # Lov om Etterretningstjenesten (Etterretningstjenesteloven)
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 3 cited sources opened again; every passage quoted from them was found again, unchanged. The phrases it does not find there are the Atlas's own earlier notes (a gap this entity closed, or another entity's wording), not source text.
 
 > **Created 2026-09-13**, closing part of `discovery/unresolved.md` row
 > #112: Norway's foreign/military intelligence service was named but

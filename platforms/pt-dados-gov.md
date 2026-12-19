@@ -22,7 +22,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-08-26"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -61,14 +61,16 @@ sources:
   - title: "dados.gov.pt — Portal de Dados Abertos"
     url: "https://dados.gov.pt/"
     publisher: "Governo de Portugal"
-    accessed: "2026-08-26"
+    accessed: "2026-12-19"
   - title: "Dados.GOV"
     url: "https://mosaico.gov.pt/plataformas-comuns/dados-gov"
     publisher: "Mosaico / Governo de Portugal"
-    accessed: "2026-08-26"
+    accessed: "2026-12-19"
 ---
 
 # dados.gov.pt
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 2 cited sources opened again; every passage quoted from them was found again, unchanged. The phrases it does not find there are the Atlas's own earlier notes (a gap this entity closed, or another entity's wording), not source text.
 
 > **Verified 2026-08-26.** Both cited pages were read directly. The
 > portal's own footer names its custodian — closing a gap this entity

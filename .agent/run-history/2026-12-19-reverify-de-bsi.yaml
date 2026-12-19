@@ -2,5 +2,5 @@ date: "2026-12-19"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   #1096: DE-BSI re-dated after a slow re-run read its Wikipedia source; removed from unresolved row 298.
-prs: []
-outcome: in-progress
+prs: [1186]
+outcome: merged

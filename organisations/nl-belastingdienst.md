@@ -27,7 +27,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-27"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -50,16 +50,16 @@ sources:
   - title: "Alles over het geregistreerde inkomen"
     url: "https://www.belastingdienst.nl/wps/wcm/connect/bldcontentnl/belastingdienst/prive/werk_en_inkomen/geregistreerde_inkomen_en_de_inkomensverklaring/alles_over_geregistreerde_inkomen/alles-over-het-geregistreerde-inkomen"
     publisher: "Belastingdienst"
-    accessed: "2026-08-27"
+    accessed: "2026-12-19"
   - title: "BRI — Stelsel van basisregistraties"
     url: "https://www.digitaleoverheid.nl/overzicht-van-alle-onderwerpen/stelsel-van-basisregistraties/10-basisregistraties/bri/"
     publisher: "Digitale Overheid (Ministerie van BZK)"
-    accessed: "2026-09-27"
+    accessed: "2026-12-19"
     note: "The rendered page is genuinely bot-walled (JavaScript verification challenge). Read directly via the site's own WordPress REST API instead (www.digitaleoverheid.nl/wp-json/wp/v2/pages?slug=bri) — the workaround documented in discovery/unresolved.md row #216. Confirms the Belastingdienst as Bronhouder en verstrekker of the BRI (Algemene wet inzake rijksbelastingen art. 21) and states no supervisor (toezichthouder) is named for the register — see NL-BRI's own file."
   - title: "Waardering Onroerende Zaken (WOZ) | CBS"
     url: "https://www.cbs.nl/nl-nl/deelnemers-enquetes/decentrale-overheden/vastgoed-overheden/waardering-onroerende-zaken--woz--"
     publisher: "Centraal Bureau voor de Statistiek (CBS)"
-    accessed: "2026-08-27"
+    accessed: "2026-12-19"
   - title: "Tax Administration (English site of the Belastingdienst)"
     url: "https://www.belastingdienst.nl/wps/wcm/connect/en/individuals/individuals"
     publisher: "Belastingdienst"
@@ -67,6 +67,8 @@ sources:
 ---
 
 # Belastingdienst
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 4 cited sources opened again; every passage quoted from them was found again, unchanged. The phrases it does not find there are the Atlas's own earlier notes (a gap this entity closed, or another entity's wording), not source text.
 
 > **Verified 2026-08-27.** Two of three cited pages read directly. The
 > Belastingdienst's own page confirms the BRI's authentic-datum logic in its

@@ -23,7 +23,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-19"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -44,10 +44,12 @@ sources:
   - title: "INSIEME - European Energy Data Space"
     url: "https://insieme.energy/"
     publisher: "INSIEME (Digital Europe Programme, grant agreement No. 101194952)"
-    accessed: "2026-09-19"
+    accessed: "2026-12-19"
 ---
 
 # INSIEME
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 1 cited sources opened again; every passage quoted from them was found again, unchanged. The phrases it does not find there are the Atlas's own earlier notes (a gap this entity closed, or another entity's wording), not source text.
 
 > **Created 2026-09-19**, partially closing `discovery/unresolved.md` row
 > #132 ("INSIEME, six Horizon Europe energy data-space projects, and

@@ -31,7 +31,7 @@ verification: primary-source
 
 start_date: 2000-07-07
 end_date: null
-last_verified: "2026-09-25"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -61,14 +61,16 @@ sources:
   - title: "Текст на закона (consolidated text) — Програма Достъп до Информация"
     url: "https://www.aip-bg.org/legislation/%D0%A2%D0%B5%D0%BA%D1%81%D1%82_%D0%BD%D0%B0_%D0%B7%D0%B0%D0%BA%D0%BE%D0%BD%D0%B0/203795/"
     publisher: "Програма Достъп до Информация (Access to Information Programme Foundation)"
-    accessed: "2026-09-25"
+    accessed: "2026-12-19"
   - title: "The European Commission decides to refer Belgium, Bulgaria, Latvia and the Netherlands to the Court of Justice of the European Union for failing to enact EU rules on open data and public sector data re-use"
     url: "https://digital-strategy.ec.europa.eu/en/news/european-commission-decides-refer-belgium-bulgaria-latvia-and-netherlands-court-justice-european"
     publisher: "European Commission"
-    accessed: "2026-09-25"
+    accessed: "2026-12-19"
 ---
 
 # Закон за достъп до обществена информация (Access to Public Information Act)
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 2 cited sources opened again; every passage quoted from them was found again, unchanged. The phrases it does not find there are the Atlas's own earlier notes (a gap this entity closed, or another entity's wording), not source text.
 
 > **Created 2026-09-25**, closing the Bulgarian half of the scoping gap
 > `discovery/unresolved.md` item #44 flagged: Bulgaria (and Latvia,

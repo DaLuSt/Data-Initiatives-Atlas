@@ -23,7 +23,7 @@ verification: primary-source
 
 start_date: 2024-10-01
 end_date: null
-last_verified: "2026-09-13"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -56,14 +56,16 @@ sources:
   - title: "Sobre — gov.pt"
     url: "https://www.gov.pt/sobre"
     publisher: "Governo de Portugal / ARTE"
-    accessed: "2026-09-13"
+    accessed: "2026-12-19"
   - title: "Já viu o novo portal gov.pt? ePortugal.gov.pt acabou"
     url: "https://pplware.sapo.pt/internet/ja-viu-o-novo-portal-gov-pt-eportugal-gov-pt-acabou/"
     publisher: "Pplware"
-    accessed: "2026-09-13"
+    accessed: "2026-12-19"
 ---
 
 # gov.pt
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 2 cited sources opened again; every passage quoted from them was found again, unchanged. The phrases it does not find there are the Atlas's own earlier notes (a gap this entity closed, or another entity's wording), not source text.
 
 > **Created 2026-09-13**, closing part of [[PT-AMA]]'s own flagged gap —
 > "ePortugal, the citizen services portal AMA operated" was not modelled

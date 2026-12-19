@@ -30,7 +30,7 @@ verification: primary-source
 
 start_date: 1998-10-29
 end_date: null
-last_verified: "2026-09-25"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -60,18 +60,20 @@ sources:
   - title: "Informācijas atklātības likums"
     url: "https://likumi.lv/doc.php?id=50601"
     publisher: "Latvijas Vēstnesis (likumi.lv, Latvia's official legal-acts portal)"
-    accessed: "2026-09-25"
+    accessed: "2026-12-19"
   - title: "The European Commission decides to refer Belgium, Bulgaria, Latvia and the Netherlands to the Court of Justice of the European Union for failing to enact EU rules on open data and public sector data re-use"
     url: "https://digital-strategy.ec.europa.eu/en/news/european-commission-decides-refer-belgium-bulgaria-latvia-and-netherlands-court-justice-european"
     publisher: "European Commission"
-    accessed: "2026-09-25"
+    accessed: "2026-12-19"
   - title: "EC refers Latvia to EU Court for non-compliance with open data rules"
     url: "https://eng.lsm.lv/article/politics/diplomacy/ec-refers-latvia-to-eu-court-for-non-compliance-with-open-data-rules.a498687/"
     publisher: "Latvian Public Broadcasting (LSM)"
-    accessed: "2026-09-25"
+    accessed: "2026-12-19"
 ---
 
 # Informācijas atklātības likums (Freedom of Information Law)
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 3 cited sources opened again; every passage quoted from them was found again, unchanged. The phrases it does not find there are the Atlas's own earlier notes (a gap this entity closed, or another entity's wording), not source text.
 
 > **Created 2026-09-25**, closing the Latvian half of the scoping gap
 > `discovery/unresolved.md` item #44 flagged: Latvia (and Bulgaria, now
