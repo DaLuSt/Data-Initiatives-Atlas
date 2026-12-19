@@ -33,6 +33,13 @@ related_entities:
   - IT
   - EU-ESS
 relationships:
+  - type: governed-by
+    target: IT-DLGS-322-1989
+    source: fact
+    evidence: "D.Lgs. 322/1989, read 2026-12-19 on Normattiva: title 'Norme sul Sistema statistico nazionale e sulla riorganizzazione dell'Istituto nazionale di statistica'; art. 2(1)(a), 'Fanno parte del Sistema statistico nazionale: a) l'Istituto nazionale di statistica (ISTAT)'; Chapter II is headed 'ORGANIZZAZIONE E FUNZIONI DELL'ISTAT'. In force since 7 October 1989."
+    confidence: high
+    valid_from: 1989-10-07
+    valid_until: null
   - type: part-of
     target: IT
     source: fact
