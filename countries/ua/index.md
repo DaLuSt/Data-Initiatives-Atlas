@@ -17,6 +17,7 @@ Anchor entity: [[UA]]
 
 ## Legislation
 
+- [[UA-ZAKON-2939-VI]] — Law on Access to Public Information (2011) _(added 2026-12-19)_
 - [[UA-ZAKON-2297-VI]] — Law on Personal Data Protection (2010) _(in force 1 January 2011; added 2026-12-19)_
 - [[UA-LAW-OFFICIAL-STATISTICS-2022]]
 
