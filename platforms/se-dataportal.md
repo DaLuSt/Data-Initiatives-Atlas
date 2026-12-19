@@ -23,7 +23,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-08-25"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -53,14 +53,16 @@ sources:
   - title: "Om Sveriges dataportal"
     url: "https://www.dataportal.se/om-oss"
     publisher: "Myndigheten for digital forvaltning (DIGG)"
-    accessed: "2026-08-25"
+    accessed: "2026-12-19"
   - title: "DIGG lanserar Sveriges nya dataportal"
     url: "https://www.mynewsdesk.com/se/digg-myndigheten-foer-digital-foervaltning/pressreleases/digg-lanserar-sveriges-nya-dataportal-3035515"
     publisher: "DIGG via Mynewsdesk"
-    accessed: "2026-08-25"
+    accessed: "2026-12-19"
 ---
 
 # Sveriges dataportal
+
+> **Re-checked 2026-12-19** (roadmap #1096): all 2 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Verified 2026-08-25.** Both cited pages were read directly.
 > dataportal.se's own page states DIGG's custodianship in almost the

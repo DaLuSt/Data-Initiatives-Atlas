@@ -22,7 +22,7 @@ verification: primary-source
 
 start_date: 2023-10-04
 end_date: null
-last_verified: "2026-08-28"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -45,14 +45,16 @@ sources:
   - title: "Empowering SDG actions with new tools for tracking SDG progress"
     url: "https://www.un.org/en/desa/un-data-commons-for-the-sdgs"
     publisher: "United Nations Department of Economic and Social Affairs"
-    accessed: "2026-08-28"
+    accessed: "2026-12-19"
   - title: "Google's Data Commons expands to support more UN agencies"
     url: "https://blog.google/company-news/outreach-and-initiatives/public-policy/un-data-commons-expansion/"
     publisher: "Google"
-    accessed: "2026-08-28"
+    accessed: "2026-12-19"
 ---
 
 # UN Data Commons
+
+> **Re-checked 2026-12-19** (roadmap #1096): all 2 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Verified 2026-08-28, rebuilt on real sources.** The prior pass's sole
 > citation — a Grokipedia page — now 403s and, more importantly, should

@@ -24,7 +24,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-08-28"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -55,17 +55,19 @@ sources:
   - title: "SDG — Introduction — Statistics Explained"
     url: "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=SDG_-_Introduction"
     publisher: "Eurostat — European Commission"
-    accessed: "2026-08-28"
+    accessed: "2026-12-19"
   - title: "Sustainable development indicators — information on data"
     url: "https://ec.europa.eu/eurostat/web/sdi/information-data"
     publisher: "Eurostat — European Commission"
-    accessed: "2026-08-28"
+    accessed: "2026-12-19"
   - title: "SDG Indicators and Monitoring: Systems and Processes at the Global, National and Regional Level"
     url: "https://www.esdn.eu/fileadmin/ESDN_Reports/QR_48_Final_Final.pdf"
     publisher: "European Sustainable Development Network (ESDN)"
 ---
 
 # Global SDG indicator framework
+
+> **Re-checked 2026-12-19** (roadmap #1096): all 3 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Verified 2026-08-28.** Two of three cited pages were read directly.
 > Eurostat's own "SDG — Introduction" page states the Inter-Agency and
