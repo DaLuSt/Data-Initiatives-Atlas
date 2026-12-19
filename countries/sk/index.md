@@ -17,6 +17,7 @@ Anchor entity: [[SK]]
 
 ## Legislation
 
+- [[SK-ZAKON-211-2000]] — Act 211/2000 on Free Access to Information _(in force 1 January 2001; added 2026-12-19)_
 - [[SK-ZAKON-540-2001]] — Act 540/2001 on State Statistics _(in force 1 January 2002; added 2026-12-14)_
 - [[SK-ACT-18-2018]]
 

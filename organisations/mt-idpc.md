@@ -32,7 +32,15 @@ related_entities:
   - MT
   - EU-EDPB
   - MT-DATA-PROTECTION-ACT-2018
+  - MT-CAP-496
 relationships:
+  - type: applies-to
+    target: MT-CAP-496
+    source: fact
+    evidence: "Freedom of Information Act (Chapter 496, consolidated), read 2026-12-19 on legislation.mt: article 2 defines 'Commissioner' as 'the Information and Data Protection Commissioner appointed in terms of article 11 of the Data Protection Act'; article 21(1), 'In addition to his duties under the Data Protection Act it shall be the duty of the Commissioner to promote the observance by relevant public authorities of (a) the requirements of this Act; and (b) the provisions of the code of practice issued under article 41.'"
+    confidence: high
+    valid_from: null
+    valid_until: null
   - type: part-of
     target: MT
     source: fact

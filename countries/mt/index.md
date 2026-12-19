@@ -17,6 +17,7 @@ Anchor entity: [[MT]]
 
 ## Legislation
 
+- [[MT-CAP-496]] — Freedom of Information Act (Chapter 496) _(the right of access to public documents; added 2026-12-19)_
 - [[MT-CAP-422]] — Malta Statistics Authority Act (Chapter 422) _(the Statistics Authority and the National Statistics Office; added 2026-12-14)_
 - [[MT-DATA-PROTECTION-ACT-2018]]
 
