@@ -61,3 +61,4 @@ sources:
 - **Footnote 1:** "Loven gennemfører Europa-Parlamentets og Rådets direktiv (EU) 2022/2555" ([[EU-NIS2]]).
 - **Section 1:** applies to public and private entities in annexes 1 and 2, except where the act on strengthened preparedness in the energy sector or the act on security and preparedness in the telecom sector applies.
 - **Entry into force:** 1 July 2025; the minister for civil protection and preparedness reports on experience within three years.
+- **Competent authorities:** named by executive order under section 20, [[DK-BEK-620-2025]] (read 2026-12-19), for example [[DK-SAMSIK]] for municipalities and central government.

@@ -9,6 +9,7 @@ Anchor entity: [[KR]]
 
 ## Organisations
 
+- [[KR-KISA]] — Korea Internet and Security Agency, under Article 52 of the Network Act _(added 2026-12-19)_
 - [[KR-MODS]] — Ministry of Data and Statistics _(coordinates statistics under the Statistics Act as amended 1 October 2025; added 2026-12-14)_
 - [[KR-PIPC]]
 
