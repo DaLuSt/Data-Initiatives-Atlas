@@ -44,6 +44,10 @@ GRAPH = {
         node("XX-CERT", "organisation", country="XX", label="CERT", domains=["DOMAIN-CYBERSECURITY"]),
         node("XX-CITY", "act", country="XX", level="subnational", label="City Privacy By-law"),
         node("REG-TREATY", "agreement", level="regional", label="Regional Treaty"),
+        node("YY-CODE", "act", country="YY", label="Code du numérique"),
+        node("YY-APDP", "organisation", country="YY", label="Autorité de protection des données personnelles"),
+        node("YY-TELCO-LAW", "act", country="YY", label="Telecommunications Act"),
+        node("YY-TELCO", "organisation", country="YY", label="Telecommunications Authority"),
     ],
     "edges": [
         edge("XX-IMPL", "EU-GDPR", "implements-requirement-from"),
@@ -51,6 +55,8 @@ GRAPH = {
         edge("XX-SPY", "XX-DPA-LAW", "governed-by"),
         edge("XX-COMM", "XX-DPA-LAW", "governed-by"),
         edge("REG-TREATY", "XX", "applies-in"),
+        edge("YY-APDP", "YY-CODE", "governed-by"),
+        edge("YY-TELCO", "YY-TELCO-LAW", "governed-by"),
         edge("REG-TREATY", "YY", "applies-in"),
         {"source": "EU-GDPR", "target": "YY", "class": "wikilink"},
     ],
@@ -77,6 +83,12 @@ class ProfilesTest(unittest.TestCase):
         self.assertIn("XX-REG", self.xx["dp_authority"])  # EDPB participant
         self.assertIn("XX-COMM", self.xx["dp_authority"])  # governed by the law, named as a regulator
         self.assertNotIn("XX-SPY", self.xx["dp_authority"])  # governed by it, but not a regulator
+
+    def test_the_law_a_named_dpa_is_governed_by_is_a_dp_law(self):
+        yy = self.p["countries"]["YY"]
+        self.assertIn("YY-CODE", yy["dp_law"])
+        self.assertIn("YY-APDP", yy["dp_authority"])
+        self.assertNotIn("YY-TELCO-LAW", yy["dp_law"])  # a regulator not named for data protection adds nothing
 
     def test_foi_excludes_open_data_and_environment_only(self):
         self.assertEqual(self.xx["foi_law"], ["XX-FOI"])
