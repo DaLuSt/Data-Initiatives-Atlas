@@ -52,6 +52,7 @@ Anchor entity: [[NO]]
 
 ## Legislation
 
+- [[NO-DIGITALSIKKERHETSLOVEN]] — digitalsikkerhetsloven (Digital Security Act; in force 1 October 2025) _(added 2026-12-19)_
 - [[NO-STATISTIKKLOVEN]] — statistikkloven (Statistics Act; in force 1 November 2019) _(added 2026-12-14)_
 - [[NO-OFFENTLEGLOVA]] — offentleglova _(freedom of information; in force 1 January 2009; added 2026-12-14)_
 - [[NO-PERSONOPPLYSNINGSLOVEN]] — Personal Data Act, LOV-2018-06-15-38
