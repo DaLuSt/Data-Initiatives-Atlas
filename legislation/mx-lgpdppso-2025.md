@@ -59,7 +59,7 @@ authoritative language; quotations are the original Spanish.
 - **Obligated subjects:** "Cualquier autoridad, entidad, órgano y organismo de los poderes ejecutivo, legislativo y
   judicial, órganos autónomos, partidos políticos, fideicomisos y fondos públicos, en el ámbito federal, estatal y
   municipal".
-- **Authorities:** the Secretaría Anticorrupción y Buen Gobierno, and "Autoridades garantes" such as the Judiciary's
+- **Authorities:** the Secretaría Anticorrupción y Buen Gobierno ([[MX-SABG]]), and "Autoridades garantes" such as the Judiciary's
   control body, the internal control bodies of autonomous bodies and Congress, and the Instituto Nacional Electoral for
   political parties.
 - **Replaces:** the General Law of the same name of 26 January 2017 (abrogated by the Decree's second transitory

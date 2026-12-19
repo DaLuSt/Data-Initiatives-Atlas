@@ -58,8 +58,8 @@ authoritative language; quotations are the original Spanish.
   de regular su tratamiento legítimo, controlado e informado, a efecto de garantizar la privacidad y el derecho a la
   autodeterminación informativa de las personas". Credit-information companies and purely personal processing are
   excluded.
-- **Authority:** Article 2 defines "Secretaría" as the **Secretaría Anticorrupción y Buen Gobierno** (not an Atlas
-  entity). The fourth transitory article transfers references to the former Instituto Nacional de Transparencia, Acceso a
+- **Authority:** Article 2 defines "Secretaría" as the **Secretaría Anticorrupción y Buen Gobierno**
+  ([[MX-SABG]], added 2026-12-19). The fourth transitory article transfers references to the former Instituto Nacional de Transparencia, Acceso a
   la Información y Protección de Datos Personales (INAI) to the bodies that take over its functions.
 - **Replaces:** the Decree's second transitory article (as reproduced in the General Transparency Law) abrogates the
   Federal Law of the same name published in the DOF on 5 July 2010 (not in the Atlas).
