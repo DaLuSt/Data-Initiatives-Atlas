@@ -30,7 +30,7 @@ verification: primary-source
 
 start_date: 2018-12-07
 end_date: null
-last_verified: "2026-08-26"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -59,20 +59,22 @@ sources:
   - title: "BOE-A-2018-16673 Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales"
     url: "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673"
     publisher: "Boletín Oficial del Estado (BOE)"
-    accessed: "2026-08-26"
+    accessed: "2026-12-19"
   - title: "Ley Orgánica 3/2018, de 5 de diciembre — novedades para el sector privado"
     url: "https://www.aepd.es/guias/novedades-lopd-sector-privado.pdf"
     publisher: "Agencia Española de Protección de Datos (AEPD)"
   - title: "Entra en vigor la Ley Orgánica de Protección de Datos Personales y Garantía de Derechos Digitales"
     url: "https://finreg360.com/alerta/entra-en-vigor-la-ley-organica-de-proteccion-de-datos-personales-y-garantia-de-derechos-digitales/"
     publisher: "Finreg360"
-    accessed: "2026-08-26"
+    accessed: "2026-12-19"
   - title: "Ley Orgánica de Protección de Datos — LOPDGDD 3/2018"
     url: "https://protecciondatos-lopd.com/empresas/nueva-ley-proteccion-datos-2018/"
     publisher: "Grupo Ático34"
 ---
 
 # LOPDGDD — Ley Orgánica 3/2018
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 4 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Verified 2026-08-26.** Two of four cited pages were read directly:
 > BOE's own preamble text and Finreg360's commentary — a genuine majority,

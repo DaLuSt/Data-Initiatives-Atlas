@@ -21,7 +21,7 @@ coverage: low
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-08-22"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -47,14 +47,16 @@ sources:
   - title: "UK Geospatial Strategy 2030"
     url: "https://www.gov.uk/government/publications/uk-geospatial-strategy-2030/uk-geospatial-strategy-2030"
     publisher: "GOV.UK"
-    accessed: "2026-08-22"
+    accessed: "2026-12-19"
   - title: "UK's Geospatial Strategy"
     url: "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/894755/Geospatial_Strategy.pdf"
     publisher: "Geospatial Commission (UK)"
-    accessed: "2026-08-22"
+    accessed: "2026-12-19"
 ---
 
 # UK Geospatial Strategy 2030
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 2 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Verified 2026-08-22.** The GOV.UK publication page was read directly
 > and confirmed the claims below verbatim. The Geospatial_Strategy.pdf

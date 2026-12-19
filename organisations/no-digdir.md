@@ -25,7 +25,7 @@ coverage: medium
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-08-22"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -48,11 +48,11 @@ sources:
   - title: "Kva er Digitaliseringsdirektoratet?"
     url: "https://www.digdir.no/digdir/kva-er-digitaliseringsdirektoratet/703"
     publisher: "Digitaliseringsdirektoratet (Digdir)"
-    accessed: "2026-08-22"
+    accessed: "2026-12-19"
   - title: "Kraftig vekst i bruk av digitale fellesløsningar"
     url: "https://www.digdir.no/digdir/kraftig-vekst-i-bruk-av-felleslosninger/1206"
     publisher: "Digitaliseringsdirektoratet (Digdir)"
-    accessed: "2026-08-22"
+    accessed: "2026-12-19"
   - title: "About the Norwegian Digitalisation Agency"
     url: "https://www.digdir.no/digdir/about-norwegian-digitalisation-agency/887"
     publisher: "Digitaliseringsdirektoratet"
@@ -60,6 +60,8 @@ sources:
 ---
 
 # Digitaliseringsdirektoratet (Digdir)
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 3 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Verified 2026-08-22.** Both cited pages were read directly. The
 > `digdir.no` "strategy" page previously cited now 404s and has been

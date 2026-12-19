@@ -23,7 +23,7 @@ verification: primary-source
 
 start_date: 2020-04-01
 end_date: null
-last_verified: "2026-08-28"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -46,17 +46,19 @@ sources:
   - title: "UN Secretary-General's Data Strategy"
     url: "https://www.un.org/en/content/datastrategy/index.shtml"
     publisher: "United Nations"
-    accessed: "2026-08-28"
+    accessed: "2026-12-19"
   - title: "UN Secretary-General's Data Strategy (landing page)"
     url: "https://www.un.org/en/content/datastrategy/"
     publisher: "United Nations"
-    accessed: "2026-08-28"
+    accessed: "2026-12-19"
   - title: "UN 2.0 — Quintet of Change"
     url: "https://www.un.org/sites/un2.un.org/files/2021/09/un_2.0_-_quintet_of_change.pdf"
     publisher: "United Nations"
 ---
 
 # UN Secretary-General's Data Strategy
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 3 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Verified 2026-08-28, rebuilt on a real dedicated source and a
 > corrected relationship.** The prior pass's only citation was the UN 2.0

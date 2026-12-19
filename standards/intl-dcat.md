@@ -21,7 +21,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-08-27"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -44,17 +44,19 @@ sources:
   - title: "Data Catalog Vocabulary (DCAT) - Version 3"
     url: "https://www.w3.org/TR/vocab-dcat-3/"
     publisher: "World Wide Web Consortium (W3C)"
-    accessed: "2026-08-27"
+    accessed: "2026-12-19"
   - title: "Data Catalog Vocabulary (DCAT) - Version 3 is a W3C Recommendation"
     url: "https://www.w3.org/news/2024/data-catalog-vocabulary-dcat-version-3-is-a-w3c-recommendation/"
     publisher: "World Wide Web Consortium (W3C)"
-    accessed: "2026-08-27"
+    accessed: "2026-12-19"
   - title: "Data Catalog Vocabulary (DCAT) - Version 2"
     url: "https://www.w3.org/TR/vocab-dcat-2/"
     publisher: "World Wide Web Consortium (W3C)"
 ---
 
 # DCAT (Data Catalog Vocabulary)
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 3 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Verified 2026-08-27.** Two of three cited w3.org pages were read
 > directly, closing a frontmatter/body drift: Batch 14 had already

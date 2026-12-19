@@ -24,7 +24,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-08-26"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -55,18 +55,20 @@ sources:
   - title: "data.gov.cz — Národní katalog otevřených dat"
     url: "https://data.gov.cz/"
     publisher: "Digitální a informační agentura / Government of the Czech Republic"
-    accessed: "2026-08-26"
+    accessed: "2026-12-19"
   - title: "Rozvoj Národního katalogu otevřených dat (NKOD) a infrastruktury Veřejného datového fondu"
     url: "https://www.dia.gov.cz/cs/nase-cinnosti/projekty/projekty-fondy-eu/rozvoj-narodniho-katalogu-otevrenych-dat-nkod-a-infrastruktury-verejneho-datoveho-fondu"
     publisher: "Digitální a informační agentura (DIA)"
-    accessed: "2026-08-26"
+    accessed: "2026-12-19"
   - title: "DIA: Zákon o správě dat a řízeném přístupu otevírá cestu státu k efektivnímu rozhodování"
     url: "https://www.isvs.cz/dia-zakon-o-sprave-dat-a-rizenem-pristupu-otevira-cestu-statu-k-efektivnimu-rozhodovani/"
     publisher: "ISVS.CZ"
-    accessed: "2026-08-26"
+    accessed: "2026-12-19"
 ---
 
 # data.gov.cz
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 3 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Verified 2026-08-26.** All three cited pages were read directly.
 > DIA's own project page and an independent trade-press report close

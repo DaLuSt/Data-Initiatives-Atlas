@@ -21,7 +21,7 @@ coverage: medium
 verification: primary-source
 start_date: 2025-10-01
 end_date: null
-last_verified: "2026-08-22"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -44,22 +44,24 @@ sources:
   - title: "Modernisierungsagenda Bund"
     url: "https://bmds.bund.de/themen/staatsmodernisierung/modernisierungsagenda-bund"
     publisher: "Bundesministerium für Digitales und Staatsmodernisierung (BMDS)"
-    accessed: "2026-08-22"
+    accessed: "2026-12-19"
   - title: "Modernisierungsagenda — für Staat und Verwaltung (Bund)"
     url: "https://bmds.bund.de/fileadmin/BMDS/Dokumente/Modernisierungsagenda_barrierefrei.pdf"
     publisher: "Bundesministerium für Digitales und Staatsmodernisierung (BMDS)"
-    accessed: "2026-08-22"
+    accessed: "2026-12-19"
   - title: "Modernisierungsagenda"
     url: "https://www.bundesregierung.de/breg-de/aktuelles/modernisierungsagenda-2386518"
     publisher: "Presse- und Informationsamt der Bundesregierung"
-    accessed: "2026-08-22"
+    accessed: "2026-12-19"
   - title: "Modernisierungsagenda für ein schnelles Deutschland"
     url: "https://bmds.bund.de/aktuelles/pressemitteilungen/detail/modernisierungsagenda-fuer-ein-schnelles-deutschland"
     publisher: "Bundesministerium für Digitales und Staatsmodernisierung (BMDS)"
-    accessed: "2026-08-22"
+    accessed: "2026-12-19"
 ---
 
 # Modernisierungsagenda für Staat und Verwaltung (Bund)
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 4 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Verified 2026-08-22.** The BMDS's own "Modernisierungsagenda Bund" page
 > was read directly and confirmed the cabinet-adoption date and the

@@ -35,8 +35,14 @@ class TestQuotes(unittest.TestCase):
     def test_short_or_bot_check_pages_do_not_count_as_read(self):
         self.assertTrue(rq.looks_blocked(b"<title>Request Rejected</title>", "request rejected"))
         long_text = "x" * 2000
-        self.assertTrue(rq.looks_blocked(b"<div>Verify you are human</div>" + b"x" * 2000, long_text))
+        self.assertTrue(rq.looks_blocked(b"<div>Verify you are human</div>", "verify you are human " + long_text))
         self.assertFalse(rq.looks_blocked(b"<p>" + b"x" * 2000 + b"</p>", long_text))
+
+    def test_a_captcha_setting_in_a_script_is_not_a_block(self):
+        raw = b'<script>var wgConfirmEditCaptcha = 1;</script><p>' + b"y" * 2000 + b"</p>"
+        self.assertFalse(rq.looks_blocked(raw, rq.page_text(raw)))
+        challenge = b'<script src="/cdn-cgi/challenge-platform/h/b/orchestrate"></script><p>' + b"y" * 2000 + b"</p>"
+        self.assertTrue(rq.looks_blocked(challenge, rq.page_text(challenge)))
 
 
 if __name__ == "__main__":

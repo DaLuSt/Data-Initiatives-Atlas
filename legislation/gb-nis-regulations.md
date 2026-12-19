@@ -31,7 +31,7 @@ coverage: medium
 verification: primary-source
 start_date: 2018-05-10
 end_date: null
-last_verified: "2026-08-22"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -69,22 +69,24 @@ sources:
   - title: "The Network and Information Systems Regulations 2018"
     url: "https://www.legislation.gov.uk/uksi/2018/506"
     publisher: "legislation.gov.uk (The National Archives)"
-    accessed: "2026-08-22"
+    accessed: "2026-12-19"
   - title: "The NIS Regulations 2018"
     url: "https://www.gov.uk/government/collections/nis-directive-and-nis-regulations-2018"
     publisher: "GOV.UK"
-    accessed: "2026-08-22"
+    accessed: "2026-12-19"
   - title: "UK NIS Regulations 2018: scope, duties and enforcement"
     url: "https://www.lexisnexis.com/en-gb/legal/guidance/the-network-information-systems-regulations-2018"
     publisher: "LexisNexis UK"
-    accessed: "2026-08-22"
+    accessed: "2026-12-19"
   - title: "The Network and Information Systems Regulations 2018: how will they apply in practice?"
     url: "https://www.osborneclarke.com/insights/the-network-and-information-systems-regulations-2018-how-will-they-apply-in-practice"
     publisher: "Osborne Clarke"
-    accessed: "2026-08-22"
+    accessed: "2026-12-19"
 ---
 
 # The NIS Regulations 2018
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 4 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Verified 2026-08-22.** The statutory instrument's own text at
 > legislation.gov.uk was read directly and confirmed the claims below,
