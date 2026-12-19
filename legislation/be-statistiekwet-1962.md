@@ -26,7 +26,7 @@ verification: primary-source
 
 start_date: 1962-07-04
 end_date: null
-last_verified: "2026-09-04"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -49,10 +49,12 @@ sources:
   - title: "Wet van 4 juli 1962 betreffende de openbare statistiek"
     url: "https://etaamb.openjustice.be/nl/wet-van-04-juli-1962_n2006001011.html"
     publisher: "etaamb / OpenJustice"
-    accessed: "2026-08-27"
+    accessed: "2026-12-19"
 ---
 
 # Wet van 4 juli 1962 betreffende de openbare statistiek
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify.py`): all 1 cited sources opened again; they still carry the entity's official name and identifiers. It quotes no passage, so no wording was compared. Not found there: 'loi du 4 juillet 1962 relative à la statistique publique', 'belgian public statistics act', translations of the official name.
 
 > **Added 2026-09-04, `verification: primary-source` from creation.**
 > [[BE-STATBEL]]'s own re-verification pass (2026-08-27) read this act

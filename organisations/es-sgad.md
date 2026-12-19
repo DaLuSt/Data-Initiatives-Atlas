@@ -27,7 +27,7 @@ verification: primary-source
 
 start_date: null
 end_date: 2025-02-21
-last_verified: "2026-08-26"
+last_verified: "2026-12-19"
 previous_version: null
 successor: ES-AEAD
 
@@ -43,17 +43,19 @@ sources:
   - title: "Secretaría General de Administración Digital — ficha de unidad orgánica"
     url: "https://administracion.gob.es/pagFront/espanaAdmon/directorioOrganigrama/fichaUnidadOrganica.htm?codigoUnidad=E04995903"
     publisher: "Punto de Acceso General (administracion.gob.es)"
-    accessed: "2026-08-26"
+    accessed: "2026-12-19"
   - title: "La Secretaría General de la Administración Digital pone en marcha MiFacturae"
     url: "https://avance.digital.gob.es/es-es/notasprensa/Paginas/240320_miFacturae.aspx"
     publisher: "Ministerio para la Transformación Digital y de la Función Pública"
   - title: "Real Decreto 1118/2024, de 5 de noviembre, por el que se aprueba el Estatuto de la Agencia Estatal de Administración Digital"
     url: "https://www.boe.es/buscar/doc.php?id=BOE-A-2024-22929"
     publisher: "Boletín Oficial del Estado (BOE)"
-    accessed: "2026-08-26"
+    accessed: "2026-12-19"
 ---
 
 # SGAD — Secretaría General de Administración Digital
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify.py`): all 3 cited sources opened again; they still carry the entity's official name and identifiers. It quotes no passage, so no wording was compared. Not found there: 'general secretariat for digital administration', translations of the official name.
 
 > **Verified 2026-08-26.** Two of three cited pages were read directly:
 > the organisational-unit ficha and BOE's own text of Real Decreto

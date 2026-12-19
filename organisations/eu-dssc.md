@@ -20,7 +20,7 @@ coverage: low
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-09-19"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -44,14 +44,16 @@ sources:
   - title: "The Data Spaces Support Centre"
     url: "https://digital-strategy.ec.europa.eu/en/news/data-spaces-support-centre"
     publisher: "European Commission — Shaping Europe's digital future"
-    accessed: "2026-08-21"
+    accessed: "2026-12-19"
   - title: "DSSC Toolbox"
     url: "https://toolbox.dssc.eu/?pane=co-creation"
     publisher: "Data Spaces Support Centre"
-    accessed: "2026-08-21"
+    accessed: "2026-12-19"
 ---
 
 # Data Spaces Support Centre (DSSC)
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify.py`): all 2 cited sources opened again; they still carry the entity's official name and identifiers. It quotes no passage, so no wording was compared.
 
 > **Verified 2026-08-21.** Every cited source was read and confirmed to
 > support what this entity says. `verification: primary-source`.

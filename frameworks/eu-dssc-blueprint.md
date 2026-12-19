@@ -23,7 +23,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-19"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -57,18 +57,20 @@ sources:
   - title: "DSSC Blueprint"
     url: "https://blueprint.dssc.eu/"
     publisher: "Data Spaces Support Centre"
-    accessed: "2026-08-28"
+    accessed: "2026-12-19"
   - title: "DSSC Blueprint — Introduction and key concepts of data spaces"
     url: "https://blueprint.dssc.eu/?intro=introduction-key-concepts-of-data-spaces&pane=intro"
     publisher: "Data Spaces Support Centre"
-    accessed: "2026-08-28"
+    accessed: "2026-12-19"
   - title: "DSSC Blueprint — Technical Building Blocks"
     url: "https://blueprint.dssc.eu/?pane=technical"
     publisher: "Data Spaces Support Centre"
-    accessed: "2026-08-28"
+    accessed: "2026-12-19"
 ---
 
 # DSSC Blueprint
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify.py`): all 3 cited sources opened again; they still carry the entity's official name and identifiers. It quotes no passage, so no wording was compared.
 
 > **Re-verified 2026-08-28.** All three cited `blueprint.dssc.eu` pages
 > were read directly. `verification` promoted `search-only` →

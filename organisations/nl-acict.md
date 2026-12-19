@@ -32,7 +32,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-04"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -54,10 +54,12 @@ sources:
   - title: "Instellingswet Adviescollege ICT-toetsing per 1 juli 2024 van kracht"
     url: "https://www.adviescollegeicttoetsing.nl/onderwerpen/nieuwsberichten/instellingswet-adviescollege-ict-toetsing-per-1-juli-2024-van-kracht"
     publisher: "Adviescollege ICT-toetsing"
-    accessed: "2026-09-04"
+    accessed: "2026-12-19"
 ---
 
 # Adviescollege ICT-toetsing (AcICT)
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify.py`): all 1 cited sources opened again; they still carry the entity's official name and identifiers. It quotes no passage, so no wording was compared.
 
 > **Added 2026-09-04, `verification: primary-source` from creation.**
 > `discovery/research-queue.md` had flagged AcICT as surfaced in Batch

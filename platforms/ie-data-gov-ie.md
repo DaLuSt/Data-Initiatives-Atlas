@@ -19,7 +19,7 @@ coverage: low
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-08-22"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -42,14 +42,16 @@ sources:
   - title: "data.gov.ie — Ireland's Open Data Portal"
     url: "https://data.gov.ie/"
     publisher: "Government of Ireland"
-    accessed: "2026-08-22"
+    accessed: "2026-12-19"
   - title: "Open Data Directive"
     url: "https://digital-strategy.ec.europa.eu/en/policies/open-data"
     publisher: "European Commission — Shaping Europe's digital future"
-    accessed: "2026-08-22"
+    accessed: "2026-12-19"
 ---
 
 # data.gov.ie
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify.py`): all 2 cited sources opened again; they still carry the entity's official name and identifiers. It quotes no passage, so no wording was compared.
 
 > **Verified 2026-08-22.** Both cited pages were read directly and
 > confirmed the claims below verbatim.

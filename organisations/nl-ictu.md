@@ -20,7 +20,7 @@ coverage: medium
 verification: primary-source
 start_date: 2001-04-11
 end_date: null
-last_verified: "2026-08-20"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -43,18 +43,20 @@ sources:
   - title: "Contactgegevens Stichting ICTU"
     url: "https://organisaties.overheid.nl/27912852/Stichting_ICTU"
     publisher: "Overheid.nl"
-    accessed: "2026-08-20"
+    accessed: "2026-12-19"
   - title: "Overheidsarchitectuur NORA"
     url: "https://www.ictu.nl/diensten/dienstenoverzicht/overheidsarchitectuur-nora/"
     publisher: "ICTU"
-    accessed: "2026-08-20"
+    accessed: "2026-12-19"
   - title: "Rapport Governance ICTU"
     url: "https://www.eerstekamer.nl/overig/20220816/toelichting_op_governance_ictu/document"
     publisher: "Eerste Kamer der Staten-Generaal"
-    accessed: "2026-08-20"
+    accessed: "2026-12-19"
 ---
 
 # Stichting ICTU
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify.py`): all 3 cited sources opened again; they still carry the entity's official name and identifiers. It quotes no passage, so no wording was compared.
 
 > **Verified 2026-08-20.** Every cited source was read and confirmed to
 > support what this entity says. `verification: primary-source`.

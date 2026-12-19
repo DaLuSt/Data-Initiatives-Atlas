@@ -20,7 +20,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-08-21"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -42,6 +42,8 @@ sources:
 ---
 
 # ETSI (European Telecommunications Standards Institute)
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify.py`): all 2 cited sources opened again; they still carry the entity's official name and identifiers. It quotes no passage, so no wording was compared.
 
 > **Verified 2026-08-21.** Every source this entity cites is on a domain the
 > repository owner confirmed read and correct — `europa.eu`. `verification:
