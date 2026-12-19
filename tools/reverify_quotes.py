@@ -22,6 +22,7 @@ from __future__ import annotations
 
 import html
 import re
+from html.parser import HTMLParser
 import subprocess
 import sys
 import unicodedata
@@ -44,10 +45,35 @@ def letters(s: str) -> str:
     return re.sub(r"[^\w ]", "", norm(s))
 
 
+class _TextOnly(HTMLParser):
+    """Collects a page's text, leaving out what is inside <script> and <style>. The standard parser
+    handles end tags such as `</script >` that a regular expression would miss."""
+
+    SKIP = {"script", "style"}
+
+    def __init__(self) -> None:
+        super().__init__(convert_charrefs=True)
+        self.parts: list[str] = []
+        self.depth = 0
+
+    def handle_starttag(self, tag, attrs):
+        if tag in self.SKIP:
+            self.depth += 1
+
+    def handle_endtag(self, tag):
+        if tag in self.SKIP and self.depth:
+            self.depth -= 1
+
+    def handle_data(self, data):
+        if not self.depth:
+            self.parts.append(data)
+
+
 def page_text(raw: bytes) -> str:
-    text = raw.decode("utf-8", "replace")
-    text = re.sub(r"(?is)<script.*?</script>|<style.*?</style>", "", text)
-    return norm(re.sub(r"<[^>]+>", " ", text))
+    parser = _TextOnly()
+    parser.feed(raw.decode("utf-8", "replace"))
+    parser.close()
+    return norm(" ".join(parser.parts))
 
 
 def looks_blocked(raw: bytes, text: str) -> bool:
