@@ -20,6 +20,14 @@ class TestQuotes(unittest.TestCase):
         self.assertTrue(rq.quote_found("The ESS is the partnership between the National Statistical Institutes", page))
         self.assertFalse(rq.quote_found("A sentence that is not on the page at all", page))
 
+    def test_script_and_style_are_left_out_even_with_spaced_end_tags(self):
+        raw = b"<p>Kept text</p><script>var hidden = 1;</script ><style>.x{}</style\n><p>after</p>"
+        text = rq.page_text(raw)
+        self.assertIn("kept text", text)
+        self.assertIn("after", text)
+        self.assertNotIn("hidden", text)
+        self.assertNotIn(".x", text)
+
     def test_an_ellipsis_splits_a_quote(self):
         page = rq.letters("the first long part of a sentence here and much later the second long part appears")
         self.assertTrue(rq.quote_found("the first long part of a sentence ... the second long part appears", page))

@@ -1,0 +1,6 @@
+date: "2026-12-19"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  Fix the CodeQL alert on tools/reverify_quotes.py: page text is now extracted with the standard HTML parser instead of a script-stripping regular expression that missed end tags such as </script >.
+prs: []
+outcome: in-progress
