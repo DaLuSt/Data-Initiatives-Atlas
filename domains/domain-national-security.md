@@ -25,7 +25,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-08-28"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -38,19 +38,24 @@ sources:
   - title: "Consolidated version of the Treaty on European Union — Article 4"
     url: "https://www.legislation.gov.uk/eut/teu/article/4/data.htm?view=plain"
     publisher: "UK National Archives (legislation.gov.uk), consolidated EU treaty text"
-    accessed: "2026-08-28"
+    accessed: "2026-12-19"
   - title: "General Data Protection Regulation — Article 2(2)(a)"
     url: "https://gdpr-info.eu/art-2-gdpr/"
     publisher: "gdpr-info.eu (GDPR text mirror)"
-    accessed: "2026-08-28"
+    accessed: "2026-12-19"
   - title: "General Data Protection Regulation — Recital 16"
     url: "https://gdpr-info.eu/recitals/no-16/"
     publisher: "gdpr-info.eu (GDPR text mirror)"
-    accessed: "2026-08-28"
+    accessed: "2026-12-19"
 ---
 
 # National security and intelligence
 
+> **Re-checked 2026-12-19** (roadmap #1096): TEU Article 4(2) on legislation.gov.uk ("national security remains
+> the sole responsibility of each Member State"), GDPR Article 2(2)(a) ("in the course of an activity which falls
+> outside the scope of Union law") and Recital 16 ("activities concerning national security") read again on
+> gdpr-info.eu; unchanged.
+>
 > **Verified 2026-08-28.** This is a classification node and carries no
 > factual claims of its own about any single entity, but its central legal
 > argument — that Article 4(2) TEU and GDPR Article 2(2)(a)/Recital 16 carve

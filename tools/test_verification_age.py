@@ -51,7 +51,7 @@ class TestReport(unittest.TestCase):
     ]
 
     def test_summary_counts_each_state(self):
-        self.assertEqual(va.summary(self.ROWS), {"ok": 1, "due-soon": 0, "overdue": 1, "undated": 1})
+        self.assertEqual(va.summary(self.ROWS), {"ok": 1, "due-soon": 0, "overdue": 1, "undated": 1, "exempt": 0})
 
     def test_due_only_leaves_out_the_ones_that_are_fine(self):
         text = va.render(self.ROWS, date(2027, 3, 1), due_only=True, markdown=False, limit=20)
@@ -73,6 +73,17 @@ class TestRealData(unittest.TestCase):
         items = va.rows(date.today())
         self.assertGreater(len(items), 900)
         self.assertEqual([r["id"] for r in items if r["status"] == "undated"], [])
+
+    def test_domain_nodes_without_sources_are_exempt(self):
+        self.assertEqual(va.status(date(2020, 1, 1), date(2027, 1, 1), True), "exempt")
+        self.assertTrue(va.exempt({"type": "domain", "sources": []}))
+        self.assertFalse(va.exempt({"type": "domain", "sources": [{"url": "https://example.org"}]}))
+        self.assertFalse(va.exempt({"type": "act", "sources": []}))
+        items = va.rows(date(2028, 1, 1))
+        statuses = {r["id"]: r["status"] for r in items}
+        self.assertEqual(statuses["DOMAIN-HEALTH"], "exempt")  # cites no sources
+        self.assertNotEqual(statuses["DOMAIN-NATIONAL-SECURITY"], "exempt")  # cites the treaty, so it ages
+        self.assertNotIn("DOMAIN-HEALTH", va.render(items, date(2028, 1, 1), True, False, 20))
 
     def test_the_oldest_come_first_and_undated_lead(self):
         items = va.rows(date(2027, 1, 1))
