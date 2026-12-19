@@ -9,10 +9,12 @@ Anchor entity: [[BR]]
 
 ## Organisations
 
+- [[BR-IBGE]] — Brazilian Institute of Geography and Statistics, governed by Law 5,878/1973 _(added 2026-12-19)_
 - [[BR-ANPD]]
 
 ## Legislation
 
+- [[BR-LEI-5878-1973]] — Law 5,878/1973 on the IBGE Foundation, in force 15 May 1973 _(added 2026-12-19)_
 - [[BR-DEC-13201-2026]] — Federal Executive Data Governance Policy Decree (2026) _(added 2026-12-10)_
 - [[BR-ASSINATURAS-ELETRONICAS-2020]] — Electronic Signatures Act (2020) _(added 2026-12-10)_
 - [[BR-ICN-2017]] — National Civil Identification Act (2017) _(added 2026-12-10)_
