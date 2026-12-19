@@ -47,6 +47,15 @@ an issue; `--asof 2027-06-01` shows who will be due by then, to plan a cycle. It
 changes nothing. `--fail-on-overdue` exits 1 if anything is overdue; it is deliberately not part of CI,
 since a calendar date passing would turn every pull request red at once.
 
+**Checking quoted passages** (roadmap #1096). `python tools/reverify_quotes.py <entity files>` fetches
+every cited source again and looks for each passage the entity quotes in single quotes. A source counts as
+read only if it answers 200 with real content (1,500 characters or more, no bot-check, "access denied" or
+"request rejected" page); a quote counts as found if its first 40 letters and digits are on one of the pages.
+It reports `CLEAN` when every source was read and every quote found, which supports re-dating the entity with
+a note saying so ("all N cited sources opened again; every passage this entity quotes from them was found
+again"); `READ` means a person reads the pages. It checks quoted passages only, not unquoted claims, and
+changes nothing. `tools/reverify.py` checks names and identifiers; the two complement each other.
+
 **Exempt: domain nodes without sources** (decided 2026-12-19, roadmap #1096). An entity of type `domain`
 that cites no sources is a classification node: there is nothing to open again, so its `last_verified`
 can never move by reading. `tools/verification_age.py` reports such nodes as `exempt` and leaves them out of

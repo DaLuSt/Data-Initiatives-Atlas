@@ -2,5 +2,5 @@ date: "2026-12-19"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   #1096 first re-check batch: UN, DK-DATATILSYNET, DK-DIGST, CZ-CSU and DK-DST re-read and re-dated; six August entities whose sources no longer answer recorded as unresolved row 298.
-prs: []
-outcome: in-progress
+prs: [1177]
+outcome: merged
