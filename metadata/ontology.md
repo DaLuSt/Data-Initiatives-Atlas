@@ -215,6 +215,10 @@ EEA Joint Committee Decisions and the UK GDPR stay unset (see
     own choice and no standards body uses it for this entity. ISO's `EH` (the territory of
     Western Sahara) is a different thing and is not used for it. The anchor exists to record the
     AU membership and takes no position on recognition or on the territory's status.
+    **Places outside the UN with their own data protection law (owner decision of 2026-12-19, roadmap #1091):**
+    such a place gets an anchor when its law is in force and readable at an official source, under its ISO
+    3166-1 alpha-2 code (`TW` for Taiwan, the first). The rule and the places it admits are in
+    `countries/README.md`; each anchor takes no position on status.
   - `INTL` — international/global entities that are not UN-system (e.g. ISO, W3C, IETF, OECD)
   - `DOMAIN` — subject-matter domain entities (`metadata/taxonomy.md` §1),
     which are cross-cutting classification nodes rather than entities

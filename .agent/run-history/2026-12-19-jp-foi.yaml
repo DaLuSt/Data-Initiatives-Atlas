@@ -2,5 +2,5 @@ date: "2026-12-19"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   Added Japan's Act on Access to Information Held by Administrative Organs (Act No. 42 of 1999), read through the e-Gov Laws API (part of #1093).
-prs: []
-outcome: in-progress
+prs: [1171]
+outcome: merged
