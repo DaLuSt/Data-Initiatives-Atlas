@@ -58,6 +58,16 @@ class TestVocabulary(unittest.TestCase):
         self.assertEqual(self.ld["@context"]["atlas"], bv.NS)
 
 
+    def test_the_domains_are_a_concept_scheme_with_checked_eurovoc_matches(self):
+        g = self.doc["@graph"] if hasattr(self, "doc") else bv.build()["@graph"]
+        doms = [n for n in g if n.get("skos:inScheme", {}).get("@id") == bv.NS + "domains"]
+        self.assertEqual(len(doms), len(bv.domain_concepts()))
+        by = {n["skos:notation"]: n for n in doms}
+        self.assertEqual(by["DOMAIN-EDUCATION"]["skos:closeMatch"], [{"@id": bv.EUROVOC + "668"}])
+        self.assertNotIn("skos:closeMatch", by["DOMAIN-GOVERNMENT"])  # same label, different meaning
+        for n in doms:
+            self.assertTrue(n["@id"].startswith(bv.SITE), n["@id"])
+
     def test_external_matches_use_only_checked_terms(self):
         for n in self.doc["@graph"]:
             for pred in ("rdfs:subClassOf", "skos:closeMatch", "skos:relatedMatch"):

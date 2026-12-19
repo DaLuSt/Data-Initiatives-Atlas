@@ -74,6 +74,46 @@ VERIFIED_EXTERNAL = {ORG + "memberOf", ORG + "Organization", DCT + "isPartOf", D
                      DCT + "replaces", ELI + "cites", ELI + "repeals", ELI + "amends", ELI + "transposes",
                      ELI + "LegalResource"}
 
+# The domain list as a SKOS concept scheme, with EuroVoc matches (roadmap #1113). Each EuroVoc concept was looked up
+# on 2026-12-19 in the Publications Office's SPARQL endpoint (scheme http://eurovoc.europa.eu/100141, none deprecated).
+# Close match: EuroVoc's English preferred or alternative label equals the domain's label. Related match: only a policy
+# or broader concept exists, or the label matches but the meaning differs (EuroVoc's "government" is the executive).
+# Domains with no EuroVoc concept found (Built Environment, Digital Infrastructure, Environment, Finance, Geospatial,
+# Mobility) carry none. Reasons in metadata/relationship-types.md §2.9.
+SITE = "https://dalust.github.io/Data-Initiatives-Atlas/#"
+EUROVOC = "http://eurovoc.europa.eu/"
+DOMAIN_MATCHES = {
+    "DOMAIN-CHEMICALS": [("skos:closeMatch", "2739")],        # chemical product (alt. label "chemicals")
+    "DOMAIN-CYBERSECURITY": [("skos:closeMatch", "c_04ae3ba8")],  # information security (alt. label "cybersecurity")
+    "DOMAIN-EDUCATION": [("skos:closeMatch", "668")],          # education
+    "DOMAIN-HEALTH": [("skos:closeMatch", "2479")],            # health policy (alt. label "health")
+    "DOMAIN-RESEARCH": [("skos:closeMatch", "2914")],          # research
+    "DOMAIN-SOCIAL-SECURITY": [("skos:closeMatch", "4050")],   # social security
+    "DOMAIN-WATER": [("skos:closeMatch", "597")],              # water
+    "DOMAIN-ENERGY": [("skos:relatedMatch", "2498")],          # energy policy
+    "DOMAIN-FOOD": [("skos:relatedMatch", "2735")],            # foodstuff
+    "DOMAIN-GOVERNMENT": [("skos:relatedMatch", "1172")],      # government (the executive)
+    "DOMAIN-MANUFACTURING": [("skos:relatedMatch", "1377")],   # processing industry (alt. "manufacturing industry")
+    "DOMAIN-NATIONAL-SECURITY": [("skos:relatedMatch", "4045")],  # public safety (alt. label "national security")
+    "DOMAIN-POSTAL": [("skos:relatedMatch", "4133")],          # postal service
+    "DOMAIN-SPACE": [("skos:relatedMatch", "4185")],           # space policy
+}
+VERIFIED_EXTERNAL = VERIFIED_EXTERNAL | {EUROVOC + c for ms in DOMAIN_MATCHES.values() for _, c in ms}
+
+
+def domain_concepts() -> list[tuple[str, str]]:
+    """(id, name) of every domain entity, from domains/*.md."""
+    import yaml
+    out = []
+    for f in sorted((REPO_ROOT / "domains").glob("domain-*.md")):
+        text = f.read_text(encoding="utf-8")
+        if text.startswith("---"):
+            fm = yaml.safe_load(text.split("\n---", 1)[0][3:]) or {}
+            if fm.get("type") == "domain":
+                out.append((fm["id"], fm.get("name") or fm["id"]))
+    return out
+
+
 LISTS = [  # (scheme name, label, schema.json key, the property whose values they are)
     ("levels", "Geographic levels", "levels", "level"),
     ("statuses", "Statuses", "statuses", "status"),
@@ -163,6 +203,18 @@ def build(version: str | None = None) -> dict:
             if extra.get(scheme, {}).get(v):
                 c["skos:definition"] = extra[scheme][v]
             g.append(c)
+    # The domains are entities of the Atlas; the scheme gathers them under their own IRIs, so the EuroVoc matches
+    # attach to the same nodes as in atlas.jsonld.
+    sid = NS + "domains"
+    g.append({"@id": sid, "@type": "skos:ConceptScheme", "skos:prefLabel": "Domains",
+              "rdfs:comment": "The subject-matter domains entities are classified in (their domains field), with "
+                              "EuroVoc matches where EuroVoc has a concept.", "rdfs:isDefinedBy": {"@id": DOC}})
+    for did, name in domain_concepts():
+        c = {"@id": SITE + did, "@type": "skos:Concept", "skos:prefLabel": name, "skos:notation": did,
+             "skos:inScheme": {"@id": sid}}
+        for pred, code in DOMAIN_MATCHES.get(did, []):
+            c.setdefault(pred, []).append({"@id": EUROVOC + code})
+        g.append(c)
     return {"@context": {"rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
                          "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
                          "owl": "http://www.w3.org/2002/07/owl#",
@@ -203,8 +255,14 @@ def page(doc: dict) -> str:
     for n in g:
         if "skos:ConceptScheme" in kinds(n):
             vals = [c for c in g if c.get("skos:inScheme", {}).get("@id") == n["@id"]]
+            def matches(c):
+                parts = [f'{"close" if p == "skos:closeMatch" else "related"}: '
+                         f'<a href="{esc(m["@id"])}">EuroVoc {esc(m["@id"].rsplit("/", 1)[1])}</a>'
+                         for p in ("skos:closeMatch", "skos:relatedMatch") for m in c.get(p, [])]
+                return f" ({'; '.join(parts)})" if parts else ""
             items = "".join(f'<li id="{esc(c["@id"].split("#", 1)[1])}"><code>{esc(c["skos:prefLabel"])}</code>'
-                            + (f" — {esc(c['skos:definition'])}" if c.get("skos:definition") else "") + "</li>"
+                            + (f" — {esc(c['skos:definition'])}" if c.get("skos:definition") else "")
+                            + matches(c) + "</li>"
                             for c in vals)
             lists.append(f'<h3 id="{esc(n["@id"].split("#", 1)[1])}">{esc(n["skos:prefLabel"])}</h3>'
                          f'<p>{esc(n["rdfs:comment"])}</p><ul>{items}</ul>')

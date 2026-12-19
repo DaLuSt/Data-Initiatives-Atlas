@@ -321,8 +321,42 @@ published ontology file on 2026-12-13: ELI (`http://data.europa.eu/eli/ontology`
 | the six legislation types | subclass of `eli:LegalResource` | |
 | `organisation` | subclass of `org:Organization` | |
 
-DCAT for platforms and data spaces, SKOS for the domain list, EuroVoc matches and PROV-O for provenance are still
-open in #1113.
+**The domain list (2026-12-19).** The vocabulary publishes the domains as a SKOS concept scheme (`atlas:domains`),
+whose concepts are the domain entities themselves, with EuroVoc matches. Each EuroVoc concept was looked up in the
+Publications Office's SPARQL endpoint (EuroVoc thesaurus, scheme `http://eurovoc.europa.eu/100141`; none
+deprecated). A **close** match means EuroVoc's English preferred or alternative label equals the domain's label;
+a **related** match means only a policy or broader concept exists, or the label matches but the meaning does not.
+
+| Domain | EuroVoc | Match |
+|---|---|---|
+| Chemicals | 2739 *chemical product* (alt. "chemicals") | close |
+| Cybersecurity | c_04ae3ba8 *information security* (alt. "cybersecurity") | close |
+| Education | 668 *education* | close |
+| Health | 2479 *health policy* (alt. "health") | close |
+| Research | 2914 *research* | close |
+| Social Security | 4050 *social security* | close |
+| Water | 597 *water* | close |
+| Energy | 2498 *energy policy* | related |
+| Food | 2735 *foodstuff* | related |
+| Government | 1172 *government* | related: EuroVoc's concept is the executive; the Atlas domain is the public sector |
+| Manufacturing | 1377 *processing industry* (alt. "manufacturing industry") | related |
+| National security and intelligence | 4045 *public safety* (alt. "national security") | related |
+| Postal and Courier Services | 4133 *postal service* | related |
+| Space | 4185 *space policy* | related |
+
+Built Environment, Digital Infrastructure, Environment, Finance, Geospatial and Mobility have no EuroVoc concept with
+their label, so they carry no match.
+
+**DCAT: no match for entity types (decided 2026-12-19).** The Atlas itself is described in DCAT-AP 3.0.1
+(`site/dcat-ap.jsonld`, #1111). For the entity types, no DCAT class fits: `dcat:Catalog` is a curated collection of
+metadata records and `dcat:DataService` an operation giving access to data, while an Atlas `platform` may be a portal,
+a registry or an infrastructure and a `data-space` is a governance arrangement. A match would mislead a DCAT tool, so
+none is recorded.
+
+**PROV-O: not mapped (decided 2026-12-19).** The export carries provenance as `atlas:provenance` (fact or
+interpretation), `atlas:evidence` and `citation` with `atlas:accessed`. PROV-O would need each source document and
+each reading as its own entity and activity, which the Atlas does not model; mapping its terms onto literals would
+claim more structure than there is. This stays open only if sources are ever modelled as entities.
 
 ## 3. Facts vs. Atlas interpretation
 
