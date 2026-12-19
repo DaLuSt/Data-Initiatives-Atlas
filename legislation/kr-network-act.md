@@ -68,3 +68,4 @@ Read in the English translation published by the Korea Legislation Research Inst
 
 The rest of the Act's articles, its Enforcement Decree, and the bodies it names, which are not in the Atlas unless
 linked above.
+- **Article 52:** the government establishes the [[KR-KISA]] (read 2026-12-19).

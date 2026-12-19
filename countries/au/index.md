@@ -9,6 +9,7 @@ Anchor entity: [[AU]]
 
 ## Organisations
 
+- [[AU-CIRB]] — Cyber Incident Review Board, set up by Part 5 of the Cyber Security Act 2024 _(added 2026-12-19)_
 - [[AU-ABS]] — Australian Bureau of Statistics _(added 2026-12-10)_
 - [[AU-OAIC]]
 
