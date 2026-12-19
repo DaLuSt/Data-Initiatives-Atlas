@@ -32,7 +32,11 @@ import yaml
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 MIN_CHARS = 1500
-BLOCK_MARKERS = re.compile(r"captcha|verify you are human|access denied|request rejected|just a moment|cf-chl", re.I)
+# Looked for in the page's visible text (not its scripts, where Wikipedia, for one, names its captcha
+# settings), except Cloudflare's challenge marker, which only appears in the markup.
+BLOCK_TEXT = re.compile(r"verify you are human|access denied|request rejected|just a moment|complete the captcha|"
+                        r"are you a robot|unusual traffic", re.I)
+BLOCK_MARKUP = re.compile(r"cf-chl|challenge-platform", re.I)
 QUOTE = re.compile(r"(?<![A-Za-z])'([^'\n]{20,}?)'(?![A-Za-z])")
 
 
@@ -77,7 +81,9 @@ def page_text(raw: bytes) -> str:
 
 
 def looks_blocked(raw: bytes, text: str) -> bool:
-    return len(text) < MIN_CHARS or bool(BLOCK_MARKERS.search(raw[:200000].decode("utf-8", "replace")))
+    if len(text) < MIN_CHARS:
+        return True
+    return bool(BLOCK_TEXT.search(text[:5000]) or BLOCK_MARKUP.search(raw[:200000].decode("utf-8", "replace")))
 
 
 def quotes(entity_text: str) -> list[str]:

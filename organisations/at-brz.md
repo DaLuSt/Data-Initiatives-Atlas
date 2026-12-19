@@ -26,7 +26,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-08-26"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -54,22 +54,24 @@ sources:
   - title: "Organisation - BRZ"
     url: "https://www.brz.gv.at/wer-wir-sind/organisation.html"
     publisher: "Bundesrechenzentrum (BRZ)"
-    accessed: "2026-08-26"
+    accessed: "2026-12-19"
   - title: "Open Data - data.gv.at - BRZ"
     url: "https://www.brz.gv.at/was-wir-tun/services-produkte/open-data.html"
     publisher: "Bundesrechenzentrum (BRZ)"
-    accessed: "2026-08-26"
+    accessed: "2026-12-19"
   - title: "Austrian Federal Computing Centre"
     url: "https://en.wikipedia.org/wiki/Austrian_Federal_Computing_Centre"
     publisher: "Wikipedia"
-    accessed: "2026-08-26"
+    accessed: "2026-12-19"
   - title: "ID Austria - BRZ"
     url: "https://www.brz.gv.at/was-wir-tun/services-produkte/id-austria.html"
     publisher: "Bundesrechenzentrum (BRZ)"
-    accessed: "2026-08-26"
+    accessed: "2026-12-19"
 ---
 
 # Bundesrechenzentrum
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 5 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Verified 2026-08-26.** All five cited pages were read directly.
 > BRZ's own organisation page confirms its 1997 founding as a spin-off

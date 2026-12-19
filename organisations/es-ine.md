@@ -28,7 +28,7 @@ organisation_role: executive
 
 start_date: null
 end_date: null
-last_verified: "2026-08-26"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -68,21 +68,23 @@ sources:
   - title: "BOE-A-1989-10767 Ley 12/1989, de 9 de mayo, de la Función Estadística Pública"
     url: "https://www.boe.es/buscar/doc.php?id=BOE-A-1989-10767"
     publisher: "Boletín Oficial del Estado (BOE)"
-    accessed: "2026-08-26"
+    accessed: "2026-12-19"
   - title: "El Instituto Nacional de Estadística"
     url: "https://www.ine.es/dyngs/INE/index.htm?cid=498"
     publisher: "Instituto Nacional de Estadística (INE)"
-    accessed: "2026-08-26"
+    accessed: "2026-12-19"
   - title: "Qué es el SEE y cómo funciona"
     url: "https://www.ine.es/ss/Satellite?L=es_ES&c=Page&cid=1254735905268&p=1254735905268&pagename=INE/INELayout"
     publisher: "Instituto Nacional de Estadística (INE)"
-    accessed: "2026-08-26"
+    accessed: "2026-12-19"
   - title: "Estadísticas europeas: cómo funciona el Sistema Estadístico Europeo"
     url: "https://eur-lex.europa.eu/ES/legal-content/summary/european-statistics-how-the-european-statistical-system-works.html"
     publisher: "EUR-Lex — Publications Office of the European Union"
 ---
 
 # INE — Instituto Nacional de Estadística
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 4 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Verified 2026-08-26.** Three of four cited pages were read directly.
 > INE's own SEE page names its ESS membership directly, upgrading the
