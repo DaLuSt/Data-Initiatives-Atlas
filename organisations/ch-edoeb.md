@@ -26,7 +26,7 @@ coverage: medium
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-08-22"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -56,26 +56,28 @@ sources:
   - title: "Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter"
     url: "https://www.edoeb.admin.ch/"
     publisher: "Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter (EDÖB)"
-    accessed: "2026-08-22"
+    accessed: "2026-12-19"
   - title: "Neues Datenschutzgesetz (revDSG)"
     url: "https://www.kmu.admin.ch/de/neues-datenschutzgesetz-revdsg"
     publisher: "KMU-Portal, Staatssekretariat für Wirtschaft (SECO)"
-    accessed: "2026-08-22"
+    accessed: "2026-12-19"
   - title: "Datenschutzgesetz Schweiz 2023 (revDSG): der praktische Leitfaden"
     url: "https://piwikpro.de/blog/datenschutzgesetz-schweiz-2023-revdsg/"
     publisher: "Piwik PRO"
-    accessed: "2026-08-22"
+    accessed: "2026-12-19"
   - title: "Welcome to the FDPIC"
     url: "https://www.edoeb.admin.ch/edoeb/en/home.html"
     publisher: "Federal Data Protection and Information Commissioner (FDPIC)"
-    accessed: "2026-08-22"
+    accessed: "2026-12-19"
   - title: "Benvenuti sul sito dell'IFPDT"
     url: "https://www.edoeb.admin.ch/edoeb/it/home.html"
     publisher: "Incaricato federale della protezione dei dati e della trasparenza (IFPDT)"
-    accessed: "2026-08-22"
+    accessed: "2026-12-19"
 ---
 
 # Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter (EDÖB)
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 5 cited sources opened again and every passage quoted from them found again, unchanged. The quotes it does not find there come from laws read in December 2026 and cited on the laws' own entities.
 
 > **Verified 2026-08-22.** All cited pages were read directly and confirm
 > the claims below, verbatim in places. Two alternative names not

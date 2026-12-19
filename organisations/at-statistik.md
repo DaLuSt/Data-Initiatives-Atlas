@@ -20,7 +20,7 @@ verification: primary-source
 organisation_role: executive
 start_date: null
 end_date: null
-last_verified: "2026-08-21"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -58,18 +58,20 @@ sources:
   - title: "Statistics Austria"
     url: "https://www.statistik.at/en/"
     publisher: "Statistik Austria"
-    accessed: "2026-08-21"
+    accessed: "2026-12-19"
   - title: "European Statistical System (ESS)"
     url: "https://ec.europa.eu/eurostat/web/european-statistical-system"
     publisher: "Eurostat"
-    accessed: "2026-08-21"
+    accessed: "2026-12-19"
   - title: "Statistik Austria — Impressum"
     url: "https://www.statistik.at/impressum"
     publisher: "Statistik Austria"
-    accessed: "2026-08-21"
+    accessed: "2026-12-19"
 ---
 
 # Statistics Austria
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 3 cited sources opened again and every passage quoted from them found again, unchanged. The quotes it does not find there come from laws read in December 2026 and cited on the laws' own entities.
 
 > **Verified 2026-08-21.** Every cited source was read and confirmed to
 > support what this entity says. `verification: primary-source`.

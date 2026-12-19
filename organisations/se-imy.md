@@ -19,7 +19,7 @@ coverage: low
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-08-21"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -57,14 +57,16 @@ sources:
   - title: "Integritetsskyddsmyndigheten"
     url: "https://www.imy.se/en/"
     publisher: "Integritetsskyddsmyndigheten (IMY)"
-    accessed: "2026-08-21"
+    accessed: "2026-12-19"
   - title: "European Data Protection Board - Members"
     url: "https://www.edpb.europa.eu/about-edpb/about-edpb/members_en"
     publisher: "European Data Protection Board"
-    accessed: "2026-08-21"
+    accessed: "2026-12-19"
 ---
 
 # Swedish Authority for Privacy Protection
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 2 cited sources opened again and every passage quoted from them found again, unchanged. The quotes it does not find there come from laws read in December 2026 and cited on the laws' own entities.
 
 > **Verified 2026-08-21.** Every cited source was read and confirmed to
 > support what this entity says. `verification: primary-source`.

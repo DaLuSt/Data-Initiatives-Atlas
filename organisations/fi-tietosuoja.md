@@ -19,7 +19,7 @@ coverage: low
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-08-21"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -57,22 +57,24 @@ sources:
   - title: "Office of the Data Protection Ombudsman"
     url: "https://tietosuoja.fi/en/home"
     publisher: "Tietosuojavaltuutetun toimisto"
-    accessed: "2026-08-21"
+    accessed: "2026-12-19"
   - title: "European Data Protection Board - Members"
     url: "https://www.edpb.europa.eu/about-edpb/about-edpb/members_en"
     publisher: "European Data Protection Board"
-    accessed: "2026-08-21"
+    accessed: "2026-12-19"
   - title: "Tietosuojavaltuutetun toimisto — Etusivu"
     url: "https://tietosuoja.fi/etusivu"
     publisher: "Tietosuojavaltuutetun toimisto"
-    accessed: "2026-08-21"
+    accessed: "2026-12-19"
   - title: "Dataombudsmannens byrå — Framsida"
     url: "https://tietosuoja.fi/sv/framsida"
     publisher: "Tietosuojavaltuutetun toimisto"
-    accessed: "2026-08-21"
+    accessed: "2026-12-19"
 ---
 
 # Office of the Data Protection Ombudsman
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 4 cited sources opened again and every passage quoted from them found again, unchanged. The quotes it does not find there come from laws read in December 2026 and cited on the laws' own entities.
 
 > **Verified 2026-08-21.** Every cited source was read and confirmed to
 > support what this entity says. `verification: primary-source`.
