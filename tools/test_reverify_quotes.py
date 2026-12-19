@@ -1,0 +1,35 @@
+#!/usr/bin/env python3
+"""Tests for tools/reverify_quotes.py (roadmap #1096); offline."""
+from __future__ import annotations
+
+import sys
+import unittest
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import reverify_quotes as rq  # noqa: E402
+
+
+class TestQuotes(unittest.TestCase):
+    def test_single_quoted_passages_of_twenty_characters_or_more(self):
+        text = "evidence: \"Read: 'The Agency is the national authority for data' and 'short one'.\" don't"
+        self.assertEqual(rq.quotes(text), ["The Agency is the national authority for data"])
+
+    def test_punctuation_and_inner_quote_marks_do_not_break_a_match(self):
+        page = rq.letters(rq.page_text(b"<p>The ESS is the partnership between the &#39;National Statistical Institutes&#39;.</p>"))
+        self.assertTrue(rq.quote_found("The ESS is the partnership between the National Statistical Institutes", page))
+        self.assertFalse(rq.quote_found("A sentence that is not on the page at all", page))
+
+    def test_an_ellipsis_splits_a_quote(self):
+        page = rq.letters("the first long part of a sentence here and much later the second long part appears")
+        self.assertTrue(rq.quote_found("the first long part of a sentence ... the second long part appears", page))
+
+    def test_short_or_bot_check_pages_do_not_count_as_read(self):
+        self.assertTrue(rq.looks_blocked(b"<title>Request Rejected</title>", "request rejected"))
+        long_text = "x" * 2000
+        self.assertTrue(rq.looks_blocked(b"<div>Verify you are human</div>" + b"x" * 2000, long_text))
+        self.assertFalse(rq.looks_blocked(b"<p>" + b"x" * 2000 + b"</p>", long_text))
+
+
+if __name__ == "__main__":
+    unittest.main()

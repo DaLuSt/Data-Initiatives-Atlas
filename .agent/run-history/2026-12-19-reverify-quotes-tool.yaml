@@ -1,0 +1,6 @@
+date: "2026-12-19"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  Added tools/reverify_quotes.py (with an offline test registered in tools/check_all.py and a section in docs/re-verification.md): it re-fetches an entity's sources and checks that every quoted passage is still on them (part of #1096).
+prs: []
+outcome: in-progress
