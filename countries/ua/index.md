@@ -12,10 +12,12 @@ Anchor entity: [[UA]]
 
 ## Organisations
 
+- [[UA-OMBUDSMAN]] — Verkhovna Rada Commissioner for Human Rights _(supervises data protection; added 2026-12-19)_
 - [[UA-UKRSTAT]]
 
 ## Legislation
 
+- [[UA-ZAKON-2297-VI]] — Law on Personal Data Protection (2010) _(in force 1 January 2011; added 2026-12-19)_
 - [[UA-LAW-OFFICIAL-STATISTICS-2022]]
 
 ## Frameworks and standards
