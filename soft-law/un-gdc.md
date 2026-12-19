@@ -24,7 +24,7 @@ verification: primary-source
 
 start_date: 2024-09-01
 end_date: null
-last_verified: "2026-09-05"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -57,14 +57,16 @@ sources:
   - title: "Global Digital Compact"
     url: "https://www.un.org/en/summit-of-the-future/global-digital-compact"
     publisher: "United Nations (Summit of the Future)"
-    accessed: "2026-09-05"
+    accessed: "2026-12-19"
   - title: "Annex I: Global Digital Compact"
     url: "https://www.un.org/pact-for-the-future/en/annex-i-global-digital-compact"
     publisher: "United Nations (Pact for the Future)"
-    accessed: "2026-09-05"
+    accessed: "2026-12-19"
 ---
 
 # Global Digital Compact
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 3 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Re-verified 2026-09-05.** `un.org`'s own pages were read directly for
 > the first time this pass, closing the "sourcing asymmetry" this entity

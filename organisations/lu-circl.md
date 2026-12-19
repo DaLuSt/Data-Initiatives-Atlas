@@ -24,7 +24,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-12"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -49,18 +49,20 @@ sources:
   - title: "CIRCL — Computer Incident Response Center Luxembourg"
     url: "https://www.circl.lu/"
     publisher: "CIRCL"
-    accessed: "2026-09-12"
+    accessed: "2026-12-19"
   - title: "The Cybersecurity Agency"
     url: "https://www.securitymadein.lu/agency/"
     publisher: "Luxembourg House of Cybersecurity (LHC) / SECURITYMADEIN.LU"
-    accessed: "2026-09-12"
+    accessed: "2026-12-19"
   - title: "CIRCL"
     url: "https://securitymadein.lu/agency/circl/"
     publisher: "Luxembourg House of Cybersecurity (LHC) / SECURITYMADEIN.LU"
-    accessed: "2026-09-12"
+    accessed: "2026-12-19"
 ---
 
 # Computer Incident Response Center Luxembourg (CIRCL)
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 3 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Created 2026-09-12**, closing part of `discovery/unresolved.md` row
 > #181: CIRCL was named in secondary NIS2 sourcing on [[LU-CTIE]] and

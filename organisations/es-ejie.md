@@ -32,7 +32,7 @@ verification: primary-source
 
 start_date: 1982-02-01
 end_date: null
-last_verified: "2026-09-20"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -57,14 +57,16 @@ sources:
   - title: "EJIE - Sociedad Informática del Gobierno Vasco"
     url: "https://www.euskadi.eus/ejie-sociedad-informatica-del-gobierno-vasco/web01-a2wz/es/"
     publisher: "Gobierno Vasco — Euskadi.eus"
-    accessed: "2026-09-20"
+    accessed: "2026-12-19"
   - title: "NISAE - Nodo de Interoperabilidad y Seguridad de las Administraciones de Euskadi"
     url: "https://www.euskadi.eus/gobierno-vasco/-/documentacion/nisae-nodo-de-interoperabilidad-y-seguridad-de-las-administraciones-de-euskadi-p-class-migasestandar-grupo-a-href-informacionservicios-interoperabilidadweb01-a4ogainfes-servicios-de-interoperabilidad-a-p/"
     publisher: "Gobierno Vasco — Euskadi.eus"
-    accessed: "2026-09-20"
+    accessed: "2026-12-19"
 ---
 
 # EJIE — Basque Government IT Company
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 2 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Created 2026-09-20**, closing part of `discovery/unresolved.md` item
 > #5 alongside [[ES-AOC]] and Germany's [[DE-DATAPORT]] / [[DE-AKDB]].

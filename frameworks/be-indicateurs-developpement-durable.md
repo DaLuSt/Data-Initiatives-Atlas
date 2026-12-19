@@ -25,7 +25,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-19"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -63,10 +63,12 @@ sources:
   - title: "Indicateurs de développement durable"
     url: "https://www.indicators.be/fr/t/SDG/Indicateurs_de_d%C3%A9veloppement_durable"
     publisher: "Bureau fédéral du Plan"
-    accessed: "2026-09-19"
+    accessed: "2026-12-19"
 ---
 
 # Indicateurs de développement durable (Belgium)
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 1 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Created 2026-09-19**, partially closing `discovery/unresolved.md` row
 > #175. Belgium is the third national SDG indicator set modelled, after

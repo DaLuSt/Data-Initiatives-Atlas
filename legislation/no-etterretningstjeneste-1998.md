@@ -27,7 +27,7 @@ verification: primary-source
 
 start_date: "1998-03-20"
 end_date: "2021-01-01"
-last_verified: "2026-09-17"
+last_verified: "2026-12-19"
 previous_version: null
 successor: NO-ETTERRETNINGSTJENESTELOVEN
 
@@ -51,10 +51,12 @@ sources:
   - title: "Lov om Etterretningstjenesten — LOV-1998-03-20-11"
     url: "https://lovdata.no/dokument/NLO/lov/1998-03-20-11"
     publisher: "Lovdata"
-    accessed: "2026-09-17"
+    accessed: "2026-12-19"
 ---
 
 # Lov om Etterretningstjenesten (1998)
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 1 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Created 2026-09-17**, narrowing `discovery/unresolved.md` row #112
 > (previously closed on the successor act's own file, which named this

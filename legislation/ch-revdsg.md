@@ -27,7 +27,7 @@ coverage: medium
 verification: primary-source
 start_date: 2023-09-01
 end_date: null
-last_verified: "2026-09-19"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -60,23 +60,23 @@ sources:
   - title: "Neues Datenschutzgesetz (revDSG)"
     url: "https://www.kmu.admin.ch/de/neues-datenschutzgesetz-revdsg"
     publisher: "KMU-Portal, Staatssekretariat für Wirtschaft (SECO)"
-    accessed: "2026-08-22"
+    accessed: "2026-12-19"
   - title: "Revidiertes Datenschutzgesetz ab Sept. 2023 — Was ist neu?"
     url: "https://www.kalaidos-fh.ch/de-CH/Blog/Posts/2022/10/Digitalisierung-1086-Revidiertes-Datenschutzgesetz-2023-Was-ist-neu"
     publisher: "Kalaidos Fachhochschule"
-    accessed: "2026-08-22"
+    accessed: "2026-12-19"
   - title: "Datenschutzgesetz Schweiz 2023 (revDSG): der praktische Leitfaden"
     url: "https://piwikpro.de/blog/datenschutzgesetz-schweiz-2023-revdsg/"
     publisher: "Piwik PRO"
-    accessed: "2026-08-22"
+    accessed: "2026-12-19"
   - title: "Bundesgesetz über den Datenschutz (DSG)"
     url: "https://www.fedlex.admin.ch/eli/cc/2022/491/de"
     publisher: "Fedlex — Die Publikationsplattform des Bundesrechts"
-    accessed: "2026-08-22"
+    accessed: "2026-12-19"
   - title: "Bundesgesetz über den Datenschutz (Datenschutzgesetz, DSG), SR 235.1 (pdf-a, Stand am 1. September 2023)"
     url: "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/491/20230901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2022-491-20230901-de-pdf-a.pdf"
     publisher: "Fedlex — Die Publikationsplattform des Bundesrechts"
-    accessed: "2026-09-19"
+    accessed: "2026-12-19"
   - title: "Federal Act on Data Protection (Data Protection Act, FADP), English translation (no legal force)"
     url: "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/491/20230901/en/pdf-a/fedlex-data-admin-ch-eli-cc-2022-491-20230901-en-pdf-a.pdf"
     publisher: "Fedlex"
@@ -84,6 +84,8 @@ sources:
 ---
 
 # Revidiertes Datenschutzgesetz (revDSG)
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 6 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Verified 2026-08-22.** kmu.admin.ch, kalaidos-fh.ch and piwikpro.de
 > were read directly and confirm the claims below, verbatim in places.

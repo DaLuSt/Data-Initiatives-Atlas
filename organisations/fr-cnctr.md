@@ -24,7 +24,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-25"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -95,18 +95,20 @@ sources:
   - title: "Les principaux services de renseignement"
     url: "https://www.cnctr.fr/services-de-renseignement"
     publisher: "Commission nationale de contrôle des techniques de renseignement (CNCTR)"
-    accessed: "2026-08-26"
+    accessed: "2026-12-19"
   - title: "Les techniques de renseignement contrôlées par la CNCTR"
     url: "https://www.cnctr.fr/en/techniques-de-renseignement"
     publisher: "Commission nationale de contrôle des techniques de renseignement (CNCTR)"
-    accessed: "2026-08-26"
+    accessed: "2026-12-19"
   - title: "Les finalités pouvant légalement justifier le recours à des techniques de renseignement"
     url: "https://www.cnctr.fr/en/finalites"
     publisher: "Commission nationale de contrôle des techniques de renseignement (CNCTR)"
-    accessed: "2026-08-26"
+    accessed: "2026-12-19"
 ---
 
 # Commission nationale de contrôle des techniques de renseignement (CNCTR)
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 3 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Verified 2026-08-26.** All three cited pages were read directly.
 > CNCTR's own services page names all six first-circle services and

@@ -25,7 +25,7 @@ verification: primary-source
 
 start_date: 2010-05-05
 end_date: null
-last_verified: "2026-09-12"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -49,14 +49,16 @@ sources:
   - title: "The Cybersecurity Agency"
     url: "https://www.securitymadein.lu/agency/"
     publisher: "Luxembourg House of Cybersecurity (LHC) / SECURITYMADEIN.LU"
-    accessed: "2026-09-12"
+    accessed: "2026-12-19"
   - title: "En présence de S.A.R. le Grand-Duc héritier, Franz Fayot a inauguré la Luxembourg House of Cybersecurity"
     url: "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2022/10-octobre/18-fayot-sar-cybersecurite.html"
     publisher: "Le gouvernement du Grand-Duché de Luxembourg"
-    accessed: "2026-09-12"
+    accessed: "2026-12-19"
 ---
 
 # Luxembourg House of Cybersecurity
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 2 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Created 2026-09-12**, closing part of `discovery/unresolved.md` row
 > #181: CIRCL's operator was unmodelled. LHC's own agency page and the

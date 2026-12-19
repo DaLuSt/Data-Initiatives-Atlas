@@ -2,5 +2,5 @@ date: "2026-12-19"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   #1096 fourth batch: 6 entities re-dated; re-verification caught that the Danish Health Data Authority hands over to Digital Sundhed Danmark on 1 January 2027 (new DK-DIGITAL-SUNDHED-DANMARK and its 2025 act; DK-SUNDHEDSDATASTYRELSEN corrected).
-prs: []
-outcome: in-progress
+prs: [1182]
+outcome: merged

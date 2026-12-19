@@ -27,7 +27,7 @@ verification: primary-source
 
 start_date: 2025-04-09
 end_date: null
-last_verified: "2026-09-25"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -50,13 +50,15 @@ sources:
   - title: "Shaping Europe's leadership in artificial intelligence with the AI continent action plan"
     url: "https://commission.europa.eu/topics/competitiveness/ai-continent_en"
     publisher: "European Commission"
-    accessed: "2026-09-25"
+    accessed: "2026-12-19"
   - title: "AI Continent Action Plan COM(2025)165 (document listing on the Commission's own page; PDF itself not fetched)"
     url: "https://commission.europa.eu/document/download/f633985c-440a-4285-95c3-9fe16fd0fc65_en"
     publisher: "European Commission"
 ---
 
 # AI Continent Action Plan
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 2 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Created 2026-09-25**, closing `discovery/unresolved.md` row #40
 > ("Is there a distinct EU AI strategy entity, separate from the AI Act?

@@ -29,7 +29,7 @@ verification: primary-source
 
 start_date: 1971-05-12
 end_date: null
-last_verified: "2026-09-20"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -53,14 +53,16 @@ sources:
   - title: "Historie — AKDB"
     url: "https://www.akdb.de/ueber-die-akdb/historie/"
     publisher: "Anstalt für Kommunale Datenverarbeitung in Bayern (AKDB)"
-    accessed: "2026-09-20"
+    accessed: "2026-12-19"
   - title: "Anstalt für Kommunale Datenverarbeitung in Bayern — Wikipedia"
     url: "https://de.wikipedia.org/wiki/Anstalt_f%C3%BCr_Kommunale_Datenverarbeitung_in_Bayern"
     publisher: "Wikipedia (German)"
-    accessed: "2026-09-20"
+    accessed: "2026-12-19"
 ---
 
 # AKDB — Anstalt für Kommunale Datenverarbeitung in Bayern
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 2 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Created 2026-09-20**, closing part of `discovery/unresolved.md` item
 > #5 alongside [[DE-DATAPORT]]. Sourced from AKDB's own "Historie" page,

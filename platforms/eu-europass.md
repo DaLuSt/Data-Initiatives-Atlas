@@ -28,7 +28,7 @@ verification: primary-source
 
 start_date: 2004-12-15
 end_date: null
-last_verified: "2026-09-26"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -67,14 +67,16 @@ sources:
   - title: "About Europass"
     url: "https://europass.europa.eu/en/about-europass"
     publisher: "European Commission — DG Employment, Social Affairs and Inclusion"
-    accessed: "2026-09-26"
+    accessed: "2026-12-19"
   - title: "Decision (EU) 2018/646"
     url: "https://www.legislation.gov.uk/eudn/2018/646/contents"
     publisher: "legislation.gov.uk (mirroring EUR-Lex; eur-lex.europa.eu returned empty content for CELEX:32018D0646)"
-    accessed: "2026-09-26"
+    accessed: "2026-12-19"
 ---
 
 # Europass
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 2 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Created 2026-09-26**, closing a gap [[EU-SKILLS-DATA-SPACE]]'s own
 > file had flagged (graph completion, not a numbered

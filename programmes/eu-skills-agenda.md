@@ -26,7 +26,7 @@ verification: primary-source
 
 start_date: 2020-07-01
 end_date: null
-last_verified: "2026-09-26"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -58,14 +58,16 @@ sources:
   - title: "European Skills Agenda for sustainable competitiveness, social fairness and resilience"
     url: "https://pact-for-skills.ec.europa.eu/community-resources/publications-and-documents/european-skills-agenda-sustainable-competitiveness-social-fairness-and-resilience_en"
     publisher: "European Commission — Pact for Skills"
-    accessed: "2026-09-26"
+    accessed: "2026-12-19"
   - title: "Skills and qualifications"
     url: "https://employment-social-affairs.ec.europa.eu/policies-and-activities/skills-and-qualifications_en"
     publisher: "European Commission — Employment, Social Affairs and Inclusion"
-    accessed: "2026-09-26"
+    accessed: "2026-12-19"
 ---
 
 # European Skills Agenda
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 2 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Created 2026-09-26**, closing the last of the three gaps
 > [[EU-SKILLS-DATA-SPACE]]'s own file had flagged (graph completion, not

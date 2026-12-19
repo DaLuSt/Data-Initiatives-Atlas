@@ -22,7 +22,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-06"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -63,22 +63,24 @@ sources:
   - title: "Health-RI Afsprakenstelsel — Nationale Gezondheidsdata-infrastructuur"
     url: "https://health-ri.atlassian.net/wiki/spaces/HNG/overview"
     publisher: "Health-RI"
-    accessed: "2026-08-28"
+    accessed: "2026-12-19"
   - title: "Knooppunten"
     url: "https://www.health-ri.nl/en/about/organisation/knooppunten"
     publisher: "Health-RI"
-    accessed: "2026-08-28"
+    accessed: "2026-12-19"
   - title: "Health-RI"
     url: "https://www.nationaalgroeifonds.nl/overzicht-lopende-projecten/thema-gezondheid-en-zorg/health-ri"
     publisher: "Nationaal Groeifonds"
-    accessed: "2026-08-28"
+    accessed: "2026-12-19"
   - title: "Kamerbrief over de implementatie van de EHDS (Kamerstuk 27 529, nr. 356)"
     url: "https://www.tweedekamer.nl/downloads/document?id=2026D02216"
     publisher: "Ministerie van Volksgezondheid, Welzijn en Sport (VWS) / Tweede Kamer der Staten-Generaal"
-    accessed: "2026-09-06"
+    accessed: "2026-12-19"
 ---
 
 # Health-RI
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 4 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **First full verification pass, 2026-08-28 — promoted to
 > `primary-source`.** This entity had never been fetched; it was compiled

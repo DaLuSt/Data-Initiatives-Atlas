@@ -31,7 +31,7 @@ verification: primary-source
 
 start_date: 1987-08-21
 end_date: null
-last_verified: "2026-09-04"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -53,10 +53,12 @@ sources:
   - title: "Wettelijke basis van Paradigm — Brussels Hoofdstedelijk Gewest"
     url: "https://be.brussels/nl/over-het-gewest/structuur-en-organisatie/overheden-en-instellingen-het-gewest/paradigm/wettelijke-basis-van-paradigm"
     publisher: "Brussels-Capital Region (be.brussels)"
-    accessed: "2026-09-04"
+    accessed: "2026-12-19"
 ---
 
 # Paradigm
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 1 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Added 2026-09-04, `verification: primary-source` from creation.**
 > `discovery/research-queue.md` had grouped Paradigm with Digitaal

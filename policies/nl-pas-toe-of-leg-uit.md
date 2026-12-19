@@ -22,7 +22,7 @@ coverage: medium
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-09-25"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -58,22 +58,24 @@ sources:
   - title: "'Pas toe of leg uit'-beleid"
     url: "https://www.forumstandaardisatie.nl/pas-toe-leg-uit-beleid"
     publisher: "Forum Standaardisatie"
-    accessed: "2026-09-05"
+    accessed: "2026-12-19"
   - title: "Lijst open standaarden"
     url: "https://www.forumstandaardisatie.nl/open-standaarden"
     publisher: "Forum Standaardisatie"
-    accessed: "2026-08-20"
+    accessed: "2026-12-19"
   - title: "'Pas toe of leg uit'-standaarden (verplicht)"
     url: "https://www.forumstandaardisatie.nl/open-standaarden/verplicht"
     publisher: "Forum Standaardisatie"
-    accessed: "2026-08-20"
+    accessed: "2026-12-19"
   - title: "Toetsingsprocedure en criteria voor de lijst open standaarden"
     url: "https://www.forumstandaardisatie.nl/toetsingsprocedure-en-criteria-voor-de-lijst-open-standaarden"
     publisher: "Forum Standaardisatie"
-    accessed: "2026-08-20"
+    accessed: "2026-12-19"
 ---
 
 # 'Pas toe of leg uit'-beleid
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 4 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Verified 2026-08-20.** Every cited source was read and confirmed to
 > support what this entity says. `verification: primary-source`.

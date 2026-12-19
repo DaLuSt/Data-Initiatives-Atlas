@@ -24,7 +24,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-12"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -53,30 +53,32 @@ sources:
   - title: "Government IT Centre — CTIE"
     url: "https://ctie.gouvernement.lu/en.html"
     publisher: "Le gouvernement du Grand-Duché de Luxembourg"
-    accessed: "2026-08-25"
+    accessed: "2026-12-19"
   - title: "Remit — CTIE"
     url: "https://ctie.gouvernement.lu/en/l-administration/Attributions.html"
     publisher: "Le gouvernement du Grand-Duché de Luxembourg"
-    accessed: "2026-08-25"
+    accessed: "2026-12-19"
   - title: "Le CTIE — Centre des technologies de l'information de l'État"
     url: "https://ctie.gouvernement.lu/fr/l-administration.html"
     publisher: "Le gouvernement du Grand-Duché de Luxembourg"
-    accessed: "2026-08-25"
+    accessed: "2026-12-19"
   - title: "Centre des technologies de l'information de l'État — Portail Open Data"
     url: "https://data.public.lu/en/organizations/centre-des-technologies-de-linformation-de-letat/"
     publisher: "data.public.lu"
-    accessed: "2026-08-25"
+    accessed: "2026-12-19"
   - title: "Frequently asked questions about NIS2 (FAQ)"
     url: "https://www.ilr.lu/en/sectors/niss/nis-2/frequently-asked-questions-about-nis2-faq/"
     publisher: "Institut Luxembourgeois de Régulation (ILR)"
-    accessed: "2026-09-05"
+    accessed: "2026-12-19"
   - title: "NIS 2 Directive | Transposition in Luxembourg"
     url: "https://www.nis-2-directive.com/Transposition/Luxembourg.html"
     publisher: "nis-2-directive.com"
-    accessed: "2026-09-05"
+    accessed: "2026-12-19"
 ---
 
 # Centre des technologies de l'information de l'État
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 6 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Verified 2026-08-25.** All four cited pages were read directly. A
 > finding: the "Attributions" (Remit) page gives an exact legal basis —

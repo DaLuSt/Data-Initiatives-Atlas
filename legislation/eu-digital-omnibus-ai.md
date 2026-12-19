@@ -27,7 +27,7 @@ verification: primary-source
 
 start_date: 2026-07-27
 end_date: null
-last_verified: "2026-09-05"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -50,13 +50,15 @@ sources:
   - title: "Regulation (EU) 2026/1744 — Official Journal"
     url: "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601744"
     publisher: "EUR-Lex (Publications Office of the European Union)"
-    accessed: "2026-09-05"
+    accessed: "2026-12-19"
   - title: "Regulation (EU) 2026/1744 — ELI record"
     url: "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng"
     publisher: "EUR-Lex (Publications Office of the European Union)"
 ---
 
 # Digital Omnibus on AI (Regulation (EU) 2026/1744)
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 2 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Created 2026-09-05**, closing the gap [[EU-AI-ACT]]'s own entity
 > flagged: an already-adopted regulation that changed the AI Act's

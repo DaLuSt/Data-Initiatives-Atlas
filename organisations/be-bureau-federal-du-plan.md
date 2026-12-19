@@ -28,7 +28,7 @@ verification: primary-source
 
 start_date: 1994-12-21
 end_date: null
-last_verified: "2026-09-19"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -51,10 +51,12 @@ sources:
   - title: "Who we are"
     url: "https://www.plan.be/en/about-us/who-we-are"
     publisher: "Bureau fédéral du Plan (Federal Planning Bureau)"
-    accessed: "2026-09-19"
+    accessed: "2026-12-19"
 ---
 
 # Bureau fédéral du Plan (Federal Planning Bureau)
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 1 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Created 2026-09-19**, to source [[BE-INDICATEURS-DEVELOPPEMENT-DURABLE]],
 > the body's own sustainable-development indicator publication, partially

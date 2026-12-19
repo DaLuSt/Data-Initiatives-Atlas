@@ -25,7 +25,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-05"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -57,10 +57,12 @@ sources:
   - title: "About ODISSEI"
     url: "https://odissei-data.nl/en/about-odissei/"
     publisher: "ODISSEI"
-    accessed: "2026-09-05"
+    accessed: "2026-12-19"
 ---
 
 # ODISSEI
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 1 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Added 2026-09-05, `verification: primary-source` from creation.**
 > `discovery/research-queue.md` had flagged ODISSEI as "named alongside

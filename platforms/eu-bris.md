@@ -22,7 +22,7 @@ verification: primary-source
 
 start_date: 2017-06-08
 end_date: null
-last_verified: "2026-09-06"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -52,14 +52,16 @@ sources:
   - title: "Business Register Interconnection System (BRIS)"
     url: "https://ec.europa.eu/digital-building-blocks/sites/spaces/DIGITAL/blog/2017/09/19/533365899/Business+Register+Interconnection+System+BRIS"
     publisher: "European Commission (Digital Building Blocks)"
-    accessed: "2026-09-06"
+    accessed: "2026-12-19"
   - title: "Directive (EU) 2017/1132 of the European Parliament and of the Council of 14 June 2017 relating to certain aspects of company law (codification)"
     url: "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32017L1132"
     publisher: "EUR-Lex (Publications Office of the European Union)"
-    accessed: "2026-09-06"
+    accessed: "2026-12-19"
 ---
 
 # Business Registers Interconnection System (BRIS)
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 2 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Created 2026-09-06**, closing a gap [[NL-HANDELSREGISTERWET]] flagged
 > explicitly: "business registers are interconnected across the Union

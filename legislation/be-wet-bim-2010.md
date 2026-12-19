@@ -26,7 +26,7 @@ verification: primary-source
 
 start_date: 2010-02-04
 end_date: null
-last_verified: "2026-09-06"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -50,14 +50,16 @@ sources:
   - title: "Wet van 04/02/2010 betreffende de methoden voor het verzamelen van gegevens door de inlichtingen- en veiligheidsdiensten"
     url: "https://etaamb.openjustice.be/nl/wet-van-04-februari-2010_n2010009144.html"
     publisher: "etaamb / OpenJustice (Belgisch Staatsblad)"
-    accessed: "2026-09-06"
+    accessed: "2026-12-19"
   - title: "Huishoudelijk Reglement van de bestuurlijke commissie belast met het toezicht op de specifieke en uitzonderlijke methoden voor het verzamelen van gegevens door de inlichtingen- en veiligheidsdiensten"
     url: "https://etaamb.openjustice.be/nl/huishoudelijk-reglement_n2016009377.html"
     publisher: "etaamb / OpenJustice (Belgisch Staatsblad)"
-    accessed: "2026-09-06"
+    accessed: "2026-12-19"
 ---
 
 # Wet van 4 februari 2010 betreffende de methoden voor het verzamelen van gegevens
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 2 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Created 2026-09-06**, closing a gap [[BE-WIV-1998]] flagged: "Belgium
 > appears with an organic act and an oversight act but no authorisation

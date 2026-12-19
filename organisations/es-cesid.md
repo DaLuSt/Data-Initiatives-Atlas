@@ -23,7 +23,7 @@ verification: primary-source
 
 start_date: "1977-07-04"
 end_date: "2002-05-06"
-last_verified: "2026-09-17"
+last_verified: "2026-12-19"
 previous_version: null
 successor: ES-CNI
 
@@ -46,14 +46,16 @@ sources:
   - title: "Real Decreto 1558/1977, de 4 de julio, por el que se reestructuran determinados Órganos de la Administración Central del Estado (BOE-A-1977-15200)"
     url: "https://www.boe.es/buscar/doc.php?id=BOE-A-1977-15200"
     publisher: "Boletín Oficial del Estado (BOE)"
-    accessed: "2026-09-17"
+    accessed: "2026-12-19"
   - title: "Ley 11/2002, de 6 de mayo, reguladora del Centro Nacional de Inteligencia (BOE-A-2002-8628)"
     url: "https://www.boe.es/buscar/doc.php?id=BOE-A-2002-8628"
     publisher: "Boletín Oficial del Estado (BOE)"
-    accessed: "2026-09-17"
+    accessed: "2026-12-19"
 ---
 
 # Centro Superior de Información de la Defensa (CESID)
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 2 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Created 2026-09-17**, closing a gap named on [[ES-CNI]]'s and
 > [[ES-LEY-11-2002]]'s own files: both cited es.wikipedia.org for CESID's

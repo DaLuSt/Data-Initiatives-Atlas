@@ -28,7 +28,7 @@ verification: primary-source
 
 start_date: 2026-06-03
 end_date: null
-last_verified: "2026-09-25"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -50,14 +50,16 @@ sources:
   - title: "Strengthening Europe's Tech Sovereignty"
     url: "https://digital-strategy.ec.europa.eu/en/policies/eu-tech-sovereignty"
     publisher: "European Commission (Digital Strategy)"
-    accessed: "2026-09-25"
+    accessed: "2026-12-19"
   - title: "Strengthening Europe's tech sovereignty"
     url: "https://commission.europa.eu/news-and-media/news/strengthening-europes-tech-sovereignty-2026-06-03_en"
     publisher: "European Commission"
-    accessed: "2026-09-25"
+    accessed: "2026-12-19"
 ---
 
 # Tech Sovereignty Package
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 2 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Created 2026-09-25**, closing `discovery/unresolved.md` row #39
 > ("Is there a distinct EU digital-sovereignty initiative warranting an

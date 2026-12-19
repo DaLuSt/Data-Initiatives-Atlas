@@ -30,7 +30,7 @@ verification: primary-source
 
 start_date: 1969-11-04
 end_date: null
-last_verified: "2026-09-20"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -55,14 +55,16 @@ sources:
   - title: "Quiénes somos — Centro de Cálculo de Álava"
     url: "https://irekia-ccasa.araba.eus/es/-/encargo-a-medios-propios"
     publisher: "Diputación Foral de Álava"
-    accessed: "2026-09-20"
+    accessed: "2026-12-19"
   - title: "El Centro de Cálculo de Álava, el cerebro digital del territorio"
     url: "https://www.gasteizhoy.com/centro-de-calculo-de-alava/"
     publisher: "Gasteiz Hoy"
-    accessed: "2026-09-20"
+    accessed: "2026-12-19"
 ---
 
 # Centro de Cálculo de Álava (CCASA)
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 2 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Created 2026-09-20**, further narrowing `discovery/unresolved.md`
 > item #5 alongside [[ES-EJIE]] and [[ES-IZFE]] — the third of the four

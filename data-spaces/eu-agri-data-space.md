@@ -20,7 +20,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-25"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -42,17 +42,19 @@ sources:
   - title: "Common European data spaces"
     url: "https://digital-strategy.ec.europa.eu/en/policies/data-spaces"
     publisher: "European Commission — Shaping Europe's digital future"
-    accessed: "2026-08-28"
+    accessed: "2026-12-19"
   - title: "Common European data spaces for agriculture and mobility"
     url: "https://digital-strategy.ec.europa.eu/en/library/common-european-data-spaces-agriculture-and-mobility"
     publisher: "European Commission — Shaping Europe's digital future"
-    accessed: "2026-08-28"
+    accessed: "2026-12-19"
   - title: "Common European Data Spaces — SWD(2024) 21 final"
     url: "https://www.tcontas.pt/en-gb/seminars/sais-data/Documents/Documents/Common%20European%20Data%20Spaces%20-%20latest%20report%20Jan%202024.pdf"
     publisher: "European Commission (copy hosted by Tribunal de Contas)"
 ---
 
 # Common European Agriculture Data Space
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 3 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Re-verified 2026-08-28.** Two of three cited sources were read directly.
 > The Commission's own data-spaces overview confirms agriculture as one of

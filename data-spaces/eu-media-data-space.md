@@ -21,7 +21,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-26"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -49,10 +49,12 @@ sources:
   - title: "Alliance of 43 European media and tech organisations to build a trusted European media data space"
     url: "https://tems-dataspace.eu/alliance-of-43-european-media-and-tech-organisations-to-build-a-trusted-european-media-data-space/"
     publisher: "TEMS (Trusted European Media Data Space)"
-    accessed: "2026-09-19"
+    accessed: "2026-12-19"
 ---
 
 # Common European media data space
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 3 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Verified 2026-08-21.** Every source this entity cites is on a domain the
 > repository owner confirmed read and correct — `europa.eu`. `verification:

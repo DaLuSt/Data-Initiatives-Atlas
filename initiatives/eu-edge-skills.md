@@ -25,7 +25,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-20"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -48,14 +48,16 @@ sources:
   - title: "Common European data spaces"
     url: "https://digital-strategy.ec.europa.eu/en/policies/data-spaces"
     publisher: "European Commission — Shaping Europe's digital future"
-    accessed: "2026-09-20"
+    accessed: "2026-12-19"
   - title: "EDGE-Skills — Creating the future of data spaces in Europe (Whitepaper)"
     url: "https://prometheus-x.org/wp-content/uploads/2025/06/EDGE-Skills_Whitepaper.pdf"
     publisher: "PROMETHEUS-X association"
-    accessed: "2026-09-20"
+    accessed: "2026-12-19"
 ---
 
 # EDGE-Skills
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 2 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Created 2026-09-20**, closing the EDGE-Skills half of
 > `discovery/unresolved.md` row #125 (DS4Skills already closed the other
