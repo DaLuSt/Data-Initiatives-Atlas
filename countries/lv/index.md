@@ -14,11 +14,13 @@ Anchor entity: [[LV]]
 
 ## Organisations
 
+- [[LV-NKC]] — National Cybersecurity Centre, NIS 2 competent institution and single point of contact _(added 2026-12-19)_
 - [[LV-DVI]] — Datu valsts inspekcija (Data State Inspectorate) _(added 2026-12-10)_
 _None yet._
 
 ## Legislation
 
+- [[LV-NACIONALAS-KIBERDROSIBAS-LIKUMS]] — National Cybersecurity Law, in force 1 September 2024, transposing NIS 2 _(added 2026-12-19)_
 - [[LV-PDPL-2018]] — Fizisko personu datu apstrādes likums (Personal Data Processing Law, 2018) _(added 2026-12-10)_
 _None yet._
 - [[LV-IAL]] — Informācijas atklātības likums (Freedom of Information Law)

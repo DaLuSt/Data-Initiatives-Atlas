@@ -9,11 +9,15 @@ Anchor entity: [[JP]]
 
 ## Organisations
 
+- [[JP-CYBERSECURITY-STRATEGIC-HQ]] — Cybersecurity Strategic Headquarters, set up in the Cabinet by the Basic Act on Cybersecurity _(added 2026-12-19)_
+- [[JP-STATISTICS-COMMISSION]] — Statistics Commission, set up in the Ministry of Internal Affairs and Communications by the Statistics Act _(added 2026-12-19)_
 - [[JP-PPC]]
 - [[JP-DIGITAL-AGENCY]]
 
 ## Legislation
 
+- [[JP-BASIC-ACT-CYBERSECURITY]] — Basic Act on Cybersecurity (Act No. 104 of 2014), with the Cybersecurity Strategic Headquarters _(added 2026-12-19)_
+- [[JP-STATISTICS-ACT-2007]] — Statistics Act (Act No. 53 of 2007), with the Statistics Commission _(added 2026-12-19)_
 - [[JP-APPI]]
 - [[JP-MYNUMBER-ACT]]
 

@@ -2,5 +2,5 @@ date: "2026-12-19"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   Added Brazil's IBGE law (5,878/1973) with IBGE, and Croatia's Cybersecurity Act (NN 14/2024) transposing NIS 2, with SOA as its central body for cybersecurity.
-prs: []
-outcome: in-progress
+prs: [1169]
+outcome: merged
