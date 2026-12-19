@@ -2,5 +2,5 @@ date: "2026-12-19"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   #1096 sixth batch: 16 entities that quote nothing re-dated after tools/reverify.py found their official names and identifiers on every cited source.
-prs: []
-outcome: in-progress
+prs: [1185]
+outcome: merged

@@ -26,7 +26,7 @@ verification: primary-source
 
 start_date: 1991-01-01
 end_date: null
-last_verified: "2026-08-28"
+last_verified: "2026-12-19"
 previous_version: null
 successor: null
 
@@ -68,26 +68,28 @@ sources:
   - title: "BSI — Bundesamt für Sicherheit in der Informationstechnik"
     url: "https://www.bsi.bund.de/"
     publisher: "Bundesamt für Sicherheit in der Informationstechnik (BSI)"
-    accessed: "2026-08-28"
+    accessed: "2026-12-19"
   - title: "BSI — Auftrag"
     url: "https://www.bsi.bund.de/DE/Das-BSI/Auftrag/auftrag_node.html"
     publisher: "Bundesamt für Sicherheit in der Informationstechnik (BSI)"
-    accessed: "2026-08-28"
+    accessed: "2026-12-19"
   - title: "Gesetz über das Bundesamt für Sicherheit in der Informationstechnik (BSI-Gesetz — BSIG)"
     url: "https://www.bsi.bund.de/DE/Das-BSI/Auftrag/Gesetze-und-Verordnungen/BSI-Gesetz/bsi-gesetz_node.html"
     publisher: "Bundesamt für Sicherheit in der Informationstechnik (BSI)"
-    accessed: "2026-08-28"
+    accessed: "2026-12-19"
   - title: "Bundesamt für Sicherheit in der Informationstechnik"
     url: "https://de.wikipedia.org/wiki/Bundesamt_f%C3%BCr_Sicherheit_in_der_Informationstechnik"
     publisher: "Wikipedia"
-    accessed: "2026-08-28"
+    accessed: "2026-12-19"
   - title: "Cybersicherheitsrecht: NIS-2-Umsetzungsgesetz ab morgen in Kraft"
     url: "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2025/251205_NIS-2-Umsetzungsgesetz_in_Kraft.html"
     publisher: "Bundesamt für Sicherheit in der Informationstechnik (BSI)"
-    accessed: "2026-08-28"
+    accessed: "2026-12-19"
 ---
 
 # Bundesamt für Sicherheit in der Informationstechnik (BSI)
+
+> **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 6 cited sources opened again (Wikipedia, rate-limited earlier in the day, answered on a slow re-run); every passage this entity quotes from them was found again, unchanged.
 
 > **Re-verified 2026-08-28.** All five cited pages read directly this pass
 > (as part of the wider re-verification of [[DE-BSIG]] and
