@@ -111,8 +111,11 @@ CHROME_PATH=/path/to/chrome node tools/test_ui.mjs
 
 CI runs the suite in two halves, `UI_SHARD=desktop` (the long 1440 px walk-through, 121 checks) and
 `UI_SHARD=rest` (every other section, 119 checks), each on a runner of its own (`browser-shard` in
-`validate.yml`; the required `browser` check waits for both). Run side by side on one 2-core runner, the two Chromes
-took about 8.5 minutes; each half alone runs in under two (measured 2026-12-20).
+`validate.yml`; the required `browser` check waits for both). Measured 2026-12-20 on separate runners: `desktop`
+about 2 minutes, `rest` about 9, because its axe section waited the full 30 s default timeout on every view for a
+first-visit card that only shows on a bare address. `closeStart()` now waits at most a second; locally `rest` went
+from 523 s to 163 s and `desktop` takes about 90 s. Use `closeStart(page)`, not a bare `page.click(...).catch()`, for
+anything that may not appear.
 Run one shard by itself when you are working on that part; with no `UI_SHARD` everything runs. A new top-level
 section in `test_ui.mjs` must start with `if (runs('rest')) {` (or `runs('desktop')`): `tools/test_browser_ci.py` fails on a bare block.
 
