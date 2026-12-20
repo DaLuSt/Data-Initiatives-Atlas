@@ -615,6 +615,8 @@ Roadmap #1088. Seven of the 13 authorities were linked on 2026-12-13 (#1122, #11
 
 **2026-12-19 (evening):** Romania's GDPR law is in: [[RO-LEGE-190-2018]], read in the supervisory authority's own copy on dataprotection.ro (legislatie.just.ro still does not answer). Belgium: ejustice.just.fgov.be now answers 'Request Rejected' to the ELI of the Law of 3 December 2017, so the APD's founding law stays unread. Bulgaria (cpdp.bg) and Cyprus (dataprotection.gov.cy 403) unchanged.
 
+**2026-12-20:** one more try before #1088 was closed (owner's decision): unchanged. e-sbirka.cz, njt.hu and cpdp.bg do not answer; riigiteataja.ee and gesetze.li load by script; e-tar.lt, cylaw.org, lex.bg and dataprotection.gov.cy answer 403. Next check March 2027.
+
 <a id="row-299"></a>
 ## Row 299 — re-verification worklist (August and September 2026 entities)
 
