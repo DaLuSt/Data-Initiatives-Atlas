@@ -21,7 +21,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-08-27"
+last_verified: "2026-12-20"
 previous_version: null
 successor: null
 
@@ -84,16 +84,20 @@ sources:
     url: "https://european-union.europa.eu/principles-countries-history/eu-countries_en"
     publisher: "European Union"
     accessed: "2026-08-27"
-  - title: "NL — ISO 3166-1 country code (confirmed genuinely bot-walled, 403)"
-    url: "https://www.iso.org/obp/ui/#iso:code:3166:NL"
-    publisher: "International Organization for Standardization (ISO)"
   - title: "Government of the Netherlands"
     url: "https://www.government.nl/"
     publisher: "Government of the Netherlands"
     accessed: "2026-08-27"
+  - title: "Standard country or area codes for statistical use (M49) — Overview"
+    url: "https://unstats.un.org/unsd/methodology/m49/overview/"
+    publisher: "United Nations Statistics Division"
+    accessed: "2026-12-20"
+    note: "Read directly 2026-12-20: 'Netherlands (Kingdom of the)', M49 code 528, ISO-alpha2 NL (the table carries ISO 3166-1 codes)."
 ---
 
 # Netherlands
+
+> **Sources replaced 2026-12-20** (owner's decision, roadmap #1096): the blocked ISO's Online Browsing Platform (iso.org) by the UN Statistics Division's M49 table, which carries the ISO 3166-1 codes. The replacements are official sources of international bodies, and they can be read from here. Re-checked the same day with `tools/reverify_quotes.py`: all 4 cited sources read; the only quoted passages not found again are those read earlier on coe.int, kept as earlier readings.
 
 > **Verified 2026-08-27.** Two of three cited pages were read directly,
 > closing the Batch 6 audit finding that this entity's source URLs had

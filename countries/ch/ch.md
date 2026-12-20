@@ -25,7 +25,7 @@ coverage: medium
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-11-22"
+last_verified: "2026-12-20"
 previous_version: null
 successor: null
 
@@ -38,7 +38,7 @@ relationships:
   - type: member-of
     target: INTL-COE
     source: fact
-    evidence: "The Council of Europe's own poster 'Map of the Council of Europe 46 member states' (edoc.coe.int, designed February 2024), read directly 2026-11-22 as a PDF, lists Switzerland among the 46 member states. The accession date in `valid_from` (1963-05-06) is from an encyclopedia's accession table, read earlier, because the Council's own chart of signatures on coe.int cannot be read from here; it is not in the poster. Anchor edge under metadata/relationship-types.md §2.3: it records Council of Europe membership and asserts no more than that. Replaces encyclopedia evidence for the membership itself (roadmap #767)."
+    evidence: "The Council of Europe's own poster 'Map of the Council of Europe 46 member states' (edoc.coe.int, designed February 2024), read directly 2026-11-22 as a PDF, lists Switzerland among the 46 member states. The accession date in `valid_from` (1963-05-06) is from an encyclopedia's accession table, read earlier, because the Council's own chart of signatures on coe.int cannot be read from here; it is not in the poster. Anchor edge under metadata/relationship-types.md §2.3: it records Council of Europe membership and asserts no more than that. Replaces encyclopedia evidence for the membership itself (roadmap #767). Re-checked 2026-12-20 (coe.int and edoc.coe.int now answer 403): the European Court of Human Rights' country profile says 'Ratified the European Convention on Human Rights in 1974'; its 'ECHR in brief' covers 'the 46 Council of Europe member States that have ratified the Convention'; and Convention Article 59(1) opens it only to 'the members of the Council of Europe'. Any accession date in valid_from was read earlier, as stated above, and is not re-read here."
     confidence: high
     valid_from: 1963-05-06
     valid_until: null
@@ -74,14 +74,6 @@ sources:
     publisher: "United Nations"
     accessed: "2026-12-03"
     note: "Read directly: lists 'Switzerland' with 'Date of Admission: 10-09-2002'."
-  - title: "Map of the Council of Europe 46 member states (2024)"
-    url: "https://edoc.coe.int/en/map-of-the-member-states/5332-map-of-the-council-of-europe-46-member-states.html"
-    publisher: "Council of Europe (edoc.coe.int)"
-    accessed: "2026-11-22"
-  - title: "The Council of Europe's 46 member states"
-    url: "https://www.coe.int/en/web/portal/46-members-states"
-    publisher: "Council of Europe"
-    note: "coe.int itself remains genuinely bot-walled (403) and stays cited but unread; the accession date is sourced from Wikipedia below instead."
   - title: "Member states of the Council of Europe"
     url: "https://en.wikipedia.org/wiki/Member_states_of_the_Council_of_Europe"
     publisher: "Wikipedia"
@@ -98,9 +90,26 @@ sources:
     url: "https://digital.swiss/de/aktionsplan/massnahme/bundesgesetz-uber-den-einsatz-elektronischer-mittel-zur-erfullung-von-behordenaufgaben-embag"
     publisher: "digital.swiss / Bundeskanzlei"
     accessed: "2026-08-22"
+  - title: "The ECHR in brief"
+    url: "https://www.echr.coe.int/documents/d/echr/Court_in_brief_ENG"
+    publisher: "European Court of Human Rights (Council of Europe)"
+    accessed: "2026-12-20"
+    note: "Read directly 2026-12-20: the Court monitors human rights 'in the 46 Council of Europe member States that have ratified the Convention'."
+  - title: "European Convention on Human Rights"
+    url: "https://www.echr.coe.int/documents/d/echr/Convention_ENG"
+    publisher: "European Court of Human Rights (Council of Europe)"
+    accessed: "2026-12-20"
+    note: "Article 59(1), read directly 2026-12-20: 'This Convention shall be open to the signature of the members of the Council of Europe.'"
+  - title: "Country profile — Switzerland"
+    url: "https://www.echr.coe.int/documents/d/echr/cp_switzerland_eng"
+    publisher: "European Court of Human Rights (Council of Europe)"
+    accessed: "2026-12-20"
+    note: "Read directly 2026-12-20: 'Ratified the European Convention on Human Rights in 1974'."
 ---
 
 # Switzerland
+
+> **Sources replaced 2026-12-20** (owner's decision, roadmap #1096): the blocked the Council of Europe's member-state pages (coe.int, edoc.coe.int) by the European Court of Human Rights' 'ECHR in brief', the Convention (Article 59) and this country's profile. The replacements are official sources of international bodies, and they can be read from here. Re-checked the same day with `tools/reverify_quotes.py`: all 9 cited sources read; the only quoted passages not found again are those read earlier on coe.int, kept as earlier readings.
 
 > **Verified 2026-08-22.** en.wikipedia.org's Switzerland article was read
 > directly and confirms "Switzerland," "Swiss Confederation," "Schweiz,"

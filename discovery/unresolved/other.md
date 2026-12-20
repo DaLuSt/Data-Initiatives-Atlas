@@ -650,7 +650,7 @@ person to read the page and either re-quote it word for word or drop the quote m
 - `github.com` (6)
 - `datatracker.ietf.org` (5)
 
-`iso.org`, `coe.int` and `consilium.europa.eu` answer 403 and carry the country anchors' ISO codes, Council of Europe
+(2026-12-20: on the owner's decision these three were replaced on 56 anchors by official readable sources (`docs/re-verification.md`, "Replacing a blocked source"), and 36 anchors were re-dated: AD, AL, AT, BA, BE, BG, CH, CY, CZ, DE, DK, EE, ES, FI, GE, GR, HR, HU, IE, IT, LT, LV, MC, MD, ME, MK, MT, NL, RO, RS, SE, SI, SK, SM, TR, UA. The other 20 still have another unreadable source or an unfound quote; RU keeps its coe.int sources, since the replacements cover current members only.) `iso.org`, `coe.int` and `consilium.europa.eu` answer 403 and carry the country anchors' ISO codes, Council of Europe
 membership and EU-candidate status: while they stay blocked, no anchor can be re-dated unless the owner accepts readable
 replacements (for example the UN M49 table for the ISO code). Others (`noraonline.nl`, `wetten.overheid.nl`,
 `digitaleoverheid.nl`, `legifrance.gouv.fr`) are bot-checked or script-built; a few (`github.com`, `datatracker.ietf.org`,

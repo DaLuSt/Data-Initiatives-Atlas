@@ -71,10 +71,6 @@ sources:
     url: "https://european-union.europa.eu/principles-countries-history/eu-countries_en"
     publisher: "European Union"
     accessed: "2026-08-20"
-  - title: "PL — Poland (ISO 3166-1 country code)"
-    url: "https://www.iso.org/obp/ui/#iso:code:3166:PL"
-    publisher: "International Organization for Standardization (ISO)"
-    accessed: "2026-08-20"
   - title: "Ministerstwo Cyfryzacji — Portal Gov.pl"
     url: "https://www.gov.pl/web/cyfryzacja"
     publisher: "Ministerstwo Cyfryzacji"
@@ -83,9 +79,16 @@ sources:
     url: "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20210001641"
     publisher: "Internetowy System Aktów Prawnych (ISAP) — Sejm RP"
     accessed: "2026-08-20"
+  - title: "Standard country or area codes for statistical use (M49) — Overview"
+    url: "https://unstats.un.org/unsd/methodology/m49/overview/"
+    publisher: "United Nations Statistics Division"
+    accessed: "2026-12-20"
+    note: "Read directly 2026-12-20: 'Poland', M49 code 616, ISO-alpha2 PL (the table carries ISO 3166-1 codes)."
 ---
 
 # Poland
+
+> **Sources replaced 2026-12-20** (owner's decision, roadmap #1096): the blocked ISO's Online Browsing Platform (iso.org) by the UN Statistics Division's M49 table, which carries the ISO 3166-1 codes. The replacements are official sources of international bodies, and they can be read from here. Not re-dated: another cited source still could not be read, or a quoted passage was not found (`discovery/unresolved.md` row 299).
 
 > **Verified 2026-08-20.** Every cited source was read and confirmed to
 > support what this entity says, including its accession date.

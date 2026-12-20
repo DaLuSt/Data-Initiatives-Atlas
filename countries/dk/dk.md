@@ -23,7 +23,7 @@ coverage: low
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-08-20"
+last_verified: "2026-12-20"
 previous_version: null
 successor: null
 
@@ -57,7 +57,7 @@ relationships:
   - type: member-of
     target: INTL-COE
     source: fact
-    evidence: "The Council of Europe's own poster 'Council of Europe 46 Member States' (edoc.coe.int, designed by Latitude Mapping Ltd, February 2024; the PDF downloaded from the publication's page and read directly 2026-12-03) lists Denmark among the 46 member States. No accession date is on the poster."
+    evidence: "The Council of Europe's own poster 'Council of Europe 46 Member States' (edoc.coe.int, designed by Latitude Mapping Ltd, February 2024; the PDF downloaded from the publication's page and read directly 2026-12-03) lists Denmark among the 46 member States. No accession date is on the poster. Re-checked 2026-12-20 (coe.int and edoc.coe.int now answer 403): the European Court of Human Rights' country profile says 'Ratified the European Convention on Human Rights in 1953'; its 'ECHR in brief' covers 'the 46 Council of Europe member States that have ratified the Convention'; and Convention Article 59(1) opens it only to 'the members of the Council of Europe'. Any accession date in valid_from was read earlier, as stated above, and is not re-read here."
     confidence: high
     valid_from: null
     valid_until: null
@@ -82,25 +82,39 @@ sources:
     publisher: "United Nations"
     accessed: "2026-12-03"
     note: "Read directly: lists 'Denmark' with 'Date of Admission: 24-10-1945'."
-  - title: "DK — Denmark (ISO 3166-1 country code)"
-    url: "https://www.iso.org/obp/ui/#iso:code:3166:DK"
-    publisher: "International Organization for Standardization (ISO)"
-    accessed: "2026-08-20"
   - title: "EU countries"
     url: "https://european-union.europa.eu/principles-countries-history/eu-countries_en"
     publisher: "European Union"
-    accessed: "2026-08-20"
-  - title: "The Council of Europe's 46 member states"
-    url: "https://www.coe.int/en/web/portal/46-members-states"
-    publisher: "Council of Europe"
     accessed: "2026-08-20"
   - title: "EU, EEA, EFTA and Schengen Area countries"
     url: "https://www.government.nl/themes/international-cooperation/european-union/eu-eea-efta-and-schengen-area-countries"
     publisher: "Government of the Netherlands"
     accessed: "2026-08-20"
+  - title: "Standard country or area codes for statistical use (M49) — Overview"
+    url: "https://unstats.un.org/unsd/methodology/m49/overview/"
+    publisher: "United Nations Statistics Division"
+    accessed: "2026-12-20"
+    note: "Read directly 2026-12-20: 'Denmark', M49 code 208, ISO-alpha2 DK (the table carries ISO 3166-1 codes)."
+  - title: "The ECHR in brief"
+    url: "https://www.echr.coe.int/documents/d/echr/Court_in_brief_ENG"
+    publisher: "European Court of Human Rights (Council of Europe)"
+    accessed: "2026-12-20"
+    note: "Read directly 2026-12-20: the Court monitors human rights 'in the 46 Council of Europe member States that have ratified the Convention'."
+  - title: "European Convention on Human Rights"
+    url: "https://www.echr.coe.int/documents/d/echr/Convention_ENG"
+    publisher: "European Court of Human Rights (Council of Europe)"
+    accessed: "2026-12-20"
+    note: "Article 59(1), read directly 2026-12-20: 'This Convention shall be open to the signature of the members of the Council of Europe.'"
+  - title: "Country profile — Denmark"
+    url: "https://www.echr.coe.int/documents/d/echr/cp_denmark_eng"
+    publisher: "European Court of Human Rights (Council of Europe)"
+    accessed: "2026-12-20"
+    note: "Read directly 2026-12-20: 'Ratified the European Convention on Human Rights in 1953'."
 ---
 
 # Denmark
+
+> **Sources replaced 2026-12-20** (owner's decision, roadmap #1096): the blocked ISO's Online Browsing Platform (iso.org) by the UN Statistics Division's M49 table, which carries the ISO 3166-1 codes; the Council of Europe's member-state pages (coe.int, edoc.coe.int) by the European Court of Human Rights' 'ECHR in brief', the Convention (Article 59) and this country's profile. The replacements are official sources of international bodies, and they can be read from here. Re-checked the same day with `tools/reverify_quotes.py`: all 7 cited sources read; the only quoted passages not found again are those read earlier on coe.int, kept as earlier readings.
 
 > **Verified 2026-08-20.** Every cited source was read and confirmed to
 > support what this entity says, including its accession date.

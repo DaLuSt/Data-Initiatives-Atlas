@@ -22,7 +22,7 @@ coverage: medium
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-08-20"
+last_verified: "2026-12-20"
 previous_version: null
 successor: null
 
@@ -78,10 +78,6 @@ sources:
     url: "https://european-union.europa.eu/principles-countries-history/eu-countries_en"
     publisher: "European Union"
     accessed: "2026-08-20"
-  - title: "ES — Spain (ISO 3166-1 country code)"
-    url: "https://www.iso.org/obp/ui/#iso:code:3166:ES"
-    publisher: "International Organization for Standardization (ISO)"
-    accessed: "2026-08-20"
   - title: "España Digital 2026"
     url: "https://digital.gob.es/ministerio/programas/programas-avance-digital/espana-digital-2026"
     publisher: "Ministerio para la Transformación Digital y de la Función Pública"
@@ -90,9 +86,16 @@ sources:
     url: "https://www.boe.es/buscar/doc.php?id=BOE-A-2024-22929"
     publisher: "Boletín Oficial del Estado (BOE)"
     accessed: "2026-08-20"
+  - title: "Standard country or area codes for statistical use (M49) — Overview"
+    url: "https://unstats.un.org/unsd/methodology/m49/overview/"
+    publisher: "United Nations Statistics Division"
+    accessed: "2026-12-20"
+    note: "Read directly 2026-12-20: 'Spain', M49 code 724, ISO-alpha2 ES (the table carries ISO 3166-1 codes)."
 ---
 
 # Spain
+
+> **Sources replaced 2026-12-20** (owner's decision, roadmap #1096): the blocked ISO's Online Browsing Platform (iso.org) by the UN Statistics Division's M49 table, which carries the ISO 3166-1 codes. The replacements are official sources of international bodies, and they can be read from here. Re-checked the same day with `tools/reverify_quotes.py`: all 5 cited sources read; the only quoted passages not found again are those read earlier on coe.int, kept as earlier readings.
 
 > **Verified 2026-08-20.** Every cited source was read and confirmed to
 > support what this entity says, including its accession date.

@@ -25,7 +25,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-11-22"
+last_verified: "2026-12-20"
 previous_version: null
 successor: null
 
@@ -40,7 +40,7 @@ relationships:
   - type: member-of
     target: INTL-COE
     source: fact
-    evidence: "The Council of Europe's own poster 'Map of the Council of Europe 46 member states' (edoc.coe.int, designed February 2024), read directly 2026-11-22 as a PDF, lists Türkiye among the 46 member states. The accession date in `valid_from` (1950-04-13) is from an encyclopedia's accession table, read earlier, because the Council's own chart of signatures on coe.int cannot be read from here; it is not in the poster. Anchor edge under metadata/relationship-types.md §2.3: it records Council of Europe membership and asserts no more than that. Replaces encyclopedia evidence for the membership itself (roadmap #767)."
+    evidence: "The Council of Europe's own poster 'Map of the Council of Europe 46 member states' (edoc.coe.int, designed February 2024), read directly 2026-11-22 as a PDF, lists Türkiye among the 46 member states. The accession date in `valid_from` (1950-04-13) is from an encyclopedia's accession table, read earlier, because the Council's own chart of signatures on coe.int cannot be read from here; it is not in the poster. Anchor edge under metadata/relationship-types.md §2.3: it records Council of Europe membership and asserts no more than that. Replaces encyclopedia evidence for the membership itself (roadmap #767). Re-checked 2026-12-20 (coe.int and edoc.coe.int now answer 403): the European Court of Human Rights' country profile says 'Ratified the European Convention on Human Rights in 1954'; its 'ECHR in brief' covers 'the 46 Council of Europe member States that have ratified the Convention'; and Convention Article 59(1) opens it only to 'the members of the Council of Europe'. Any accession date in valid_from was read earlier, as stated above, and is not re-read here."
     confidence: high
     valid_from: 1950-04-13
     valid_until: null
@@ -86,16 +86,6 @@ sources:
     publisher: "United Nations"
     accessed: "2026-12-03"
     note: "Read directly: lists 'Türkiye' with 'Date of Admission: 24-10-1945'."
-  - title: "Map of the Council of Europe 46 member states (2024)"
-    url: "https://edoc.coe.int/en/map-of-the-member-states/5332-map-of-the-council-of-europe-46-member-states.html"
-    publisher: "Council of Europe (edoc.coe.int)"
-    accessed: "2026-11-22"
-  - title: "TR — Türkiye (ISO 3166-1 country code)"
-    url: "https://www.iso.org/obp/ui/#iso:code:3166:TR"
-    publisher: "International Organization for Standardization (ISO)"
-  - title: "The Council of Europe's 46 member states (confirmed genuinely bot-walled, 403)"
-    url: "https://www.coe.int/en/web/portal/46-members-states"
-    publisher: "Council of Europe"
   - title: "Candidate countries and potential candidates"
     url: "https://enlargement.ec.europa.eu/enlargement-policy/candidate-countries-and-potential-candidates_en"
     publisher: "European Commission — Enlargement and Eastern Neighbourhood"
@@ -111,9 +101,31 @@ sources:
     url: "https://en.wikipedia.org/wiki/Member_states_of_the_Council_of_Europe"
     publisher: "Wikipedia"
     accessed: "2026-08-27"
+  - title: "Standard country or area codes for statistical use (M49) — Overview"
+    url: "https://unstats.un.org/unsd/methodology/m49/overview/"
+    publisher: "United Nations Statistics Division"
+    accessed: "2026-12-20"
+    note: "Read directly 2026-12-20: 'Türkiye', M49 code 792, ISO-alpha2 TR (the table carries ISO 3166-1 codes)."
+  - title: "The ECHR in brief"
+    url: "https://www.echr.coe.int/documents/d/echr/Court_in_brief_ENG"
+    publisher: "European Court of Human Rights (Council of Europe)"
+    accessed: "2026-12-20"
+    note: "Read directly 2026-12-20: the Court monitors human rights 'in the 46 Council of Europe member States that have ratified the Convention'."
+  - title: "European Convention on Human Rights"
+    url: "https://www.echr.coe.int/documents/d/echr/Convention_ENG"
+    publisher: "European Court of Human Rights (Council of Europe)"
+    accessed: "2026-12-20"
+    note: "Article 59(1), read directly 2026-12-20: 'This Convention shall be open to the signature of the members of the Council of Europe.'"
+  - title: "Country profile — Türkiye"
+    url: "https://www.echr.coe.int/documents/d/echr/cp_turkey_eng"
+    publisher: "European Court of Human Rights (Council of Europe)"
+    accessed: "2026-12-20"
+    note: "Read directly 2026-12-20: 'Ratified the European Convention on Human Rights in 1954'."
 ---
 
 # Türkiye
+
+> **Sources replaced 2026-12-20** (owner's decision, roadmap #1096): the blocked ISO's Online Browsing Platform (iso.org) by the UN Statistics Division's M49 table, which carries the ISO 3166-1 codes; the Council of Europe's member-state pages (coe.int, edoc.coe.int) by the European Court of Human Rights' 'ECHR in brief', the Convention (Article 59) and this country's profile. The replacements are official sources of international bodies, and they can be read from here. Re-checked the same day with `tools/reverify_quotes.py`: all 9 cited sources read; the only quoted passages not found again are those read earlier on coe.int, kept as earlier readings.
 
 > **Verified 2026-08-27, one correction.** `coe.int` and ISO's OBP are
 > both confirmed genuinely bot-walled (403). Two Wikipedia articles were

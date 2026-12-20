@@ -100,6 +100,12 @@ def quote_found(quote: str, pages: str) -> bool:
     return all(letters(p.strip())[:40] in pages for p in parts)
 
 
+def frontmatter(text: str) -> dict:
+    """The YAML between the opening `---` line and the next `---` line (a URL may contain `---`)."""
+    m = re.match(r"^---\n(.*?)\n---\n", text, re.S)
+    return (yaml.safe_load(m.group(1)) if m else None) or {}
+
+
 def fetch(url: str) -> tuple[str, bytes]:
     r = subprocess.run(["curl", "-sL", "--compressed", "--max-time", "40", "-A", "Mozilla/5.0",
                         "-w", "\n%{http_code}", url], capture_output=True)
@@ -112,7 +118,7 @@ def fetch(url: str) -> tuple[str, bytes]:
 
 def check(path: Path) -> dict:
     text = path.read_text(encoding="utf-8")
-    fm = yaml.safe_load(text.split("---")[1]) or {}
+    fm = frontmatter(text)
     read, unread, pages = [], [], []
     for s in fm.get("sources") or []:
         code, raw = fetch(s["url"])

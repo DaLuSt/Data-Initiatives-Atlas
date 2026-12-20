@@ -66,9 +66,6 @@ sources:
     url: "https://www.impo.com.uy/bases/leyes/19030-2012"
     publisher: "IMPO, Centro de Información Oficial (Uruguay)"
     accessed: "2026-11-22"
-  - title: "UY — Uruguay (ISO 3166-1 country code)"
-    url: "https://www.iso.org/obp/ui/#iso:code:3166:UY"
-    publisher: "International Organization for Standardization (ISO)"
   - title: "Convention for the Protection of Individuals with Regard to Automatic Processing of Personal Data"
     url: "https://en.wikipedia.org/wiki/Convention_for_the_Protection_of_Individuals_with_Regard_to_Automatic_Processing_of_Personal_Data"
     publisher: "Wikipedia"
@@ -79,9 +76,16 @@ sources:
     url: "https://www.gub.uy/unidad-reguladora-control-datos-personales/comunicacion/noticias/uruguay-ratifico-convencion-108-modernizada"
     publisher: "Unidad Reguladora y de Control de Datos Personales (URCDP), Uruguay"
     accessed: "2026-08-28"
+  - title: "Standard country or area codes for statistical use (M49) — Overview"
+    url: "https://unstats.un.org/unsd/methodology/m49/overview/"
+    publisher: "United Nations Statistics Division"
+    accessed: "2026-12-20"
+    note: "Read directly 2026-12-20: 'Uruguay', M49 code 858, ISO-alpha2 UY (the table carries ISO 3166-1 codes)."
 ---
 
 # Uruguay
+
+> **Sources replaced 2026-12-20** (owner's decision, roadmap #1096): the blocked ISO's Online Browsing Platform (iso.org) by the UN Statistics Division's M49 table, which carries the ISO 3166-1 codes. The replacements are official sources of international bodies, and they can be read from here. Not re-dated: another cited source still could not be read, or a quoted passage was not found (`discovery/unresolved.md` row 299).
 
 > **Promoted to `primary-source` 2026-08-28.** Wikipedia's own article
 > was read directly and confirms Uruguay's accession by name in its own

@@ -71,9 +71,6 @@ sources:
     publisher: "United Nations"
     accessed: "2026-12-03"
     note: "Read directly: lists 'Cabo Verde' with 'Date of Admission: 16-09-1975'."
-  - title: "CV — Cabo Verde (ISO 3166-1 country code)"
-    url: "https://www.iso.org/obp/ui/#iso:code:3166:CV"
-    publisher: "International Organization for Standardization (ISO)"
   - title: "Convention for the Protection of Individuals with Regard to Automatic Processing of Personal Data"
     url: "https://en.wikipedia.org/wiki/Convention_for_the_Protection_of_Individuals_with_Regard_to_Automatic_Processing_of_Personal_Data"
     publisher: "Wikipedia"
@@ -84,9 +81,16 @@ sources:
     url: "https://expressodasilhas.cv/pais/2021/01/31/faustino-varela-presidente-da-comissao-nacional-de-proteccao-de-dados-os-dados-pessoais-sao-actualmente-a-materia-prima-mais-valiosa/73180"
     publisher: "Expresso das Ilhas"
     accessed: "2026-08-28"
+  - title: "Standard country or area codes for statistical use (M49) — Overview"
+    url: "https://unstats.un.org/unsd/methodology/m49/overview/"
+    publisher: "United Nations Statistics Division"
+    accessed: "2026-12-20"
+    note: "Read directly 2026-12-20: 'Cabo Verde', M49 code 132, ISO-alpha2 CV (the table carries ISO 3166-1 codes)."
 ---
 
 # Cabo Verde
+
+> **Sources replaced 2026-12-20** (owner's decision, roadmap #1096): the blocked ISO's Online Browsing Platform (iso.org) by the UN Statistics Division's M49 table, which carries the ISO 3166-1 codes. The replacements are official sources of international bodies, and they can be read from here. Not re-dated: another cited source still could not be read, or a quoted passage was not found (`discovery/unresolved.md` row 299).
 
 > **Promoted to `primary-source` 2026-08-28.** Wikipedia's own article was
 > read directly and confirms Cabo Verde's accession by name in its own

@@ -88,15 +88,19 @@ sources:
     url: "https://www.numerique.gouv.fr/numerique-etat/dinum/"
     publisher: "DINUM — numerique.gouv.fr"
     accessed: "2026-08-26"
-  - title: "FR — France (ISO 3166-1 country code)"
-    url: "https://www.iso.org/obp/ui/#iso:code:3166:FR"
-    publisher: "International Organization for Standardization (ISO)"
   - title: "LOI n° 2016-1321 du 7 octobre 2016 pour une République numérique"
     url: "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000033202746"
     publisher: "Légifrance (Direction de l'information légale et administrative)"
+  - title: "Standard country or area codes for statistical use (M49) — Overview"
+    url: "https://unstats.un.org/unsd/methodology/m49/overview/"
+    publisher: "United Nations Statistics Division"
+    accessed: "2026-12-20"
+    note: "Read directly 2026-12-20: 'France', M49 code 250, ISO-alpha2 FR (the table carries ISO 3166-1 codes)."
 ---
 
 # France
+
+> **Sources replaced 2026-12-20** (owner's decision, roadmap #1096): the blocked ISO's Online Browsing Platform (iso.org) by the UN Statistics Division's M49 table, which carries the ISO 3166-1 codes. The replacements are official sources of international bodies, and they can be read from here. Not re-dated: another cited source still could not be read, or a quoted passage was not found (`discovery/unresolved.md` row 299).
 
 > **Re-verified 2026-08-26.** `european-union.europa.eu` was read
 > directly and confirms EU, euro-area and Schengen membership verbatim.

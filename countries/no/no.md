@@ -37,7 +37,7 @@ relationships:
   - type: member-of
     target: INTL-COE
     source: fact
-    evidence: "The Council of Europe's own poster 'Map of the Council of Europe 46 member states' (edoc.coe.int, designed February 2024), read directly 2026-11-22 as a PDF, lists Norway among the 46 member states. The accession date in `valid_from` (1949-05-05) is from an encyclopedia's accession table, read earlier, because the Council's own chart of signatures on coe.int cannot be read from here; it is not in the poster. Anchor edge under metadata/relationship-types.md §2.3: it records Council of Europe membership and asserts no more than that. Replaces encyclopedia evidence for the membership itself (roadmap #767)."
+    evidence: "The Council of Europe's own poster 'Map of the Council of Europe 46 member states' (edoc.coe.int, designed February 2024), read directly 2026-11-22 as a PDF, lists Norway among the 46 member states. The accession date in `valid_from` (1949-05-05) is from an encyclopedia's accession table, read earlier, because the Council's own chart of signatures on coe.int cannot be read from here; it is not in the poster. Anchor edge under metadata/relationship-types.md §2.3: it records Council of Europe membership and asserts no more than that. Replaces encyclopedia evidence for the membership itself (roadmap #767). Re-checked 2026-12-20 (coe.int and edoc.coe.int now answer 403): the European Court of Human Rights' country profile says 'Ratified the European Convention on Human Rights in 1952'; its 'ECHR in brief' covers 'the 46 Council of Europe member States that have ratified the Convention'; and Convention Article 59(1) opens it only to 'the members of the Council of Europe'. Any accession date in valid_from was read earlier, as stated above, and is not re-read here."
     confidence: high
     valid_from: 1949-05-05
     valid_until: null
@@ -80,14 +80,6 @@ sources:
     publisher: "United Nations"
     accessed: "2026-12-03"
     note: "Read directly: lists 'Norway' with 'Date of Admission: 27-11-1945'."
-  - title: "Map of the Council of Europe 46 member states (2024)"
-    url: "https://edoc.coe.int/en/map-of-the-member-states/5332-map-of-the-council-of-europe-46-member-states.html"
-    publisher: "Council of Europe (edoc.coe.int)"
-    accessed: "2026-11-22"
-  - title: "The Council of Europe's 46 member states"
-    url: "https://www.coe.int/en/web/portal/46-members-states"
-    publisher: "Council of Europe"
-    note: "coe.int itself remains genuinely bot-walled (403) and stays cited but unread; the accession date is sourced from Wikipedia below instead."
   - title: "Member states of the Council of Europe"
     url: "https://en.wikipedia.org/wiki/Member_states_of_the_Council_of_Europe"
     publisher: "Wikipedia"
@@ -107,9 +99,26 @@ sources:
   - title: "Norway's agreements with the EU"
     url: "https://www.regjeringen.no/en/topics/european-policy/norway-eu/eos-avtalen/id685024/"
     publisher: "Regjeringen (Norwegian Government)"
+  - title: "The ECHR in brief"
+    url: "https://www.echr.coe.int/documents/d/echr/Court_in_brief_ENG"
+    publisher: "European Court of Human Rights (Council of Europe)"
+    accessed: "2026-12-20"
+    note: "Read directly 2026-12-20: the Court monitors human rights 'in the 46 Council of Europe member States that have ratified the Convention'."
+  - title: "European Convention on Human Rights"
+    url: "https://www.echr.coe.int/documents/d/echr/Convention_ENG"
+    publisher: "European Court of Human Rights (Council of Europe)"
+    accessed: "2026-12-20"
+    note: "Article 59(1), read directly 2026-12-20: 'This Convention shall be open to the signature of the members of the Council of Europe.'"
+  - title: "Country profile — Norway"
+    url: "https://www.echr.coe.int/documents/d/echr/cp_norway_eng"
+    publisher: "European Court of Human Rights (Council of Europe)"
+    accessed: "2026-12-20"
+    note: "Read directly 2026-12-20: 'Ratified the European Convention on Human Rights in 1952'."
 ---
 
 # Norway
+
+> **Sources replaced 2026-12-20** (owner's decision, roadmap #1096): the blocked the Council of Europe's member-state pages (coe.int, edoc.coe.int) by the European Court of Human Rights' 'ECHR in brief', the Convention (Article 59) and this country's profile. The replacements are official sources of international bodies, and they can be read from here. Not re-dated: another cited source still could not be read, or a quoted passage was not found (`discovery/unresolved.md` row 299).
 
 > **Verified 2026-08-22.** en.wikipedia.org's Norway article, EUR-Lex's
 > own text of JCD No 154/2018, and the European Parliament's EEA/EFTA
