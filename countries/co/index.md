@@ -11,8 +11,10 @@ Anchor entity: [[CO]]
 
 - [[CO-SIC]]
 - [[CO-MINTIC]]
+- [[CO-DANE]] — Departamento Administrativo Nacional de Estadística (DANE) _(added 2026-12-20)_
 
 ## Legislation
 
 - [[CO-LEY-1581-2012]]
 - [[CO-DECRETO-767-2022]]
+- [[CO-LEY-2335-2023]] — Law 2335 of 2023 on official statistics _(in force 3 October 2023; added 2026-12-20)_
