@@ -23,7 +23,7 @@ coverage: medium
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-08-20"
+last_verified: "2026-12-20"
 previous_version: null
 successor: null
 
@@ -79,10 +79,6 @@ sources:
     url: "https://european-union.europa.eu/principles-countries-history/eu-countries_en"
     publisher: "European Union"
     accessed: "2026-08-20"
-  - title: "IE — Ireland (ISO 3166-1 country code)"
-    url: "https://www.iso.org/obp/ui/#iso:code:3166:IE"
-    publisher: "International Organization for Standardization (ISO)"
-    accessed: "2026-08-20"
   - title: "Irish Supervisory Authority fines TikTok €530 million and orders corrective measures"
     url: "https://www.edpb.europa.eu/news/irish-supervisory-authority-fines-tiktok-eu530-million-and-orders-corrective-measures_en"
     publisher: "European Data Protection Board (EDPB)"
@@ -91,9 +87,16 @@ sources:
     url: "https://digital-strategy.ec.europa.eu/en/policies/nis2-directive-ireland"
     publisher: "European Commission — Shaping Europe's digital future"
     accessed: "2026-08-20"
+  - title: "Standard country or area codes for statistical use (M49) — Overview"
+    url: "https://unstats.un.org/unsd/methodology/m49/overview/"
+    publisher: "United Nations Statistics Division"
+    accessed: "2026-12-20"
+    note: "Read directly 2026-12-20: 'Ireland', M49 code 372, ISO-alpha2 IE (the table carries ISO 3166-1 codes)."
 ---
 
 # Ireland
+
+> **Sources replaced 2026-12-20** (owner's decision, roadmap #1096): the blocked ISO's Online Browsing Platform (iso.org) by the UN Statistics Division's M49 table, which carries the ISO 3166-1 codes. The replacements are official sources of international bodies, and they can be read from here. Re-checked the same day with `tools/reverify_quotes.py`: all 5 cited sources read; the only quoted passages not found again are those read earlier on coe.int, kept as earlier readings.
 
 > **Verified 2026-08-20.** Every cited source was read and confirmed to
 > support what this entity says, including its accession date.

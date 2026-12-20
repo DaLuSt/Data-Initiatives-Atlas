@@ -92,9 +92,6 @@ sources:
     url: "https://ctie.gouvernement.lu/en.html"
     publisher: "Le gouvernement du Grand-Duché de Luxembourg"
     accessed: "2026-08-25"
-  - title: "LU — Luxembourg (ISO 3166-1 country code)"
-    url: "https://www.iso.org/obp/ui/#iso:code:3166:LU"
-    publisher: "International Organization for Standardization (ISO)"
   - title: "ISO — ILNAS"
     url: "https://www.iso.org/member/1776.html"
     publisher: "International Organization for Standardization (ISO)"
@@ -103,9 +100,16 @@ sources:
     url: "https://committee.iso.org/iso/home/about/iso_members.htm"
     publisher: "International Organization for Standardization (ISO)"
     accessed: "2026-09-30"
+  - title: "Standard country or area codes for statistical use (M49) — Overview"
+    url: "https://unstats.un.org/unsd/methodology/m49/overview/"
+    publisher: "United Nations Statistics Division"
+    accessed: "2026-12-20"
+    note: "Read directly 2026-12-20: 'Luxembourg', M49 code 442, ISO-alpha2 LU (the table carries ISO 3166-1 codes)."
 ---
 
 # Luxembourg
+
+> **Sources replaced 2026-12-20** (owner's decision, roadmap #1096): the blocked ISO's Online Browsing Platform (iso.org) by the UN Statistics Division's M49 table, which carries the ISO 3166-1 codes. The replacements are official sources of international bodies, and they can be read from here. Not re-dated: another cited source still could not be read, or a quoted passage was not found (`discovery/unresolved.md` row 299).
 
 > **Verified 2026-08-25.** `european-union.europa.eu` and
 > `ctie.gouvernement.lu` were read directly and confirm the 1958

@@ -75,9 +75,6 @@ sources:
     publisher: "United Nations"
     accessed: "2026-12-03"
     note: "Read directly: lists 'Senegal' with 'Date of Admission: 28-09-1960'."
-  - title: "SN — Senegal (ISO 3166-1 country code)"
-    url: "https://www.iso.org/obp/ui/#iso:code:3166:SN"
-    publisher: "International Organization for Standardization (ISO)"
   - title: "Convention for the Protection of Individuals with Regard to Automatic Processing of Personal Data"
     url: "https://en.wikipedia.org/wiki/Convention_for_the_Protection_of_Individuals_with_Regard_to_Automatic_Processing_of_Personal_Data"
     publisher: "Wikipedia"
@@ -88,9 +85,16 @@ sources:
     url: "https://www.financialafrik.com/2016/08/31/le-senegal-ratifie-la-convention-108-du-conseil-de-leurope/"
     publisher: "Financial Afrik"
     accessed: "2026-08-28"
+  - title: "Standard country or area codes for statistical use (M49) — Overview"
+    url: "https://unstats.un.org/unsd/methodology/m49/overview/"
+    publisher: "United Nations Statistics Division"
+    accessed: "2026-12-20"
+    note: "Read directly 2026-12-20: 'Senegal', M49 code 686, ISO-alpha2 SN (the table carries ISO 3166-1 codes)."
 ---
 
 # Senegal
+
+> **Sources replaced 2026-12-20** (owner's decision, roadmap #1096): the blocked ISO's Online Browsing Platform (iso.org) by the UN Statistics Division's M49 table, which carries the ISO 3166-1 codes. The replacements are official sources of international bodies, and they can be read from here. Not re-dated: another cited source still could not be read, or a quoted passage was not found (`discovery/unresolved.md` row 299).
 
 > **Promoted to `primary-source` 2026-08-28.** Wikipedia's own article
 > was read directly and confirms Senegal's accession by name in its own

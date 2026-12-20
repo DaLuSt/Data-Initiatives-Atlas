@@ -56,6 +56,22 @@ a note saying so ("all N cited sources opened again; every passage this entity q
 again"); `READ` means a person reads the pages. It checks quoted passages only, not unquoted claims, and
 changes nothing. `tools/reverify.py` checks names and identifiers; the two complement each other.
 
+**Replacing a blocked source** (owner's decision, 2026-12-20, roadmap #1096). When a cited source answers 403 or a
+bot check for good, it may be replaced, never worked around, by another source for the same fact, and only by an
+**official source that uses international standards**: an intergovernmental body or a government, publishing in a
+recognised standard where one applies. Each entity says in a "Sources replaced" note what was swapped and why. First
+case, the country anchors:
+- ISO 3166 codes: ISO's Online Browsing Platform (iso.org, 403) → the UN Statistics Division's M49 table, which
+  carries the ISO 3166-1 alpha-2 and alpha-3 codes.
+- Council of Europe membership: coe.int and edoc.coe.int (403) → the European Court of Human Rights, a Council of
+  Europe institution: "The ECHR in brief" ("the 46 Council of Europe member States that have ratified the
+  Convention"), Convention Article 59(1) (open only to "the members of the Council of Europe") and the country's
+  profile (its ratification year).
+- Euro-area membership: the Council of the EU's timeline (403) → the European Central Bank's "Joining the euro area".
+
+A date the new source does not give (such as a Council of Europe accession date) stays, marked in the evidence as read
+earlier.
+
 **Exempt: domain nodes without sources** (decided 2026-12-19, roadmap #1096). An entity of type `domain`
 that cites no sources is a classification node: there is nothing to open again, so its `last_verified`
 can never move by reading. `tools/verification_age.py` reports such nodes as `exempt` and leaves them out of

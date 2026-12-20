@@ -28,6 +28,10 @@ class TestQuotes(unittest.TestCase):
         self.assertNotIn("hidden", text)
         self.assertNotIn(".x", text)
 
+    def test_frontmatter_survives_a_url_containing_three_dashes(self):
+        text = '---\nid: X\nsources:\n  - url: "https://example.org/a---b"\n---\n# X\n'
+        self.assertEqual(rq.frontmatter(text)["sources"][0]["url"], "https://example.org/a---b")
+
     def test_an_ellipsis_splits_a_quote(self):
         page = rq.letters("the first long part of a sentence here and much later the second long part appears")
         self.assertTrue(rq.quote_found("the first long part of a sentence ... the second long part appears", page))

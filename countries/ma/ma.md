@@ -78,9 +78,6 @@ sources:
     publisher: "United Nations"
     accessed: "2026-12-03"
     note: "Read directly: lists 'Morocco' with 'Date of Admission: 12-11-1956'."
-  - title: "MA — Morocco (ISO 3166-1 country code)"
-    url: "https://www.iso.org/obp/ui/#iso:code:3166:MA"
-    publisher: "International Organization for Standardization (ISO)"
   - title: "Convention for the Protection of Individuals with Regard to Automatic Processing of Personal Data"
     url: "https://en.wikipedia.org/wiki/Convention_for_the_Protection_of_Individuals_with_Regard_to_Automatic_Processing_of_Personal_Data"
     publisher: "Wikipedia"
@@ -91,9 +88,16 @@ sources:
     url: "https://www.cndp.ma/relations-internationales/"
     publisher: "Commission Nationale de contrôle de la protection des Données à caractère Personnel (CNDP), Morocco"
     accessed: "2026-08-28"
+  - title: "Standard country or area codes for statistical use (M49) — Overview"
+    url: "https://unstats.un.org/unsd/methodology/m49/overview/"
+    publisher: "United Nations Statistics Division"
+    accessed: "2026-12-20"
+    note: "Read directly 2026-12-20: 'Morocco', M49 code 504, ISO-alpha2 MA (the table carries ISO 3166-1 codes)."
 ---
 
 # Morocco
+
+> **Sources replaced 2026-12-20** (owner's decision, roadmap #1096): the blocked ISO's Online Browsing Platform (iso.org) by the UN Statistics Division's M49 table, which carries the ISO 3166-1 codes. The replacements are official sources of international bodies, and they can be read from here. Not re-dated: another cited source still could not be read, or a quoted passage was not found (`discovery/unresolved.md` row 299).
 
 > **Promoted to `primary-source` 2026-08-28.** Wikipedia's own article was
 > read directly and confirms Morocco's accession by name in its own

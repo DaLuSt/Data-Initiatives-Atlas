@@ -74,9 +74,6 @@ sources:
     url: "https://mfa.gov.by/en/mulateral/organization/list/bceb2bae0fb895c5.html"
     publisher: "Ministry of Foreign Affairs of the Republic of Belarus"
     accessed: "2026-11-22"
-  - title: "BY — Belarus (ISO 3166-1 country code)"
-    url: "https://www.iso.org/obp/ui/#iso:code:3166:BY"
-    publisher: "International Organization for Standardization (ISO)"
   - title: "EU, EEA, EFTA and Schengen Area countries"
     url: "https://www.government.nl/themes/international-cooperation/european-union/eu-eea-efta-and-schengen-area-countries"
     publisher: "Government of the Netherlands"
@@ -88,9 +85,16 @@ sources:
     url: "https://en.wikipedia.org/wiki/Member_states_of_the_Council_of_Europe"
     publisher: "Wikipedia"
     accessed: "2026-08-27"
+  - title: "Standard country or area codes for statistical use (M49) — Overview"
+    url: "https://unstats.un.org/unsd/methodology/m49/overview/"
+    publisher: "United Nations Statistics Division"
+    accessed: "2026-12-20"
+    note: "Read directly 2026-12-20: 'Belarus', M49 code 112, ISO-alpha2 BY (the table carries ISO 3166-1 codes)."
 ---
 
 # Belarus
+
+> **Sources replaced 2026-12-20** (owner's decision, roadmap #1096): the blocked ISO's Online Browsing Platform (iso.org) by the UN Statistics Division's M49 table, which carries the ISO 3166-1 codes. The replacements are official sources of international bodies, and they can be read from here. Not re-dated: another cited source still could not be read, or a quoted passage was not found (`discovery/unresolved.md` row 299).
 
 > **Verified 2026-08-27.** ISO's OBP is confirmed genuinely bot-walled
 > (403). Two Wikipedia articles were read directly, adding a detail this

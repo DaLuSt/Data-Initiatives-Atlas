@@ -23,7 +23,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-11-17"
+last_verified: "2026-12-20"
 previous_version: null
 successor: null
 
@@ -85,12 +85,16 @@ sources:
   - title: "EU countries"
     url: "https://european-union.europa.eu/principles-countries-history/eu-countries_en"
     publisher: "European Union"
-  - title: "BE — Belgium (ISO 3166-1 country code)"
-    url: "https://www.iso.org/obp/ui/#iso:code:3166:BE"
-    publisher: "International Organization for Standardization (ISO)"
+  - title: "Standard country or area codes for statistical use (M49) — Overview"
+    url: "https://unstats.un.org/unsd/methodology/m49/overview/"
+    publisher: "United Nations Statistics Division"
+    accessed: "2026-12-20"
+    note: "Read directly 2026-12-20: 'Belgium', M49 code 056, ISO-alpha2 BE (the table carries ISO 3166-1 codes)."
 ---
 
 # Belgium
+
+> **Sources replaced 2026-12-20** (owner's decision, roadmap #1096): the blocked ISO's Online Browsing Platform (iso.org) by the UN Statistics Division's M49 table, which carries the ISO 3166-1 codes. The replacements are official sources of international bodies, and they can be read from here. Re-checked the same day with `tools/reverify_quotes.py`: all 3 cited sources read; the only quoted passages not found again are those read earlier on coe.int, kept as earlier readings.
 
 > **Verified 2026-08-21**, re-checked 2026-08-26. Every source this entity
 > cites is on a domain the repository owner confirmed read and correct —
