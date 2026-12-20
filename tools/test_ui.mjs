@@ -67,6 +67,13 @@ async function newPage(vp) {
 }
 
 
+// The first-visit card shows only on a bare address. Close it if it appears within a second;
+// waiting the default timeout for a card that is not coming cost 30 s per call in the axe section
+// (measured 2026-12-20: 6 of its 8.7 minutes).
+async function closeStart(page) {
+  await page.click('#start-close', { timeout: 1000 }).catch(() => {});
+}
+
 // Some filter groups (Geographic level, Status, Provenance, Confidence) start collapsed in
 // their <details>; a collapsed control is not clickable, so open the group first.
 async function openFilter(page, id) {
@@ -1224,7 +1231,7 @@ if (runs('rest')) {
 
   await page.goto(BASE + '/index.html', { waitUntil: 'networkidle' });
   await page.waitForFunction(() => document.getElementById('loading').hidden, null, { timeout: 20000 });
-  await page.click('#start-close').catch(() => {});   // the first-visit card sits over the note
+  await closeStart(page);   // the first-visit card sits over the note
   var first = await state();
   var all = await total();
   check('a bare address opens on the overview, not on every entity',
@@ -1290,7 +1297,7 @@ if (runs('rest')) {
 
   await page.goto(BASE + '/index.html', { waitUntil: 'networkidle' });
   await page.waitForFunction(() => document.getElementById('loading').hidden, null, { timeout: 20000 });
-  await page.click('#start-close').catch(() => {});
+  await closeStart(page);
   await page.fill('#search', 'Autoriteit Persoonsgegevens');
   await page.waitForSelector('#suggestions:not([hidden]) [role="option"]', { timeout: 4000 }).catch(() => {});
   await page.keyboard.press('ArrowDown');
@@ -1385,7 +1392,7 @@ if (runs('rest')) {
   try {
   await page.goto(BASE + '/index.html#view=profiles&countries=NL,DE', { waitUntil: 'networkidle' });
   await page.waitForFunction(() => document.getElementById('loading').hidden, null, { timeout: 15000 });
-  await page.click('#start-close').catch(() => {});
+  await closeStart(page);
   await page.waitForSelector('#profile-body tr');
   var prof = await page.evaluate(() => ({
     pressed: document.getElementById('view-profiles').getAttribute('aria-pressed'),
@@ -1444,7 +1451,7 @@ if (runs('rest')) {
   try {
   await page.goto(BASE + '/index.html#view=list&asof=2010-01-01', { waitUntil: 'networkidle' });
   await page.waitForFunction(() => document.getElementById('loading').hidden, null, { timeout: 15000 });
-  await page.click('#start-close').catch(() => {});
+  await closeStart(page);
   await page.waitForFunction(() => /records shown/.test(document.getElementById('asof-note').textContent), null, { timeout: 15000 });
   var a1 = await page.evaluate(() => {
     return {
@@ -1535,7 +1542,7 @@ if (runs('rest')) {
       for (const [name, hash] of views) {
         await page.goto(BASE + '/index.html' + hash, { waitUntil: 'networkidle' });
         await page.waitForFunction(() => document.getElementById('loading').hidden, null, { timeout: 20000 });
-        await page.click('#start-close').catch(() => {});
+        await closeStart(page);
         await page.evaluate(() => document.querySelectorAll('details').forEach(d => { d.open = true; }));
         await page.waitForTimeout(500);
         await page.addScriptTag({ content: axeSource });
@@ -1678,7 +1685,7 @@ if (runs('rest')) {
   try {
   await page.goto(BASE + '/index.html', { waitUntil: 'networkidle' });
   await page.waitForFunction(() => document.getElementById('loading').hidden, null, { timeout: 15000 });
-  await page.click('#start-close').catch(() => {});
+  await closeStart(page);
   await page.waitForTimeout(500);
   // A node in the middle of the screen: zoom in on a known entity and read where it is drawn.
   const at = await page.evaluate(() => {
@@ -1755,7 +1762,7 @@ if (runs('rest')) {
   try {
   await page.goto(BASE + '/index.html', { waitUntil: 'networkidle' });
   await page.waitForFunction(() => document.getElementById('loading').hidden, null, { timeout: 15000 });
-  await page.click('#start-close').catch(() => {});
+  await closeStart(page);
   const matches = await page.evaluate(() => window.matchMedia('(hover: hover) and (pointer: fine)').matches);
   check('hover card: the touch emulation reports no fine pointer or hover', matches === false);
   const at = await page.evaluate(() => {
@@ -1783,7 +1790,7 @@ if (runs('rest')) for (const scheme of ['light', 'dark']) {
   try {
     await page.goto(BASE + '/index.html', { waitUntil: 'networkidle' });
     await page.waitForFunction(() => document.getElementById('loading').hidden, null, { timeout: 15000 });
-    await page.click('#start-close').catch(() => {});
+    await closeStart(page);
     await page.click('#view-list'); await page.waitForTimeout(600);
     await page.locator('#list-body .namebtn').first().hover(); await page.waitForTimeout(700);
     const r = await page.evaluate(() => {
