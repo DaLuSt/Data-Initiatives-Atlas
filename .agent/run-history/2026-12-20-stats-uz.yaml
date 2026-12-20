@@ -2,5 +2,5 @@ date: "2026-12-20"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   #1094: Uzbekistan's Law on Official Statistics (ZRU-707, in force 12 August 2021) read on lex.uz; its office is left out because its own site gives two names. .agent/research-policy.md gains the legal databases found readable (and not) on 2026-12-20.
-prs: []
-outcome: in-progress
+prs: [1195]
+outcome: merged

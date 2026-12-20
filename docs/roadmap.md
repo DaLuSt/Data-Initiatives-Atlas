@@ -227,6 +227,15 @@ and Russia's law) stays in rows #296 and #297 with a next check in March 2027. #
 registration and the Google Dataset Search check carried by #1118. #1112, with Wikidata matches out of scope because
 no official source states them.
 
+**Added on 2026-12-20 (the owner's request; recorded only, not started):** an MCP server for the Atlas, #1196,
+in six steps.
+
+| Release | Item |
+|---|---|
+| **2027.02** | #1197 the owner's decision: local (stdio, from PyPI) or remote (Streamable HTTP, needs a host), and live files or a bundled snapshot |
+| **2027.03** | #1198 a read-only server on the official Python SDK (`search_entities`, `get_entity`, `get_relationships`, `compare_countries`); #1199 tests in CI and an MCP Inspector check |
+| **2027.04** | #1200 the PyPI package (owner step); #1201 the MCP Registry listing (owner step); #1202 connection docs |
+
 **Dependencies worth knowing.** Problems reported by visitors update `ACCESSIBILITY.md`. The world map layout was
 removed on 2026-11-28 (#645 closed, the owner's call). The regional layer (#539) needs the owner's
 answer on whether regions are blocs only (the recommendation) before #540 starts; #511 (UN system) holds the UN
