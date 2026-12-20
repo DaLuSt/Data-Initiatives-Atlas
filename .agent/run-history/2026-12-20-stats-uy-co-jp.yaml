@@ -2,5 +2,5 @@ date: "2026-12-20"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   #1094: Uruguay (Ley 16.616 of 1994 and the INE, read on IMPO), Colombia (Ley 2335 of 2023 and the DANE, read on the Senate's legal database) and the Statistics Bureau of Japan (its own English pages; governed-by the Statistics Act at medium confidence), so Japan's Countries row now shows an office.
-prs: []
-outcome: in-progress
+prs: [1193]
+outcome: merged

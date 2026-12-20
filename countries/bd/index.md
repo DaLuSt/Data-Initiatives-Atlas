@@ -10,6 +10,7 @@ Anchor entity: [[BD]]
 ## Organisations
 
 - [[BD-ICT-DIVISION]]
+- [[BD-BBS]] — Bangladesh Bureau of Statistics _(added 2026-12-20)_
 
 ## Legislation
 
@@ -17,3 +18,4 @@ Anchor entity: [[BD]]
 - [[BD-NDMA-2026]]
 - [[BD-CPA-2026]]
 - [[BD-CPA-AMENDMENT-2026]]
+- [[BD-STATISTICS-ACT-2013]] — Statistics Act, 2013 (Act No. 12 of 2013) _(in force 3 March 2013; added 2026-12-20)_
