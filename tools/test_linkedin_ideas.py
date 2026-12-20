@@ -204,6 +204,45 @@ class TestPostDays(unittest.TestCase):
         self.assertEqual(li.week_day(dt.date(2026, 12, 31)), li.week_day(dt.date(2027, 1, 2)))
 
 
+class TestHolidays(unittest.TestCase):
+    def test_easter(self):
+        for year, day in ((2024, (3, 31)), (2025, (4, 20)), (2026, (4, 5)), (2027, (3, 28)), (2038, (4, 25))):
+            self.assertEqual(li.easter(year), dt.date(year, *day), year)
+
+    def test_the_holidays_of_2027(self):
+        self.assertEqual(sorted(li.holidays(2027)), [dt.date(2027, m, d) for m, d in (
+            (1, 1), (3, 26), (3, 29), (4, 27), (5, 5), (5, 6), (5, 17), (12, 25), (12, 26))])
+
+    def test_kings_day_moves_to_the_26th_when_the_27th_is_a_sunday(self):
+        self.assertIn(dt.date(2025, 4, 26), li.holidays(2025))
+        self.assertNotIn(dt.date(2025, 4, 27), li.holidays(2025))
+
+    def test_no_holiday_is_ever_a_posting_day(self):
+        for year in range(2026, 2036):
+            for day in li.holidays(year):
+                self.assertFalse(li.is_posting_day(day), day)
+
+    def test_a_holiday_post_moves_to_the_next_free_day(self):
+        # Saturday 26 December 2026 is Boxing Day: its post goes on Sunday the 27th.
+        self.assertTrue(li.drawn_posting_day(dt.date(2026, 12, 26)))
+        self.assertTrue(li.is_posting_day(dt.date(2026, 12, 27)))
+        # Friday 1 January 2027 is drawn and a holiday; Saturday the 2nd keeps its own post,
+        # so the moved one goes on Sunday the 3rd.
+        self.assertTrue(li.drawn_posting_day(dt.date(2027, 1, 1)))
+        self.assertEqual(li.moved_to(dt.date(2027, 1, 1)), dt.date(2027, 1, 3))
+        self.assertTrue(li.is_posting_day(dt.date(2027, 1, 2)))
+        self.assertTrue(li.is_posting_day(dt.date(2027, 1, 3)))
+
+    def test_decide_says_holiday_and_posts_on_the_moved_day(self):
+        ideas = li.parse_bank(BANK)
+        hol = li.decide(ideas, [], at(2026, 12, 26, 19, 59), trusted=TRUSTED)
+        self.assertFalse(hol.due)
+        self.assertIn("public holiday", hol.reason)
+        m = li.target_minute(dt.date(2026, 12, 27)) + 1
+        moved = li.decide(ideas, [], dt.datetime(2026, 12, 27, m // 60, m % 60, tzinfo=AMS), trusted=TRUSTED)
+        self.assertTrue(moved.due)
+
+
 class TestLedger(unittest.TestCase):
     def test_reads_posted_and_failed_lines_from_trusted_authors(self):
         posted, days = li.ledger([
@@ -324,22 +363,22 @@ class TestDecide(unittest.TestCase):
         self.assertEqual([p[1] for p in posts], [2, 3])
 
     def test_a_year_of_the_real_cron_gives_two_posts_every_week_between_16_and_20(self):
-        # Wake exactly when the workflow's cron does (UTC: every 15 minutes, 14:00-18:45, Monday to
-        # Saturday), across both clock changes: every ISO week gets its two posts, none is missed.
+        # Wake exactly when the workflow's cron does (UTC: every 15 minutes, 14:00-18:45, every
+        # day), across both clock changes: every ISO week gets its two posts, none is missed, and
+        # none goes out on a public holiday.
         extra = "".join(f"### Post {n}. T{n}\n\n```text\nText {n}\n```\n\n" for n in range(10, 200))
         many = li.parse_bank(BANK.replace("## Before posting", extra + "## Before posting"))
         comments, posts = [], []
         utc = dt.timezone.utc
         day = dt.date(2026, 1, 5)  # a Monday
         for _ in range(52 * 7):
-            if day.weekday() <= 5:
-                for hour in range(14, 19):
-                    for minute in (0, 15, 30, 45):
-                        now = dt.datetime(day.year, day.month, day.day, hour, minute, tzinfo=utc).astimezone(AMS)
-                        d = li.decide(many, comments, now, trusted=TRUSTED)
-                        if d.due:
-                            posts.append(now)
-                            comments.append(comment(li.record_line("posted", d.number, d.date, "x")))
+            for hour in range(14, 19):
+                for minute in (0, 15, 30, 45):
+                    now = dt.datetime(day.year, day.month, day.day, hour, minute, tzinfo=utc).astimezone(AMS)
+                    d = li.decide(many, comments, now, trusted=TRUSTED)
+                    if d.due:
+                        posts.append(now)
+                        comments.append(comment(li.record_line("posted", d.number, d.date, "x")))
             day += dt.timedelta(days=1)
         weeks = {}
         for now in posts:
@@ -347,8 +386,10 @@ class TestDecide(unittest.TestCase):
             self.assertTrue(16 * 60 <= now.hour * 60 + now.minute < 20 * 60, now)
         self.assertEqual(len(weeks), 52)
         for key, times in weeks.items():
-            self.assertEqual([t.weekday() for t in times][-1], li.SATURDAY, key)
             self.assertEqual(len(times), 2, key)
+            for t in times:
+                self.assertFalse(li.is_holiday(t.date()), t)
+                self.assertTrue(li.is_posting_day(t.date()), t)
 
     def test_the_summer_and_winter_clocks_both_fall_inside_the_cron_hours(self):
         # The cron fires 14:00-18:45 UTC. The first and last drawn local minutes, 16:00 and 19:44,
@@ -460,10 +501,11 @@ class TestWorkflow(unittest.TestCase):
     def step(self, job, name):
         return next(s for s in job["steps"] if s.get("name") == name)
 
-    def test_it_runs_every_15_minutes_from_monday_to_saturday(self):
+    def test_it_runs_every_15_minutes_every_day(self):
+        # Every day, Sundays included: a post moved off a public holiday can land on a Sunday.
         sched = self.on["schedule"][0]
         minute, hour, dom, month, dow = sched["cron"].split()
-        self.assertEqual((minute, dom, month, dow), (f"*/{li.WAKE_EVERY}", "*", "*", "1-6"))
+        self.assertEqual((minute, dom, month, dow), (f"*/{li.WAKE_EVERY}", "*", "*", "*"))
         self.assertEqual(hour, "14-18")
 
     def test_the_cron_hours_cover_16_to_20_in_amsterdam(self):
@@ -474,7 +516,7 @@ class TestWorkflow(unittest.TestCase):
     def test_the_evening_catch_up_wake_ups_stay_on_the_same_local_day(self):
         self.assertEqual(len(self.on["schedule"]), 2)
         minute, hours, dom, month, dow = self.on["schedule"][1]["cron"].split()
-        self.assertEqual((dom, month, dow), ("*", "*", "1-6"))
+        self.assertEqual((dom, month, dow), ("*", "*", "*"))
         lo, hi = (int(x) for x in hours.split("-"))
         for month_ in (1, 7):  # winter and summer time
             for hour in (lo, hi):

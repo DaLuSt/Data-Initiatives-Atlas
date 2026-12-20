@@ -9,7 +9,7 @@ name: Post an idea on LinkedIn
 # else stops it at once.
 #
 # How the day and the time are random: a cron cannot pick either, so the workflow wakes every
-# 15 minutes in the afternoon from Monday to Saturday, and the first job asks
+# 15 minutes every afternoon (Sundays too, for a post moved off a public holiday), and the first job asks
 # tools/linkedin_ideas.py whether today is a posting day and the day's time has passed. The
 # week's second day is drawn from a hash of the ISO week and the time (16:00 to 19:44) from a
 # hash of the date, so every wake-up agrees on both. GitHub starts scheduled runs late at busy
@@ -31,12 +31,12 @@ name: Post an idea on LinkedIn
 # Set up, switching on and what to do when it fails: docs/credentials.md, section 4.
 on:
   schedule:
-    # UTC, Monday to Saturday. 14:00-18:45 UTC covers 16:00-19:45 in Amsterdam in both summer
+    # UTC, every day: Sunday only posts when a holiday's post has moved there. 14:00-18:45 UTC covers 16:00-19:45 in Amsterdam in both summer
     # (UTC+2) and winter (UTC+1) time; the local day and time are checked by the tool.
-    - cron: "*/15 14-18 * * 1-6"
+    - cron: "*/15 14-18 * * *"
     # Evening catch-up wake-ups, UTC: 19:37, 20:37 and 21:37 are still the same day in Amsterdam
     # in summer (21:37 to 23:37) and in winter (20:37 to 22:37).
-    - cron: "37 19-21 * * 1-6"
+    - cron: "37 19-21 * * *"
   workflow_dispatch:
     inputs:
       dry_run:

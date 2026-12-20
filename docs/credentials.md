@@ -369,11 +369,14 @@ LinkedIn's Posts API documentation lists `w_organization_social` for it (section
 Twice a week the owner's LinkedIn profile gets one of the **idea posts** in section 3 of
 `docs/linkedin-page-posts.md`: every Saturday, and on one weekday (Monday to Friday) drawn at random for each
 week, at a random time between 16:00 and 20:00 (Europe/Amsterdam). Until 2026-11-22 it was Tuesday and Thursday,
-08:00 to 22:00; changed at the owner's request. Built 2026-11-13; **switched off** until the steps below are done.
+08:00 to 22:00; changed at the owner's request. Since 2026-12-20, also at the owner's request, nothing is
+posted on a Dutch public holiday (New Year's Day, Good Friday, Easter Monday, King's Day, 5 May, Ascension Day,
+Whit Monday, Christmas Day and Boxing Day): a posting day that falls on one moves to the next day that is neither a
+holiday nor already a posting day, Sundays included. The list is `holidays()` in `tools/linkedin_ideas.py`. Built 2026-11-13; **switched off** until the steps below are done.
 
 ### How it works
 
-- **`.github/workflows/linkedin-ideas.yml`**, "Post an idea on LinkedIn". From Monday to Saturday it wakes
+- **`.github/workflows/linkedin-ideas.yml`**, "Post an idea on LinkedIn". Every day it wakes
   every 15 minutes between 14:00 and 18:45 UTC (16:00 to 19:45 in Amsterdam in winter, later in summer). Its first job, `decide`, has no secrets and no environment: it asks
   `tools/linkedin_ideas.py` whether the day's time has passed and which post is next. Only when a post is due does
   the second job, `post`, start, in the GitHub Environment **`linkedin-ideas`**, and call the same
@@ -427,7 +430,7 @@ week, at a random time between 16:00 and 20:00 (Europe/Amsterdam). Until 2026-11
   Page variant can be added to this workflow in the same way, and nothing here blocks it.
 - It posts **text only**: no image, no link preview. LinkedIn tends to reach fewer people with a link in the text;
   the posts say where to look without forcing it.
-- The 15-minute wake-ups show up as many short runs every afternoon from Monday to Saturday in the Actions tab (the `decide` job
+- The 15-minute wake-ups show up as many short runs every afternoon in the Actions tab (the `decide` job
   ends in seconds). With the variable off they do not run at all.
 - Not tested against LinkedIn: the code, the draw, the queue and the workflow's shape are tested offline
   (`tools/test_linkedin_ideas.py`); the posting step is the one already used for the release posts.
