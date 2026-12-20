@@ -14,11 +14,13 @@ Anchor entity: [[HR]]
 
 - [[HR-SOA]] — Security and Intelligence Agency, central state body for cybersecurity under the 2024 Act _(added 2026-12-19)_
 - [[HR-AZOP]]
+- [[HR-DZS]] — Croatian Bureau of Statistics (Državni zavod za statistiku) _(added 2026-12-20)_
 
 ## Legislation
 
 - [[HR-ZAKON-KIBERNETICKA-SIGURNOST-2024]] — Cybersecurity Act (NN 14/2024), transposing NIS 2, with SOA as central body for cybersecurity _(added 2026-12-19)_
 - [[HR-ZAKON-PROVEDBA-GDPR-2018]]
+- [[HR-ZAKON-SLUZBENA-STATISTIKA]] — Official Statistics Act, NN 25/2020 _(in force 14 March 2020; added 2026-12-20)_
 
 ## Frameworks and standards
 

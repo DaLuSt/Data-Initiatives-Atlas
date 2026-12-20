@@ -2,5 +2,5 @@ date: "2026-12-20"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   LinkedIn idea posts skip Dutch public holidays (owner's request): a posting day on a holiday moves to the next free day, Sundays included; the workflow now wakes every day. Boxing Day's post moves to Sunday 27 December; New Year's Day's slot to Sunday 3 January (post 9 goes on 2 January, post 10 on 3 January).
-prs: []
-outcome: in-progress
+prs: [1190]
+outcome: merged
