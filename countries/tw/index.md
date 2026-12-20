@@ -12,10 +12,12 @@ Anchor entity: [[TW]]
 ## Organisations
 
 - [[TW-PDPC]] — Personal Data Protection Commission, competent authority under the PDPA (planned; a Preparatory Office is listed) _(added 2026-12-19)_
+- [[TW-DGBAS]] — Directorate-General of Budget, Accounting and Statistics, Executive Yuan _(added 2026-12-20)_
 
 ## Legislation
 
 - [[TW-PDPA]] — Personal Data Protection Act, amended 11 November 2025 _(added 2026-12-19)_
+- [[TW-STATISTICS-ACT]] — Statistics Act _(enforced 1 May 1934, last amended 2018; added 2026-12-20)_
 
 ## Frameworks and standards
 
