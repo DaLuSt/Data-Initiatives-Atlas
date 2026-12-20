@@ -102,3 +102,16 @@ fit to add at all.
     `uri-res/N2Ls?urn:nir:...` URL.
   - Not usable: legislation.govt.nz (empty 202, a bot check), gesetze-im-internet.de (no
     answer), legifrance.gouv.fr (403).
+  - **Added 2026-12-20 (#1094):** Latvia, `likumi.lv/ta/id/<n>` (find `<n>` by web search; the
+    site's own search is script-built); Croatia, Narodne novine
+    `narodne-novine.nn.hr/clanci/sluzbeni/<yyyy>_<mm>_<issue>_<n>.html`; Uruguay, IMPO
+    `impo.com.uy/bases/leyes/<n>-<yyyy>` (labelled UTF-8 but served as Latin-1); Colombia, the
+    Senate's `secretariasenado.gov.co/senado/basedoc/ley_<nnnn>_<yyyy>.html`, long laws continue on
+    `..._pr001.html`; Argentina, InfoLEG `servicios.infoleg.gob.ar/infolegInternet/anexos/.../texact.htm`
+    with dates on `verNorma.do?id=<n>` (Latin-1); Taiwan, `law.moj.gov.tw/ENG/LawClass/LawAll.aspx?pcode=<code>`
+    and `LawHistory.aspx` for promulgation and enforcement dates; Bangladesh,
+    `bdlaws.minlaw.gov.bd/act-print-<n>.html` (gzip; Bengali uses the precomposed য় U+09DF);
+    Uzbekistan, `lex.uz/ru/docs/<n>` (the page interleaves button labels with the text).
+  - Not usable (2026-12-20): althingi.is (bot check), legis.md, officialgazette.gov.ph,
+    kenyalaw.org and gov.il (403), bcn.cl LeyChile (script-built, its data service answers
+    "Not Allowed"), pravno-informacioni-sistem.rs and riigiteataja.ee (script-built).
