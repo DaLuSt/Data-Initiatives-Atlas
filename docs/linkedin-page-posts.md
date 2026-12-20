@@ -259,12 +259,12 @@ Explore: https://dalust.github.io/Data-Initiatives-Atlas/
 *Kind: Metadata. Atlas entities: site statistics (edges).*
 
 ```text
-The Data Initiatives Atlas has 13,901 connections (November 2026). Only 2,545 of them are relationships.
+The Data Initiatives Atlas has 17,518 connections (December 2026). Only 3,809 of them are relationships.
 
 The rest:
-• 5,849 wikilinks: one entity mentions another in its text.
-• 5,507 associations: links that come from an entity's own fields, such as related entities, domains and organisations.
-• 2,545 typed relationships, each with a type, a provenance and the evidence behind it.
+• 6,552 wikilinks: one entity mentions another in its text.
+• 7,157 associations: links that come from an entity's own fields, such as related entities, domains and organisations.
+• 3,809 typed relationships, each with a type, a provenance and the evidence behind it.
 
 I keep three classes apart on purpose. "These two things are mentioned together" is a very different statement from "this regulation applies in this country", and mixing them is how knowledge graphs turn into hairballs that look impressive and answer nothing.
 
@@ -286,11 +286,15 @@ Explore: https://dalust.github.io/Data-Initiatives-Atlas/
 ```text
 A confession from the data model of the Data Initiatives Atlas.
 
-We have 28 relationship types. The most common is "applies-in" (726), then "part-of" (461). The third most common is "related-to" (364), about 14 percent of all typed relationships (November 2026).
+We have 30 relationship types. The most common is "applies-in" (952), then "member-of" (727) and "part-of" (521). "related-to" comes fifth, with 324 (December 2026).
+
+In November it was third, with 364, about 14 percent of all typed relationships. Now it is 8.5 percent. Since November the Atlas gained more than 1,200 typed relationships, and the junk drawer still got smaller.
 
 "related-to" is the junk drawer. It is what you reach for when you know two things belong together and cannot yet say how. Every data model has one: "other", "misc", "see also", "linked".
 
 The honest approach we try to follow: use it when nothing more precise is sourced, and treat each one as a to-do. When a source later says "this decision implements that law", the vague edge becomes a precise one. When it never does, at least it is labelled as vague.
+
+It works. Since the end of November, 84 "related-to" edges have been replaced by a precise type, each with its own evidence. 48 new vague ones came in. None was simply deleted.
 
 The danger is not having a junk drawer. The danger is not knowing how full it is.
 
@@ -306,7 +310,7 @@ What percentage of your relationships are "other"? And does anyone own shrinking
 ```text
 A coverage confession.
 
-Of the 1,297 entities in the Data Initiatives Atlas (November 2026), 904 are tagged with the domain "government". Cybersecurity has 98, health 28, finance 11, energy 10, space 6, chemicals 6, and built environment just 3.
+Of the 1,675 entities in the Data Initiatives Atlas (December 2026), 1,180 are tagged with the domain "government". Cybersecurity has 148, health 35, finance 18, energy 10, space 6, chemicals 6, and built environment just 4.
 
 That is not because data governance in energy or health does not matter. It is because we started where the sources are open and the instruments are visible: public-sector data, interoperability, open data and NIS2. The sector annexes of the NIS2 national laws then pulled in some food, chemicals, postal and space.
 
@@ -334,7 +338,7 @@ What you get for free:
 • Diffs. When a bill becomes an act, the change is one line in a status field and everyone can see it.
 • No lock-in. Take the repository and walk away.
 
-It also suits the subject. Legislation is itself versioned text: acts are amended, repealed and consolidated, and the Atlas holds 22 "amends" relationships between them. A repository is a natural home for a thing that is mostly diffs.
+It also suits the subject. Legislation is itself versioned text: acts are amended, repealed and consolidated, and the Atlas holds 31 "amends" relationships between them (December 2026). A repository is a natural home for a thing that is mostly diffs.
 
 The price: no fancy queries until you build them, and humans have to be disciplined about frontmatter. We have validators for that.
 
@@ -1601,6 +1605,36 @@ This was one of many corrections from a project to replace encyclopedia citation
 What is the most convincing off-by-one you have found in your own data?
 
 #Germany #healthdata #provenance #dataquality #legislation
+```
+
+### Post 67. Nothing starts on Christmas Eve
+
+*Kind: Seasonal. Atlas entities: BE-HERGEBRUIK-WET-2023, KM-LOI-23-024, DE-DIN, BR-LGPD, US-PRIVACY-ACT-1974, DK-DIGITAL-SUNDHED-DANMARK, site statistics (start dates).*
+
+*Hold: seasonal. Post by hand on 24 December 2026; the workflow will not draw it.*
+
+```text
+It's Christmas Eve, so I asked the Data Initiatives Atlas a seasonal question: what happens in data governance at Christmas?
+
+694 entities in the Atlas have an exact start date. Not one of them starts on 24 December. Lawmakers, it seems, take Christmas Eve off.
+
+Christmas Day is another story. Exactly one entity starts on 25 December: a Belgian law. The federal act transposing the EU Open Data Directive is dated 25 December 2023, twenty-nine months after the transposition deadline. It was published in the Moniteur belge on 23 January 2024. A late present, but it arrived.
+
+The rest of the season is busier than you'd think. 19 entities start between 20 and 31 December, among them:
+• 22 December 1917: the German standards body DIN is founded, as the Normenausschuss der deutschen Industrie.
+• 26 December 2023: the Assembly of the Comoros adopts its amended electronic communications law.
+• 27 and 28 December 2018: Brazil's data protection authority is written into its data protection law (LGPD) by a provisional measure signed on the 27th, and those articles take effect the next day.
+• 31 December 1974: the United States Privacy Act becomes law.
+
+Then comes the real holiday of the legal calendar. 1 January is the most common start date in the Atlas: 61 entities, more than 1 July (24) and 1 May (17) together. On 1 January 2027, Denmark's new health data authority, Digital Sundhed Danmark, is due to start work.
+
+So if your compliance calendar feels quiet this week, enjoy it. Next week it fills up.
+
+Merry Christmas, and thank you to everyone who has explored, corrected or shared the Atlas this year.
+
+Explore: https://dalust.github.io/Data-Initiatives-Atlas/
+
+#datagovernance #legislation #opendata #Christmas
 ```
 
 ## Before posting
