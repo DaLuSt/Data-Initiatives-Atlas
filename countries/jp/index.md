@@ -13,6 +13,7 @@ Anchor entity: [[JP]]
 - [[JP-STATISTICS-COMMISSION]] — Statistics Commission, set up in the Ministry of Internal Affairs and Communications by the Statistics Act _(added 2026-12-19)_
 - [[JP-PPC]]
 - [[JP-DIGITAL-AGENCY]]
+- [[JP-STATISTICS-BUREAU]] — Statistics Bureau of Japan _(added 2026-12-20)_
 
 ## Legislation
 
