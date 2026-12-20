@@ -16,6 +16,12 @@ date: a minute from 16:00 to 19:44 local time, so that the next 15-minute run, a
 has passed, it is before 20:00, and the log issue holds no entry for today (posted or failed):
 at most one attempt a day, so a failing token cannot post or comment every 15 minutes.
 
+No post goes out on a Dutch public holiday (see `holidays`). A posting day that falls on one
+moves to the next day that is neither a holiday nor already a posting day, so the posts after
+it keep their dates: Saturday 26 December 2026 (Boxing Day) moves to Sunday the 27th, and
+Friday 1 January 2027 moves past Saturday the 2nd, which has its own post, to Sunday the 3rd.
+Posts go out in order, so in effect each post after a holiday waits one posting day.
+
 What has been posted is kept in the comments of one log issue, one line per attempt:
 
     Posted idea post 12 on 2026-11-17: https://www.linkedin.com/feed/update/...
@@ -124,6 +130,82 @@ def post_days(day: dt.date, salt: str = "") -> tuple[int, int]:
     return (week_day(day, salt), SATURDAY)
 
 
+def easter(year: int) -> dt.date:
+    """Easter Sunday in the Gregorian calendar (the anonymous Gregorian algorithm)."""
+    a, b, c = year % 19, year // 100, year % 100
+    d, e = divmod(b, 4)
+    f = (b + 8) // 25
+    g = (b - f + 1) // 3
+    h = (19 * a + b - d - g + 15) % 30
+    i, k = divmod(c, 4)
+    l = (32 + 2 * e + 2 * i - h - k) % 7
+    m = (a + 11 * h + 22 * l) // 451
+    month, day = divmod(h + l - 7 * m + 114, 31)
+    return dt.date(year, month, day + 1)
+
+
+def holidays(year: int) -> set[dt.date]:
+    """The days on which nothing is posted: the Dutch public holidays of `year` that can fall
+    on a posting day. Easter Sunday and Whit Sunday are Sundays, which are never posting days.
+    King's Day is 27 April, or the 26th when the 27th is a Sunday."""
+    e = easter(year)
+    kings = dt.date(year, 4, 27)
+    if kings.weekday() == 6:
+        kings = dt.date(year, 4, 26)
+    return {
+        dt.date(year, 1, 1),                    # New Year's Day
+        e - dt.timedelta(days=2),               # Good Friday
+        e + dt.timedelta(days=1),               # Easter Monday
+        kings,                                  # King's Day
+        dt.date(year, 5, 5),                    # Liberation Day
+        e + dt.timedelta(days=39),              # Ascension Day
+        e + dt.timedelta(days=50),              # Whit Monday
+        dt.date(year, 12, 25),                  # Christmas Day
+        dt.date(year, 12, 26),                  # Boxing Day
+    }
+
+
+def is_holiday(day: dt.date) -> bool:
+    return day in holidays(day.year)
+
+
+def drawn_posting_day(day: dt.date, salt: str = "") -> bool:
+    """Is `day` one of its week's two drawn posting days (before holidays are moved)?"""
+    return day.weekday() in post_days(day, salt)
+
+
+def moved_to(day: dt.date, salt: str = "") -> dt.date:
+    """The day a drawn posting day that is a holiday moves to."""
+    nxt = day + dt.timedelta(days=1)
+    while is_holiday(nxt) or drawn_posting_day(nxt, salt):
+        nxt += dt.timedelta(days=1)
+    return nxt
+
+
+def is_posting_day(day: dt.date, salt: str = "") -> bool:
+    """Is a post due on `day`, once holidays have been moved?"""
+    if is_holiday(day):
+        return False
+    if drawn_posting_day(day, salt):
+        return True
+    for back in range(1, 8):
+        earlier = day - dt.timedelta(days=back)
+        if drawn_posting_day(earlier, salt) and is_holiday(earlier) and moved_to(earlier, salt) == day:
+            return True
+    return False
+
+
+def week_posting_days(day: dt.date, salt: str = "") -> list[dt.date]:
+    """The posting days of `day`'s ISO week, after holidays have been moved."""
+    monday = day - dt.timedelta(days=day.weekday())
+    return [monday + dt.timedelta(days=k) for k in range(7)
+            if is_posting_day(monday + dt.timedelta(days=k), salt)]
+
+
+def week_day_names(day: dt.date, salt: str = "") -> str:
+    return " and ".join(DAY_NAMES[x.weekday()] for x in week_posting_days(day, salt)) or "none"
+
+
 def hhmm(minute: int) -> str:
     return f"{minute // 60:02d}:{minute % 60:02d}"
 
@@ -168,10 +250,10 @@ def decide(ideas: list[Idea], comments: list[dict], now: dt.datetime, *, trusted
         return d(False, "the queue is empty: every post is posted or held")
     if force:
         return d(True, "a manual run: posting the next one now")
-    days = post_days(day, salt)
-    if day.weekday() not in days:
-        names = " and ".join(DAY_NAMES[x] for x in days)
-        return d(False, f"not a posting day: this week's are {names}")
+    if is_holiday(day):
+        return d(False, "a public holiday: no post today")
+    if not is_posting_day(day, salt):
+        return d(False, f"not a posting day: this week's are {week_day_names(day, salt)}")
     if day in attempted:
         return d(False, "already tried today")
     minute = now.hour * 60 + now.minute
@@ -243,7 +325,7 @@ def main(argv: list[str] | None = None) -> int:
         print(f"number={dec.number if dec.number is not None else ''}")
         print(f"date={dec.date}")
         print(f"target={dec.target}")
-        print(f"days={' and '.join(DAY_NAMES[x] for x in post_days(now.date()))}")
+        print(f"days={week_day_names(now.date())}")
         print(f"reason={dec.reason}")
         return 0
     except (IdeaError, OSError, ValueError, KeyError) as err:
