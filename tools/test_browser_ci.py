@@ -83,13 +83,39 @@ class TestWorkflow(unittest.TestCase):
     def setUpClass(cls):
         import yaml
         cls.wf = yaml.safe_load(cls.TEXT)
-        cls.job = cls.wf["jobs"]["browser"]
+        cls.on = cls.wf.get("on", cls.wf.get(True))   # YAML 1.1 reads a bare `on` as True
+        cls.job = cls.wf["jobs"]["browser-shard"]
+        cls.gate = cls.wf["jobs"]["browser"]
         cls.shell = "\n".join(s.get("run", "") for s in cls.job["steps"])
 
     def test_the_required_job_is_unchanged_and_the_browser_job_is_separate(self):
         self.assertIn("validate", self.wf["jobs"])
-        self.assertIn("browser", self.wf["jobs"])
+        self.assertNotIn("needs", self.wf["jobs"]["validate"])
         self.assertNotIn("needs", self.job)
+
+    def test_the_required_browser_check_keeps_its_name_and_needs_both_halves(self):
+        # The ruleset requires a check named "browser": that job waits for the shards, runs even
+        # when one fails (always()), and passes only on "success".
+        self.assertEqual(self.gate["needs"], "browser-shard")
+        self.assertIn("always()", self.gate["if"])
+        gate_shell = "\n".join(s.get("run", "") for s in self.gate["steps"])
+        self.assertIn('test "$RESULT" = "success"', gate_shell)
+        self.assertEqual(self.gate["steps"][0]["env"]["RESULT"], "${{ needs.browser-shard.result }}")
+        self.assertNotIn("name", self.gate)   # a display name would rename the required check
+
+    def test_each_half_runs_on_its_own_runner(self):
+        self.assertEqual(self.job["strategy"]["matrix"]["shard"], ["desktop", "rest"])
+        self.assertIs(self.job["strategy"]["fail-fast"], False)
+        steps = [s for s in self.job["steps"] if "test_ui.mjs" in s.get("run", "")]
+        self.assertEqual(steps[0]["env"]["UI_SHARD"], "${{ matrix.shard }}")
+
+    def test_browser_tests_skip_pushes_to_main_and_run_nightly(self):
+        for job in (self.job, self.gate):
+            self.assertIn("github.event_name != 'push'", job["if"])
+        self.assertNotIn("if", self.wf["jobs"]["validate"])   # validate still runs on every push
+        self.assertIn("push", self.on)
+        self.assertIn("pull_request", self.on)
+        self.assertEqual(len(self.on["schedule"]), 1)
 
     def test_the_graph_is_built_before_the_site_is_served(self):
         self.assertLess(self.shell.index("build_graph.py"), self.shell.index("http.server"))
@@ -107,16 +133,12 @@ class TestWorkflow(unittest.TestCase):
 
     def test_the_suite_is_run_against_the_local_server(self):
         self.assertIn("node tools/test_ui.mjs", self.shell)
-        # Both shards run, and a failure in either one fails the job.
-        self.assertIn("UI_SHARD=desktop", self.shell)
-        self.assertIn("UI_SHARD=rest", self.shell)
-        self.assertEqual(self.shell.count('|| status=1'), 2)
-        self.assertIn('exit "$status"', self.shell)
         self.assertIn("--directory site", self.shell)
         self.assertIn("8765", self.shell)
 
     def test_it_has_a_time_limit_and_no_secrets(self):
         self.assertIn("timeout-minutes", self.job)
+        self.assertIn("timeout-minutes", self.gate)
         self.assertNotIn("secrets.", self.TEXT)
 
     def test_the_workflow_still_only_reads(self):

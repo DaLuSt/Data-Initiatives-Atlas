@@ -1,0 +1,6 @@
+date: "2026-12-20"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  CI speed-up (#1204, #1205): the browser tests' two halves run on separate runners behind a required 'browser' gate job; pushes to main run validate only, with a nightly full run. Optimisation issues #1204-#1207 filed (graph.json compaction dropped by the owner).
+prs: []
+outcome: in-progress

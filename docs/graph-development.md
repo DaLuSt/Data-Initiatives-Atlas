@@ -109,8 +109,10 @@ npm install playwright-core
 CHROME_PATH=/path/to/chrome node tools/test_ui.mjs
 ```
 
-CI runs the suite as two shards at once, `UI_SHARD=desktop` (the long 1440 px walk-through, 112 checks) and
-`UI_SHARD=rest` (every other section, 62 checks), so the job takes about 90 s instead of 140 s on a laptop and in CI alike.
+CI runs the suite in two halves, `UI_SHARD=desktop` (the long 1440 px walk-through, 121 checks) and
+`UI_SHARD=rest` (every other section, 119 checks), each on a runner of its own (`browser-shard` in
+`validate.yml`; the required `browser` check waits for both). Run side by side on one 2-core runner, the two Chromes
+took about 8.5 minutes; each half alone runs in under two (measured 2026-12-20).
 Run one shard by itself when you are working on that part; with no `UI_SHARD` everything runs. A new top-level
 section in `test_ui.mjs` must start with `if (runs('rest')) {` (or `runs('desktop')`): `tools/test_browser_ci.py` fails on a bare block.
 

@@ -44,8 +44,11 @@ on `main`:
   `python tools/check_all.py` to do the same locally; it takes about a minute.
 - **`browser`** builds the graph, serves `site/` and runs `tools/test_ui.mjs`
   in the runner's own Chrome: every view, deep links, search, filters, layouts,
-  the CSV download and no console errors. It runs the suite as two shards side
-  by side (`UI_SHARD`, see `docs/graph-development.md`).
+  the CSV download and no console errors. The suite's two halves (`UI_SHARD`, see
+  `docs/graph-development.md`) run as `browser-shard (desktop)` and `browser-shard (rest)`, each
+  on a runner of its own; the required `browser` check passes only when both did. The browser
+  tests run on pull requests, on runs started by hand and every night (03:17 UTC), not on a push
+  to `main`, which runs `validate` only.
 
 A new push to a pull request cancels the older run for that pull request; runs on
 `main` and runs started by hand are never cancelled.

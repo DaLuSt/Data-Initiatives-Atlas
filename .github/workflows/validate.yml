@@ -9,6 +9,11 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # A full run every night, browser tests included (roadmap: CI speed-up, 2026-12-20). A push to
+  # main runs only the validate job: the browser tests already passed on the pull request, and
+  # this nightly run catches anything two pull requests merged in turn break together.
+  schedule:
+    - cron: "17 3 * * *"
 
 permissions:
   contents: read
@@ -43,11 +48,18 @@ jobs:
 
   # The site in a real browser (tools/test_ui.mjs): load, every view, deep links, search,
   # filters, layouts, the CSV download, and no console errors, on the runner's own Chrome.
-  # A required check since 2026-10-10 (the owner added "browser" to the ruleset after it had been
-  # green on every pull request for days). It stays a separate job so it runs beside "validate".
-  browser:
+  # The suite has two halves (UI_SHARD in tools/test_ui.mjs): the long desktop walk-through and
+  # every other section. Each half gets a runner of its own: on one runner the two Chromes shared
+  # two cores and the job took about 8.5 minutes, while each half alone runs in under two
+  # (measured 2026-12-20). Not on a push to main (see `schedule` above).
+  browser-shard:
+    if: github.event_name != 'push'
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [desktop, rest]
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
@@ -66,25 +78,31 @@ jobs:
       - name: Install Playwright's client
         run: npm install --no-save --no-audit --no-fund playwright-core@1.63.0 axe-core@4.14.0
 
-      - name: Serve the site and run the browser tests
+      - name: Serve the site and run this half of the browser tests
+        env:
+          UI_SHARD: ${{ matrix.shard }}
         run: |
           export CHROME_PATH="$(command -v google-chrome)"
           export REQUIRE_AXE=1   # the axe section fails, rather than skips, if axe-core is missing
-          echo "Browser: $CHROME_PATH ($("$CHROME_PATH" --version))"
+          echo "Browser: $CHROME_PATH ($("$CHROME_PATH" --version)); shard: $UI_SHARD"
           python -m http.server 8765 --directory site > server.log 2>&1 &
           for i in $(seq 1 20); do
             curl -sf http://127.0.0.1:8765/index.html > /dev/null && break
             sleep 1
           done
-          # Two shards side by side (UI_SHARD in tools/test_ui.mjs): the long desktop walk-through
-          # and every other section. Each has its own browser pages, so they share nothing; the
-          # job takes as long as the longer one instead of the sum. Either failing fails the job.
-          UI_SHARD=desktop node tools/test_ui.mjs > ui-desktop.log 2>&1 &
-          desktop=$!
-          UI_SHARD=rest node tools/test_ui.mjs > ui-rest.log 2>&1 &
-          rest=$!
-          status=0
-          wait "$desktop" || status=1
-          wait "$rest" || status=1
-          cat ui-desktop.log ui-rest.log
-          exit "$status"
+          node tools/test_ui.mjs
+
+  # The required check. The ruleset requires a check named "browser" (added by the owner on
+  # 2026-10-10), so this job keeps that name and passes only when both halves passed.
+  browser:
+    if: always() && github.event_name != 'push'
+    needs: browser-shard
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Both halves of the browser tests passed
+        env:
+          RESULT: ${{ needs.browser-shard.result }}
+        run: |
+          echo "browser-shard: $RESULT"
+          test "$RESULT" = "success"
