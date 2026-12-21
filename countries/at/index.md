@@ -39,3 +39,4 @@ Anchor entity: [[AT]]
   [[AT-ID-AUSTRIA]]; added 2026-09-04)_
 - [[AT-UIG]] — Umweltinformationsgesetz _(federal act; implements
   [[EU-ENVIRONMENTAL-INFORMATION-DIRECTIVE]]; added 2026-10-09)_
+- [[AT-GTELG-2012]] — Health Telematics Act 2012 (GTelG 2012), the legal basis of ELGA _(in force 1 January 2013; added 2026-12-21)_
