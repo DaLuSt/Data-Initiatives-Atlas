@@ -46,6 +46,7 @@ Anchor entity: [[IE]]
 - [[IE-PSI-REGULATIONS-2021]] — European Union (Open Data and Re-use of Public Sector Information) Regulations 2021
 - [[IE-AI-ACT-2026]] — Regulation of Artificial Intelligence Act 2026 _(`implements-requirement-from` [[EU-AI-ACT]]; in
   operation 31 July 2026)_
+- [[IE-HEALTH-IDENTIFIERS-ACT-2014]] — Health Identifiers Act 2014 _(commenced from 13 July 2015; added 2026-12-21)_
 
 ## Platforms
 
