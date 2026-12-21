@@ -2,5 +2,5 @@ date: "2026-12-21"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   Candidate C9, national: Finland's Incomes Information System Act (53/2018), Act on the National Registers of Studies and Degrees (884/2017) and Act on the Built Environment Information System (431/2023), read in Finlex open data; Sweden's Act on energy declarations for buildings (2006:985) and Patient Data Act (2008:355), read on data.riksdagen.se. Finland and Sweden now count in the built environment domain.
-prs: []
-outcome: in-progress
+prs: [1214]
+outcome: merged

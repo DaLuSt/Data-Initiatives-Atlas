@@ -78,6 +78,8 @@ Anchor entity: [[ES]]
   2026-10-09)_
 - [[ES-ORDEN-PRE-1838-2014]] — Cl@ve's founding order, publishing the 19
   Sept 2014 Council of Ministers agreement _(added 2026-09-06)_
+- [[ES-LEY-41-2002]] — Law 41/2002 on patient autonomy and clinical documentation _(in force 16 May 2003; added 2026-12-21)_
+- [[ES-RD-390-2021]] — Royal Decree 390/2021 on energy performance certification of buildings _(in force 3 June 2021; added 2026-12-21)_
 
 ## Frameworks and standards
 
