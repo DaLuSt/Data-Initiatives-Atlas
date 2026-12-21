@@ -31,3 +31,4 @@ Anchor entity: [[KR]]
 - [[KR-CIIP-ACT]] — Act on the Protection of Information and Communications Infrastructure _(added 2026-12-10)_
 - [[KR-INTELLIGENT-INFORMATIZATION-ACT]] — Framework Act on Intelligent Informatization _(added 2026-12-10)_
 _None yet._
+- [[KR-EDU-INFO-DISCLOSURE-ACT]] — Act on Special Cases concerning the Disclosure of Information by Education-Related Institutions _(2007; added 2026-12-21)_

@@ -17,3 +17,4 @@ Anchor entity: [[AR]]
 - [[AR-LEY-25326]]
 - [[AR-LEY-27275]]
 - [[AR-LEY-17622]] — Law No. 17.622 on Statistics and Censuses _(1968; added 2026-12-20)_
+- [[AR-LEY-26529]] — Law 26.529 on Patients' Rights (clinical records) _(in force 18 February 2010; added 2026-12-21)_
