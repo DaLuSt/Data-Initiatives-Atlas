@@ -32,3 +32,4 @@ Anchor entity: [[KR]]
 - [[KR-INTELLIGENT-INFORMATIZATION-ACT]] — Framework Act on Intelligent Informatization _(added 2026-12-10)_
 _None yet._
 - [[KR-EDU-INFO-DISCLOSURE-ACT]] — Act on Special Cases concerning the Disclosure of Information by Education-Related Institutions _(2007; added 2026-12-21)_
+- [[KR-SOCIAL-SECURITY-BENEFITS-ACT]] — Act on the Use and Provision of Social Security Benefits (social security information system) _(in force 30 June 2015; added 2026-12-21)_

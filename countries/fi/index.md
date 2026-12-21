@@ -41,3 +41,4 @@ Anchor entity: [[FI]]
 - [[FI-TULOTIETOJARJESTELMALAKI]] — Act on the Incomes Information System (53/2018) _(in force 16 January 2018; added 2026-12-21)_
 - [[FI-OPINTO-JA-TUTKINTOREKISTERILAKI]] — Act on the National Registers of Studies and Degrees (884/2017) _(in force 1 January 2018; added 2026-12-21)_
 - [[FI-RAKENNETUN-YMPARISTON-TIETOJARJESTELMALAKI]] — Act on the Built Environment Information System (431/2023) _(in force 1 January 2024; added 2026-12-21)_
+- [[FI-AVARUUSLAKI]] — Act on Space Activities (63/2018), with the public register of space objects _(in force 23 January 2018; added 2026-12-21)_
