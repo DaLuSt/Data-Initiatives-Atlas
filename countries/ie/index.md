@@ -47,6 +47,7 @@ Anchor entity: [[IE]]
 - [[IE-AI-ACT-2026]] — Regulation of Artificial Intelligence Act 2026 _(`implements-requirement-from` [[EU-AI-ACT]]; in
   operation 31 July 2026)_
 - [[IE-HEALTH-IDENTIFIERS-ACT-2014]] — Health Identifiers Act 2014 _(commenced from 13 July 2015; added 2026-12-21)_
+- [[IE-SI-37-2022]] — European Union (Internal Market in Electricity) (No. 2) Regulations 2022 (smart metering, data access) _(made 25 January 2022; added 2026-12-21)_
 
 ## Platforms
 
