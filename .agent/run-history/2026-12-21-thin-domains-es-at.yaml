@@ -2,5 +2,5 @@ date: "2026-12-21"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   Candidate C9, national: Spain's Law 41/2002 (clinical records) and Royal Decree 390/2021 (central register of building energy reports), read on the BOE, and Austria's Health Telematics Act 2012 (ELGA), read in the RIS.
-prs: []
-outcome: in-progress
+prs: [1215]
+outcome: merged

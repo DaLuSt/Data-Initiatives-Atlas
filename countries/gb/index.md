@@ -90,6 +90,7 @@ Kingdom. See [[GB]].
 - [[GB-IPA-AMENDMENT-2024]] — Investigatory Powers (Amendment) Act 2024
 - [[GB-RIPA-2000]] — Regulation of Investigatory Powers Act 2000
 - [[GB-RPSI-REGULATIONS-2015]] — The Re-use of Public Sector Information Regulations 2015
+- [[GB-PUPIL-INFORMATION-REGULATIONS-2013]] — The Education (Information About Individual Pupils) (England) Regulations 2013 _(in force 1 January 2014; added 2026-12-21)_
 
 ## Platforms
 
