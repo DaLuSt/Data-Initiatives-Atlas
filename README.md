@@ -7,7 +7,7 @@ as an open, connected knowledge graph.**
 
 ### [**→ Open the Interactive Atlas**](https://dalust.github.io/Data-Initiatives-Atlas/)
 
-*Search, filter and explore 1,718 entities and 17,726 connections across two hundred and four
+*Search, filter and explore 1,720 entities and 17,736 connections across two hundred and four
 countries — no install, no account.*
 
 [![Validation](https://github.com/DaLuSt/Data-Initiatives-Atlas/actions/workflows/validate.yml/badge.svg)](https://github.com/DaLuSt/Data-Initiatives-Atlas/actions/workflows/validate.yml)
@@ -33,13 +33,13 @@ hand-maintained.
 
 | | |
 |---|---|
-| **Entities** | 1,718 |
-| **Connections** | 17,726 — of which **3,875** are typed relationships, each with its provenance |
+| **Entities** | 1,720 |
+| **Connections** | 17,736 — of which **3,879** are typed relationships, each with its provenance |
 | **Country scopes** | **204** — 192 with national entities beyond the anchor itself, the rest base anchors |
 | **Layers** | UN · Council of Europe · EU · national · subnational (sector is carried by `domains`) |
 | **Source of truth** | Git + Markdown/YAML — no database |
 | **Licence** | CC0 1.0 |
-| **✅ Sourcing** | **All 1,718 entities are `verification: primary-source`** — every cited source has been opened, read and confirmed |
+| **✅ Sourcing** | **All 1,720 entities are `verification: primary-source`** — every cited source has been opened, read and confirmed |
 
 *Figures as of 2026-12-21. The live counts are always on the site itself.*
 
@@ -51,7 +51,7 @@ exactly what it says:
 - **`verification: search-only`** — the URLs in `sources:` were confirmed by
   a search index to exist, but nobody has actually opened and read them yet.
   The claims may well be accurate; they simply haven't been checked against
-  the primary source. **None of the 1,718 entities is still at this stage**, after
+  the primary source. **None of the 1,720 entities is still at this stage**, after
   a sustained multi-batch re-verification effort, though a newly-added entity
   can still start out there before it is verified.
 - **`verification: unverified`** — the entity rests on a secondary source and

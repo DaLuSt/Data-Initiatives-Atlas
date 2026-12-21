@@ -2,5 +2,5 @@ date: "2026-12-21"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   Candidate C9, national: the UK's Health and Social Care (Safety and Quality) Act 2015 (consistent identifiers; adopted, commencement regulations not read) and Poland's Energy Law amendment of 20 May 2021 (central energy market information system; implements the Electricity Directive 2019/944).
-prs: []
-outcome: in-progress
+prs: [1217]
+outcome: merged
