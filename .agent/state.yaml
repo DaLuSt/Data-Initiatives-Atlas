@@ -13,15 +13,15 @@
 # from site/graph.json's own `stats` block (run tools/build_graph.py first;
 # the file is gitignored) rather than counting by hand.
 
-updated: "2026-12-20"
+updated: "2026-12-21"
 updated_by_session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 
 graph:
-  entity_count: 1691
-  relationship_edges: 3836
-  association_edges: 7192
-  wikilink_edges: 6572
-  edges_total: 17600
+  entity_count: 1700
+  relationship_edges: 3852
+  association_edges: 7222
+  wikilink_edges: 6578
+  edges_total: 17652
   countries: 204
   regions: 1
 

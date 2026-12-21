@@ -2,5 +2,5 @@ date: "2026-12-20"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   Browser tests: the axe section waited 30 s per view for a first-visit card that only shows on a bare address (6 of its 8.7 minutes); closeStart() waits at most 1 s. Locally the rest half went from 523 s to 163 s, all 240 checks passing. Docs corrected (#1204).
-prs: []
-outcome: in-progress
+prs: [1209]
+outcome: merged
