@@ -92,6 +92,8 @@ Kingdom. See [[GB]].
 - [[GB-RPSI-REGULATIONS-2015]] — The Re-use of Public Sector Information Regulations 2015
 - [[GB-PUPIL-INFORMATION-REGULATIONS-2013]] — The Education (Information About Individual Pupils) (England) Regulations 2013 _(in force 1 January 2014; added 2026-12-21)_
 - [[GB-HSC-SAFETY-QUALITY-ACT-2015]] — Health and Social Care (Safety and Quality) Act 2015 (consistent identifiers) _(added 2026-12-21)_
+- [[GB-DEA-2017]] — Digital Economy Act 2017, Part 5 data sharing for public services and research _(passed 27 April 2017; added 2026-12-21)_
+- [[GB-AVA-2024]] — Automated Vehicles Act 2024, with information-sharing duties for self-driving entities _(passed 20 May 2024; added 2026-12-21)_
 
 ## Platforms
 
