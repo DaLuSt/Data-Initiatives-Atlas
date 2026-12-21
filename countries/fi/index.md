@@ -47,3 +47,4 @@ Anchor entity: [[FI]]
 - [[FI-ELINTARVIKELAKI]] — Food Act (297/2021), with the joint food control register _(in force 21 April 2021; added 2026-12-21)_
 - [[FI-POSTILAKI]] — Postal Act (415/2011), with the postal address register _(in force 1 June 2011; added 2026-12-21)_
 - [[FI-ASIAKASTIETOLAKI]] — Client Data Act (703/2023) for healthcare and social welfare, with the national Kanta information system services _(in force 1 January 2024; added 2026-12-21)_
+- [[FI-TIEDONHALLINTALAKI]] — Information Management Act (906/2019): authorities' information management, APIs between authorities _(in force 1 January 2020; added 2026-12-21)_

@@ -83,6 +83,9 @@ Anchor entity: [[ES]]
 - [[ES-RD-3-2023]] — Royal Decree 3/2023 on drinking water quality, partly transposing the Drinking Water Directive _(in force 12 January 2023; added 2026-12-21)_
 - [[ES-LEY-14-2011]] — Law 14/2011 on Science, Technology and Innovation, with Article 37 on open science and FAIR research data _(in force 2 December 2011; added 2026-12-21)_
 - [[ES-LOSU-2023]] — Organic Law 2/2023 on the University System, with Article 12 on open science and FAIR research data _(in force 12 April 2023; added 2026-12-21)_
+- [[ES-LEY-16-2003]] — Law 16/2003 on the National Health System, with its health information system and clinical-information exchange _(in force 30 May 2003; added 2026-12-21)_
+- [[ES-RD-203-2021]] — Royal Decree 203/2021 on the electronic operation of the public sector (Carpeta Ciudadana, data intermediation) _(in force 2 April 2021; added 2026-12-21)_
+- [[ES-LEY-6-2020]] — Law 6/2020 on electronic trust services, complementing eIDAS _(in force 13 November 2020; added 2026-12-21)_
 
 ## Frameworks and standards
 

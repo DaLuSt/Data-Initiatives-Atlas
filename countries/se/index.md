@@ -30,6 +30,7 @@ Anchor entity: [[SE]]
 - [[SE-FORORDNING-KEMISKA-PRODUKTER]] — Ordinance on Chemical Products and Biotechnical Organisms (2008:245), the products register _(in force 1 June 2008; added 2026-12-21)_
 - [[SE-POSTLAG]] — Postal Services Act (2010:1045), with the duty of confidentiality in postal activity _(issued 1 July 2010; added 2026-12-21)_
 - [[SE-ETIKPROVNINGSLAG]] — Ethical Review Act (2003:460), requiring ethical approval for research processing sensitive personal data _(in force 1 January 2004; added 2026-12-21)_
+- [[SE-OPPNA-DATA-LAG]] — Open Data Act (2022:818): public-sector data for re-use, alongside the Open Data Directive and the Data Governance Act _(in force 1 August 2022; added 2026-12-21)_
 
 ## Platforms and portals
 
