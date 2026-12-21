@@ -44,3 +44,5 @@ Anchor entity: [[FI]]
 - [[FI-AVARUUSLAKI]] — Act on Space Activities (63/2018), with the public register of space objects _(in force 23 January 2018; added 2026-12-21)_
 - [[FI-LIIKENTEEN-PALVELUT-LAKI]] — Act on Transport Services (320/2017), open interfaces for mobility data _(in force from 1 October 2017; added 2026-12-21)_
 - [[FI-KEMIKAALILAKI]] — Chemicals Act (599/2013) _(in force 1 September 2013; added 2026-12-21)_
+- [[FI-ELINTARVIKELAKI]] — Food Act (297/2021), with the joint food control register _(in force 21 April 2021; added 2026-12-21)_
+- [[FI-POSTILAKI]] — Postal Act (415/2011), with the postal address register _(in force 1 June 2011; added 2026-12-21)_
