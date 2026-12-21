@@ -38,3 +38,6 @@ Anchor entity: [[FI]]
 - [[FI-SECONDARY-USE-ACT]] — Act on the Secondary Use of Health and Social
   Data (552/2019) _(the statutory basis for [[FI-FINDATA]]; **not** applied to
   clinical trials)_
+- [[FI-TULOTIETOJARJESTELMALAKI]] — Act on the Incomes Information System (53/2018) _(in force 16 January 2018; added 2026-12-21)_
+- [[FI-OPINTO-JA-TUTKINTOREKISTERILAKI]] — Act on the National Registers of Studies and Degrees (884/2017) _(in force 1 January 2018; added 2026-12-21)_
+- [[FI-RAKENNETUN-YMPARISTON-TIETOJARJESTELMALAKI]] — Act on the Built Environment Information System (431/2023) _(in force 1 January 2024; added 2026-12-21)_
