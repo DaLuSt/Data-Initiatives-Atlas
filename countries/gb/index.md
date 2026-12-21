@@ -91,6 +91,7 @@ Kingdom. See [[GB]].
 - [[GB-RIPA-2000]] — Regulation of Investigatory Powers Act 2000
 - [[GB-RPSI-REGULATIONS-2015]] — The Re-use of Public Sector Information Regulations 2015
 - [[GB-PUPIL-INFORMATION-REGULATIONS-2013]] — The Education (Information About Individual Pupils) (England) Regulations 2013 _(in force 1 January 2014; added 2026-12-21)_
+- [[GB-HSC-SAFETY-QUALITY-ACT-2015]] — Health and Social Care (Safety and Quality) Act 2015 (consistent identifiers) _(added 2026-12-21)_
 
 ## Platforms
 
