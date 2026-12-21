@@ -27,6 +27,7 @@ Anchor entity: [[SE]]
 - [[SE-DATASKYDDSLAG]] — Act containing supplementary provisions to the EU General Data Protection Regulation (Sweden, SFS 2018:218) _(added 2026-12-10)_
 - [[SE-ENERGIDEKLARATIONSLAG]] — Act on Energy Performance Certificates for Buildings (2006:985) _(in force 1 October 2006; added 2026-12-21)_
 - [[SE-PATIENTDATALAG]] — Patient Data Act (2008:355) _(in force 1 July 2008; added 2026-12-21)_
+- [[SE-FORORDNING-KEMISKA-PRODUKTER]] — Ordinance on Chemical Products and Biotechnical Organisms (2008:245), the products register _(in force 1 June 2008; added 2026-12-21)_
 
 ## Platforms and portals
 
