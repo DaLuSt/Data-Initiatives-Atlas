@@ -112,6 +112,11 @@ fit to add at all.
     and `LawHistory.aspx` for promulgation and enforcement dates; Bangladesh,
     `bdlaws.minlaw.gov.bd/act-print-<n>.html` (gzip; Bengali uses the precomposed য় U+09DF);
     Uzbekistan, `lex.uz/ru/docs/<n>` (the page interleaves button labels with the text).
+  - **Added 2026-12-21 (C9):** Ireland, `irishstatutebook.ie/eli/<yyyy>/act/<n>/enacted/en/print`, with
+    commencement dates section by section on `irishstatutebook.ie/eli/isbc/<yyyy>_<n>.html` (find act numbers with
+    `api.oireachtas.ie/v1/legislation`); United Kingdom, `legislation.gov.uk/ukpga/<yyyy>/<n>/enacted/data.xml` for a
+    whole act in one file. Finlex's `statute-consolidated` path answers 404 for some acts (617/2009, 661/2009);
+    `.../act/statute/<yyyy>/<n>/fin@` then gives only the text as first enacted, so say so in the entity.
   - Not usable (2026-12-20): althingi.is (bot check), legis.md, officialgazette.gov.ph,
     kenyalaw.org and gov.il (403), bcn.cl LeyChile (script-built, its data service answers
     "Not Allowed"), pravno-informacioni-sistem.rs and riigiteataja.ee (script-built).

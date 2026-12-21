@@ -65,6 +65,9 @@ Anchor entity: [[NO]]
   [[EU-INSPIRE]] via [[INTL-EEA-JCD-55-2010]]
 - [[NO-ETTERRETNINGSTJENESTE-1998]] — Lov om Etterretningstjenesten (1998) _(superseded)_
 - [[NO-FOREBYGGENDE-SIKKERHETSTJENESTE-1998]] — Lov om forebyggende sikkerhetstjeneste (sikkerhetsloven) _(superseded)_
+- [[NO-HELSEREGISTERLOVEN]] — Health Registry Act (2014), with the statutory national health registries _(in force 1 January 2015; added 2026-12-21)_
+- [[NO-PASIENTJOURNALLOVEN]] — Patient Records Act (2014), with the national summary care record _(in force 1 January 2015; added 2026-12-21)_
+- [[NO-FOLKEREGISTERLOVEN]] — Population Register Act (2016): the National Population Register and identity numbers _(in force from 1 October 2017; added 2026-12-21)_
 
 ## Platforms
 
