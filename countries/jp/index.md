@@ -22,6 +22,7 @@ Anchor entity: [[JP]]
 - [[JP-STATISTICS-ACT-2007]] — Statistics Act (Act No. 53 of 2007), with the Statistics Commission _(added 2026-12-19)_
 - [[JP-APPI]]
 - [[JP-MYNUMBER-ACT]]
+- [[JP-MEDICAL-INFO-ACT-2017]] — Act on Anonymously and Pseudonymously Processed Medical Information (Act No. 28 of 2017) _(added 2026-12-21)_
 
 ## Other
 

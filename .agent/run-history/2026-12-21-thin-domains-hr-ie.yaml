@@ -2,5 +2,5 @@ date: "2026-12-21"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   Candidate C9, energy: Croatia's Electricity Market Act (NN 111/2021; Article 35 data management) and Ireland's S.I. No. 37 of 2022 (Articles 19 to 24 of the Electricity Directive: smart metering, the CRU's Smart Meter Data Access Code), both implementing Directive (EU) 2019/944.
-prs: []
-outcome: in-progress
+prs: [1218]
+outcome: merged
