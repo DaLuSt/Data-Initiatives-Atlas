@@ -48,6 +48,8 @@ Anchor entity: [[IE]]
   operation 31 July 2026)_
 - [[IE-HEALTH-IDENTIFIERS-ACT-2014]] — Health Identifiers Act 2014 _(commenced from 13 July 2015; added 2026-12-21)_
 - [[IE-SI-37-2022]] — European Union (Internal Market in Electricity) (No. 2) Regulations 2022 (smart metering, data access) _(made 25 January 2022; added 2026-12-21)_
+- [[IE-DSGA-2019]] — Data Sharing and Governance Act 2019: public-sector data sharing, base registries, the Data Governance Board _(commenced from 18 April 2019; added 2026-12-21)_
+- [[IE-HEALTH-INFORMATION-ACT-2026]] — Health Information Act 2026, giving further effect to the EHDS: national Electronic Health Record _(commenced from 30 April 2026; added 2026-12-21)_
 
 ## Platforms
 

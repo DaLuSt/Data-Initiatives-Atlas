@@ -2,5 +2,5 @@ date: "2026-12-21"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   Thin-domain batch 10 (candidate C9): five entities read at official sources on 2026-12-21. Manufacturing: the EU Machinery Regulation 2023/1230 (EUR-Lex; digital instructions, protection against corruption; references the Cybersecurity Act) and the Medical Devices Regulation 2017/745 (EUR-Lex; Eudamed and UDI). Research and education: Spain's Organic Law 2/2023 on the University System (BOE; Article 12 FAIR) and Sweden's Ethical Review Act 2003:460 (riksdagen; GDPR Art. 9 data). Social security and health: Finland's Client Data Act 703/2023 (Finlex; Kela's national services, DVV as certification authority).
-prs: []
-outcome: in-progress
+prs: [1224]
+outcome: merged
