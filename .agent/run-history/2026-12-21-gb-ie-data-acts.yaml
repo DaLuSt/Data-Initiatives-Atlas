@@ -2,5 +2,5 @@ date: "2026-12-21"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   Batch 11 (candidate C9 and missing core data laws): four acts read on 2026-12-21. UK (legislation.gov.uk): Digital Economy Act 2017 (Part 5 data sharing; amends the SRSA 2007; Statistics Board code of practice) and Automated Vehicles Act 2024 (s. 14 information sharing; s. 95 subject to DPA 2018). Ireland (Irish Statute Book): Data Sharing and Governance Act 2019 (base registries, personal data access portal, Data Governance Board; from 18 April 2019) and Health Information Act 2026 (gives further effect to the EHDS; national Electronic Health Record; most of it from 17 August 2026).
-prs: []
-outcome: in-progress
+prs: [1225]
+outcome: merged
