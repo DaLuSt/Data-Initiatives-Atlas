@@ -82,6 +82,7 @@ Anchor entity: [[ES]]
 - [[ES-RD-390-2021]] — Royal Decree 390/2021 on energy performance certification of buildings _(in force 3 June 2021; added 2026-12-21)_
 - [[ES-RD-3-2023]] — Royal Decree 3/2023 on drinking water quality, partly transposing the Drinking Water Directive _(in force 12 January 2023; added 2026-12-21)_
 - [[ES-LEY-14-2011]] — Law 14/2011 on Science, Technology and Innovation, with Article 37 on open science and FAIR research data _(in force 2 December 2011; added 2026-12-21)_
+- [[ES-LOSU-2023]] — Organic Law 2/2023 on the University System, with Article 12 on open science and FAIR research data _(in force 12 April 2023; added 2026-12-21)_
 
 ## Frameworks and standards
 
