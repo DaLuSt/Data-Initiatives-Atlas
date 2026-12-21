@@ -2,5 +2,5 @@ date: "2026-12-21"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   Batch 12: five core data laws the Atlas lacked, read on 2026-12-21. Sweden's Open Data Act 2022:818 (riksdagen; references the Open Data Directive, the HVD Regulation and the DGA). Finland's Information Management Act 906/2019 (Finlex; APIs between authorities; references the Openness Act). Spain (BOE): Law 16/2003 on the National Health System (health information system, clinical-information exchange; references Law 41/2002), Royal Decree 203/2021 on the electronic public sector (implements Laws 39/2015 and 40/2015; amends the ENI decree), and Law 6/2020 on trust services (implements eIDAS).
-prs: []
-outcome: in-progress
+prs: [1226]
+outcome: merged
