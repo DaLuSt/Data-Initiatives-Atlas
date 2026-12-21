@@ -59,6 +59,7 @@ Anchor entity: [[PL]]
   _(legal basis for [[PL-GUS]]; added 2026-09-04)_
 - [[PL-USTAWA-SIOZ-2011]] — Ustawa o systemie informacji w ochronie zdrowia, 2011
   _(legal basis for the platform behind [[PL-E-ZDROWIE-P1]]; added 2026-12-04)_
+- [[PL-PRAWO-ENERGETYCZNE-2021]] — Act of 20 May 2021 amending the Energy Law (central energy market information system) _(in force 3 July 2021; added 2026-12-21)_
 
 ## Platforms
 
