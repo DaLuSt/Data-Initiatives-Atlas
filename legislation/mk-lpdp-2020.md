@@ -19,11 +19,11 @@ region: null
 
 status: active
 confidence: medium
-coverage: low
+coverage: medium
 verification: primary-source
 start_date: 2020-02-24
 end_date: null
-last_verified: "2026-12-01"
+last_verified: "2026-12-22"
 previous_version: null
 successor: null
 
@@ -83,6 +83,15 @@ sources:
   Macedonian original on the Agency's site carries the gazette header "Службен весник на РСМ, бр. 42 од 16.2.2020
   година" and Article 124 reads "Овој закон влегува во сила осмиот ден од денот на објавувањето". The eighth day from
   16 February 2020 is **24 February 2020**, the `start_date`; it is computed, so the entity is held at medium confidence.
+
+## Further provisions, read 2026-12-22
+
+From the Agency's unofficial English translation.
+
+- **Children:** a child's own consent is valid from the age of 14.
+- **Breaches:** reported to the Agency "not later than 72 hours after having become aware of it", where feasible.
+- **Video surveillance:** a controller "shall publish a notice to that effect", which must be clear and visible.
+- **Fines:** up to 2% (Article 110) or up to 4% (Article 111) of the total annual turnover of a legal entity.
 
 ## Which body (roadmap #770)
 

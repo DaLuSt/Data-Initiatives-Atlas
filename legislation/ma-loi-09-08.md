@@ -19,7 +19,7 @@ status: active
 confidence: high
 coverage: medium
 verification: primary-source
-start_date: null
+start_date: 2009-02-18
 end_date: null
 last_verified: "2026-12-22"
 previous_version: null
@@ -65,9 +65,9 @@ sources:
 - **Enforcement (Article 66):** Commission agents commissioned by its president and sworn may record offences.
 - **Transition (Article 67):** existing processors had two years from the Commission's installation, to be recorded by an
   administrative act in the Bulletin officiel, to comply.
-- **Entry into force:** the text has no separate entry-into-force article. `start_date` held the date of the promulgating
-  dahir, 18 February 2009, which is the signing date; it was emptied on 2026-12-22, because the general rule on when Moroccan laws
-  take effect was not read (discovery/unresolved.md row #291).
+- **Entry into force:** the text has no separate entry-into-force article. `start_date` is the date of the promulgating
+  dahir, 18 February 2009, by the Atlas's rule for laws that name no start; the general rule on when Moroccan laws take effect was
+  not read (roadmap #775; discovery/unresolved.md row #291).
 
 ## Further provisions, read 2026-12-22
 
