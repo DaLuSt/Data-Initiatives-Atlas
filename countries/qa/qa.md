@@ -59,8 +59,8 @@ sources:
 
 ## Description
 
-Qatar (ISO 3166-1 alpha-2: **`QA`**) is a **base country anchor**. It carries the Communications Regulatory Authority ([[QA-CRA]]) and the Regulation for Certification Service Providers ([[QA-CSP-REGULATION]]) that makes the Authority the national supervisory body for trust services, from the Authority's own English site; neither document's text was opened. The personal data privacy law and the national cybersecurity bodies are not here: the Ministry of Communications and Information Technology's site (`mcit.gov.qa`) answers 403 and the cybersecurity agency's site is a JavaScript shell.
+Qatar (ISO 3166-1 alpha-2: **`QA`**) is a **base country anchor**. It carries the Communications Regulatory Authority ([[QA-CRA]]) and the Regulation for Certification Service Providers ([[QA-CSP-REGULATION]]) that makes the Authority the national supervisory body for trust services, from the Authority's own English site; neither document's text was opened. It also carries the personal data privacy law ([[QA-LAW-13-2016]]) and the National Cyber Security Agency ([[QA-NCSA]]), read on the Agency's site in a headless browser. The Ministry of Communications and Information Technology's site (`mcit.gov.qa`) answers 403.
 
 ## What this anchor does not yet carry
 
-Only the entities listed in [the country index](index.md). It is a first sourced slice, not a survey of the country's data governance: the personal data privacy protection law, the Ministry and the National Cyber Security Agency, among others, are not in the Atlas yet (see `countries/README.md` on the participation model).
+Only the entities listed in [the country index](index.md). It is a first sourced slice, not a survey of the country's data governance: the Ministry, among others, is not in the Atlas yet (see `countries/README.md` on the participation model).

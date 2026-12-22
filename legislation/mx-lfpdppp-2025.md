@@ -36,6 +36,13 @@ relationships:
     confidence: high
     valid_from: null
     valid_until: null
+  - type: governed-by
+    target: MX-SABG
+    source: fact
+    evidence: "LFPDPPP (consolidated, last reform DOF 14-11-2025), read 2026-12-19 on diputados.gob.mx: Article 2(XV), 'Secretaría: Secretaría Anticorrupción y Buen Gobierno'; Article 39(I), 'Vigilar y verificar el cumplimiento de las disposiciones contenidas en esta Ley'. The Law gives the ministry the task of supervising compliance with it."
+    confidence: high
+    valid_from: null
+    valid_until: null
 
 sources:
   - title: "Ley Federal de Protección de Datos Personales en Posesión de los Particulares (texto vigente, Cámara de Diputados)"

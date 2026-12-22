@@ -10,6 +10,7 @@ Anchor entity: [[QA]]
 ## Organisations
 
 - [[QA-CRA]]
+- [[QA-NCSA]] — National Cyber Security Agency, Qatar
 
 ## Legislation
 

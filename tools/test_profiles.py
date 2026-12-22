@@ -49,6 +49,10 @@ GRAPH = {
         node("ZZ-APDP", "organisation", country="ZZ", label="Autorité de protection des données personnelles"),
         node("ZZ-TELCO-LAW", "act", country="ZZ", label="Telecommunications Act"),
         node("ZZ-TELCO", "organisation", country="ZZ", label="Telecommunications Authority"),
+        node("YY-PDP", "act", country="YY", label="Personal Data Protection Act"),
+        node("YY-MIN", "organisation", country="YY", label="Ministry of Justice"),
+        node("YY-SUPER", "organisation", country="YY", label="Superintendencia de Industria"),
+        node("YY-CLERK", "organisation", country="YY", label="Ministry of Health"),
     ],
     "edges": [
         edge("XX-IMPL", "EU-GDPR", "implements-requirement-from"),
@@ -58,6 +62,9 @@ GRAPH = {
         edge("REG-TREATY", "XX", "applies-in"),
         edge("ZZ-APDP", "ZZ-CODE", "governed-by"),
         edge("ZZ-TELCO", "ZZ-TELCO-LAW", "governed-by"),
+        edge("YY-PDP", "YY-MIN", "governed-by"),
+        edge("YY-SUPER", "YY-PDP", "governed-by"),
+        edge("YY-CLERK", "YY-PDP", "governed-by"),
         edge("REG-TREATY", "YY", "applies-in"),
         {"source": "EU-GDPR", "target": "YY", "class": "wikilink"},
     ],
@@ -85,6 +92,12 @@ class ProfilesTest(unittest.TestCase):
         self.assertIn("XX-COMM", self.xx["dp_authority"])  # governed by the law, named as a regulator
         self.assertNotIn("XX-SPY", self.xx["dp_authority"])  # governed by it, but not a regulator
 
+    def test_the_body_a_dp_law_names_as_its_administrator_counts(self):
+        yy = self.p["countries"]["YY"]
+        self.assertIn("YY-MIN", yy["dp_authority"])  # the law is governed by it, whatever its name
+        self.assertIn("YY-SUPER", yy["dp_authority"])  # a superintendency is a regulator
+        self.assertNotIn("YY-CLERK", yy["dp_authority"])  # a ministry merely governed by the law
+
     def test_the_law_a_named_dpa_is_governed_by_is_a_dp_law(self):
         zz = self.p["countries"]["ZZ"]
         self.assertIn("ZZ-CODE", zz["dp_law"])
@@ -106,7 +119,7 @@ class ProfilesTest(unittest.TestCase):
         self.assertEqual(self.p["countries"]["YY"]["supra"], ["REG-TREATY"])
 
     def test_empty_categories_left_out(self):
-        self.assertNotIn("dp_law", self.p["countries"]["YY"])
+        self.assertNotIn("stats_law", self.p["countries"]["YY"])
 
     def test_a_transparent_administration_law_counts(self):
         self.assertEqual(self.p["countries"]["YY"]["foi_law"], ["YY-IT", "YY-LU"])

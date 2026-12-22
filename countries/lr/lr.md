@@ -67,7 +67,7 @@ sources:
 
 ## Description
 
-Liberia (ISO 3166-1 alpha-2: **`LR`**) is a **base country anchor**. It carries the telecommunications regulator ([[LR-LTA]]) and the law Telecommunications Act 2007 ([[LR-TELECOM-ACT-2007]]), from the regulator's own site; the law's text was not opened. The Act was read as text (a WTO copy of the Act, extracted locally); the 2026 regulation was read on LiberLaw through a fetch tool that returns a model's summary. The Authority's own site was not reached.
+Liberia (ISO 3166-1 alpha-2: **`LR`**) is a **base country anchor**. It carries the telecommunications regulator ([[LR-LTA]]) and the law Telecommunications Act 2007 ([[LR-TELECOM-ACT-2007]]), from the regulator's own site; the law's text was not opened. The Act was read as text (a WTO copy of the Act, extracted locally); the 2026 regulation was read on LiberLaw through a fetch tool that returns a model's summary. The Authority's own site was not reached. Since 2026-12-22 it also carries the Personal Data Protection and Privacy Act ([[LR-PDPP-ACT-2024]]), the Independent Information Commissioner ([[LR-IIC]]) and the Cybercrime Act ([[LR-CYBERCRIME-ACT-2025]]), read in the handbills on the Executive Mansion's site.
 
 ## What this anchor does not yet carry
 

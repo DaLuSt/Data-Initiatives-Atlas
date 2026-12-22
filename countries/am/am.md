@@ -123,8 +123,9 @@ sources:
 ## Description
 
 Armenia (ISO 3166-1 alpha-2: **`AM`**) is a **base country anchor**,
-created so that entities scoped to it have somewhere to attach. No Armenia
-entity is modelled yet.
+created so that entities scoped to it have somewhere to attach. It carries
+the statistical committee, the law on official statistics and the personal data protection law; see the
+[country index](index.md).
 
 ## Position in the European frameworks
 

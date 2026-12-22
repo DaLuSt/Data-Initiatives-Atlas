@@ -10,8 +10,11 @@ Anchor entity: [[LR]]
 ## Organisations
 
 - [[LR-LTA]]
+- [[LR-IIC]] — Independent Information Commissioner, Liberia
 
 ## Legislation
 
 - [[LR-TELECOM-ACT-2007]]
 - [[LR-LTA-CYBERSECURITY-REGS-2026]]
+- [[LR-PDPP-ACT-2024]] — Personal Data Protection and Privacy Act of 2024, Liberia
+- [[LR-CYBERCRIME-ACT-2025]] — Cybercrime Act of 2025, Liberia
