@@ -14,4 +14,4 @@ Anchor entity: [[UG]]
 
 ## Legislation
 
-_None yet._
+- [[UG-DPPA-2019]] — Data Protection and Privacy Act, 2019

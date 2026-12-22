@@ -2,5 +2,5 @@ date: "2026-12-22"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   Roadmap #1095: data protection laws for Vatican City, Albania, Armenia, Azerbaijan, Jersey (with its authority law), the Faroe Islands, Guernsey, the Isle of Man and Ghana, plus eight regulators and Ghana's right-to-information and cybersecurity laws (21 entities). 80 country anchors have none yet; row 301 says what was tried. The open-question counts in .agent/state.yaml now count only open rows (81 before this change, not 96), and tools/update_counts.py keeps the candidate and research-queue counts too.
-prs: []
-outcome: in-progress
+prs: [1231]
+outcome: merged

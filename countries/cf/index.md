@@ -16,7 +16,7 @@ Anchor entity: [[CF]]
 
 ## Legislation
 
-_None yet._
+- [[CF-LOI-24-001]] — Law No. 24.001 on the Protection of Personal Data, Central African Republic
 
 ## Frameworks and standards
 

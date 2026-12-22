@@ -15,3 +15,4 @@ Anchor entity: [[CM]]
 
 - [[CM-LOI-2010-012]]
 - [[CM-LOI-2023-009]]
+- [[CM-LOI-2024-017]] — Law No. 2024/017 on the Protection of Personal Data in Cameroon

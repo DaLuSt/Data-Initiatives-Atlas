@@ -86,4 +86,4 @@ Cameroon (ISO 3166-1 alpha-2: **`CM`**) is a **base country anchor**. It carries
 
 ## What this anchor does not yet carry
 
-Only the entities listed in [the country index](index.md). The laws' own texts, the electronic communications law (2010/013), the telecommunications regulator, and any personal data protection law were not read: the Agency's list of sector texts, as read, names no general data protection law. It is a first sourced slice, not a survey of the country's data governance (see `countries/README.md` on the participation model).
+Only the entities listed in [the country index](index.md). The laws' own texts, the electronic communications law (2010/013), and the telecommunications regulator were not read. The personal data protection law of 2024 ([[CM-LOI-2024-017]]) was added on 2026-12-22. It is a first sourced slice, not a survey of the country's data governance (see `countries/README.md` on the participation model).

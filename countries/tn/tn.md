@@ -133,11 +133,8 @@ Tunisia is one of five African parties to Convention 108 and appears in EPIC's a
 
 ## What this anchor does not yet carry
 
-Nothing beyond treaty membership. Since 2026-11-30 it carries the national statistics office ([[TN-INS]]). There is no national data protection
-authority, no legislation and no portal attached to
-this entity. The Atlas's scope is European data governance; these eight
-anchors are the reach of one treaty, not the start of a global country
-layer.
+Only the entities listed in [the country index](index.md), among them the data protection law of 2004
+([[TN-LOI-2004-63]]), its authority ([[TN-INPDP]]) and the national statistics office ([[TN-INS]]).
 
 ## Sources
 

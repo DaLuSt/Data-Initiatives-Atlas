@@ -16,6 +16,7 @@ Anchor entity: [[TM]]
 ## Legislation
 
 - [[TM-LAW-288-IV-2012]]
+- [[TM-LAW-519-V-2017]] — Law of Turkmenistan on Information about Private Life and Its Protection (No. 519-V)
 
 ## Frameworks and standards
 

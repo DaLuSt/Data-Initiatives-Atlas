@@ -15,7 +15,7 @@ Anchor entity: [[RS]]
 
 ## Legislation
 
-_None yet._
+- [[RS-ZZPL-2018]] — Law on Personal Data Protection, Serbia
 
 ## Frameworks and standards
 

@@ -7,8 +7,8 @@ alternative_names:
   - "Commissioner for Information of Public Importance and Personal Data Protection (Serbia)"
   - "Poverenik za informacije od javnog značaja i zaštitu podataka o ličnosti"
 description: >
-  Serbia's data protection authority, known from its own website (www.poverenik.rs). Only the home page was read;
-  its founding law, powers and date were not.
+  Serbia's data protection authority, which also covers freedom of information. Article 73 of the Law on Personal Data
+  Protection of 2018 makes it the independent state body that supervises that law.
 
 level: national
 country: RS
@@ -21,7 +21,7 @@ coverage: low
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-11-30"
+last_verified: "2026-12-22"
 previous_version: null
 successor: null
 
@@ -31,6 +31,13 @@ organisations: []
 related_entities:
   - RS
 relationships:
+  - type: governed-by
+    target: RS-ZZPL-2018
+    source: fact
+    evidence: "Read 2026-12-22. Law on Personal Data Protection (copy on the Supreme Court of Serbia's site), Article 73: 'послове праћења примене овог закона у складу са прописаним овлашћењима врши Повереник, као независан државни орган'."
+    confidence: high
+    valid_from: 2018-11-21
+    valid_until: null
   - type: part-of
     target: RS
     source: fact
@@ -45,13 +52,18 @@ sources:
     publisher: "Повереник за информације од јавног значаја и заштиту података о личности"
     accessed: "2026-11-30"
     note: "Read directly: the home page (title and description) only."
+  - title: "Закон о заштити података о личности, „Службени гласник РС“, бр. 87/2018, PDF"
+    url: "https://www.vrh.sud.rs/sites/default/files/attachments/%D0%97%D0%B0%D0%BA%D0%BE%D0%BD%20%D0%BE%20%D0%B7%D0%B0%D1%88%D1%82%D0%B8%D1%82%D0%B8%20%D0%BF%D0%BE%D0%B4%D0%B0%D1%82%D0%B0%D0%BA%D0%B0%20%D0%BE%20%D0%BB%D0%B8%D1%87%D0%BD%D0%BE%D1%81%D1%82%D0%B8.pdf"
+    publisher: "Supreme Court of Serbia"
+    accessed: "2026-12-22"
 ---
 
 # Повереник за информације од јавног значаја и заштиту података о личности
 
 > **Created 2026-11-30** (coverage: country anchors with no national entity). From the authority's own home page,
-> read directly; the English name is this session's rendering. Its founding law, powers, head and date were not read.
+> read directly; the English name is this session's rendering. **Updated 2026-12-22** from the Law on Personal Data
+> Protection ([[RS-ZZPL-2018]]). The law that set up the office, and its date, were not read.
 
 ## Relationships
 
-Part of [[RS]].
+`governed-by` [[RS-ZZPL-2018]]; part of [[RS]].

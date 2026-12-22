@@ -14,3 +14,4 @@ Anchor entity: [[BI]]
 ## Legislation
 
 - [[BI-DECRET-LOI-1-011-1997]]
+- [[BI-LOI-1-03-2026]] — Law No. 1/03 of 10 March 2026 on the Protection of Personal Data, Burundi

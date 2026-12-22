@@ -122,11 +122,9 @@ Senegal is one of five African parties to Convention 108, and one of the earlier
 
 ## What this anchor does not yet carry
 
-Nothing beyond treaty membership. There is no national data protection
-authority, no legislation, no portal and no statistics office attached to
-this entity. The Atlas's scope is European data governance; these eight
-anchors are the reach of one treaty, not the start of a global country
-layer.
+Only the entities listed in [the country index](index.md), among them the
+data protection law of 2008 ([[SN-LOI-2008-12]]) and its Commission
+([[SN-CDP]]).
 
 ## Sources
 

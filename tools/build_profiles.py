@@ -48,7 +48,7 @@ DP_NAME = _rx(
     r"osebnih podatkov", r"osobnych udajov", r"henkilotie?to", r"personuppgift", r"personopplysning",
     r"persondata", r"isikuandme", r"asmens duomen", r"personas datu", r"szemelyes adat",
     r"kisisel veri", r"data pribadi", r"datelor cu caracter personal", r"lichnykh dannykh",
-    r"persónuupplýsing", r"personupplysning", r"protection of data",
+    r"persónuupplýsing", r"personupplysning", r"protection of data", r"information about private life",
 )
 REGULATOR = _rx(r"commission", r"authority", r"agency", r"inspectorate", r"ombuds", r"office", r"board")
 FOI_NAME = _rx(

@@ -10,7 +10,9 @@ Anchor entity: [[MR]]
 ## Organisations
 
 - [[MR-ARE]]
+- [[MR-APD]] — Personal Data Protection Authority, Mauritania
 
 ## Legislation
 
 - [[MR-LOI-2013-025]]
+- [[MR-LOI-2017-020]] — Law No. 2017-020 on the Protection of Personal Data, Mauritania

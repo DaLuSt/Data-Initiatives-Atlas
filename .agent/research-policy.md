@@ -100,6 +100,12 @@ fit to add at all.
     `jerseylaw.je/laws/current/l_<n>_<yyyy>`, with commencement dates at the end. **Faroe Islands:**
     `logir.fo/Logtingslog/<n>-fra-<dd-mm-yyyy>-<title>`. **Ghana:** the Data Protection Commission hosts acts 843, 989
     and 1038 at `dpc.gov.gh/regulation/?type=act`. **Vatican City:** `vaticanstate.va/en/norm-general.html`.
+  - **French-speaking Africa, official gazettes as PDFs with a text layer:** Mali, `sgg-mali.ml/JO/<yyyy>/mali-jo-<yyyy>-<nn>.pdf`;
+    Mauritania, `msgg.gov.mr/JO/<yyyy>/mauritanie-jo-<yyyy>-<nnnn>.pdf`. **Cabo Verde:** `boe.incv.cv/Bulletins/Download/<id>`.
+    **Cameroon:** `prc.cm/fr/actualites/actes/lois?start=<n>` lists the laws (the addresses can name the wrong law; read
+    the page's title). **Madagascar:** `cnlegis.gov.mg` answers only the runner. **Laws hosted by other state bodies**
+    are often the only readable copy: statistics offices, courts, regulators and ministries of justice. A web search for
+    the law's title finds them where the legislation portal is blocked.
   - **Denmark:** `retsinformation.dk/eli/lta/<year>/<number>/xml`.
   - **Sweden:** Riksdag open data, `data.riksdagen.se/dokumentlista/?sok=<SFS no>&doktyp=sfs&utformat=json`,
     then `data.riksdagen.se/dokument/sfs-<year>-<number>.text`.

@@ -117,11 +117,8 @@ Cabo Verde is one of four African parties to Convention 108, with [[MU]], [[MA]]
 
 ## What this anchor does not yet carry
 
-Nothing beyond treaty membership. Since 2026-11-30 it carries the national statistics office ([[CV-INE]]). There is no national data protection
-authority, no legislation and no portal attached to
-this entity. The Atlas's scope is European data governance; these eight
-anchors are the reach of one treaty, not the start of a global country
-layer.
+Only the entities listed in [the country index](index.md), among them the data protection law of 2001
+([[CV-LEI-133-V-2001]]), its Commission ([[CV-CNPD]]) and the national statistics office ([[CV-INE]]).
 
 ## Sources
 
