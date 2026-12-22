@@ -22,7 +22,7 @@ coverage: low
 verification: primary-source
 start_date: 2005-01-01
 end_date: null
-last_verified: "2026-12-14"
+last_verified: "2026-12-22"
 previous_version: null
 successor: null
 
@@ -63,13 +63,18 @@ sources:
     url: "https://www.legislation.gov.uk/uksi/2004/3122/article/2/made"
     publisher: "The National Archives (legislation.gov.uk)"
     accessed: "2026-12-14"
+  - title: "Freedom of Information Act 2000 (revised text, up to date to December 2026)"
+    url: "https://www.legislation.gov.uk/ukpga/2000/36"
+    publisher: "The National Archives (legislation.gov.uk)"
+    accessed: "2026-12-22"
 ---
 
 # Freedom of Information Act 2000
 
 > **Read 2026-12-14** on legislation.gov.uk, in the versions as enacted or made: the
 > introductory text, sections 1 and 87, the table of contents and article 2 of the
-> fifth commencement order. The current, amended text was not read.
+> fifth commencement order. Re-read on 2026-12-22 in the revised text: section 1(1) and (2)
+> are unchanged, and section 18 now concerns the Information Commission.
 
 ## What the sources say
 
@@ -92,7 +97,8 @@ sources:
   the `start_date`.
 - **Structure** (contents as enacted): Part I, access to information held by public
   authorities, including section 18, "The Information Commissioner and the Information
-  Tribunal", and publication schemes (sections 19 and 20); Part II, exempt information
+  Tribunal" as enacted and now headed "The Information Commission" ([[GB-INFORMATION-COMMISSION]]), and publication
+  schemes (sections 19 and 20); Part II, exempt information
   (sections 21 onward); Schedule 1 lists the public authorities.
 
 ## Not read, so not recorded

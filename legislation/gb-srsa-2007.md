@@ -21,7 +21,7 @@ coverage: low
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-12-14"
+last_verified: "2026-12-22"
 previous_version: null
 successor: null
 
@@ -51,6 +51,10 @@ sources:
     url: "https://www.legislation.gov.uk/ukpga/2007/18/section/74/enacted"
     publisher: "The National Archives (legislation.gov.uk)"
     accessed: "2026-12-14"
+  - title: "Statistics and Registration Service Act 2007 (revised text, up to date to October 2026)"
+    url: "https://www.legislation.gov.uk/ukpga/2007/18"
+    publisher: "The National Archives (legislation.gov.uk)"
+    accessed: "2026-12-22"
 ---
 
 # Statistics and Registration Service Act 2007

@@ -20,7 +20,7 @@ coverage: low
 verification: primary-source
 start_date: 2015-07-13
 end_date: null
-last_verified: "2026-12-21"
+last_verified: "2026-12-22"
 previous_version: null
 successor: null
 
@@ -46,6 +46,10 @@ sources:
     url: "https://www.irishstatutebook.ie/eli/isbc/2014_15.html"
     publisher: "Office of the Attorney General (Irish Statute Book)"
     accessed: "2026-12-21"
+  - title: "Health Identifiers Act 2014: Revised Act"
+    url: "https://revisedacts.lawreform.ie/eli/2014/act/15/front/revised/en/html"
+    publisher: "Law Reform Commission of Ireland (Revised Acts)"
+    accessed: "2026-12-22"
 ---
 
 # Health Identifiers Act 2014 (Ireland)
@@ -68,4 +72,5 @@ sources:
 
 ## Not read
 
-- The commencement orders themselves and the later amendments.
+- The commencement orders themselves. Sections 1 and 5 were re-read on 2026-12-22 in the Law Reform Commission's Revised Act:
+  section 5(1) is unchanged.

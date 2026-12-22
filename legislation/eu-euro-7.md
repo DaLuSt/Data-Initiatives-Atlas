@@ -13,15 +13,15 @@ description: >
   time to non-exhaust particle emissions from brakes and tyres, sets minimum
   battery-durability performance requirements, and mandates on-board
   monitoring devices and an Environmental Vehicle Passport for every new
-  vehicle. It entered into force on 28 May 2024, but its substantive
-  type-approval requirements do not begin applying until 29 November 2026 —
-  it has not yet come into effect.
+  vehicle. It entered into force on 28 May 2024 and has applied to new
+  types of cars and vans since 29 November 2026; all new cars and vans follow
+  on 29 November 2027, and buses, lorries and trailers from 29 May 2028.
 
 level: regional
 country: null
 region: EU
 
-status: adopted
+status: active
 rank: ordinary
 confidence: high
 coverage: medium
@@ -29,7 +29,7 @@ verification: primary-source
 
 start_date: 2024-05-28
 end_date: null
-last_verified: "2026-12-19"
+last_verified: "2026-12-22"
 previous_version: null
 successor: null
 
@@ -279,11 +279,19 @@ sources:
     url: "https://www.aecc.eu/status-of-euro-7/"
     publisher: "Association for Emissions Control by Catalyst (AECC)"
     accessed: "2026-12-19"
+  - title: "Consolidated text of 2026-09-23 (CELEX 02024R1257-20260923)"
+    url: "https://publications.europa.eu/resource/celex/02024R1257-20260923"
+    publisher: "Publications Office of the European Union"
+    accessed: "2026-12-22"
 ---
 
 # Euro 7
 
 > **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify.py`): all 5 cited sources opened again; they still carry the entity's official name and identifiers. It quotes no passage, so no wording was compared. Not found there: 'vehicle emissions and battery durability regulation', translations of the official name.
+
+> **Now applying (read 2026-12-22, consolidated text of 2026-09-23).** The first application date, 29 November 2026 for new types of
+> M1 and N1 vehicles, has passed and the consolidated Article on application still gives it, so `status` is `active`. The
+> notes below were written before that date.
 
 > **Added 2026-08-28, `verification: primary-source` from creation.** Five
 > sources were read directly this pass — three on `eur-lex.europa.eu`, the
@@ -363,7 +371,9 @@ dimension, not just an environmental-standards one:
 2. **On-board monitoring (OBM) and real-driving compliance.** Article
    6(6)(b) requires OBM systems capable of "communicating data on exhaust
    emission performance and battery durability data of the vehicle via the
-   OBD port, including for the purpose of roadside inspections, and
+   OBD port, including for the purpose of roadworthiness tests in accordance
+   with Directive 2014/45/EU and technical roadside inspections in accordance
+   with Directive 2014/47/EU, and
    anonymously over the air for the purpose of monitoring compliance of
    vehicle types." This is a live, continuous compliance-monitoring data
    channel, not a one-off type-approval test.
@@ -396,7 +406,11 @@ establish a central EU database along the lines of the [[EU-DGA]] or
 [[EU-EMDS]] data-space model. Whether such a central reporting mechanism is
 established by a separate implementing act was not researched this pass.
 
-## ⚠ Not yet in effect — and why `status: adopted` rather than `active`
+## The staged application dates
+
+Updated 2026-12-22: the first stage began on 29 November 2026 and `status` is now `active`. The text below explains why it was
+`adopted` until then. Tyres have dates of their own: 1 July 2028 (C1), 1 April 2030 (C2) and 1 April 2032 (C3), for new
+types.
 
 Euro 7 has been a binding legal instrument since 28 May 2024, but none of
 its substantive type-approval obligations apply yet. Confirmed by reading

@@ -23,7 +23,7 @@ coverage: low
 verification: primary-source
 start_date: 2017-04-27
 end_date: null
-last_verified: "2026-12-21"
+last_verified: "2026-12-22"
 previous_version: null
 successor: null
 
@@ -61,13 +61,17 @@ sources:
     url: "https://www.legislation.gov.uk/ukpga/2017/30/enacted"
     publisher: "legislation.gov.uk (The National Archives)"
     accessed: "2026-12-21"
+  - title: "Digital Economy Act 2017 (revised text, up to date to December 2026)"
+    url: "https://www.legislation.gov.uk/ukpga/2017/30"
+    publisher: "The National Archives (legislation.gov.uk)"
+    accessed: "2026-12-22"
 ---
 
 # Digital Economy Act 2017
 
 > **Read 2026-12-21** on legislation.gov.uk, the Act as enacted (its XML): the long title, Part 5 Chapters 1, 5 and 7,
-> and section 118. Later amendments, including those made when the Data Protection Act 1998 was replaced, were not
-> read.
+> and section 118. Re-read on 2026-12-22 in the revised text (up to date to December 2026): the passages quoted are unchanged
+> except where noted.
 
 ## What the source says
 
@@ -80,10 +84,11 @@ sources:
   reasonably likely to be deduced.
 - **Section 70:** the Statistics Board ([[GB-UKSA]]) issues the code of practice for these research disclosures.
 - **Chapter 7, section 78:** amends section 45 of [[GB-SRSA-2007]] on disclosure of HMRC information to the Board.
-- **As enacted**, section 35(8) says nothing in sections 35 to 39 authorises a disclosure that 'contravenes the Data
-  Protection Act 1998'; that Act was later replaced, and the current wording was not read.
+- **Section 35(8), current text:** nothing in sections 35 to 39 authorises a disclosure that 'contravenes the data
+  protection legislation'; as enacted, it named the Data Protection Act 1998. Section 70(2) ties the research code of
+  practice to the data-sharing code under section 121 of the [[GB-DPA-2018]].
 
 ## Not read
 
-- The current (amended) text; Schedule 4's list of specified persons; the codes of practice themselves; the
+- Schedule 4's list of specified persons; the codes of practice themselves; the
   commencement regulations for the Part 5 provisions not commenced on passing.

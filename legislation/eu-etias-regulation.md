@@ -19,7 +19,7 @@ verification: primary-source
 
 start_date: 2018-10-09
 end_date: null
-last_verified: "2026-12-10"
+last_verified: "2026-12-22"
 previous_version: null
 successor: null
 
@@ -59,13 +59,18 @@ sources:
     url: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32018R1726"
     publisher: "Official Journal of the European Union (read through the Publications Office's CELEX resource, 32018R1726)"
     accessed: "2026-12-10"
+  - title: "Consolidated text of 2026-06-12 (CELEX 02018R1240-20260612)"
+    url: "https://publications.europa.eu/resource/celex/02018R1240-20260612"
+    publisher: "Publications Office of the European Union"
+    accessed: "2026-12-22"
 ---
 
 # Regulation (EU) 2018/1240 establishing a European Travel Information and Authorisation System (ETIAS)
 
 ## Description
 
-Read in the Official Journal text served by the Publications Office's CELEX resource on 2026-12-10.
+Read in the Official Journal text served by the Publications Office on 2026-12-10, and re-read on 2026-12-22 in the
+consolidated text of 2026-06-12.
 
 - **Dates:** adopted 12 September 2018; OJ L 236 of 19 September 2018; in force on the twentieth day after publication,
   **9 October 2018** (`start_date`). The date ETIAS starts operations was not read.
@@ -81,4 +86,4 @@ Read in the Official Journal text served by the Publications Office's CELEX reso
 
 ## Not researched
 
-The date the system started (or starts) operations, implementing acts, and later amendments.
+The date the system started (or starts) operations and implementing acts.

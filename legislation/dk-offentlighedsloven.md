@@ -24,7 +24,7 @@ coverage: low
 verification: primary-source
 start_date: 2014-01-01
 end_date: null
-last_verified: "2026-12-14"
+last_verified: "2026-12-22"
 previous_version: null
 successor: null
 
@@ -46,14 +46,20 @@ sources:
     url: "https://www.retsinformation.dk/eli/lta/2013/606/xml"
     publisher: "Civilstyrelsen (Retsinformation)"
     accessed: "2026-12-14"
+  - title: "Lovbekendtgørelse nr. 145 af 24. februar 2020 (offentlighedsloven), XML"
+    url: "https://www.retsinformation.dk/eli/lta/2020/145/xml"
+    publisher: "Retsinformation (the Danish state legal information system)"
+    accessed: "2026-12-22"
 ---
 
 # Lov om offentlighed i forvaltningen (2013)
 
 > **Read 2026-12-14** on Retsinformation, the act as adopted in 2013: sections 1 and 7 and
 > the entry-into-force provision. Retsinformation marks this original text as
-> "Historic"; the current consolidated text was not read, so the act's present wording
-> and any later amendments are not recorded. `confidence: medium` for that reason.
+> "Historic". The consolidated act, no. 145 of 24 February 2020 (status "Valid"), was read on
+> 2026-12-22: sections 1 and 7 keep the wording quoted here. It includes amendments of 2017, 2018
+> and 2019; Retsinformation also lists a 2024 amending act on protecting public employees in
+> access cases, which was not read.
 
 ## What the source says
 

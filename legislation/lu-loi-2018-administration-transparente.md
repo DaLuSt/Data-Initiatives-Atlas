@@ -25,7 +25,7 @@ coverage: low
 verification: primary-source
 start_date: 2019-01-01
 end_date: null
-last_verified: "2026-12-14"
+last_verified: "2026-12-22"
 previous_version: null
 successor: null
 
@@ -53,13 +53,18 @@ sources:
     url: "https://data.legilux.public.lu/eli/etat/leg/loi/2018/09/14/a883/jo"
     publisher: "Service central de législation (Legilux SPARQL endpoint)"
     accessed: "2026-12-14"
+  - title: "Loi du 14 septembre 2018 relative à une administration transparente et ouverte, texte consolidé au 2 août 2026"
+    url: "https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2018/09/14/a883/consolide/20260802/fr/html/eli-etat-leg-loi-2018-09-14-a883-consolide-20260802-fr-html.html"
+    publisher: "Legilux (Journal officiel du Grand-Duché de Luxembourg)"
+    accessed: "2026-12-22"
 ---
 
 # Loi du 14 septembre 2018 relative à une administration transparente et ouverte
 
 > **Read 2026-12-14**: Legilux's linked-data record and the law as published in the
-> Journal officiel (Articles 1 to 3, 8 and 9 and the entry-into-force provision). Later
-> amendments, if any, were not read.
+> Journal officiel (Articles 1 to 3, 8 and 9 and the entry-into-force provision). Re-read
+> on 2026-12-22 in the consolidated text of 2 August 2026, after the law of 24 July 2026 on
+> professional journalism widened it.
 
 ## What the sources say
 
@@ -71,10 +76,14 @@ sources:
   syndicats de communes, les établissements publics ... ainsi que les personnes morales
   fournissant des services publics, dans la mesure où les documents sont relatifs à
   l'exercice d'une activité administrative." It also covers documents held by the Chambre
-  des Députés, the Conseil d'État, the Médiateur and the Cour des comptes, among others.
+  des Députés, the Conseil d'État, the Ombudsman, the children's Ombudsman, the Centre pour
+  l'égalité de traitement, the Cour des comptes and, since August 2026, the judicial
+  authorities, where they relate to an administrative activity.
 - **Article 2:** the bodies must publish the documents accessible under the law, using
   information and communication technologies. **Article 8:** each body designates an
   officer for the communication of documents.
+- **Article 8 bis (added in 2026):** a refusal can be challenged before the administrative
+  tribunal.
 - **Article 9:** "Une Commission dite « Commission d'accès aux documents », établie auprès
   du Premier ministre, ministre d'État, est chargée de veiller au respect du droit d'accès
   aux documents dans les conditions prévues par la présente loi." It advises the bodies

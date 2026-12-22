@@ -82,7 +82,7 @@ sources:
 - **Three dates of application** (Article 71): generally from **11 December 2027**; Article 14 (reporting by
   manufacturers) from **11 September 2026**; Chapter IV (Articles 35 to 51) from **11 June 2026**. It entered into force
   on the twentieth day after publication, which is 10 December 2024; that computed date is the `start_date`, and the
-  status is `adopted` because the Regulation does not yet apply in general, as with [[EU-EURO-7]].
+  status is `adopted` because the Regulation does not yet apply in general.
 - **Content** (Article 1): rules for making products with digital elements available on the market, essential
   cybersecurity requirements for their design, development and production, requirements for manufacturers'
   vulnerability handling, and rules on market surveillance and enforcement.

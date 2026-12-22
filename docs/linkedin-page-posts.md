@@ -106,7 +106,7 @@ I spend my days making data about data behave. Then I read European legislation 
 
 Three examples from the Data Initiatives Atlas, an open map of data governance:
 
-• Euro 7 (Regulation 2024/1257): in force since 28 May 2024, but its type-approval requirements only apply from 29 November 2026. A law can be in force and not yet bite.
+• Euro 7 (Regulation 2024/1257): in force since 28 May 2024, but its first type-approval requirements only began to apply on 29 November 2026. A law can be in force for two and a half years before it bites.
 • The Swiss e-ID Act: adopted by parliament on 20 December 2024, approved by voters on 28 September 2025 (50.39%), and still not in force. The Federal Council sets the date, and on 30 June 2026 it delayed the launch; the trust infrastructure is now expected in the first half of 2027.
 • The EU KIDS Act, proposed on 17 September 2026: enters into force on the twentieth day after publication, applies six months later, and within that one text some articles apply from day one and others twelve months on.
 
@@ -121,7 +121,7 @@ Explore: https://dalust.github.io/Data-Initiatives-Atlas/
 #datagovernance #metadata #EUregulation #knowledgegraph #opendata
 ```
 
-*Check before posting: Euro 7 applies from 29 November 2026; check the Swiss e-ID and the KIDS Act have not moved.*
+*Check before posting: Euro 7 has applied to new car and van types since 29 November 2026; check the Swiss e-ID and the KIDS Act have not moved.*
 
 ### Post 2. An adequacy decision is a record with a review clock
 

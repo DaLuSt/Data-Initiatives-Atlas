@@ -20,7 +20,7 @@ coverage: medium
 verification: primary-source
 start_date: 2014-04-23
 end_date: null
-last_verified: "2026-12-10"
+last_verified: "2026-12-22"
 previous_version: null
 successor: null
 
@@ -50,8 +50,8 @@ sources:
 ## Description
 
 Read on 2026-12-10 in the text of the original publication served by the Brazilian Senate's federal legislation
-service (record 584776, found through its open-data service). This is the text as published, not a consolidated
-version; later amendments listed on the record were not read. Portuguese is the authoritative language.
+service (record 584776, found through its open-data service). This is the text as published. The Senate's record, read again on 2026-12-22,
+lists the articles changed since: Articles 7 and 16 (Law 13.709/2018, the [[BR-LGPD]]). None of the articles cited below is among them. Portuguese is the authoritative language.
 
 - **Dates:** signed 23 April 2014 (`start_date`); published in the DOU of 24 April 2014; "Esta Lei entra em vigor após
   decorridos 60 (sessenta) dias de sua publicação oficial". Regulated by Decree 8.771 of 11 May 2016 (not in the Atlas).

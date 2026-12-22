@@ -23,7 +23,7 @@ coverage: low
 verification: primary-source
 start_date: 2014-10-14
 end_date: null
-last_verified: "2026-12-14"
+last_verified: "2026-12-22"
 previous_version: null
 successor: null
 
@@ -59,6 +59,10 @@ sources:
     url: "https://www.irishstatutebook.ie/eli/2014/act/30/section/22/enacted/en/html"
     publisher: "Office of the Attorney General (Irish Statute Book)"
     accessed: "2026-12-14"
+  - title: "Freedom of Information Act 2014: Revised Act"
+    url: "https://revisedacts.lawreform.ie/eli/2014/act/30/front/revised/en/html"
+    publisher: "Law Reform Commission of Ireland (Revised Acts)"
+    accessed: "2026-12-22"
 ---
 
 # Freedom of Information Act 2014
