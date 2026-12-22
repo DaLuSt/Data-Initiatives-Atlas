@@ -6,22 +6,21 @@ alternative_names:
   - "NDP Act 2023"
   - "NDPA"
 description: >
-  Nigeria's data protection statute, signed into law on 12 June 2023. It
-  established the Nigeria Data Protection Commission and sets the rights of
-  data subjects (sections 34 to 38 on the Commission's site) and the duties
-  of data controllers and processors. The Act's own text was not read.
+  Nigeria's data protection statute, Act No. 37 of 2023, in force since 12 June 2023. It sets up the Nigeria Data Protection
+  Commission, gives data subjects rights, puts extra duties on controllers and processors "of major importance", and limits transfers
+  abroad. Fines go up to the higher of 10 million naira and 2% of annual gross revenue.
 
 level: national
 country: NG
 region: null
 
 status: active
-confidence: medium
-coverage: low
+confidence: high
+coverage: medium
 verification: primary-source
 start_date: 2023-06-12
 end_date: null
-last_verified: "2026-11-28"
+last_verified: "2026-12-22"
 previous_version: null
 successor: null
 
@@ -54,11 +53,24 @@ sources:
   - title: "Nigeria Data Protection Act, 2023 (Act No. 37)"
     url: "https://ndpc.gov.ng/wp-content/uploads/2024/03/Nigeria_Data_Protection_Act_2023.pdf"
     publisher: "Nigeria Data Protection Commission"
-    accessed: "2026-11-28"
+    accessed: "2026-12-22"
     note: "Read directly: the commencement note '[12th Day of June, 2023]', section 4(1) (establishment of the Commission), section 64 (transitional provisions) and the Clerk's certificate and schedule (Senate 3 May 2023, House of Representatives 24 May 2023, certified 5 June 2023)."
 ---
 
 # Nigeria Data Protection Act 2023
+
+> **Text read 2026-12-22** (roadmap #1095): the Act as published in the Official Gazette No. 119 of 1 July 2023, in the PDF on the Commission's site. Selected sections were
+> read, not the whole Act.
+
+## What the law says
+
+- **Commission (section 4):** "There is established the Nigeria Data Protection Commission", a body corporate with its head
+  office in the Federal Capital Territory.
+- **Major importance (section 65):** a category of controllers and processors defined by the number of people or the kind of
+  data they handle.
+- **Penalties:** for those of major importance, the greater of N10,000,000 and 2% of annual gross revenue; for others, the
+  greater of N2,000,000 and 2%.
+- **Transfers abroad:** need an instrument that gives an adequate level of protection, or one of the conditions in section 43.
 
 > **Created 2026-10-16** (roadmap #475, Nigeria). Known from the Commission's own pages and from the directive that implements it; the Act's text was not read. `start_date` is the date the About page gives for signature; whether the Act took effect the same day was not checked.
 >

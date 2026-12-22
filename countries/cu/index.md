@@ -12,6 +12,7 @@ Anchor entity: [[CU]]
 ## Organisations
 
 - [[CU-ONEI]]
+- [[CU-MINJUS]] — Ministry of Justice, Cuba
 
 ## Legislation
 

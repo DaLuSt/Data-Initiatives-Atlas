@@ -5,23 +5,21 @@ name: "Data Protection Act 2023"
 alternative_names:
   - "Data Protection Act No. 18 of 2023"
 description: >
-  Guyana's Data Protection Act 2023, a general data-protection law with
-  controller registration, data-subject rights, transfer rules and a Data
-  Protection Commissioner appointed by the President. It comes into
-  operation on a day the Minister appoints by order; the text read is the
-  published Bill.
+  Guyana's Data Protection Act, No. 18 of 2023, passed on 9 August 2023 and gazetted on 16 August 2023. It is a general law with controller
+  registration, data-subject rights, transfer rules and a Data Protection Commissioner appointed by the President. It comes into
+  operation on a day the Minister appoints by order; no such order was found. The text read is the published Bill.
 
 level: national
 country: GY
 region: null
 
-status: active
+status: adopted
 confidence: medium
-coverage: low
+coverage: medium
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-10-11"
+last_verified: "2026-12-22"
 previous_version: null
 successor: null
 
@@ -42,6 +40,14 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "Status of the Bill: Data Protection Bill No. 14 of 2023"
+    url: "https://www.parliament.gov.gy/chamber-business/bill-status/dataprotectionbill2023"
+    publisher: "Parliament of the Co-operative Republic of Guyana"
+    accessed: "2026-12-22"
+  - title: "Data Protection Act 18 of 2023 (record)"
+    url: "https://parliament.gov.gy/publications/acts-of-parliament/dataprotectionact18of2023"
+    publisher: "Parliament of the Co-operative Republic of Guyana"
+    accessed: "2026-12-22"
   - title: "Data Protection Bill 2023 (Guyana), Ministry of Legal Affairs"
     url: "https://mola.gov.gy/bills/DATA%20PROTECTION%20BILL%2020231694715430.pdf"
     publisher: "Ministry of Legal Affairs, Guyana"
@@ -49,6 +55,13 @@ sources:
 ---
 
 # Data Protection Act 2023 (Guyana)
+
+> **Text read 2026-12-22** (roadmap #1095): Parliament's records of the Act and of the Bill, not the text of the Act.
+
+## What the law says
+
+- **Act 18 of 2023:** passed on 9 August 2023, assented to and gazetted on 16 August 2023 (Bill No. 14 of 2023).
+- **Status changed** from `active` to `adopted`: the Act starts on a day set by order, and no order was found.
 
 > **Created 2026-10-11** (roadmap #471, Guyana). The text read is the **Bill** as published by the Ministry of Legal Affairs; the Act as assented was not read. Secondary sources give the Act as No. 18 of 2023, assented on 16 August 2023 (not checked against the Gazette), and disagree on whether a commencement order has been issued.
 
@@ -60,7 +73,7 @@ sources:
 
 ## Status
 
-Entered as `active` because the Act is reported enacted; whether it is in force is **not established** (commencement is by order). A press letter by the Data Protection Commissioner reported by the Guyana Chronicle was found by search and not read.
+Whether it is in force is **not established** (commencement is by order). A press letter by the Data Protection Commissioner reported by the Guyana Chronicle was found by search and not read.
 
 ## Relationships
 

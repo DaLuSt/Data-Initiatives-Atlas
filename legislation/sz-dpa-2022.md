@@ -5,22 +5,21 @@ name: "Data Protection Act, 2022 (Eswatini)"
 alternative_names:
   - "Data Protection Act 2022"
 description: >
-  Eswatini's Data Protection Act, 2022, which the Eswatini Data Protection Authority's site says it administers and which designates the
-  Eswatini Communications Commission as the national Data Protection Authority. The authority's site offers registration as a data
-  controller, processor or individual, a data breach report, complaints, data transfer notices, enforcement decisions and registers of
-  registered controllers and processors. The Act's text, number and commencement were not read.
+  Eswatini's Data Protection Act, 2022 (Act No. 5 of 2022), in force since 4 March 2022. It makes the Eswatini Communications
+  Commission the enforcing body, treats transfers within the Southern African Development Community (SADC) separately from others, and
+  allows fines of up to five million emalangeni or 2% of annual turnover.
 
 level: national
 country: SZ
 region: null
 
 status: active
-confidence: medium
-coverage: low
+confidence: high
+coverage: medium
 verification: primary-source
 start_date: 2022-03-04
 end_date: null
-last_verified: "2026-11-29"
+last_verified: "2026-12-22"
 previous_version: null
 successor: null
 
@@ -36,8 +35,8 @@ relationships:
   - type: applies-in
     target: SZ
     source: fact
-    evidence: "The EDPA home page (read directly 2026-11-01): 'The Eswatini Data Protection Authority (EDPA) is charged with the mandate to administer and foster compliance under the Data Protection Act, 2022.' The Act's text was not read."
-    confidence: medium
+    evidence: "Read 2026-12-22. The Data Protection Act, 2022, in the Eswatini Government Gazette Extraordinary No. 41 of 4 March 2022 (copy on the Commission's site), section 1(2): 'This Act shall come into operation on the date of publication in the Gazette.' Scope anchor under metadata/relationship-types.md §2.3."
+    confidence: high
     valid_from: 2022-03-04
     valid_until: null
 
@@ -49,11 +48,19 @@ sources:
   - title: "The Data Protection Act, 2022 (Act No. 5 of 2022), Eswatini Government Gazette Extraordinary Vol. LX No. 41, 4 March 2022"
     url: "https://esccom.org.sz/wp-content/uploads/2026/02/DATA-PROTECTION-ACT.pdf"
     publisher: "Eswatini Communications Commission (ESCCOM)"
-    accessed: "2026-11-29"
+    accessed: "2026-12-22"
     note: "Read directly: the Gazette header (Mbabane, Friday, March 4th 2022, No. 41) and section 1(2), 'This Act shall come into operation on the date of publication in the Gazette.' The assent date is left blank in this copy."
 ---
 
 # Data Protection Act, 2022 (Eswatini)
+
+> **Text read 2026-12-22** (roadmap #1095): selected sections of the Act in the Gazette copy on the Commission's site.
+
+## What the law says
+
+- **Enforcer:** "the Commission" means the Eswatini Communications Commission ([[SZ-ESCCOM]]).
+- **Transfers (sections 32 and 33):** separate rules for SADC Member States and for other countries.
+- **Fines:** an administrative fine "not exceeding five million Emalangeni" or 2% of the controller's annual turnover.
 
 > **Created 2026-11-01** (roadmap #478). Known from the authority's pages; `start_date` is empty. Search results mention Act No. 5 of 2022, signature on 4 March 2022 and enforcement from September 2025; none of that was seen on a page the agent could read.
 

@@ -60,7 +60,7 @@ sources:
 
 ## Description
 
-Trinidad and Tobago (ISO 3166-1 alpha-2: **`TT`**) is a **base country anchor**. It carries the Data Protection Act, No. 13 of 2011 ([[TT-DPA-2011]]), read as text from a copy hosted by the Central Bank; no regulator's own page was reached.
+Trinidad and Tobago (ISO 3166-1 alpha-2: **`TT`**) is a **base country anchor**. It carries the Data Protection Act, No. 13 of 2011 ([[TT-DPA-2011]]), read as text from a copy hosted by the Central Bank and in force in part since 2012, according to Parliament's record.
 
 ## What this anchor does not yet carry
 
