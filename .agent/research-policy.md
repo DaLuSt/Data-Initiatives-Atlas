@@ -114,6 +114,10 @@ fit to add at all.
   - **Intergovernmental collections** hold laws whose own portals are blocked: WIPO Lex
     (`wipo.int/wipolex/en/legislation/details/<id>`, the PDF link is signed and expires, so cite the page) and WHO's Health
     Legislation Repository (`extranet.who.int/cpcd/health-legislation/`). Hungary's laws moved to `njt.jog.gov.hu`.
+  - **More official copies (2026-12-22):** Russia's federal laws, consolidated, are in the acts bank at
+    `kremlin.ru/acts/bank/<id>` (one page per part: `/page/<n>`); Kazakhstan's at `old.adilet.zan.kz/rus/docs/<id>`, while
+    the new site is script-built; Ethiopia's proclamations on `mint.gov.et` and `justice.gov.et`; Jordan's on the Central
+    Bank's laws page (`cbj.gov.jo`; garbled text layer, use Arabic OCR); Belize's on `egov.gov.bz`.
   - **Denmark:** `retsinformation.dk/eli/lta/<year>/<number>/xml`.
   - **Sweden:** Riksdag open data, `data.riksdagen.se/dokumentlista/?sok=<SFS no>&doktyp=sfs&utformat=json`,
     then `data.riksdagen.se/dokument/sfs-<year>-<number>.text`.

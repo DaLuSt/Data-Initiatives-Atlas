@@ -14,3 +14,4 @@ Anchor entity: [[JO]]
 ## Legislation
 
 - [[JO-TELECOM-LAW-13-1995]]
+- [[JO-PDPL-24-2023]] — Personal Data Protection Law No. 24 of 2023, Jordan

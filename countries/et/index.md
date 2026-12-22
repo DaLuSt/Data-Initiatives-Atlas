@@ -13,4 +13,4 @@ Anchor entity: [[ET]]
 
 ## Legislation
 
-_None yet._
+- [[ET-PDPP-2024]] — Personal Data Protection Proclamation No. 1321/2024, Ethiopia

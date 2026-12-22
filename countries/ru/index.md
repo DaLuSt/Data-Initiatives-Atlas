@@ -18,7 +18,7 @@ _None yet._
 
 ## Legislation
 
-_None yet._
+- [[RU-FZ-152-2006]] — Federal Law No. 152-FZ on Personal Data, Russian Federation
 
 ## Frameworks and standards
 

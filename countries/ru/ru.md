@@ -123,8 +123,8 @@ sources:
 ## Description
 
 Russia (ISO 3166-1 alpha-2: **`RU`**) is a **base country anchor**,
-created so that entities scoped to it have somewhere to attach. No Russia
-entity is modelled yet.
+created so that entities scoped to it have somewhere to attach. It carries
+the federal law on personal data ([[RU-FZ-152-2006]]), read on 2026-12-22.
 
 ## Position in the European frameworks
 
@@ -159,9 +159,9 @@ The UN M49 geoscheme places it in Eastern Europe.
 
 ## What this anchor does not yet carry
 
-Nothing beyond membership. There is no national data protection authority,
-no open data portal, no statistics office, no interoperability framework
-and no legislation attached to this entity. Each of those exists in
+Beyond the membership above, only the data protection law is recorded. There is no national data protection authority,
+no open data portal, no statistics office and no interoperability framework
+attached to this entity. Each of those exists in
 reality; none has been researched.
 
 ## Sources

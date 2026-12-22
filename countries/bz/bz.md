@@ -60,7 +60,7 @@ sources:
 
 ## Description
 
-Belize (ISO 3166-1 alpha-2: **`BZ`**) is a **base country anchor**. It carries the telecommunications regulator ([[BZ-PUC]]) and the law Belize Telecommunications Act (Cap 229) ([[BZ-TELECOMMUNICATIONS-ACT]]), from the regulator's own site; the law's text was not opened. Everything here is from the regulator's own site. The pages were read through a fetch tool that returns a model's summary, so the entities say so. None of the Acts was opened.
+Belize (ISO 3166-1 alpha-2: **`BZ`**) is a **base country anchor**. It carries the telecommunications regulator ([[BZ-PUC]]) and the law Belize Telecommunications Act (Cap 229) ([[BZ-TELECOMMUNICATIONS-ACT]]), from the regulator's own site; the law's text was not opened. Everything here is from the regulator's own site. The pages were read through a fetch tool that returns a model's summary, so the entities say so. None of those Acts was opened. The Data Protection Act, 2021 ([[BZ-DPA-2021]]) was read in full on 2026-12-22.
 
 ## What this anchor does not yet carry
 

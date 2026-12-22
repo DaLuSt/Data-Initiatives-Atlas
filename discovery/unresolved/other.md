@@ -617,6 +617,8 @@ Roadmap #1088. Seven of the 13 authorities were linked on 2026-12-13 (#1122, #11
 
 **2026-12-20:** one more try before #1088 was closed (owner's decision): unchanged. e-sbirka.cz, njt.hu and cpdp.bg do not answer; riigiteataja.ee and gesetze.li load by script; e-tar.lt, cylaw.org, lex.bg and dataprotection.gov.cy answer 403. Next check March 2027.
 
+**2026-12-22:** Estonia, Liechtenstein, Belgium, Hungary, Czechia, Cyprus and Bulgaria are settled. The laws were read in a headless browser or in copies on other state bodies' sites: Czechia's food inspectorate, Cyprus's customs department and the Administrative Court of Pernik. Only Lithuania is left.
+
 <a id="row-299"></a>
 ## Row 299 — re-verification worklist (August and September 2026 entities)
 
@@ -657,3 +659,14 @@ membership and EU-candidate status: while they stay blocked, no anchor can be re
 replacements (for example the UN M49 table for the ISO code). Others (`noraonline.nl`, `wetten.overheid.nl`,
 `digitaleoverheid.nl`, `legifrance.gouv.fr`) are bot-checked or script-built; a few (`github.com`, `datatracker.ietf.org`,
 `interoperable-europe.ec.europa.eu`) may only have been rate-limited and are worth one slow re-run.
+
+<a id="row-301"></a>
+## Row 301 — data protection laws (world)
+
+*Area: Data protection laws (world).*
+
+**Known law, no readable official text:** Egypt (Law 151/2020: `mcit.gov.eg` has only a watermarked scan), Nicaragua (Law 787: 403), Zambia (Act 3 of 2021: `parliament.gov.zm` fails its certificate check, `szi.gov.zm` and `mots.gov.zm` too; `dataprotection.gov.zm` answers 502; `zambialii.org` 403), Malawi (`malawi.gov.mw` lists the Act of 2024 but its download returns the page instead of the file), Lebanon (Law 81/2018: `alp.unescwa.org` 403), Niger (Law 2022-59: `hapdp.ne` resets the connection, the ministry's page for it is gone) and Equatorial Guinea (Law 1/2016, no official copy found), Bahamas (`laws.bahamas.gov.bs`, bot check; a new Act of 2025 awaits commencement), Tajikistan (Law 1537 of 2018, on the National Centre of Legislation's site, not read), DR Congo ([[CD-ORDONNANCE-LOI-23-010]]: only Articles 1 to 50 read).
+
+**No general law according to searches, not confirmed at an official source:** Honduras, Guatemala, Pakistan, Maldives, Cambodia, Papua New Guinea (draft bill 2026), Fiji, Mozambique, Namibia, Sudan. Lithuania has row 296.
+
+**Read, but with an open point:** Belize's Act needs a commencement order (none found), the date of Jordan's gazette is not on the copy, and Singapore's Act is known from the Commission's page only.

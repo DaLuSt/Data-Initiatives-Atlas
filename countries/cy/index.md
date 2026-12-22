@@ -16,7 +16,7 @@ Anchor entity: [[CY]]
 
 ## Legislation
 
-_None yet._
+- [[CY-LAW-125-I-2018]] — Law 125(I)/2018 on the Protection of Natural Persons with regard to the Processing of Personal Data, Cyprus
 
 ## Frameworks and standards
 

@@ -15,3 +15,4 @@ Anchor entity: [[BZ]]
 
 - [[BZ-TELECOMMUNICATIONS-ACT]]
 - [[BZ-PUC-ACT]]
+- [[BZ-DPA-2021]] — Data Protection Act, 2021

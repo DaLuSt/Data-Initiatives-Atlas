@@ -66,7 +66,7 @@ sources:
 
 ## Description
 
-Jordan (ISO 3166-1 alpha-2: **`JO`**) is a **base country anchor**. It carries the telecommunications regulator ([[JO-TRC]]) and the law Telecommunications Law No. 13 of 1995 ([[JO-TELECOM-LAW-13-1995]]), from the regulator's own site; the law's text was not opened. The regulator's site and WIPO Lex's page for the Law were read through a fetch tool that returns a model's summary of the page; no text was opened directly.
+Jordan (ISO 3166-1 alpha-2: **`JO`**) is a **base country anchor**. It carries the telecommunications regulator ([[JO-TRC]]) and the law Telecommunications Law No. 13 of 1995 ([[JO-TELECOM-LAW-13-1995]]), from the regulator's own site; the law's text was not opened. The regulator's site and WIPO Lex's page for the Law were read through a fetch tool that returns a model's summary of the page; no text was opened directly. The Personal Data Protection Law of 2023 ([[JO-PDPL-24-2023]]) was read on 2026-12-22 in the Official Gazette copy on the Central Bank's site.
 
 ## What this anchor does not yet carry
 

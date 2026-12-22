@@ -75,7 +75,7 @@ sources:
 
 ## Description
 
-Ethiopia (ISO 3166-1 alpha-2: **`ET`**) is a **base country anchor**. It carries the communications regulator ([[ET-ECA]]), from its own site. **The Personal Data Protection Proclamation 1321/2024 is not recorded as an entity**: it, and the Authority's role under it, are known from secondary sources only.
+Ethiopia (ISO 3166-1 alpha-2: **`ET`**) is a **base country anchor**. It carries the communications regulator ([[ET-ECA]]), from its own site. It also carries the Personal Data Protection Proclamation No. 1321/2024 ([[ET-PDPP-2024]]), read on 2026-12-22 in the Federal Negarit Gazette.
 
 ## What this anchor does not yet carry
 

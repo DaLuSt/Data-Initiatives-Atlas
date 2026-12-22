@@ -121,8 +121,9 @@ sources:
 ## Description
 
 Bulgaria (ISO 3166-1 alpha-2: **`BG`**) is a **base country anchor**,
-created so that entities scoped to it have somewhere to attach. No
-Bulgaria entity is modelled yet.
+created so that entities scoped to it have somewhere to attach. It carries
+the access-to-information act ([[BG-ZDOI]]), the data protection act ([[BG-ZZLD]]) and the Commission for Personal Data
+Protection ([[BG-KZLD]]).
 
 ## Position in the European frameworks
 
@@ -155,9 +156,8 @@ implies.
 
 ## What this anchor does not yet carry
 
-Nothing beyond membership. There is no national data protection authority,
-no open data portal, no statistics office, no interoperability framework
-and no legislation attached to this entity. Each of those exists in
+Beyond membership and the entities named above, there is no open data portal, no statistics office and no
+interoperability framework attached to this entity. Each of those exists in
 reality; none has been researched.
 
 No EU instrument in the Atlas carries `applies-in` → [[BG]] yet.

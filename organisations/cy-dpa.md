@@ -7,8 +7,8 @@ alternative_names:
   - "Cypriot Data Protection Authority"
 description: >
   Cyprus's national supervisory authority for data protection, listed as Cyprus's member of the European
-  Data Protection Board on the Board's members page, based in Nicosia. Only its listing and, where reachable, its own
-  home page were read; its founding law and powers were not.
+  Data Protection Board on the Board's members page, based in Nicosia. Law 125(I)/2018 makes the Commissioner the
+  supervisory authority; the Council of Ministers appoints the Commissioner for six years, renewable once.
 
 level: national
 country: CY
@@ -32,6 +32,13 @@ related_entities:
   - CY
   - EU-EDPB
 relationships:
+  - type: governed-by
+    target: CY-LAW-125-I-2018
+    source: fact
+    evidence: "Read 2026-12-22. Law 125(I)/2018 (Official Gazette, 31 July 2018), section 19(1): 'Ο Επίτροπος Προστασίας Δεδομένων Προσωπικού Χαρακτήρα, διορίζεται από το Υπουργικό Συμβούλιο'."
+    confidence: high
+    valid_from: null
+    valid_until: null
   - type: part-of
     target: CY
     source: fact
@@ -53,14 +60,18 @@ sources:
     publisher: "European Data Protection Board"
     accessed: "2026-11-30"
     note: "Read directly: the entry for Cyprus, with the authority's name, address, website and head."
+  - title: "Ν. 125(I)/2018, Επίσημη Εφημερίδα της Κυπριακής Δημοκρατίας, Αρ. 4670, 31 Ιουλίου 2018, PDF"
+    url: "https://www.mof.gov.cy/mof/customs/customs.nsf/All/AA10F5D22FF2D69BC22584A9004496E8/$file/%CE%9D%CF%8C%CE%BC%CE%BF%CF%82%20125(%CE%99)_2018.pdf"
+    publisher: "Department of Customs and Excise, Ministry of Finance, Cyprus"
+    accessed: "2026-12-22"
 ---
 
 # Office of the Commissioner for Personal Data Protection (Cyprus)
 
 > **Created 2026-11-30** (coverage: EU member states with no national entity). From the European Data Protection
-> Board's members page, read directly. Its own site answered 403 on 2026-11-30 or showed a challenge page, so it was not read. Its founding law,
-> powers and date were not read.
+> Board's members page, read directly. Its own site answered 403 on 2026-11-30 or showed a challenge page, so it was not read. Law 125(I)/2018,
+> which governs it, was read on 2026-12-22.
 
 ## Relationships
 
-Part of [[CY]]; `participates-in` [[EU-EDPB]].
+Part of [[CY]]; `participates-in` [[EU-EDPB]]; `governed-by` [[CY-LAW-125-I-2018]].

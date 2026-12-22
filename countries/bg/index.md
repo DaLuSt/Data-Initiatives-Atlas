@@ -7,19 +7,17 @@ to belong on the country's front page (`CONTRIBUTING.md`).
 
 Anchor entity: [[BG]]
 
-> **This country has no entities yet.** The anchor exists so that Bulgaria
-> entities have somewhere to attach; the sections below are the standard
-> skeleton, kept empty rather than removed so that the first contributor has
-> somewhere to put things.
+> Bulgaria's access-to-information act, its data protection act and the Commission for Personal Data Protection are
+> modelled (2026-12).
 
 ## Organisations
 
-_None yet._
+- [[BG-KZLD]] — Commission for Personal Data Protection, Bulgaria
 
 ## Legislation
 
-_None yet._
 - [[BG-ZDOI]] — Закон за достъп до обществена информация
+- [[BG-ZZLD]] — Personal Data Protection Act, Bulgaria
 
 ## Frameworks and standards
 
