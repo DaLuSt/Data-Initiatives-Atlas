@@ -64,6 +64,10 @@ sources:
     url: "https://publications.europa.eu/resource/celex/32002L0058"
     publisher: "Publications Office of the European Union"
     accessed: "2026-11-13"
+  - title: "Consolidated text of 2009-12-19 (CELEX 02002L0058-20091219)"
+    url: "https://publications.europa.eu/resource/celex/02002L0058-20091219"
+    publisher: "Publications Office of the European Union"
+    accessed: "2026-12-22"
 ---
 
 # Directive on privacy and electronic communications (Directive 2002/58/EC)

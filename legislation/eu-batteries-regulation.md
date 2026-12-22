@@ -47,6 +47,10 @@ sources:
     url: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1542"
     publisher: "Official Journal of the European Union (read through the Publications Office's CELEX resource, 32023R1542)"
     accessed: "2026-12-10"
+  - title: "Consolidated text of 2026-08-13 (CELEX 02023R1542-20260813)"
+    url: "https://publications.europa.eu/resource/celex/02023R1542-20260813"
+    publisher: "Publications Office of the European Union"
+    accessed: "2026-12-22"
 ---
 
 # Regulation (EU) 2023/1542 concerning batteries and waste batteries

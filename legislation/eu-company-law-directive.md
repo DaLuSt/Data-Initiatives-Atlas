@@ -52,6 +52,10 @@ sources:
     url: "https://ec.europa.eu/digital-building-blocks/sites/spaces/DIGITAL/blog/2017/09/19/533365899/Business+Register+Interconnection+System+BRIS"
     publisher: "European Commission (Digital Building Blocks)"
     accessed: "2026-09-06"
+  - title: "Consolidated text of 2022-08-12 (CELEX 02017L1132-20220812)"
+    url: "https://publications.europa.eu/resource/celex/02017L1132-20220812"
+    publisher: "Publications Office of the European Union"
+    accessed: "2026-12-22"
 ---
 
 # Directive (EU) 2017/1132 (Company Law Directive)

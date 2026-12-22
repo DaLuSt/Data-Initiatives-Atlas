@@ -60,6 +60,10 @@ sources:
     publisher: "European Commission"
     accessed: "2026-11-07"
     note: "Lists the decision among the 17 adequacy decisions (discovery/unresolved.md row #282)."
+  - title: "Consolidated text of 2016-12-17 (CELEX 02008D0393-20161217)"
+    url: "https://publications.europa.eu/resource/celex/02008D0393-20161217"
+    publisher: "Publications Office of the European Union"
+    accessed: "2026-12-22"
 ---
 
 # European Commission adequacy decision for Jersey

@@ -1,0 +1,6 @@
+date: "2026-12-22"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  tools/legal_status.py (monthly workflow) now also reports an EU act whose consolidated text is newer than the newest one among the entity's sources, and fails so the owner is notified. The first live run flagged 28 acts whose amended text was compared on 2026-12-22 (PR 1229) without being recorded; their quotes were checked again and the texts added as sources, after which the run is clean. Corrected EU-IL-ADEQUACY: its article on suspending data flows was replaced in 2016. Next: national laws have no such check; they are found only by re-reading (row 300).
+prs: []
+outcome: in-progress

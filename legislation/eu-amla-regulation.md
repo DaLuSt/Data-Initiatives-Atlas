@@ -58,6 +58,10 @@ sources:
     url: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1620"
     publisher: "Official Journal of the European Union (read through the Publications Office's CELEX resource, 32024R1620)"
     accessed: "2026-12-21"
+  - title: "Consolidated text of 2025-11-10 (CELEX 02024R1620-20251110)"
+    url: "https://publications.europa.eu/resource/celex/02024R1620-20251110"
+    publisher: "Publications Office of the European Union"
+    accessed: "2026-12-22"
 ---
 
 # Regulation (EU) 2024/1620 establishing the Authority for Anti-Money Laundering and Countering the Financing of Terrorism

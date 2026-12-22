@@ -283,6 +283,10 @@ sources:
     url: "https://european-union.europa.eu/principles-countries-history/eu-countries_en"
     publisher: "European Union"
     accessed: "2026-11-14"
+  - title: "Consolidated text of 2024-10-18 (CELEX 02014R0910-20241018)"
+    url: "https://publications.europa.eu/resource/celex/02014R0910-20241018"
+    publisher: "Publications Office of the European Union"
+    accessed: "2026-12-22"
 ---
 
 # eIDAS Regulation (Regulation (EU) No 910/2014)

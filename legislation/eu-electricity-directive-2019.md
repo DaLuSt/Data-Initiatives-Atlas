@@ -59,6 +59,10 @@ sources:
     url: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32019L0944"
     publisher: "Official Journal of the European Union (read through the Publications Office's CELEX resource, 32019L0944)"
     accessed: "2026-12-21"
+  - title: "Consolidated text of 2025-10-12 (CELEX 02019L0944-20251012)"
+    url: "https://publications.europa.eu/resource/celex/02019L0944-20251012"
+    publisher: "Publications Office of the European Union"
+    accessed: "2026-12-22"
 ---
 
 # Directive (EU) 2019/944 on common rules for the internal market for electricity

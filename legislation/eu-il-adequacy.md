@@ -64,6 +64,10 @@ sources:
     publisher: "European Commission"
     accessed: "2026-11-07"
     note: "Lists Israel among the 17 adequacy decisions, with CELEX 32011D0061 (discovery/unresolved.md row #282)."
+  - title: "Consolidated text of 2016-12-17 (CELEX 02011D0061-20161217)"
+    url: "https://publications.europa.eu/resource/celex/02011D0061-20161217"
+    publisher: "Publications Office of the European Union"
+    accessed: "2026-12-22"
 ---
 
 # European Commission adequacy decision for Israel
@@ -82,8 +86,12 @@ sources:
   2026-11-29 and 2026-11-30, so its present name and status were not read.
 - **Territory (Article 2):** the decision concerns the State of Israel "as defined in accordance with international law"
   and "shall be applied in accordance with international law".
-- **Suspension and monitoring (Articles 3 to 5):** Member State authorities may suspend data flows in defined cases;
-  the Commission monitors the decision's functioning.
+- **Suspension and monitoring (Articles 3 to 5, as amended in 2016):** the decision no longer lists the cases in which a
+  Member State's authority may suspend data flows. When an authority uses its own powers to suspend or ban flows to
+  Israel, the Member State informs the Commission "without delay". The Commission monitors Israel's legal order,
+  "including developments concerning access to personal data by public authorities", and may propose repealing,
+  suspending or narrowing the decision. Read in the consolidated text of 17 December 2016
+  (amended by Implementing Decision (EU) 2016/2295).
 - **Dates:** done at Brussels on 31 January 2011; in force 1 February 2011 (CELLAR).
 
 It predates the GDPR and survives under Article 45(9) GDPR. The Commission's first review of the decisions adopted

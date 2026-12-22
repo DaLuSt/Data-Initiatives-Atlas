@@ -127,6 +127,10 @@ sources:
     url: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32019R0817"
     publisher: "Official Journal of the European Union (read through the Publications Office's CELEX resource, 32019R0817)"
     accessed: "2026-12-10"
+  - title: "Consolidated text of 2026-06-12 (CELEX 02019R0817-20260612)"
+    url: "https://publications.europa.eu/resource/celex/02019R0817-20260612"
+    publisher: "Publications Office of the European Union"
+    accessed: "2026-12-22"
 ---
 
 # Regulation (EU) 2019/817 establishing a framework for interoperability between EU information systems in the field of borders and visa

@@ -56,6 +56,13 @@ a note saying so ("all N cited sources opened again; every passage this entity q
 again"); `READ` means a person reads the pages. It checks quoted passages only, not unquoted claims, and
 changes nothing. `tools/reverify.py` checks names and identifiers; the two complement each other.
 
+**Newer texts of EU acts** (roadmap #1092). `python tools/legal_status.py`, run monthly by
+`.github/workflows/legal-status.yml`, reports a repealed act and an EU act whose consolidated text is newer than the
+newest one among the entity's sources. The workflow fails when it finds one, which is how the owner hears of it. To
+clear a row: read the new text, correct the entity, and add the text as a source, titled `Consolidated text of
+<date> (CELEX <number>-<yyyymmdd>)`, even when nothing needed correcting. Never add it unread. It covers EU acts
+with a CELEX number; amendments to national laws are still found only by re-reading.
+
 **Replacing a blocked source** (owner's decision, 2026-12-20, roadmap #1096). When a cited source answers 403 or a
 bot check for good, it may be replaced, never worked around, by another source for the same fact, and only by an
 **official source that uses international standards**: an intergovernmental body or a government, publishing in a

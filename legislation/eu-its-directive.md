@@ -129,6 +129,10 @@ sources:
     url: "https://european-union.europa.eu/principles-countries-history/eu-countries_en"
     publisher: "European Union"
     accessed: "2026-11-14"
+  - title: "Consolidated text of 2023-12-20 (CELEX 02010L0040-20231220)"
+    url: "https://publications.europa.eu/resource/celex/02010L0040-20231220"
+    publisher: "Publications Office of the European Union"
+    accessed: "2026-12-22"
 ---
 
 # ITS Directive (Directive 2010/40/EU)

@@ -63,6 +63,10 @@ sources:
     publisher: "Publications Office of the European Union"
     accessed: "2026-11-29"
     note: "Queried directly: cdm:work_date_document 2003-06-30, cdm:resource_legal_date_entry-into-force 2003-07-05."
+  - title: "Consolidated text of 2016-12-17 (CELEX 02003D0490-20161217)"
+    url: "https://publications.europa.eu/resource/celex/02003D0490-20161217"
+    publisher: "Publications Office of the European Union"
+    accessed: "2026-12-22"
 ---
 
 # European Commission adequacy decision for Argentina

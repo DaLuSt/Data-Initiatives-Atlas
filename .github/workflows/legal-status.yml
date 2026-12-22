@@ -1,7 +1,8 @@
 name: Legal status check
 
 # Compares the official status of EU acts (Publications Office, by CELEX) and Brazilian federal norms
-# (Senate records) with the Atlas's `status`, and fails if one disagrees, so the owner is notified
+# (Senate records) with the Atlas's `status`, and fails if one disagrees or an EU act has a
+# newer consolidated text than the one the Atlas cites, so the owner is notified
 # (roadmap #1092). It changes nothing and uses no secrets; the report is on the run's summary page.
 # Runs on the 2nd of each month and by hand. tools/legal_status.py.
 on:
