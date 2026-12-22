@@ -78,6 +78,8 @@ Anchor entity: [[BE]]
 
 ## Legislation
 
+- [[BE-GBA-WET]] — Act of 3 December 2017 establishing the Data Protection Authority, Belgium
+
 ### Sub-federal (`level: subnational`, added 2026-08-21)
 
 - [[BE-VL-BESTUURSDECREET-2021]] — Flanders _(adopted 2 July, in force 17 July 2021 — the deadline to the day)_

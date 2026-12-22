@@ -43,6 +43,10 @@ sources:
     url: "https://poverenik.rs//h-content/uploads/2024/02/cirStudijaNacrtaZZPL-2.docx"
     publisher: "Commissioner for Information of Public Importance and Personal Data Protection, Serbia"
     accessed: "2026-12-22"
+  - title: "Закон о заштити података о личности, „Службени гласник РС“, бр. 87/2018"
+    url: "https://pravno-informacioni-sistem.rs/eli/rep/sgrs/skupstina/zakon/2018/87/13/reg"
+    publisher: "Правно-информациони систем Републике Србије"
+    accessed: "2026-12-22"
 ---
 
 # Law on Personal Data Protection, Serbia
@@ -58,5 +62,5 @@ sources:
 - **Repeal (Article 101):** the 2008 law, from the day this law starts to apply.
 - **Entry into force (Article 102):** the eighth day after publication, and applied after nine months.
 
-The text does not cite the GDPR by number, so no link to it is made. Whether the law has been amended since 2018 could not
-be checked: the Official Gazette's legal portal is built by script.
+The text does not cite the GDPR by number, so no link to it is made. The official legal portal, read in a browser, shows
+the same text of Articles 1 and 102 and lists only No. 87/2018 as its source, so no amendment is recorded there.

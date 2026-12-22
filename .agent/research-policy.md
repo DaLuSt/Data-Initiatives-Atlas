@@ -106,6 +106,14 @@ fit to add at all.
     the page's title). **Madagascar:** `cnlegis.gov.mg` answers only the runner. **Laws hosted by other state bodies**
     are often the only readable copy: statistics offices, courts, regulators and ministries of justice. A web search for
     the law's title finds them where the legislation portal is blocked.
+  - **"Built by script" is not a block: try the headless browser first (2026-12-22).** Playwright's Chromium reads
+    `pravno-informacioni-sistem.rs` (Serbia), `riigiteataja.ee` (Estonia; `/en/eli/ee/<id>/consolide/current` for the text
+    in force), `gesetze.li/konso/<id>` (Liechtenstein), `cdp.sn`, `pdpo.go.ug`, `ncsa.gov.qa` and Paraguay's
+    `silpy.congreso.gov.py/web/leyes` (search by number; the PDF is at `/web/descarga/ley-<id>`), all recorded earlier as
+    unreadable. A 403, a "page blocked" notice or a bot check is a block: stop there.
+  - **Intergovernmental collections** hold laws whose own portals are blocked: WIPO Lex
+    (`wipo.int/wipolex/en/legislation/details/<id>`, the PDF link is signed and expires, so cite the page) and WHO's Health
+    Legislation Repository (`extranet.who.int/cpcd/health-legislation/`). Hungary's laws moved to `njt.jog.gov.hu`.
   - **Denmark:** `retsinformation.dk/eli/lta/<year>/<number>/xml`.
   - **Sweden:** Riksdag open data, `data.riksdagen.se/dokumentlista/?sok=<SFS no>&doktyp=sfs&utformat=json`,
     then `data.riksdagen.se/dokument/sfs-<year>-<number>.text`.

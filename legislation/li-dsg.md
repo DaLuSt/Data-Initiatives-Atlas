@@ -75,6 +75,10 @@ sources:
     url: "https://eur-lex.europa.eu/eli/dec/2018/1022/oj"
     publisher: "EUR-Lex — Publications Office of the European Union"
     accessed: "2026-08-22"
+  - title: "Datenschutzgesetz (DSG) vom 4. Oktober 2018, LGBl. 2018 Nr. 272, consolidated text of 1 April 2026"
+    url: "https://www.gesetze.li/konso/2018272000"
+    publisher: "Lilex, Rechtsdienst der Regierung, Liechtenstein"
+    accessed: "2026-12-22"
 ---
 
 # Datenschutzgesetz (Liechtenstein)
@@ -94,6 +98,9 @@ sources:
 > type is now added to `metadata/relationship-types.md`, with this entity
 > as its motivating example, and the edge below is updated from
 > `implements-requirement-from` accordingly.
+
+> **Read in the official text 2026-12-22** (Lilex, in a browser): Article 91 gives 1 January 2019, Article 9 designates the
+> Datenschutzstelle, and Article 1(2) adds that the act also transposes Directive (EU) 2016/680.
 
 ## Description
 

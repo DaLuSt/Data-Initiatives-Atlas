@@ -15,3 +15,4 @@ Anchor entity: [[AO]]
 ## Legislation
 
 - [[AO-LEI-23-11]]
+- [[AO-LEI-22-11]] — Law No. 22/11 on the Protection of Personal Data, Angola

@@ -38,6 +38,13 @@ related_entities:
   - EU-EDPB
   - INTL-EEA-JCD-154-2018
 relationships:
+  - type: governed-by
+    target: LI-DSG
+    source: fact
+    evidence: "Read 2026-12-22. Datenschutzgesetz (consolidated text of 1 April 2026, Lilex), Article 9(1): 'Die Datenschutzstelle ist die nationale Aufsichtsbehörde nach Art. 51 der Verordnung (EU) 2016/679 und Art. 41 der Richtlinie (EU) 2016/680.'"
+    confidence: high
+    valid_from: 2019-01-01
+    valid_until: null
   - type: part-of
     target: LI
     source: fact
@@ -74,6 +81,10 @@ sources:
     url: "https://eur-lex.europa.eu/eli/dec/2018/1022/oj"
     publisher: "EUR-Lex — Publications Office of the European Union"
     accessed: "2026-08-22"
+  - title: "Datenschutzgesetz (DSG) vom 4. Oktober 2018, LGBl. 2018 Nr. 272, consolidated text of 1 April 2026"
+    url: "https://www.gesetze.li/konso/2018272000"
+    publisher: "Lilex, Rechtsdienst der Regierung, Liechtenstein"
+    accessed: "2026-12-22"
 ---
 
 # Datenschutzstelle

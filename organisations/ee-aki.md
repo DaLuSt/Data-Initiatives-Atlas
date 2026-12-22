@@ -34,6 +34,13 @@ related_entities:
   - EU-EDPB
   - EE-IKS
 relationships:
+  - type: governed-by
+    target: EE-IKS
+    source: fact
+    evidence: "Read 2026-12-22. Personal Data Protection Act (consolidated English text in force from 1 October 2026, Riigi Teataja), § 51(1): the 'independent supervisory authority for the purposes of Article 51(1) of Regulation (EU) 2016/679' 'is the Estonian Data Protection Inspectorate'."
+    confidence: high
+    valid_from: 2019-01-15
+    valid_until: null
   - type: participates-in
     target: EU-EDPB
     source: fact
@@ -62,6 +69,10 @@ sources:
     url: "https://www.edpb.europa.eu/estonia-participates-pan-european-role-public-and-private-data-protection-officers-joint_en"
     publisher: "European Data Protection Board"
     accessed: "2026-08-21"
+  - title: "Personal Data Protection Act (IKS), consolidated English translation, in force from 1 October 2026"
+    url: "https://www.riigiteataja.ee/en/eli/ee/523012019001/consolide/current"
+    publisher: "Riigi Teataja"
+    accessed: "2026-12-22"
 ---
 
 # Andmekaitse Inspektsioon
