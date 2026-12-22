@@ -255,6 +255,10 @@ sources:
     url: "https://european-union.europa.eu/principles-countries-history/eu-countries_en"
     publisher: "European Union"
     accessed: "2026-11-14"
+  - title: "Consolidated text of 2026-05-20 (CELEX 02018R1724-20260520)"
+    url: "https://publications.europa.eu/resource/celex/02018R1724-20260520"
+    publisher: "Publications Office of the European Union"
+    accessed: "2026-12-22"
 ---
 
 # Single Digital Gateway Regulation (Regulation (EU) 2018/1724)

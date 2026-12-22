@@ -79,6 +79,10 @@ sources:
     publisher: "Publications Office of the European Union"
     accessed: "2026-11-29"
     note: "Queried directly: cdm:work_date_document 2000-07-26, cdm:resource_legal_date_entry-into-force 2000-08-25."
+  - title: "Consolidated text of 2016-12-17 (CELEX 02000D0518-20161217)"
+    url: "https://publications.europa.eu/resource/celex/02000D0518-20161217"
+    publisher: "Publications Office of the European Union"
+    accessed: "2026-12-22"
 ---
 
 # EU adequacy decision for Switzerland (2000/518/EC)

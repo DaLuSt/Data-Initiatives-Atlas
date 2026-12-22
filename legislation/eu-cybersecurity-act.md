@@ -254,6 +254,10 @@ sources:
     url: "https://european-union.europa.eu/principles-countries-history/eu-countries_en"
     publisher: "European Union"
     accessed: "2026-11-14"
+  - title: "Consolidated text of 2025-02-04 (CELEX 02019R0881-20250204)"
+    url: "https://publications.europa.eu/resource/celex/02019R0881-20250204"
+    publisher: "Publications Office of the European Union"
+    accessed: "2026-12-22"
 ---
 
 # Cybersecurity Act (Regulation (EU) 2019/881)

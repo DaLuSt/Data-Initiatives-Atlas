@@ -61,6 +61,10 @@ sources:
     url: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32020R1056"
     publisher: "EUR-Lex — Publications Office of the European Union"
     accessed: "2026-08-22"
+  - title: "Consolidated text of 2025-01-09 (CELEX 02020R1056-20250109)"
+    url: "https://publications.europa.eu/resource/celex/02020R1056-20250109"
+    publisher: "Publications Office of the European Union"
+    accessed: "2026-12-22"
 ---
 
 # eFTI Regulation

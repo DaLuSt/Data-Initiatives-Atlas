@@ -260,6 +260,10 @@ sources:
     url: "https://european-union.europa.eu/principles-countries-history/eu-countries_en"
     publisher: "European Union"
     accessed: "2026-11-14"
+  - title: "Consolidated text of 2026-07-27 (CELEX 02024R1689-20260727)"
+    url: "https://publications.europa.eu/resource/celex/02024R1689-20260727"
+    publisher: "Publications Office of the European Union"
+    accessed: "2026-12-22"
 ---
 
 # Artificial Intelligence Act (Regulation (EU) 2024/1689)

@@ -62,6 +62,10 @@ sources:
     publisher: "Publications Office of the European Union"
     accessed: "2026-11-29"
     note: "Queried directly: cdm:work_date_document 2012-12-19, cdm:resource_legal_date_entry-into-force 2012-12-20."
+  - title: "Consolidated text of 2016-12-17 (CELEX 02013D0065-20161217)"
+    url: "https://publications.europa.eu/resource/celex/02013D0065-20161217"
+    publisher: "Publications Office of the European Union"
+    accessed: "2026-12-22"
 ---
 
 # European Commission adequacy decision for New Zealand

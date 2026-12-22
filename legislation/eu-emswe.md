@@ -86,6 +86,10 @@ sources:
     url: "https://www.legislation.gov.uk/eur/2019/1239/data.xht?view=snippet&wrap=true"
     publisher: "The National Archives (legislation.gov.uk)"
     accessed: "2026-08-28"
+  - title: "Consolidated text of 2025-08-15 (CELEX 02019R1239-20250815)"
+    url: "https://publications.europa.eu/resource/celex/02019R1239-20250815"
+    publisher: "Publications Office of the European Union"
+    accessed: "2026-12-22"
 ---
 
 # EMSWe — Regulation (EU) 2019/1239

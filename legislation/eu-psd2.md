@@ -61,6 +61,10 @@ sources:
     url: "https://www.eba.europa.eu/regulation-and-policy/payment-services-and-electronic-money"
     publisher: "European Banking Authority (EBA)"
     accessed: "2026-09-18"
+  - title: "Consolidated text of 2025-01-17 (CELEX 02015L2366-20250117)"
+    url: "https://publications.europa.eu/resource/celex/02015L2366-20250117"
+    publisher: "Publications Office of the European Union"
+    accessed: "2026-12-22"
 ---
 
 # Revised Payment Services Directive (PSD2)
