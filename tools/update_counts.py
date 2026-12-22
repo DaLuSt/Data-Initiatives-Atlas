@@ -28,6 +28,8 @@ sys.path.insert(0, str(REPO_ROOT / "validation"))
 README = REPO_ROOT / "README.md"
 STATE = REPO_ROOT / ".agent" / "state.yaml"
 UNRESOLVED = REPO_ROOT / "discovery" / "unresolved.md"
+CANDIDATES = REPO_ROOT / "discovery" / "candidates.md"
+QUEUE = REPO_ROOT / "discovery" / "research-queue.md"
 
 _ONES = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven",
          "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen"]
@@ -52,12 +54,19 @@ def commas(n: int) -> str:
 
 
 def open_questions(text: str) -> int:
-    """Rows of the table in discovery/unresolved.md (lines that start `| <number> |`)."""
-    return sum(1 for line in text.splitlines() if re.match(r"\| \d+ \|", line))
+    """Table rows (`| <number> |` or `| C<number> |`) whose Status, the second-last cell, starts with "Open".
+
+    Settled and declined rows stay in discovery/unresolved.md and do not count (until 2026-12-22 they did)."""
+    total = 0
+    for line in text.splitlines():
+        if re.match(r"\| C?\d+ \|", line):
+            cells = re.split(r"(?<!\\)\|", line.strip())[1:-1]
+            total += cells[-2].strip().lstrip("*").startswith("Open")
+    return total
 
 
 def numbers(stats: dict, countries_with_entities: int, unresolved_rows: int,
-            verification: dict | None = None) -> dict:
+            verification: dict | None = None, candidates: int = 0, queue: int = 0) -> dict:
     """The headline numbers. `verification` counts entities by their `verification` value; when it is
     not given, every entity counts as `primary-source` (the tests' default)."""
     verification = verification if verification is not None else {"primary-source": stats["entities"]}
@@ -71,6 +80,8 @@ def numbers(stats: dict, countries_with_entities: int, unresolved_rows: int,
         "regions": stats["regions"],
         "countries_with_entities": countries_with_entities,
         "unresolved_rows": unresolved_rows,
+        "candidates": candidates,
+        "queue": queue,
         "primary_source": verification.get("primary-source", 0),
         "not_primary": stats["entities"] - verification.get("primary-source", 0),
         "search_only": verification.get("search-only", 0),
@@ -131,6 +142,8 @@ def patch_state(text: str, n: dict, as_of: str | None) -> str:
         "countries": n["countries"],
         "regions": n["regions"],
         "unresolved_rows_open": n["unresolved_rows"],
+        "candidates_open": n["candidates"],
+        "research_queue_items": n["queue"],
     }
     for key, value in fields.items():
         text, count = re.subn(rf"(?m)^(\s+{key}: )\d+", lambda m: f"{m.group(1)}{value}", text)
@@ -153,7 +166,9 @@ def current_numbers() -> dict:
     anchors = {n["country"] for n in graph["nodes"] if n.get("country") and n.get("type") != "country"}
     return numbers(graph["stats"], len(anchors),
                    open_questions(UNRESOLVED.read_text(encoding="utf-8")),
-                   verification_counts(n["path"] for n in graph["nodes"]))
+                   verification_counts(n["path"] for n in graph["nodes"]),
+                   open_questions(CANDIDATES.read_text(encoding="utf-8")),
+                   open_questions(QUEUE.read_text(encoding="utf-8")))
 
 
 def verification_counts(paths) -> dict:

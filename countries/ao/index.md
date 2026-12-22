@@ -10,6 +10,7 @@ Anchor entity: [[AO]]
 ## Organisations
 
 - [[AO-INACOM]]
+- [[AO-APD]] — Data Protection Agency, Angola
 
 ## Legislation
 

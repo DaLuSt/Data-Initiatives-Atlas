@@ -17,18 +17,18 @@ updated: "2026-12-22"
 updated_by_session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 
 graph:
-  entity_count: 1752
-  relationship_edges: 3946
-  association_edges: 7356
-  wikilink_edges: 6635
-  edges_total: 17937
+  entity_count: 1773
+  relationship_edges: 3984
+  association_edges: 7377
+  wikilink_edges: 6645
+  edges_total: 18006
   countries: 204
   regions: 1
 
 discovery:
-  unresolved_rows_open: 96
-  candidates_queued: 2
-  research_queue_items: 2
+  unresolved_rows_open: 82
+  candidates_open: 4
+  research_queue_items: 1
   needs_human_open: 0
 
 validation_status: clean
@@ -45,7 +45,6 @@ release:
 
 notes: >
   See discovery/unresolved.md for the full open-questions list,
-  discovery/candidates.md (five leads: C10, the count of UN member states with only a base anchor; C12, INTERPOL, UNHCR and the ICRC, blocked; C13, the EHDS data quality and utility label, waiting for adoption; C15, Taiwan, waiting for the owner's scope decision; C16, Singapore's PDPA, blocked) and
-  discovery/research-queue.md (one lead: Portugal's statistics council, whose sites do not answer) for queued leads, and
+  discovery/candidates.md and discovery/research-queue.md for leads (each row says what it waits on), and
   progress/backlog.md for the forward plan. All four discovery files now
   share the master-table layout of unresolved.md. See .agent/current-task.yaml for any in-flight task.

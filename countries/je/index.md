@@ -7,15 +7,16 @@ to belong on the country's front page (`CONTRIBUTING.md`).
 
 Anchor entity: [[JE]]
 
-> Created 2026-12-04 so that the European Commission's adequacy decision for it, [[EU-JE-ADEQUACY]], can be recorded. No national entity is modelled.
+> Created 2026-12-04 so that the European Commission's adequacy decision for it, [[EU-JE-ADEQUACY]], can be recorded.
 
 ## Organisations
 
-_None yet._
+- [[JE-DPA]] — Data Protection Authority (Jersey)
 
 ## Legislation
 
-_None yet._
+- [[JE-DPL-2018]] — Data Protection (Jersey) Law 2018
+- [[JE-DPAL-2018]] — Data Protection Authority (Jersey) Law 2018
 
 ## Frameworks and standards
 

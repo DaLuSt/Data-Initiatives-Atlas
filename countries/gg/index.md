@@ -7,15 +7,15 @@ to belong on the country's front page (`CONTRIBUTING.md`).
 
 Anchor entity: [[GG]]
 
-> Created 2026-12-04 so that the European Commission's adequacy decision for it, [[EU-GG-ADEQUACY]], can be recorded. No national entity is modelled.
+> Created 2026-12-04 so that the European Commission's adequacy decision for it, [[EU-GG-ADEQUACY]], can be recorded.
 
 ## Organisations
 
-_None yet._
+- [[GG-ODPA]] — Office of the Data Protection Authority (Bailiwick of Guernsey)
 
 ## Legislation
 
-_None yet._
+- [[GG-DPL-2017]] — The Data Protection (Bailiwick of Guernsey) Law, 2017
 
 ## Frameworks and standards
 

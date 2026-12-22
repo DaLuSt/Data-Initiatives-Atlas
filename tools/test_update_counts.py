@@ -18,7 +18,7 @@ import update_counts as uc  # noqa: E402
 N = uc.numbers(
     {"entities": 801, "edges_total": 10002, "relationships": 1700, "associations": 3500, "wikilinks": 4802,
      "countries": 64, "regions": 1},
-    countries_with_entities=30, unresolved_rows=55,
+    countries_with_entities=30, unresolved_rows=55, candidates=4, queue=1,
     verification={"primary-source": 776, "unverified": 25})
 
 README = """*Search, filter and explore 774 entities and 9,644 connections across sixty-three
@@ -46,6 +46,8 @@ graph:
 
 discovery:
   unresolved_rows_open: 62
+  candidates_open: 9
+  research_queue_items: 9
 """
 
 
@@ -64,9 +66,11 @@ class TestWords(unittest.TestCase):
         with self.assertRaises(ValueError):
             uc.words(1000)
 
-    def test_open_questions_counts_table_rows_only(self):
-        text = "| # | Area |\n|---|---|\n| 1 | a |\n| 22 | b |\nnot | 3 | a row\n"
-        self.assertEqual(uc.open_questions(text), 2)
+    def test_open_questions_counts_open_table_rows_only(self):
+        text = ("| # | Question | Status | Noted |\n|---|---|---|---|\n| 1 | a | Open | x |\n"
+                "| 22 | b \\| c | Open — next check 2027-03 | y |\n| 3 | Open data law | Declined (deliberate) | z |\n"
+                "| C4 | d | Open: blocked | w |\n| C5 | e | Reference | w |\nnot | 3 | Open | a row\n")
+        self.assertEqual(uc.open_questions(text), 3)
 
 
 class TestPatchReadme(unittest.TestCase):
@@ -120,7 +124,8 @@ class TestPatchState(unittest.TestCase):
         out = uc.patch_state(STATE, N, "2026-11-01")
         for line in ("entity_count: 801", "relationship_edges: 1700", "association_edges: 3500",
                      "wikilink_edges: 4802", "edges_total: 10002", "countries: 64", "regions: 1",
-                     "unresolved_rows_open: 55", 'updated: "2026-11-01"'):
+                     "unresolved_rows_open: 55", "candidates_open: 4",
+                     "research_queue_items: 1", 'updated: "2026-11-01"'):
             self.assertIn(line, out)
 
     def test_the_date_is_left_alone_without_one(self):

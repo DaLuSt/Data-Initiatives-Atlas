@@ -7,15 +7,15 @@ to belong on the country's front page (`CONTRIBUTING.md`).
 
 Anchor entity: [[FO]]
 
-> Created 2026-12-04 so that the European Commission's adequacy decision for it, [[EU-FO-ADEQUACY]], can be recorded. No national entity is modelled.
+> Created 2026-12-04 so that the European Commission's adequacy decision for it, [[EU-FO-ADEQUACY]], can be recorded.
 
 ## Organisations
 
-_None yet._
+- [[FO-DATUEFTIRLITID]] — Data Protection Authority, Faroe Islands
 
 ## Legislation
 
-_None yet._
+- [[FO-LOGTINGSLOG-80-2020]] — Act No. 80 of 7 June 2020 on the Protection of Personal Data, Faroe Islands
 
 ## Frameworks and standards
 

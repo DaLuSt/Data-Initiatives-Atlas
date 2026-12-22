@@ -82,6 +82,6 @@ sources:
 ## Relationships
 
 - `applies-in` [[FO]] — the territory the finding is about.
-- No edge to the territory's own data protection law: no entity models it.
+- The territory's data protection law today, [[FO-LOGTINGSLOG-80-2020]], is later than this decision, so no typed edge links them.
 
 Compare [[EU-AD-ADEQUACY]], [[EU-IL-ADEQUACY]] and the other decisions adopted under Directive 95/46/EC.

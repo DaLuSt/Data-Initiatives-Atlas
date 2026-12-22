@@ -17,6 +17,7 @@ Anchor entity: [[AZ]]
 ## Legislation
 
 - [[AZ-LAW-789-1994]]
+- [[AZ-LAW-998-2010]] — Law of the Republic of Azerbaijan on Personal Data (No. 998-IIIQ)
 
 ## Frameworks and standards
 
