@@ -20,7 +20,7 @@ coverage: medium
 verification: primary-source
 start_date: 2011-11-18
 end_date: null
-last_verified: "2026-12-10"
+last_verified: "2026-12-22"
 previous_version: null
 successor: null
 
@@ -50,8 +50,8 @@ sources:
 ## Description
 
 Read on 2026-12-10 in the text of the original publication served by the Brazilian Senate's federal legislation
-service (record 584383, found through its open-data service). This is the text as published, not a consolidated
-version; later amendments listed on the record were not read. Portuguese is the authoritative language.
+service (record 584383, found through its open-data service). This is the text as published. The Senate's record, read again on 2026-12-22,
+lists the articles changed since: Articles 7, 8-A, 8-B and 12 (Laws 14.129/2021, 14.345/2022 and 15.141/2025). None of the articles cited below is among them. Portuguese is the authoritative language.
 
 - **Dates:** signed 18 November 2011 (`start_date`, the date of the law); published in an extra edition of the Diário
   Oficial da União (DOU) the same day; "Esta Lei entra em vigor 180 (cento e oitenta) dias após a data de sua

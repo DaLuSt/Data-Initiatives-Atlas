@@ -2,5 +2,5 @@ date: "2026-12-22"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   Finnish acts re-read in their current text. Finlex's `statute-consolidated/<y>/<n>/fin@` path returns the act as first issued unless the latest amending act's number follows the @; the research note is corrected. All 14 Finnish acts read that way (the ten of 2026-12-21, the openness, statistics and cybersecurity acts, and the Data Protection Act) were re-read in the version in force on 2026-12-22. Corrected: Food Act s. 79 (regional agencies no longer joint controllers), Transport Services Act (open-interface duty repealed on 1 January 2026), Postal Act (20 years, not ten; it cites the Postal Services Directive), study registers act (title, controllers), Client Data Act (one quote). New links: Information Management Act to NIS 2 and the Open Data Directive, Postal Act to the Postal Services Directive, Transport Services Act to eFTI. New entity: Act 992/2025 on the transport system's digital information services, which took over the open-data duty.
-prs: []
-outcome: in-progress
+prs: [1228]
+outcome: merged

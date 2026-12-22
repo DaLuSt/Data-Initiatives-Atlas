@@ -9,19 +9,20 @@ description: >
   of information about their users. Section 2 inserts a new section 251A into the Health and Social Care Act 2012:
   the Secretary of State must by regulations specify a consistent identifier, an identifier relating to an individual
   that forms part of a set of similar identifiers of general application, which health and adult social care
-  commissioners and providers then use. Section 3 inserts a duty to share information (section 251B).
+  commissioners and providers then use. Section 3 inserts a duty to share information (section 251B). Section 2 has
+  been in force since 25 June 2015 and section 3 since 1 October 2015.
 
 level: national
 country: GB
 region: null
 
-status: adopted
+status: active
 confidence: high
 coverage: low
 verification: primary-source
-start_date: null
+start_date: 2015-06-25
 end_date: null
-last_verified: "2026-12-21"
+last_verified: "2026-12-22"
 previous_version: null
 successor: null
 
@@ -31,9 +32,9 @@ relationships:
   - type: applies-in
     target: GB
     source: fact
-    evidence: "Read 2026-12-21 on legislation.gov.uk (as enacted): '2015 CHAPTER 28 An Act to make provision about the safety of health and social care services in England; to make provision about the integration of information relating to users of health and social care services in England'; section 6(4), 'The provisions of this Act other than this section come into force on a day appointed in regulations made by statutory instrument by the Secretary of State.' Scope anchor under metadata/relationship-types.md §2.3."
+    evidence: "Read 2026-12-21 on legislation.gov.uk (as enacted): '2015 CHAPTER 28 An Act to make provision about the safety of health and social care services in England; to make provision about the integration of information relating to users of health and social care services in England'; section 6(4), 'The provisions of this Act other than this section come into force on a day appointed in regulations made by statutory instrument by the Secretary of State.' The revised text (read 2026-12-22) records section 2 in force at 25.6.2015 by S.I. 2015/1438. Scope anchor under metadata/relationship-types.md §2.3."
     confidence: high
-    valid_from: null
+    valid_from: 2015-06-25
     valid_until: null
 
 sources:
@@ -49,6 +50,10 @@ sources:
     url: "https://www.legislation.gov.uk/ukpga/2015/28/section/6/enacted"
     publisher: "The National Archives (legislation.gov.uk)"
     accessed: "2026-12-21"
+  - title: "Health and Social Care (Safety and Quality) Act 2015 (revised text)"
+    url: "https://www.legislation.gov.uk/ukpga/2015/28"
+    publisher: "The National Archives (legislation.gov.uk)"
+    accessed: "2026-12-22"
 ---
 
 # Health and Social Care (Safety and Quality) Act 2015
@@ -66,8 +71,9 @@ sources:
 - **Section 3:** inserts section 251B, 'Duty to share information'.
 - **Section 6(1):** 'Sections 1 to 4 extend to England and Wales only.' **Section 6(4):** the other provisions come into
   force on days appointed by regulations.
+- **In force (revised text, read 2026-12-22):** sections 2 and 4 since 25 June 2015 (`start_date`, the first stage), sections 1
+  and 3 since 1 October 2015 (both by S.I. 2015/1438), and section 5 since 26 September 2016 (S.I. 2016/906).
 
 ## Not read
 
-- The commencement regulations and the regulations specifying the identifier, so `start_date` is empty and the status
-  is `adopted`. Which identifier the regulations name was not read.
+- The regulations specifying the identifier, so which identifier they name is not recorded.

@@ -28,7 +28,7 @@ verification: primary-source
 
 start_date: 2007-05-15
 end_date: null
-last_verified: "2026-09-13"
+last_verified: "2026-12-22"
 previous_version: null
 successor: null
 
@@ -162,6 +162,10 @@ sources:
     url: "https://european-union.europa.eu/principles-countries-history/eu-countries_en"
     publisher: "European Union"
     accessed: "2026-11-14"
+  - title: "Consolidated text of 2024-11-26 (CELEX 02007L0002-20241126)"
+    url: "https://publications.europa.eu/resource/celex/02007L0002-20241126"
+    publisher: "Publications Office of the European Union"
+    accessed: "2026-12-22"
 ---
 
 # INSPIRE Directive
@@ -203,6 +207,10 @@ specified through common **implementing rules** in five areas: metadata,
 data specifications, network services, data and service sharing, and
 monitoring and reporting — all confirmed word for word by reading the
 Commission's own Knowledge Base page directly.
+
+**Lighter reporting (read 2026-12-22, consolidated text of 2024-11-26).** Since Decision (EU) 2024/2829, member states update a
+summary report every two years, "starting from 31 March 2025" (Article 21(2)); the European Environment Agency publishes
+a Union-wide overview every year (Article 23, replaced by Regulation (EU) 2019/1010).
 
 ## A new, thin inbound connection: the Green Deal Data Space
 

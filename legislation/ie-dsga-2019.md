@@ -22,7 +22,7 @@ coverage: low
 verification: primary-source
 start_date: 2019-04-18
 end_date: null
-last_verified: "2026-12-21"
+last_verified: "2026-12-22"
 previous_version: null
 successor: null
 
@@ -55,12 +55,17 @@ sources:
     url: "https://www.irishstatutebook.ie/eli/isbc/2019_5.html"
     publisher: "Irish Statute Book (Office of the Attorney General)"
     accessed: "2026-12-21"
+  - title: "Data Sharing and Governance Act 2019: Revised Act"
+    url: "https://revisedacts.lawreform.ie/eli/2019/act/5/front/revised/en/html"
+    publisher: "Law Reform Commission of Ireland (Revised Acts)"
+    accessed: "2026-12-22"
 ---
 
 # Data Sharing and Governance Act 2019 (Ireland)
 
 > **Read 2026-12-21** on the Irish Statute Book: the Act as enacted (sections 1, 2, 13, 35, 37, 44 to 46) and the
-> commencement table. Later amendments were not read.
+> commencement table. Sections 1, 13, 35, 37, 42, 44 and 45 were re-read on 2026-12-22
+> in the Law Reform Commission's Revised Act: the wording is unchanged.
 
 ## What the source says
 

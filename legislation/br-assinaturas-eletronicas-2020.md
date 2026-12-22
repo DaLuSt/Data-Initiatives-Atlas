@@ -19,7 +19,7 @@ coverage: medium
 verification: primary-source
 start_date: 2020-09-23
 end_date: null
-last_verified: "2026-12-10"
+last_verified: "2026-12-22"
 previous_version: null
 successor: null
 
@@ -58,8 +58,8 @@ sources:
 ## Description
 
 Read on 2026-12-10 in the text of the original publication served by the Brazilian Senate's federal legislation
-service (record 32811080, found through its open-data service). This is the text as published, not a consolidated
-version; later amendments listed on the record were not read. Portuguese is the authoritative language.
+service (record 32811080, found through its open-data service). This is the text as published. The Senate's record, read again on 2026-12-22,
+lists the articles changed since: Article 17-A (Law 14.620/2023). None of the articles cited below is among them. Portuguese is the authoritative language.
 
 - **Dates:** signed 23 September 2020 (`start_date`); published in the DOU of 24 September 2020 with partial vetoes;
   "Esta Lei entra em vigor na data de sua publicação".

@@ -119,6 +119,16 @@ fit to add at all.
     commencement dates section by section on `irishstatutebook.ie/eli/isbc/<yyyy>_<n>.html` (find act numbers with
     `api.oireachtas.ie/v1/legislation`); United Kingdom, `legislation.gov.uk/ukpga/<yyyy>/<n>/enacted/data.xml` for a
     whole act in one file.
+  - **Read the text in force, not the text as first published (2026-12-22).** Many portals serve the original by
+    default. Where the current version is: **EU**, `publications.europa.eu/resource/celex/0<celex without the leading
+    3>-<yyyymmdd>` (`02017R0745-20261109`), with the available dates from SPARQL (`cdm:act_consolidated_date` via
+    `cdm:act_consolidated_consolidates_resource_legal`; the newest date can answer 404, then take the one before), and
+    dates in the file marked C1 come from a corrigendum; **UK**, drop `/enacted` or `/made` (`.../data.xml` has the
+    "in force at" notes for each section); **Ireland**, `revisedacts.lawreform.ie/eli/<yyyy>/act/<n>/section/<s>/revised/en/html`
+    (not every act has one); **Denmark**, the latest *lovbekendtgørelse* (LBK), not the act's own number;
+    **Luxembourg**, `.../consolide/<yyyymmdd>/fr/html/...` in Legilux's filestore, dates by SPARQL (`jolux:isMemberOf`);
+    **Finland**, see above; **Brazil**, no amended text is readable, but the Senate's page for a law lists the articles
+    changed since: compare those with the articles cited.
   - Not usable (2026-12-20): althingi.is (bot check), legis.md, officialgazette.gov.ph,
     kenyalaw.org and gov.il (403), bcn.cl LeyChile (script-built, its data service answers
     "Not Allowed"), pravno-informacioni-sistem.rs and riigiteataja.ee (script-built).

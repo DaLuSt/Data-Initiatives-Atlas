@@ -22,7 +22,7 @@ coverage: low
 verification: primary-source
 start_date: 2014-01-01
 end_date: null
-last_verified: "2026-12-21"
+last_verified: "2026-12-22"
 previous_version: null
 successor: null
 
@@ -42,12 +42,16 @@ sources:
     url: "https://www.legislation.gov.uk/uksi/2013/2094/made"
     publisher: "The National Archives (legislation.gov.uk)"
     accessed: "2026-12-21"
+  - title: "The Education (Information About Individual Pupils) (England) Regulations 2013 (revised text)"
+    url: "https://www.legislation.gov.uk/uksi/2013/2094"
+    publisher: "The National Archives (legislation.gov.uk)"
+    accessed: "2026-12-22"
 ---
 
 # The Education (Information About Individual Pupils) (England) Regulations 2013
 
 > **Read 2026-12-21** on legislation.gov.uk, the regulations as made: the preamble, regulations 1, 3 and 6 and Part 1
-> of Schedule 1.
+> of Schedule 1. The passages quoted are unchanged in the revised text, read on 2026-12-22.
 
 ## What the source says
 
@@ -64,5 +68,5 @@ sources:
 
 ## Not read
 
-- Later amendments and the revised version; the Department for Education's use of the data (the National Pupil
+- The Department for Education's use of the data (the National Pupil
   Database is not named in what was read).

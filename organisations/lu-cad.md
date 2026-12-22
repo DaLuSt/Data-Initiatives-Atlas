@@ -56,6 +56,6 @@ sources:
 
 # Commission d'accès aux documents
 
-> **Read 2026-12-14**: only Article 9 of the law of 14 September 2018 (Section 1 of
+> **Read 2026-12-14** (Article 9 re-read 2026-12-22 in the text of 2 August 2026, unchanged): only Article 9 of the law of 14 September 2018 (Section 1 of
 > Chapter II, the Commission's attributions); the Section on how it works and its own
 > website were not read.

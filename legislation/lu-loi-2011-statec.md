@@ -23,7 +23,7 @@ coverage: low
 verification: primary-source
 start_date: 2011-07-31
 end_date: null
-last_verified: "2026-12-14"
+last_verified: "2026-12-22"
 previous_version: null
 successor: null
 
@@ -51,12 +51,17 @@ sources:
     url: "https://data.legilux.public.lu/eli/etat/leg/loi/2011/07/10/n5/jo"
     publisher: "Service central de législation (Legilux SPARQL endpoint)"
     accessed: "2026-12-14"
+  - title: "Loi du 10 juillet 2011 (STATEC), texte consolidé au 31 juillet 2022"
+    url: "https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2011/07/10/n5/consolide/20220731/fr/html/eli-etat-leg-loi-2011-07-10-n5-consolide-20220731-fr-html.html"
+    publisher: "Legilux (Journal officiel du Grand-Duché de Luxembourg)"
+    accessed: "2026-12-22"
 ---
 
 # Loi du 10 juillet 2011 portant organisation du STATEC
 
-> **Read 2026-12-14**: Legilux's linked-data record and the law as published (Articles 1 and 2). Later amendments,
-> such as the law of 15 July 2022 that Legilux lists, were not read.
+> **Read 2026-12-14**: Legilux's linked-data record and the law as published (Articles 1 and 2). Re-read
+> on 2026-12-22 in the consolidated text of 31 July 2022, with the law of 15 July 2022, which rewrote Article 2: both points
+> below still hold.
 
 - **Dates:** dated 10 July 2011, published 28 July 2011, in force 31 July 2011 (Legilux); status in force.
 - **Article 1:** "Il est institué sous l'autorité du ministre ayant l'Economie dans ses attributions un Institut national de la statistique et des études économiques, désigné ci-après par l'acronyme «STATEC»." See [[LU-STATEC]].

@@ -35,6 +35,7 @@ domains:
   - DOMAIN-GOVERNMENT
 organisations: []
 related_entities:
+  - EU-MACHINERY-REGULATION
   - EU-AI-ACT
   - EU-DIGITAL-OMNIBUS
 relationships:
@@ -42,6 +43,13 @@ relationships:
     target: EU-AI-ACT
     source: fact
     evidence: "CLOSES A PREVIOUSLY-FLAGGED GAP. Confirmed by reading eur-lex.europa.eu's own text of the regulation directly (2026-09-05, legal-content/EN/TXT/HTML/?uri=OJ:L_202601744): the full title is 'REGULATION (EU) 2026/1744 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 8 July 2026 amending Regulations (EU) 2024/1689, (EU) 2018/1139 and (EU) 2023/1230 as regards the simplification of the implementation of harmonised rules on artificial intelligence (Digital Omnibus on AI)'. Recital (1) names Regulation (EU) 2024/1689 (the AI Act) as what it amends. [[EU-AI-ACT]]'s own entity, re-verified 2026-09-05, already recorded the confirmed revised timetable (Annex III high-risk deadline deferred from 2 August 2026 to 2 December 2027) sourced via WebSearch cross-checks of legal trackers, at a time when this amending regulation had no entity of its own — that gap is now closed. The 8 July 2026 adoption date read directly from EUR-Lex's own header corrects the 29 June 2026 date the prior WebSearch-only cross-check had recorded on EU-AI-ACT."
+    confidence: high
+    valid_from: 2026-07-27
+    valid_until: null
+  - type: amends
+    target: EU-MACHINERY-REGULATION
+    source: fact
+    evidence: "Read 2026-12-22 in the consolidated text of Regulation (EU) 2023/1230 (CELEX 02023R1230-20260727): its list of amending acts names Regulation (EU) 2026/1744 of 8 July 2026, which inserted the third paragraph of Article 8 on high-risk AI systems, among other changes."
     confidence: high
     valid_from: 2026-07-27
     valid_until: null

@@ -19,7 +19,7 @@ verification: primary-source
 
 start_date: 2019-06-11
 end_date: null
-last_verified: "2026-12-10"
+last_verified: "2026-12-22"
 previous_version: null
 successor: null
 
@@ -55,13 +55,18 @@ sources:
     url: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32019R0816"
     publisher: "Official Journal of the European Union (read through the Publications Office's CELEX resource, 32019R0816)"
     accessed: "2026-12-10"
+  - title: "Consolidated text of 2026-06-12 (CELEX 02019R0816-20260612)"
+    url: "https://publications.europa.eu/resource/celex/02019R0816-20260612"
+    publisher: "Publications Office of the European Union"
+    accessed: "2026-12-22"
 ---
 
 # Regulation (EU) 2019/816 establishing a centralised system for the identification of Member States holding conviction information on third-country nationals and stateless persons (ECRIS-TCN)
 
 ## Description
 
-Read in the Official Journal text served by the Publications Office's CELEX resource on 2026-12-10.
+Read in the Official Journal text served by the Publications Office on 2026-12-10, and re-read on 2026-12-22 in the
+consolidated text of 2026-06-12.
 
 - **Dates:** adopted 17 April 2019; OJ L 135 of 22 May 2019; in force on the twentieth day after publication, **11
   June 2019** (`start_date`).
@@ -76,4 +81,4 @@ Read in the Official Journal text served by the Publications Office's CELEX reso
 
 ## Not researched
 
-The date the system started (or starts) operations, implementing acts, and later amendments.
+The date the system started (or starts) operations and implementing acts.

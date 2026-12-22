@@ -19,7 +19,7 @@ verification: primary-source
 
 start_date: 2018-12-27
 end_date: null
-last_verified: "2026-12-10"
+last_verified: "2026-12-22"
 previous_version: null
 successor: null
 
@@ -55,13 +55,18 @@ sources:
     url: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32018R1861"
     publisher: "Official Journal of the European Union (read through the Publications Office's CELEX resource, 32018R1861)"
     accessed: "2026-12-10"
+  - title: "Consolidated text of 2021-08-03 (CELEX 02018R1861-20210803)"
+    url: "https://publications.europa.eu/resource/celex/02018R1861-20210803"
+    publisher: "Publications Office of the European Union"
+    accessed: "2026-12-22"
 ---
 
 # Regulation (EU) 2018/1861 on the establishment, operation and use of the Schengen Information System (SIS) in the field of border checks
 
 ## Description
 
-Read in the Official Journal text served by the Publications Office's CELEX resource on 2026-12-10.
+Read in the Official Journal text served by the Publications Office on 2026-12-10, and re-read on 2026-12-22 in the
+consolidated text of 2021-08-03.
 
 - **Dates:** adopted 28 November 2018; OJ L 312 of 7 December 2018; in force on the twentieth day after publication,
   **27 December 2018** (`start_date`); it applies from a date the Commission determines (not read).
@@ -76,4 +81,4 @@ Read in the Official Journal text served by the Publications Office's CELEX reso
 
 ## Not researched
 
-The date the system started (or starts) operations, implementing acts, and later amendments.
+The date the system started (or starts) operations and implementing acts.

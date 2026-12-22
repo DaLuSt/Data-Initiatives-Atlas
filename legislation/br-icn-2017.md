@@ -20,7 +20,7 @@ coverage: medium
 verification: primary-source
 start_date: 2017-05-11
 end_date: null
-last_verified: "2026-12-10"
+last_verified: "2026-12-22"
 previous_version: null
 successor: null
 
@@ -50,8 +50,8 @@ sources:
 ## Description
 
 Read on 2026-12-10 in the text of the original publication served by the Brazilian Senate's federal legislation
-service (record 17690261, found through its open-data service). This is the text as published, not a consolidated
-version; later amendments listed on the record were not read. Portuguese is the authoritative language.
+service (record 17690261, found through its open-data service). This is the text as published. The Senate's record, read again on 2026-12-22,
+lists the articles changed since: Articles 5 and 8 (Law 14.534/2023). None of the articles cited below is among them. Portuguese is the authoritative language.
 
 - **Dates:** signed 11 May 2017 (`start_date`); published in the DOU of 12 May 2017 with partial vetoes; "Esta Lei entra
   em vigor na data de sua publicação".

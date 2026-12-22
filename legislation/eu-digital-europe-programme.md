@@ -8,10 +8,11 @@ alternative_names:
   - "Regulation (EU) 2021/694"
 description: >
   EU regulation of 29 April 2021 (OJ L 166 of 11 May 2021; in force on publication, applying from 1 January 2021)
-  establishing the Digital Europe Programme for the 2021-2027 financial framework, with EUR 7 588 million to support
-  the digital transformation of the economy, industry and society through five specific objectives: high performance
-  computing, artificial intelligence, cybersecurity and trust, advanced digital skills, and deployment and
-  interoperability. Its first actions under the AI objective include the creation of common European data spaces.
+  establishing the Digital Europe Programme for the 2021-2027 financial framework, now with EUR 8 168 million to
+  support the digital transformation of the economy, industry and society through six specific objectives: high
+  performance computing, artificial intelligence, cybersecurity and trust, advanced digital skills, deployment and
+  interoperability, and, since 2023, semiconductors. Its first actions under the AI objective include the creation of
+  common European data spaces.
 
 level: regional
 country: null
@@ -24,7 +25,7 @@ verification: primary-source
 
 start_date: 2021-05-11
 end_date: null
-last_verified: "2026-12-10"
+last_verified: "2026-12-22"
 previous_version: null
 successor: null
 
@@ -60,13 +61,18 @@ sources:
     url: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R0694"
     publisher: "Official Journal of the European Union (read through the Publications Office's CELEX resource, 32021R0694)"
     accessed: "2026-12-10"
+  - title: "Consolidated text of 2025-12-23 (CELEX 02021R0694-20251223)"
+    url: "https://publications.europa.eu/resource/celex/02021R0694-20251223"
+    publisher: "Publications Office of the European Union"
+    accessed: "2026-12-22"
 ---
 
 # Regulation (EU) 2021/694 establishing the Digital Europe Programme
 
 ## Description
 
-Read in the Official Journal text served by the Publications Office's CELEX resource on 2026-12-10.
+Read in the Official Journal text served by the Publications Office on 2026-12-10, and re-read on 2026-12-22 in the
+consolidated text of 2025-12-23.
 
 - **Dates:** adopted 29 April 2021; OJ L 166 of 11 May 2021; "This Regulation shall enter into force on the day of its
   publication" (`start_date`, 11 May 2021); "It shall apply from 1 January 2021." Article 1: the Programme runs "for the
@@ -74,9 +80,12 @@ Read in the Official Journal text served by the Publications Office's CELEX reso
 - **Objectives (Article 3):** "to support and accelerate the digital transformation of the European economy, industry
   and society", including by strengthening Europe's capacities "in key digital technology areas through large-scale
   deployment".
-- **Budget (Article 9):** EUR 7 588 000 000 for 2021–2027, indicatively EUR 2 226.9 million for high performance
-  computing, EUR 2 062.0 million for artificial intelligence, EUR 1 649.6 million for cybersecurity and trust, and the
-  rest for advanced digital skills and for deployment and interoperability.
+- **Budget (Article 9, as amended in 2023 and 2025):** EUR 8 168 000 000 for 2021–2027, indicatively EUR 2 019.9 million
+  for high performance computing, EUR 1 760.8 million for artificial intelligence, EUR 1 372.0 million for cybersecurity
+  and trust, EUR 482.6 million for advanced digital skills, EUR 1 002.2 million for deployment and interoperability and
+  EUR 1 575 million for semiconductors. As first published it was EUR 7 588 million over five objectives.
+- **Changed since:** the Chips Act, Regulation (EU) 2023/1781, added the sixth objective; Regulation (EU) 2025/2653 added
+  dual-use projects and AI Factories and Gigafactories.
 - **Data:** under Specific Objective 2, the first operational objective includes "building up and strengthening quality
   data resources and corresponding exchange mechanisms" (Article 5), and Annex I lists "the creation of common European
   data spaces" ([[EU-COMMON-DATA-SPACES]]) among the initial actions; Specific Objective 5 includes the European Digital
@@ -88,4 +97,4 @@ text; those are not turned into edges here, since the vocabulary has no "funded 
 
 ## Not researched
 
-The work programmes adopted under it, its 2025 amendments beyond the Cyber Solidarity Act, and its evaluation.
+The work programmes adopted under it, and its evaluation.

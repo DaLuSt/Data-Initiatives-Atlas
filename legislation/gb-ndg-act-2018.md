@@ -23,7 +23,7 @@ coverage: high
 verification: primary-source
 start_date: 2019-04-01
 end_date: null
-last_verified: "2026-12-09"
+last_verified: "2026-12-22"
 previous_version: null
 successor: null
 
@@ -53,6 +53,10 @@ sources:
     url: "https://www.legislation.gov.uk/uksi/2019/580/made"
     publisher: "legislation.gov.uk (The National Archives)"
     accessed: "2026-12-09"
+  - title: "Health and Social Care (National Data Guardian) Act 2018 (revised text)"
+    url: "https://www.legislation.gov.uk/ukpga/2018/31"
+    publisher: "The National Archives (legislation.gov.uk)"
+    accessed: "2026-12-22"
 ---
 
 # Health and Social Care (National Data Guardian) Act 2018
@@ -80,4 +84,4 @@ Read in full on legislation.gov.uk (the enacted XML) on 2026-12-09. The Act has 
 
 ## Not researched
 
-Amendments since 2019 (legislation.gov.uk's revised version was not compared), and the guidance issued under section 1.
+The guidance issued under section 1. The revised version (read 2026-12-22) keeps the passage quoted here.

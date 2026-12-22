@@ -18,7 +18,7 @@ coverage: medium
 verification: primary-source
 start_date: 2018-05-25
 end_date: null
-last_verified: "2026-12-10"
+last_verified: "2026-12-22"
 previous_version: null
 successor: null
 
@@ -53,6 +53,10 @@ sources:
     url: "https://www.retsinformation.dk/eli/lta/2018/502"
     publisher: "Retsinformation (the Danish state legal information system)"
     accessed: "2026-12-10"
+  - title: "Lovbekendtgørelse nr. 289 af 8. marts 2024 (databeskyttelsesloven), XML"
+    url: "https://www.retsinformation.dk/eli/lta/2024/289/xml"
+    publisher: "Retsinformation (the Danish state legal information system)"
+    accessed: "2026-12-22"
 ---
 
 # Danish Data Protection Act (Act No. 502 of 23 May 2018)
@@ -63,8 +67,8 @@ Read in the text of Act No. 502 of 23 May 2018 served as XML by Retsinformation 
 
 - **Dates:** signed 23 May 2018; it "træder i kraft den 25. maj 2018" (`start_date`), repealing Act No. 429 of 31 May
   2000 on the processing of personal data. The text read is the Act as adopted; Retsinformation marks this version
-  "Historic", as it has since been amended and consolidated (for example, the 2023 amending Act on the age limit for
-  consent). The consolidated version was not read.
+  "Historic", as it has since been
+  amended. The consolidated act, no. 289 of 8 March 2024 (status "Valid", read 2026-12-22), keeps the passages quoted here.
 - **§ 1:** "Loven supplerer og gennemfører" the GDPR.
 - **§ 27:** [[DK-DATATILSYNET]], "der består af et råd og et sekretariat", supervises under Chapters VI and VII of the
   GDPR and "udøver sine funktioner i fuld uafhængighed".

@@ -20,7 +20,7 @@ coverage: medium
 verification: primary-source
 start_date: 2021-03-29
 end_date: null
-last_verified: "2026-12-10"
+last_verified: "2026-12-22"
 previous_version: null
 successor: null
 
@@ -67,8 +67,8 @@ sources:
 ## Description
 
 Read on 2026-12-10 in the text of the original publication served by the Brazilian Senate's federal legislation
-service (record 33359128, found through its open-data service). This is the text as published, not a consolidated
-version; later amendments listed on the record were not read. Portuguese is the authoritative language.
+service (record 33359128, found through its open-data service). This is the text as published. The Senate's record, read again on 2026-12-22,
+lists no lasting change to it other than the original vetoes. Portuguese is the authoritative language.
 
 - **Dates:** signed 29 March 2021 (`start_date`); published in the DOU of 30 March 2021, with partial vetoes. In force
   90 days after publication for the Union, 120 days for the States and Federal District, and 180 days for the

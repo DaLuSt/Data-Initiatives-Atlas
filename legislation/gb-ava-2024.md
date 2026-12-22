@@ -22,7 +22,7 @@ coverage: low
 verification: primary-source
 start_date: 2024-05-20
 end_date: null
-last_verified: "2026-12-21"
+last_verified: "2026-12-22"
 previous_version: null
 successor: null
 
@@ -51,6 +51,10 @@ sources:
     url: "https://www.legislation.gov.uk/ukpga/2024/10/enacted"
     publisher: "legislation.gov.uk (The National Archives)"
     accessed: "2026-12-21"
+  - title: "Automated Vehicles Act 2024 (revised text, up to date to May 2026)"
+    url: "https://www.legislation.gov.uk/ukpga/2024/10"
+    publisher: "The National Archives (legislation.gov.uk)"
+    accessed: "2026-12-22"
 ---
 
 # Automated Vehicles Act 2024
@@ -62,8 +66,9 @@ sources:
 
 - **Dates:** passed on 20 May 2024. Section 99(1): 'The preceding Parts come into force on a day appointed by
   regulations made by the Secretary of State.' Part 7 came into force on passing, so `start_date` is 20 May 2024;
-  the annotations name commencement regulations up to 'The Automated Vehicles Act 2024 (Commencement No. 3)
-  Regulations 2026', which were not read.
+  the revised text (read 2026-12-22) records that sections 55 and 56, and sections 78, 88 and 89 for some purposes, came into
+  force on 1 January 2026, and sections 82, 83, 85 to 87, 90 and 93 on 15 May 2026. Section 14 is not among them, so the
+  information-sharing rules are not yet in force; section 95 has been since the Act was passed.
 - **Section 14(1):** 'Authorisation requirements may include requirements as to the collection and sharing of
   information by an authorised self-driving entity.' Section 14(3) covers sharing 'with the Secretary of State or
   other public authorities' and 'with private businesses (such as vehicle manufacturers or insurers)', and section
@@ -73,4 +78,4 @@ sources:
 
 ## Not read
 
-- The commencement regulations and which Parts are now in force; the statutory statement of safety principles.
+- The commencement regulations themselves; the statutory statement of safety principles.
