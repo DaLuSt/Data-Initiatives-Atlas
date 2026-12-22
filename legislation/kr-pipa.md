@@ -23,9 +23,9 @@ status: active
 confidence: high
 coverage: medium
 verification: primary-source
-start_date: 2011-03-29
+start_date: 2011-09-30
 end_date: null
-last_verified: "2026-12-10"
+last_verified: "2026-12-22"
 previous_version: null
 successor: null
 
@@ -42,11 +42,15 @@ relationships:
     target: KR
     source: fact
     evidence: "Read in the English translation of the Act on the Korea Legislation Research Institute's Statutes of the Republic of Korea service (elaw.klri.re.kr, hseq 75275, current to Act No. 21445 of 10 March 2026; read 2026-12-10): 'PERSONAL INFORMATION PROTECTION ACT, Act No. 10465, Mar. 29, 2011'; Article 1, its purpose is 'to protect the freedom and rights of individuals ... by prescribing the processing and protection of personal information'. Scope anchor under metadata/relationship-types.md §2.3."
-    confidence: high
-    valid_from: null
+    confidence: medium
+    valid_from: 2011-09-30
     valid_until: null
 
 sources:
+  - title: "Civil Act (Act No. 471 of 1958, current to Act No. 21454 of 17 March 2026), English translation"
+    url: "https://elaw.klri.re.kr/eng_service/lawView.do?hseq=74420&lang=ENG"
+    publisher: "Korea Legislation Research Institute"
+    accessed: "2026-12-22"
   - title: "PERSONAL INFORMATION PROTECTION ACT (English translation, current to Act No. 21445, 10 March 2026)"
     url: "https://elaw.klri.re.kr/eng_service/lawView.do?hseq=75275&lang=ENG"
     publisher: "Korea Legislation Research Institute, Statutes of the Republic of Korea"
@@ -64,8 +68,8 @@ institute that keeps the English translations of Korean statutes (`elaw.klri.re.
 - **Enactment and amendments:** Act No. 10465, 29 March 2011, amended twelve times: in 2013 (twice), 2014 (twice),
   2015, 2016, 2017 (twice), 2020, 2023 (Act No. 19234, 14 March 2023), 2025 and 2026.
 - **Entry into force:** the 2011 Addenda, Article 1: "This Act shall enter into force six months after the date of its
-  promulgation", with two provisions a year after. `start_date` holds the date of the law, as for other entries whose
-  commencement is counted from promulgation (row #291's convention).
+  promulgation", with two provisions a year after. Corrected 2026-12-22: `start_date` is 30 September 2011, computed as six months after promulgation on 29 March 2011
+  (Civil Act, Articles 157 and 160: the first day of a period is not counted).
 - **Repeal:** 2011 Addenda, Article 2: "The Act on the Protection of Personal Information Maintained by Public
   Institutions is hereby repealed." That law is not in the Atlas.
 - **The Commission:** Article 7(1), "The Personal Information Protection Commission ... shall be established under the

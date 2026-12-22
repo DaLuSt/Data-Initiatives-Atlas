@@ -600,6 +600,8 @@ Each is a candidate for a pass with a browser, OCR or a runner; none needs its o
 
 *Area: Missing fact.*
 
+**2026-12-22: laws whose text did give the answer.** A scan of all legislation for entries that carried the signing date although the law states when it starts found nineteen: fourteen Korean and five Brazilian laws, plus Portugal's Lei 58/2019, Panama's Ley 81 and Costa Rica's Ley 8968. All now carry the date of entry into force, computed where needed with the country's own counting rule.
+
 **2026-12-09: Côte d'Ivoire's two 2013 laws read in full by OCR.** [[CI-LOI-2013-450]] (Art. 54) and [[CI-LOI-2013-451]] (Art. 79) only order publication in the Journal officiel (issues of 8 and 12 August 2013); neither sets its own date. What settles them is Côte d'Ivoire's general rule on when a published law takes effect, not yet read.
 
 **2026-12-09: Mauritania's telecom law read in full by OCR.** [[MR-LOI-2013-025]]'s 42-page scan, now machine-read: Article 110 only orders publication in the Journal Officiel and the signature line has no legible date, so the entry into force is still unknown; Article 109 repeals Law 99-019 and Article 108 gives licences two years after promulgation to comply.

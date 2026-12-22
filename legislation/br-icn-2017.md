@@ -18,7 +18,7 @@ status: active
 confidence: high
 coverage: medium
 verification: primary-source
-start_date: 2017-05-11
+start_date: 2017-05-12
 end_date: null
 last_verified: "2026-12-22"
 previous_version: null
@@ -35,7 +35,7 @@ relationships:
     source: fact
     evidence: "Read in the original publication text served by the Senate's federal legislation service (legis.senado.leg.br, norma 17690261; read 2026-12-10): Art. 1, 'É criada a Identificação Civil Nacional (ICN), com o objetivo de identificar o brasileiro em suas relações com a sociedade e com os órgãos e entidades governamentais e privados'. Scope anchor under metadata/relationship-types.md §2.3."
     confidence: high
-    valid_from: null
+    valid_from: 2017-05-12
     valid_until: null
 
 sources:
@@ -53,7 +53,7 @@ Read on 2026-12-10 in the text of the original publication served by the Brazili
 service (record 17690261, found through its open-data service). This is the text as published. The Senate's record, read again on 2026-12-22,
 lists the articles changed since: Articles 5 and 8 (Law 14.534/2023). None of the articles cited below is among them. Portuguese is the authoritative language.
 
-- **Dates:** signed 11 May 2017 (`start_date`); published in the DOU of 12 May 2017 with partial vetoes; "Esta Lei entra
+- **Dates:** signed 11 May 2017; published in the DOU of 12 May 2017 (`start_date`, corrected 2026-12-22) with partial vetoes; "Esta Lei entra
   em vigor na data de sua publicação".
 - **Art. 1:** "É criada a Identificação Civil Nacional (ICN), com o objetivo de identificar o brasileiro em suas relações
   com a sociedade e com os órgãos e entidades governamentais e privados."

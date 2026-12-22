@@ -16,12 +16,12 @@ country: ID
 region: null
 
 status: active
-confidence: medium
+confidence: high
 coverage: low
 verification: primary-source
-start_date: null
+start_date: 2016-12-01
 end_date: null
-last_verified: "2026-11-01"
+last_verified: "2026-12-22"
 previous_version: null
 successor: null
 
@@ -36,9 +36,9 @@ relationships:
   - type: applies-in
     target: ID
     source: fact
-    evidence: "The JDIH record (read directly 2026-11-01): 'Peraturan Menteri Komunikasi dan Informatika Nomor 20 Tahun 2016 tentang Perlindungan Data Pribadi Dalam Sistem Elektronik'; Tanggal Penetapan 07-11-2016; Tanggal Pengundangan 01-12-2016; status 'BERLAKU' on the record. Commencement and any later amendment were not read."
+    evidence: "The JDIH record (read directly 2026-11-01): 'Peraturan Menteri Komunikasi dan Informatika Nomor 20 Tahun 2016 tentang Perlindungan Data Pribadi Dalam Sistem Elektronik'; Tanggal Penetapan 07-11-2016; Tanggal Pengundangan 01-12-2016; status 'BERLAKU' on the record. Article 39, read 2026-12-22 on the same page: 'Peraturan Menteri ini mulai berlaku pada tanggal diundangkan' (in force on the date of promulgation), 'Diundangkan di Jakarta pada tanggal 1 Desember 2016'."
     confidence: high
-    valid_from: null
+    valid_from: 2016-12-01
     valid_until: null
 
 sources:
@@ -50,7 +50,7 @@ sources:
 
 # Minister of Communication and Informatics Regulation No. 20 of 2016 (Indonesia)
 
-> **Created 2026-11-01** (roadmap #475). The record page was read, including the signature block. `status: active` follows the record's 'BERLAKU'. `start_date` is empty: the commencement clause was not seen (the record gives 7 November 2016 as enactment and 1 December 2016 as promulgation). The regulation sits below Law No. 27 of 2022 on Personal Data Protection, which may have displaced parts of it; that was not looked into.
+> **Created 2026-11-01** (roadmap #475). The record page was read, including the signature block. `status: active` follows the record's 'BERLAKU'. Article 39, read 2026-12-22, brings it into force on the date of promulgation, 1 December 2016, which is the `start_date`; it was enacted on 7 November 2016. The regulation sits below Law No. 27 of 2022 on Personal Data Protection, which may have displaced parts of it; that was not looked into.
 
 ## Relationships
 

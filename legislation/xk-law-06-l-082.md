@@ -22,9 +22,9 @@ status: active
 confidence: high
 coverage: low
 verification: primary-source
-start_date: null
+start_date: 2019-03-12
 end_date: null
-last_verified: "2026-12-19"
+last_verified: "2026-12-22"
 previous_version: null
 successor: null
 
@@ -36,9 +36,9 @@ relationships:
   - type: applies-in
     target: XK
     source: fact
-    evidence: "Read 2026-12-19 in the Official Gazette (gzk.rks-gov.net, ActID 18616): 'GAZETA ZYRTARE E REPUBLIKËS SË KOSOVËS / Nr. 6 / 25 SHKURT 2019'; 'Kuvendi i Republikës së Kosovës ... Miraton: LIGJ PËR MBROJTJEN E TË DHËNAVE PERSONALE'; 'Ligji Nr. 06/L-082 30 janar 2019 Shpallur me dekretin Nr. DL-59-2019, datë 14.02.2019'; Article 111, the law enters into force fifteen days after publication in the Official Gazette. Scope anchor under metadata/relationship-types.md §2.3."
-    confidence: high
-    valid_from: null
+    evidence: "Read 2026-12-19 in the Official Gazette (gzk.rks-gov.net, ActID 18616): 'GAZETA ZYRTARE E REPUBLIKËS SË KOSOVËS / Nr. 6 / 25 SHKURT 2019'; 'Kuvendi i Republikës së Kosovës ... Miraton: LIGJ PËR MBROJTJEN E TË DHËNAVE PERSONALE'; 'Ligji Nr. 06/L-082 30 janar 2019 Shpallur me dekretin Nr. DL-59-2019, datë 14.02.2019'; Article 111, the law enters into force fifteen days after publication in the Official Gazette, so 12 March 2019 (computed 2026-12-22 from the publication date). Scope anchor under metadata/relationship-types.md §2.3."
+    confidence: medium
+    valid_from: 2019-03-12
     valid_until: null
   - type: aligned-with
     target: EU-GDPR
@@ -61,7 +61,7 @@ sources:
 
 ## Notes
 
-- **Dates:** adopted 30 January 2019; promulgated by decree DL-59-2019 of 14 February 2019; published in Official Gazette No. 6 of 25 February 2019. Article 111: 'Ky ligj hyn në fuqi pesëmbëdhjetë (15) ditë pas publikimit'. The resulting date is not stated in the text, so `start_date` is empty.
+- **Dates:** adopted 30 January 2019; promulgated by decree DL-59-2019 of 14 February 2019; published in Official Gazette No. 6 of 25 February 2019. Article 111: 'Ky ligj hyn në fuqi pesëmbëdhjetë (15) ditë pas publikimit'. Fifteen days after 25 February 2019 is 12 March 2019; the text does not state the date, so it is computed.
 - **GDPR (Article 1(2)):** the law states it is in line with Regulation (EU) 2016/679; fines in Article 105 follow the GDPR's turnover-based model (2% to 4% of annual turnover).
 - **Authority (Article 57):** the Agjencia për Informim dhe Privatësi ([[XK-AIP]]) is an independent authority answering to the Assembly of Kosovo.
 - **Repeal (Article 110):** Law No. 03/L-172 on Protection of Personal Data, which the Atlas does not hold; the staff of the former State Agency for the Protection of Personal Data transfer to the new Agency.

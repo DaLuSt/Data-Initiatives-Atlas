@@ -18,9 +18,9 @@ status: active
 confidence: high
 coverage: medium
 verification: primary-source
-start_date: 2001-01-16
+start_date: 2001-07-01
 end_date: null
-last_verified: "2026-12-10"
+last_verified: "2026-12-22"
 previous_version: null
 successor: null
 
@@ -36,7 +36,7 @@ relationships:
     source: fact
     evidence: "Read in the English translation on the Korea Legislation Research Institute's statutes service (elaw.klri.re.kr, hseq 71563, current to Act No. 21066, 1 October 2025; read 2026-12-10): 'ACT ON PROMOTION OF INFORMATION AND COMMUNICATIONS NETWORK UTILIZATION AND INFORMATION PROTECTION, ... Wholly Amended by Act No. 6360, Jan. 16, 2001'; Article 1, its purpose is 'to contribute to improving citizens' lives and enhancing public welfare by facilitating utilization of information and communications networks, protecting people using information and communications services'. Scope anchor under metadata/relationship-types.md §2.3."
     confidence: high
-    valid_from: null
+    valid_from: 2001-07-01
     valid_until: null
 
 sources:
@@ -55,7 +55,7 @@ Read in the English translation published by the Korea Legislation Research Inst
 
 - **Enactment and commencement:** wholly amended by Act No. 6360 of 16 January 2001; Addenda, Article 1: "This Act
   shall enter into force on July 1, 2001." Amended many times since, most recently by Act No. 21066 of 1 October 2025.
-  `start_date` is the date of the wholly amended Act.
+  Corrected 2026-12-22: `start_date` is 1 July 2001, the day the 2001 Addenda name.
 - **Purpose (Article 1, as amended in 2020):** "to contribute to improving citizens' lives and enhancing public welfare
   by facilitating utilization of information and communications networks, protecting people using information and
   communications services, and developing an environment in which people can utilize information and communications

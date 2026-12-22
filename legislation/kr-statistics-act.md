@@ -18,9 +18,9 @@ status: active
 confidence: high
 coverage: medium
 verification: primary-source
-start_date: 2007-04-27
+start_date: 2007-10-28
 end_date: null
-last_verified: "2026-12-10"
+last_verified: "2026-12-22"
 previous_version: null
 successor: null
 
@@ -35,11 +35,15 @@ relationships:
     target: KR
     source: fact
     evidence: "Read in the English translation on the Korea Legislation Research Institute's statutes service (elaw.klri.re.kr, hseq 71444, current to Act No. 21065, 1 October 2025; read 2026-12-10): 'STATISTICS ACT, ... Wholly Amended by Act No. 8387, Apr. 27, 2007'; Article 1, its purpose is 'to ensure reliability of statistics and efficiency in operating statistical systems by prescribing matters necessary for producing, disseminating, and using statistics'. Scope anchor under metadata/relationship-types.md §2.3."
-    confidence: high
-    valid_from: null
+    confidence: medium
+    valid_from: 2007-10-28
     valid_until: null
 
 sources:
+  - title: "Civil Act (Act No. 471 of 1958, current to Act No. 21454 of 17 March 2026), English translation"
+    url: "https://elaw.klri.re.kr/eng_service/lawView.do?hseq=74420&lang=ENG"
+    publisher: "Korea Legislation Research Institute"
+    accessed: "2026-12-22"
   - title: "STATISTICS ACT (English translation, current to Act No. 21065, 1 October 2025)"
     url: "https://elaw.klri.re.kr/eng_service/lawView.do?hseq=71444&lang=ENG"
     publisher: "Korea Legislation Research Institute, Statutes of the Republic of Korea"
@@ -55,7 +59,8 @@ Read in the English translation published by the Korea Legislation Research Inst
 
 - **Enactment and commencement:** wholly amended by Act No. 8387 of 27 April 2007; Addenda, Article 1: "This Act shall
   enter into force 6 months after the date of its promulgation." Amended many times since, most recently by Act No.
-  21065 of 1 October 2025. `start_date` is the date of the wholly amended Act; the original statistics act is older and
+  21065 of 1 October 2025. Corrected 2026-12-22: `start_date` is 28 October 2007, computed as six months after promulgation on 27 April 2007
+  (Civil Act, Articles 157 and 160: the first day of a period is not counted). The original statistics act is older and
   was not read.
 - **Purpose (Article 1):** "to ensure reliability of statistics and efficiency in operating statistical systems by
   prescribing matters necessary for producing, disseminating, and using statistics, and laying the foundation

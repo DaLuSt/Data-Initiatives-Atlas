@@ -20,9 +20,9 @@ status: active
 confidence: high
 coverage: low
 verification: primary-source
-start_date: 2015-06-30
+start_date: 2015-07-01
 end_date: null
-last_verified: "2026-12-21"
+last_verified: "2026-12-22"
 previous_version: null
 successor: null
 
@@ -33,12 +33,16 @@ relationships:
   - type: applies-in
     target: "KR"
     source: fact
-    evidence: "Read 2026-12-21 in the KLRI's English statutes database: 'Act No. 12935, Dec. 30, 2014'; 'ADDENDA <Act No. 12935, Dec. 30, 2014> Article 1 ( Enforcement date ) This Act shall enter into force 6 months after the date of its promulgation.' start_date 30 June 2015 is computed from these. A Korean act. Scope anchor under metadata/relationship-types.md §2.3."
+    evidence: "Read 2026-12-21 in the KLRI's English statutes database: 'Act No. 12935, Dec. 30, 2014'; 'ADDENDA <Act No. 12935, Dec. 30, 2014> Article 1 ( Enforcement date ) This Act shall enter into force 6 months after the date of its promulgation.' start_date 1 July 2015 is computed from these. A Korean act. Scope anchor under metadata/relationship-types.md §2.3."
     confidence: medium
-    valid_from: 2015-06-30
+    valid_from: 2015-07-01
     valid_until: null
 
 sources:
+  - title: "Civil Act (Act No. 471 of 1958, current to Act No. 21454 of 17 March 2026), English translation"
+    url: "https://elaw.klri.re.kr/eng_service/lawView.do?hseq=74420&lang=ENG"
+    publisher: "Korea Legislation Research Institute"
+    accessed: "2026-12-22"
   - title: "ACT ON THE USE AND PROVISION OF SOCIAL SECURITY BENEFITS AND SEARCH FOR ELIGIBLE BENEFICIARIES (English translation, current to Act No. 20929, 22 April 2025)"
     url: "https://elaw.klri.re.kr/eng_service/lawView.do?hseq=71954&lang=ENG"
     publisher: "Korea Legislation Research Institute, Statutes of the Republic of Korea"
@@ -62,7 +66,8 @@ sources:
 - **Article 29(1):** 'In order to operate and support the social security information system, the Korea Social Security
   Information Service (hereinafter referred to as "Korea Social Security Information Service") shall be incorporated.'
 - **Dates:** enacted as Act No. 12935 of 30 December 2014; 'This Act shall enter into force 6 months after the date of
-  its promulgation.' Six months after 30 December 2014 is **30 June 2015** (`start_date`); computed, so the
+  its promulgation.' Six months after 30 December 2014 is **1 July 2015** (`start_date`; Civil Act, Articles 157 and 160: the first day of a period is not counted; corrected
+  2026-12-22 from 30 June); computed, so the
   `applies-in` edge is medium confidence.
 
 ## Not read
