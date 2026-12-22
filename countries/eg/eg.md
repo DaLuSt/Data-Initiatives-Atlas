@@ -88,7 +88,7 @@ sources:
 
 ## Description
 
-Egypt (ISO 3166-1 alpha-2: **`EG`**) is a **base country anchor**. It carries the ICT ministry ([[EG-MCIT]]) and the IT industry agency ([[EG-ITIDA]]), both from their own English pages. **No data-protection law is recorded as an entity**: Law No. 151 of 2020 and its Personal Data Protection Centre are known from secondary sources only.
+Egypt (ISO 3166-1 alpha-2: **`EG`**) is a **base country anchor**. It carries the ICT ministry ([[EG-MCIT]]) and the IT industry agency ([[EG-ITIDA]]), both from their own English pages. Since 2026-12-22 it also carries the Personal Data Protection Law ([[EG-PDPL-151-2020]]) and the Personal Data Protection Center ([[EG-PDPC]]), from the Center's own site; the law's text was not read.
 
 ## What this anchor does not yet carry
 

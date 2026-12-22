@@ -14,3 +14,4 @@ Anchor entity: [[LB]]
 ## Legislation
 
 - [[LB-LAW-431-2002]]
+- [[LB-LAW-81-2018]] — Law No. 81/2018 (Electronic Transactions and Personal Data)

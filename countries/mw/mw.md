@@ -75,7 +75,7 @@ sources:
 
 ## Description
 
-Malawi (ISO 3166-1 alpha-2: **`MW`**) is a **base country anchor**. It carries the communications regulator ([[MW-MACRA]]), from its own site. **The Data Protection Act 2024 is not recorded as an entity**: it, and MACRA's role under it, are known from secondary sources only.
+Malawi (ISO 3166-1 alpha-2: **`MW`**) is a **base country anchor**. It carries the communications regulator ([[MW-MACRA]]), from its own site. Since 2026-12-22 it also carries the Data Protection Act, 2024 ([[MW-DPA-2024]]), for which MACRA is the designated authority, from the Data Protection Authority's own site; the act's text was not read.
 
 ## What this anchor does not yet carry
 

@@ -73,7 +73,7 @@ sources:
 
 ## Description
 
-Niger (ISO 3166-1 alpha-2: **`NE`**) is a **base country anchor**. It carries the telecommunications regulator ([[NE-ARCEP]]) and the law Law No. 2018-47 of 12 July 2018 that created the Authority ([[NE-LOI-2018-47]]), from the regulator's own site; the law's text was not opened. No Nigerien data protection law or authority was looked for on a readable page.
+Niger (ISO 3166-1 alpha-2: **`NE`**) is a **base country anchor**. It carries the telecommunications regulator ([[NE-ARCEP]]) and the law Law No. 2018-47 of 12 July 2018 that created the Authority ([[NE-LOI-2018-47]]), from the regulator's own site; the law's text was not opened. Since 2026-12-22 it also carries the data protection law of 2017 ([[NE-LOI-2017-28]]) and the authority it created ([[NE-HAPDP]]), from a speech of the Minister of Justice; a newer law of 2022 is reported but was not readable.
 
 ## What this anchor does not yet carry
 
