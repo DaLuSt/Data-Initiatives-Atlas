@@ -72,7 +72,7 @@ sources:
 
 ## Description
 
-Congo (ISO 3166-1 alpha-2: **`CG`**) is a **base country anchor**. It carries the law Loi n° 29-2019 on personal data protection ([[CG-LAW-29-2019]]). The Law's text was read in the Official Journal's PDF on the Government's Secretariat-General site (a text layer, read directly).
+Congo (ISO 3166-1 alpha-2: **`CG`**) is a **base country anchor**. It carries the law Loi n° 29-2019 on personal data protection ([[CG-LAW-29-2019]]), the law of 2025 that creates its data protection commission ([[CG-LOI-5-2025]]) and the commission itself ([[CG-CNPD]]). The Law's text was read in the Official Journal's PDF on the Government's Secretariat-General site (a text layer, read directly).
 
 ## What this anchor does not yet carry
 

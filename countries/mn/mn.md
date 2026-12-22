@@ -61,7 +61,7 @@ sources:
 
 ## Description
 
-Mongolia (ISO 3166-1 alpha-2: **`MN`**) is a **base country anchor**. It carries the Communications Regulatory Commission ([[MN-CRC]]) and three laws from the Commission's own list of the laws of Mongolia, with the English titles it gives: on the protection of personal information ([[MN-LAW-PERSONAL-INFORMATION-2021]]), on electronic signatures ([[MN-LAW-ELECTRONIC-SIGNATURES-2011]]) and on communications ([[MN-LAW-COMMUNICATIONS-2001]]). No law's text was opened (the links go to `legalinfo.mn`, which does not answer the agent).
+Mongolia (ISO 3166-1 alpha-2: **`MN`**) is a **base country anchor**. It carries the Communications Regulatory Commission ([[MN-CRC]]) and three laws from the Commission's own list of the laws of Mongolia, with the English titles it gives: on the protection of personal information ([[MN-LAW-PERSONAL-INFORMATION-2021]]), on electronic signatures ([[MN-LAW-ELECTRONIC-SIGNATURES-2011]]) and on communications ([[MN-LAW-COMMUNICATIONS-2001]]). Since 2026-12-22 it also carries the National Human Rights Commission ([[MN-NHRCM]]), the data protection authority, read in the laws on `legalinfo.mn`, which now answers.
 
 ## What this anchor does not yet carry
 

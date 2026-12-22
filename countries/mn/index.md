@@ -10,6 +10,7 @@ Anchor entity: [[MN]]
 ## Organisations
 
 - [[MN-CRC]]
+- [[MN-NHRCM]] — National Human Rights Commission of Mongolia
 
 ## Legislation
 

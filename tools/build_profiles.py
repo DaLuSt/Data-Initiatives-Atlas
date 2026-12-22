@@ -51,7 +51,7 @@ DP_NAME = _rx(
     r"persónuupplýsing", r"personupplysning", r"protection of data", r"information about private life",
 )
 REGULATOR = _rx(r"commission", r"authority", r"agency", r"inspectorate", r"ombuds", r"office", r"board",
-                r"regulator", r"superintend", r"agjenci")
+                r"regulator", r"superintend", r"agjenci", r"administration")
 FOI_NAME = _rx(
     r"access to (public )?information", r"freedom of information", r"right to information",
     r"access to (public |official )?documents", r"open government", r"openbaarheid", r"open overheid",
