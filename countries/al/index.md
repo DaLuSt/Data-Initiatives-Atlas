@@ -13,10 +13,12 @@ Anchor entity: [[AL]]
 ## Organisations
 
 - [[AL-INSTAT]]
+- [[AL-IDP]] — Commissioner for the Right to Information and Protection of Personal Data, Albania
 
 ## Legislation
 
 - [[AL-LAW-17-2018]]
+- [[AL-LIGJ-124-2024]] — Law No. 124/2024 on the Protection of Personal Data, Albania
 
 ## Frameworks and standards
 

@@ -18,7 +18,7 @@ _None yet._
 
 ## Legislation
 
-_None yet._
+- [[VA-DCLVII-2024]] — General Regulation on the Protection of Personal Data (Decree No. DCLVII), Vatican City State
 
 ## Frameworks and standards
 

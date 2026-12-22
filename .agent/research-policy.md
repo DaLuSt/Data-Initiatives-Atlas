@@ -95,6 +95,11 @@ fit to add at all.
     (Act 530/2026 is `fin@20260530`). With nothing after `fin@` you get the act as first issued, or a 404, even on this
     path** (corrected 2026-12-22). Amendments and their dates are listed at the top of the file. The text also carries
     sections not yet in force, followed by "Aiempi sanamuoto kuuluu" (the wording that still applies): read that one.
+  - **Armenia:** `arlis.am/hy/acts/<id>/latest` serves the version in force and lists the amendments. **Azerbaijan:**
+    `e-qanun.az/framework/<id>` needs a browser; `api.e-qanun.az/framework/<id>` gives the record. **Jersey:**
+    `jerseylaw.je/laws/current/l_<n>_<yyyy>`, with commencement dates at the end. **Faroe Islands:**
+    `logir.fo/Logtingslog/<n>-fra-<dd-mm-yyyy>-<title>`. **Ghana:** the Data Protection Commission hosts acts 843, 989
+    and 1038 at `dpc.gov.gh/regulation/?type=act`. **Vatican City:** `vaticanstate.va/en/norm-general.html`.
   - **Denmark:** `retsinformation.dk/eli/lta/<year>/<number>/xml`.
   - **Sweden:** Riksdag open data, `data.riksdagen.se/dokumentlista/?sok=<SFS no>&doktyp=sfs&utformat=json`,
     then `data.riksdagen.se/dokument/sfs-<year>-<number>.text`.

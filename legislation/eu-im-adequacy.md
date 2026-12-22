@@ -82,6 +82,6 @@ sources:
 ## Relationships
 
 - `applies-in` [[IM]] — the territory the finding is about.
-- No edge to the territory's own data protection law: no entity models it.
+- The territory's data protection law today, [[IM-DPA-2018]], is later than this decision, so no typed edge links them.
 
 Compare [[EU-AD-ADEQUACY]], [[EU-IL-ADEQUACY]] and the other decisions adopted under Directive 95/46/EC.

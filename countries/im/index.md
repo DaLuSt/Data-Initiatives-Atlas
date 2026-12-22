@@ -7,15 +7,15 @@ to belong on the country's front page (`CONTRIBUTING.md`).
 
 Anchor entity: [[IM]]
 
-> Created 2026-12-04 so that the European Commission's adequacy decision for it, [[EU-IM-ADEQUACY]], can be recorded. No national entity is modelled.
+> Created 2026-12-04 so that the European Commission's adequacy decision for it, [[EU-IM-ADEQUACY]], can be recorded.
 
 ## Organisations
 
-_None yet._
+- [[IM-INFORMATION-COMMISSIONER]] — Isle of Man Information Commissioner
 
 ## Legislation
 
-_None yet._
+- [[IM-DPA-2018]] — Data Protection Act 2018 (Isle of Man)
 
 ## Frameworks and standards
 

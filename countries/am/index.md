@@ -17,6 +17,7 @@ Anchor entity: [[AM]]
 ## Legislation
 
 - [[AM-LAW-HO-194-N-2018]]
+- [[AM-LAW-HO-49-N-2015]] — Law of the Republic of Armenia on the Protection of Personal Data (HO-49-N)
 
 ## Frameworks and standards
 

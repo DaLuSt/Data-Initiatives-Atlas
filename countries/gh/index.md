@@ -11,10 +11,16 @@ Anchor entity: [[GH]]
 
 - [[GH-NITA]]
 - [[GH-GOVCERT]]
+- [[GH-DPC]] — Data Protection Commission (Ghana)
+- [[GH-RTIC]] — Right to Information Commission (Ghana)
+- [[GH-CSA]] — Cyber Security Authority (Ghana)
 
 ## Legislation
 
 - [[GH-ACT-771]]
+- [[GH-ACT-843]] — Data Protection Act, 2012 (Act 843)
+- [[GH-ACT-989]] — Right to Information Act, 2019 (Act 989)
+- [[GH-ACT-1038]] — Cybersecurity Act, 2020 (Act 1038)
 
 ## Other
 
