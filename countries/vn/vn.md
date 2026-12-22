@@ -76,7 +76,7 @@ sources:
 
 ## Description
 
-Viet Nam (ISO 3166-1 alpha-2: **`VN`**) is a **base country anchor**. It carries the law Law on Personal Data Protection No. 91/2025/QH15 ([[VN-LAW-91-2025]]). The State Bank's page was read through a fetch tool that returns a model's summary; the Law's text was not opened.
+Viet Nam (ISO 3166-1 alpha-2: **`VN`**) is a **base country anchor**. It carries the law Law on Personal Data Protection No. 91/2025/QH15 ([[VN-LAW-91-2025]]). The State Bank's page was read through a fetch tool that returns a model's summary; the Law's text was not opened. Since 2026-12-22 it also carries the implementing decree ([[VN-DECREE-356-2025]]), read in the Official Gazette, and the Ministry of Public Security ([[VN-MPS]]).
 
 ## What this anchor does not yet carry
 

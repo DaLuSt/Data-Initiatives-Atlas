@@ -79,8 +79,8 @@ sources:
 
 ## Description
 
-China (ISO 3166-1 alpha-2: **`CN`**) is a **base country anchor**. It carries the Data Security Law ([[CN-DSL-2021]]), read in full in the NPC's English translation, and the Personal Information Protection Law ([[CN-PIPL-2021]]), known from a Xinhua report on the NPC's English site; the PIPL's own text was not read.
+China (ISO 3166-1 alpha-2: **`CN`**) is a **base country anchor**. It carries the Data Security Law ([[CN-DSL-2021]]), read in full in the NPC's English translation, and the Personal Information Protection Law ([[CN-PIPL-2021]]), read in part in Chinese on the site of the Cyberspace Administration of China ([[CN-CAC]]).
 
 ## What this anchor does not yet carry
 
-Only the entities listed in [the country index](index.md). The authorities (the Cyberspace Administration of China and the sector regulators are named in the Data Security Law only by function), the Cybersecurity Law, the PIPL's text, the regulations on cross-border data transfers and the national data strategies were not read. Hong Kong, Macao and Taiwan are not covered by this anchor. It is a first sourced slice, not a survey of the country's data governance (see `countries/README.md` on the participation model).
+Only the entities listed in [the country index](index.md). The sector regulators (named in the Data Security Law only by function), the Cybersecurity Law, the regulations on cross-border data transfers and the national data strategies were not read. Hong Kong, Macao and Taiwan are not covered by this anchor. It is a first sourced slice, not a survey of the country's data governance (see `countries/README.md` on the participation model).

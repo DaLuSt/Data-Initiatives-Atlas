@@ -7,6 +7,11 @@ Anchor entity: [[CG]]
 
 > A first sourced slice (2026-11-07). See `countries/README.md` on the participation model.
 
+## Organisations
+
+- [[CG-CNPD]] — National Commission for the Protection of Personal Data, Congo
+
 ## Legislation
 
 - [[CG-LAW-29-2019]]
+- [[CG-LOI-5-2025]] — Law No. 5-2025 creating the National Commission for the Protection of Personal Data, Congo

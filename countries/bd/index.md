@@ -11,6 +11,7 @@ Anchor entity: [[BD]]
 
 - [[BD-ICT-DIVISION]]
 - [[BD-BBS]] — Bangladesh Bureau of Statistics _(added 2026-12-20)_
+- [[BD-NDM-AUTHORITY]] — National Data Management Authority, Bangladesh
 
 ## Legislation
 

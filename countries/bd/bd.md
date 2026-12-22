@@ -76,7 +76,7 @@ sources:
 
 ## Description
 
-Bangladesh (ISO 3166-1 alpha-2: **`BD`**) is a **base country anchor**. It carries the ICT Division ([[BD-ICT-DIVISION]]) and four 2026 Acts from the Division's own list of laws and rules (in Bengali): the Personal Data Protection Act ([[BD-PDPA-2026]]), the National Data Management Act ([[BD-NDMA-2026]]), the Cyber Protection Act ([[BD-CPA-2026]]) and its Amendment Act ([[BD-CPA-AMENDMENT-2026]]). The English titles are this session's renderings of the Bengali; the Acts' texts could not be read (the gazette PDFs are in a legacy font that does not extract to readable text).
+Bangladesh (ISO 3166-1 alpha-2: **`BD`**) is a **base country anchor**. It carries the ICT Division ([[BD-ICT-DIVISION]]) and four 2026 Acts from the Division's own list of laws and rules (in Bengali): the Personal Data Protection Act ([[BD-PDPA-2026]]), the National Data Management Act ([[BD-NDMA-2026]]), the Cyber Protection Act ([[BD-CPA-2026]]) and its Amendment Act ([[BD-CPA-AMENDMENT-2026]]). The English titles are this session's renderings of the Bengali; the gazette PDFs are in a legacy font that does not extract to readable text. On 2026-12-22 the Personal Data Protection Act and the National Data Management Act were read on the official law portal, and the authority they set up was added ([[BD-NDM-AUTHORITY]]).
 
 ## What this anchor does not yet carry
 

@@ -117,7 +117,10 @@ fit to add at all.
   - **More official copies (2026-12-22):** Russia's federal laws, consolidated, are in the acts bank at
     `kremlin.ru/acts/bank/<id>` (one page per part: `/page/<n>`); Kazakhstan's at `old.adilet.zan.kz/rus/docs/<id>`, while
     the new site is script-built; Ethiopia's proclamations on `mint.gov.et` and `justice.gov.et`; Jordan's on the Central
-    Bank's laws page (`cbj.gov.jo`; garbled text layer, use Arabic OCR); Belize's on `egov.gov.bz`.
+    Bank's laws page (`cbj.gov.jo`; garbled text layer, use Arabic OCR); Belize's on `egov.gov.bz`; Liberia's
+    handbills on `emansion.gov.lr` (scans, use OCR); Bangladesh's on `bdlaws.minlaw.gov.bd` (allow several minutes per page,
+    `act-print-<id>.html`); Viet Nam's Official Gazette on `congbaocdn.chinhphu.vn`; Congo's journal on `sgg.cg/JO/<year>/`;
+    Mongolia's laws, some in English, on `legalinfo.mn`.
   - **Denmark:** `retsinformation.dk/eli/lta/<year>/<number>/xml`.
   - **Sweden:** Riksdag open data, `data.riksdagen.se/dokumentlista/?sok=<SFS no>&doktyp=sfs&utformat=json`,
     then `data.riksdagen.se/dokument/sfs-<year>-<number>.text`.

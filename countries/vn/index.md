@@ -7,6 +7,11 @@ Anchor entity: [[VN]]
 
 > A first sourced slice (2026-11-08). See `countries/README.md` on the participation model.
 
+## Organisations
+
+- [[VN-MPS]] — Ministry of Public Security, Viet Nam
+
 ## Legislation
 
 - [[VN-LAW-91-2025]]
+- [[VN-DECREE-356-2025]] — Decree No. 356/2025/ND-CP implementing the Law on Personal Data Protection, Viet Nam

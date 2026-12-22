@@ -41,8 +41,19 @@ relationships:
     confidence: high
     valid_from: 2019-10-01
     valid_until: null
+  - type: governed-by
+    target: UZ-SPC
+    source: fact
+    evidence: "Article 8, read again 2026-12-22 on lex.uz (page listing revisions up to 12 September 2026): 'Уполномоченным государственным органом в области персональных данных является Государственный центр персонализации при Кабинете Министров Республики Узбекистан'."
+    confidence: high
+    valid_from: 2019-10-01
+    valid_until: null
 
 sources:
+  - title: "О персональных данных (Закон Республики Узбекистан № ЗРУ-547), Russian text"
+    url: "https://lex.uz/ru/docs/4396428"
+    publisher: "Lex.uz (National Database of Legislation of the Republic of Uzbekistan)"
+    accessed: "2026-12-22"
   - title: "Шахсга доир маълумотлар тўғрисида (Law of the Republic of Uzbekistan No. ЎРҚ-547 of 2 July 2019, On personal data)"
     url: "https://lex.uz/docs/4396419"
     publisher: "Lex.uz (National Database of Legislation of the Republic of Uzbekistan)"

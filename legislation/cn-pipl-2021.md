@@ -9,7 +9,7 @@ description: >
   China's Personal Information Protection Law, adopted by the Standing Committee of the National People's Congress on 20 August
   2021 and in effect from 1 November 2021. A Xinhua report on the NPC's English site says it clarifies rules on the processing and
   cross-border provision of personal information, prohibits excessive collection and big-data price discrimination, and requires
-  large platforms to set up an independent supervisory body. The law's own text was not read.
+  large platforms to set up an independent supervisory body. The state cyberspace department coordinates its application.
 
 level: national
 country: CN
@@ -72,8 +72,8 @@ sources:
 
 The law's own text (Chinese, on cac.gov.cn) gives the coordinating role to "国家网信部门" (the national cyberspace department), Article 60: "国家网信部门负责统筹协调个人信息保护工作和相关监督管理工作。国务院有关部门依照本法和有关法律、行政法规的规定，在各自职责范围内负责个人信息保护和监督管理工作。"
 Article 62 lists what that department coordinates (specific rules and standards, among others). The law does not
-name the department further, and no page read states which body it is in words, so no organisation is linked; the
-Cyberspace Administration of China, which publishes the text, is not an Atlas entity. Article 74 confirms the date:
+name the department further. **2026-12-22:** the Cyberspace Administration of China ([[CN-CAC]]) issued the standard-contract
+measures of 2023 under this law, so it is linked with medium confidence. Article 74 confirms the date:
 "本法自2021年11月1日起施行".
 
 ## Relationships
