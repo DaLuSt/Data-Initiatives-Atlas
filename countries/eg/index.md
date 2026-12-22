@@ -11,7 +11,8 @@ Anchor entity: [[EG]]
 
 - [[EG-MCIT]]
 - [[EG-ITIDA]]
+- [[EG-PDPC]] — Personal Data Protection Center (PDPC)
 
 ## Legislation
 
-_None yet._
+- [[EG-PDPL-151-2020]] — Personal Data Protection Law No. 151 of 2020, Egypt

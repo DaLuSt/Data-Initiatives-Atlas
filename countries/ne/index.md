@@ -10,7 +10,9 @@ Anchor entity: [[NE]]
 ## Organisations
 
 - [[NE-ARCEP]]
+- [[NE-HAPDP]] — High Authority for the Protection of Personal Data, Niger
 
 ## Legislation
 
 - [[NE-LOI-2018-47]]
+- [[NE-LOI-2017-28]] — Law No. 2017-28 of 3 May 2017 on the protection of personal data, Niger

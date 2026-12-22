@@ -13,4 +13,4 @@ Anchor entity: [[MW]]
 
 ## Legislation
 
-_None yet._
+- [[MW-DPA-2024]] — Data Protection Act, 2024 (Malawi)

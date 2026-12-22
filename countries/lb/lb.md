@@ -66,7 +66,7 @@ sources:
 
 ## Description
 
-Lebanon (ISO 3166-1 alpha-2: **`LB`**) is a **base country anchor**. It carries the Telecommunications Regulatory Authority ([[LB-TRA]]) and the Telecommunications Law 431 of 2002 ([[LB-LAW-431-2002]]) that established it, from the Authority's own site, which publishes the Law's courtesy English translation. The law on electronic transactions and personal data and any data protection authority were not found on a readable page.
+Lebanon (ISO 3166-1 alpha-2: **`LB`**) is a **base country anchor**. It carries the Telecommunications Regulatory Authority ([[LB-TRA]]) and the Telecommunications Law 431 of 2002 ([[LB-LAW-431-2002]]) that established it, from the Authority's own site, which publishes the Law's courtesy English translation. Since 2026-12-22 it also carries the law on electronic transactions and personal data ([[LB-LAW-81-2018]]), known only from a circular of the central bank; no data protection authority was found on a readable page.
 
 ## What this anchor does not yet carry
 

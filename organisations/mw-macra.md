@@ -37,12 +37,27 @@ relationships:
     confidence: high
     valid_from: null
     valid_until: null
+  - type: governed-by
+    target: MW-DPA-2024
+    source: fact
+    evidence: "Read 2026-12-22. The Data Protection Authority's home page: 'The Malawi Communications Regulatory Authority (MACRA) serves as the designated Data Protection Authority'. MACRA's news item of 16 February 2026: 'MACRA, in its capacity as the designated Data Protection Authority (DPA)'."
+    confidence: high
+    valid_from: null
+    valid_until: null
 
 sources:
   - title: "Malawi Communications Regulatory Authority (MACRA) — home"
     url: "https://macra.mw/"
     publisher: "Malawi Communications Regulatory Authority"
     accessed: "2026-10-11"
+  - title: "Data Protection Authority \u2014 home"
+    url: "https://www.dpa.mw/"
+    publisher: "Data Protection Authority, Malawi"
+    accessed: "2026-12-22"
+  - title: "Data Privacy Week: Privacy by Design"
+    url: "https://macra.mw/data-privacy-week-privacy-by-design/"
+    publisher: "Malawi Communications Regulatory Authority"
+    accessed: "2026-12-22"
 ---
 
 # Malawi Communications Regulatory Authority (MACRA)
@@ -53,10 +68,11 @@ sources:
 
 Malawi's communications regulator. The site lists licensing and quality-of-service work in telecommunications, broadcasting and postal and courier services, consumer protection, the **Malawi CERT**, a Universal Service Fund and an innovation fund, and publishes Acts, rules and regulations and policies.
 
-## Data protection, not recorded
+## Data protection
 
-Secondary sources say the Data Protection Act 2024 designates MACRA as the data-protection authority (Government Notice No. 40 of 2024 fixing 3 June 2024 as commencement). **None of that was found on `macra.mw` in the page read**, and the Act's text (a law-firm PDF) was not read, so no Act entity or data-protection edge is recorded.
+MACRA is Malawi's designated Data Protection Authority under the Data Protection Act, 2024 ([[MW-DPA-2024]]), according to the
+Data Protection Authority's own site and a MACRA news item of February 2026 (both read 2026-12-22).
 
 ## Relationships
 
-`part-of` [[MW]] (anchor edge).
+`part-of` [[MW]] (anchor edge); `governed-by` [[MW-DPA-2024]].
