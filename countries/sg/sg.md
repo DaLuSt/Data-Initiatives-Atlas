@@ -86,7 +86,7 @@ sources:
 
 ## Description
 
-Singapore (ISO 3166-1 alpha-2: **`SG`**) is a **base country anchor**. It carries the data-protection commission ([[SG-PDPC]]) from its own site's structure. **The Personal Data Protection Act 2012 is not recorded as an entity**: Singapore Statutes Online returns a 403.
+Singapore (ISO 3166-1 alpha-2: **`SG`**) is a **base country anchor**. It carries the data-protection commission ([[SG-PDPC]]) from its own site's structure. It also carries the Personal Data Protection Act 2012 ([[SG-PDPA-2012]]), from the Commission's page on the Act: Singapore Statutes Online returns a 403, so the Act's own text was not read.
 
 ## What this anchor does not yet carry
 

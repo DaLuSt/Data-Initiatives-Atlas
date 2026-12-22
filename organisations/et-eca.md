@@ -31,6 +31,13 @@ organisations: []
 related_entities:
   - ET
 relationships:
+  - type: governed-by
+    target: ET-PDPP-2024
+    source: fact
+    evidence: "Read 2026-12-22. Proclamation No. 1321/2024 (Federal Negarit Gazette, 24 July 2024), Article 2(36): '“Authority” means the Ethiopian Communications Authority'; Article 5(1): it is to 'Ensure the enforcement of this Proclamation'."
+    confidence: high
+    valid_from: 2024-07-24
+    valid_until: null
   - type: part-of
     target: ET
     source: fact
@@ -44,6 +51,10 @@ sources:
     url: "https://eca.et/"
     publisher: "Ethiopian Communications Authority"
     accessed: "2026-10-11"
+  - title: "Personal Data Protection Proclamation No. 1321/2024 (Federal Negarit Gazette No. 35, 24 July 2024), PDF"
+    url: "http://www.mint.gov.et/documents/d/guest/proclamation_no-_1321_-2024personal_data_protection?download=true"
+    publisher: "Ministry of Innovation and Technology, Ethiopia"
+    accessed: "2026-12-22"
 ---
 
 # Ethiopian Communications Authority (ECA)
@@ -54,10 +65,10 @@ sources:
 
 The regulator of the communications sector, established by the Communications Service Proclamation No. 1148/2019. Its site covers licensing of telecommunications, postal and information-technology services, radio spectrum, numbering, type approval, a Government Certification Authority, consumer affairs and public consultations, and publishes policy, laws, regulations, directives and frameworks. Recent items include determinations of Significant Market Power and interconnection rates.
 
-## Data protection, not recorded
+## Data protection
 
-Secondary sources say the Personal Data Protection Proclamation No. 1321/2024 (adopted 4 April 2024, in force 24 July 2024) names the ECA as the enforcing body and that the Proclamation supports the Digital Identification Proclamation No. 1284/2023. **Neither is on the ECA home page read**, and neither Proclamation's text was read, so no Act entity or data-protection edge is recorded.
+The Personal Data Protection Proclamation No. 1321/2024 ([[ET-PDPP-2024]]), read on 2026-12-22 in the Federal Negarit Gazette, makes the Authority responsible for it.
 
 ## Relationships
 
-`part-of` [[ET]] (anchor edge).
+`part-of` [[ET]] (anchor edge); `governed-by` [[ET-PDPP-2024]].

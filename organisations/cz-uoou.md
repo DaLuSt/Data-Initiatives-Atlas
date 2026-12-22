@@ -33,6 +33,13 @@ related_entities:
   - CZ-ZAKON-110-2019
   - EU-GDPR
 relationships:
+  - type: governed-by
+    target: CZ-ZAKON-110-2019
+    source: fact
+    evidence: "Read 2026-12-22. Act No. 110/2019 Coll. (Collection of Laws, copy on the Czech Agriculture and Food Inspection Authority's site), section 50(1): 'Úřad je ústředním správním úřadem pro oblast ochrany osobních údajů'."
+    confidence: high
+    valid_from: null
+    valid_until: null
   - type: participates-in
     target: EU-EDPB
     source: fact
@@ -73,6 +80,10 @@ sources:
     url: "https://gdprhub.eu/Article_68_GDPR"
     publisher: "GDPRhub (noyb)"
     accessed: "2026-08-26"
+  - title: "Zákon č. 110/2019 Sb., o zpracování osobních údajů (Sbírka zákonů, částka 47), PDF"
+    url: "https://www.szpi.gov.cz/soubor/zakon-c-110-2019-sb-o-zpracovani-osobnich-udaju.aspx"
+    publisher: "Státní zemědělská a potravinářská inspekce, Czechia"
+    accessed: "2026-12-22"
 ---
 
 # Úřad pro ochranu osobních údajů

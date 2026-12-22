@@ -13,4 +13,4 @@ Anchor entity: [[SG]]
 
 ## Legislation
 
-_None yet._
+- [[SG-PDPA-2012]] — Personal Data Protection Act 2012

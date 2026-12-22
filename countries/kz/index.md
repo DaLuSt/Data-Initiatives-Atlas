@@ -10,3 +10,7 @@ Anchor entity: [[KZ]]
 ## Organisations
 
 - [[KZ-MAIDD]]
+
+## Legislation
+
+- [[KZ-LAW-94-V-2013]] — Law of the Republic of Kazakhstan No. 94-V on Personal Data and Their Protection

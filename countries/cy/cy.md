@@ -115,8 +115,8 @@ sources:
 ## Description
 
 Cyprus (ISO 3166-1 alpha-2: **`CY`**) is a **base country anchor**,
-created so that entities scoped to it have somewhere to attach. No Cyprus
-entity is modelled yet.
+created so that entities scoped to it have somewhere to attach. It carries
+the data protection authority ([[CY-DPA]]) and the data protection law ([[CY-LAW-125-I-2018]]).
 
 ## Position in the European frameworks
 
@@ -144,9 +144,8 @@ predicate, so an EU instrument either applies in Cyprus or it does not.
 
 ## What this anchor does not yet carry
 
-Nothing beyond membership. There is no national data protection authority,
-no open data portal, no statistics office, no interoperability framework
-and no legislation attached to this entity. Each of those exists in
+Beyond membership and the entities named above, there is no open data portal, no statistics office and no
+interoperability framework attached to this entity. Each of those exists in
 reality; none has been researched.
 
 No EU instrument in the Atlas carries `applies-in` → [[CY]] yet.
