@@ -152,9 +152,9 @@ Asia. It is in the Atlas on the Council of Europe and enlargement criteria.
 
 ## What this anchor does not yet carry
 
-Nothing beyond membership. Since 2026-11-30 it carries the national statistics office ([[GE-GEOSTAT]]). There is no national data protection authority,
-no open data portal, no interoperability framework
-and no legislation attached to this entity. Each of those exists in
+Nothing beyond membership. Since 2026-11-30 it carries the national statistics office ([[GE-GEOSTAT]]). Since 2026-12-22 it also carries the data protection
+law ([[GE-LAW-PERSONAL-DATA-PROTECTION-2023]]) and its authority ([[GE-PDPS]]). There is
+no open data portal and no interoperability framework attached to this entity. Each of those exists in
 reality; none has been researched.
 
 ## Sources

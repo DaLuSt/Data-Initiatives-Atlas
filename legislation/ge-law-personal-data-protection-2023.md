@@ -61,4 +61,4 @@ sources:
 - **Entry into force:** most articles on 1 March 2024; Articles 31, 33, 80 and 82 from 1 June 2024; parts of
   Article 6 from 2025 and later. The `start_date` is 1 March 2024.
 - The text assigns duties to the **Personal Data Protection Service** (for example its educational activities on data
-  processing). The Service is not yet an entity in the Atlas.
+  processing); see [[GE-PDPS]], added on 2026-12-22 from Articles 39 and 49.

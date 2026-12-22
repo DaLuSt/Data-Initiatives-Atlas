@@ -13,6 +13,7 @@ Anchor entity: [[GE]]
 ## Organisations
 
 - [[GE-GEOSTAT]]
+- [[GE-PDPS]] — Personal Data Protection Service, Georgia
 
 ## Legislation
 

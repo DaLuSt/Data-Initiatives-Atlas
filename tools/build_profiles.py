@@ -50,7 +50,8 @@ DP_NAME = _rx(
     r"kisisel veri", r"data pribadi", r"datelor cu caracter personal", r"lichnykh dannykh",
     r"persónuupplýsing", r"personupplysning", r"protection of data", r"information about private life",
 )
-REGULATOR = _rx(r"commission", r"authority", r"agency", r"inspectorate", r"ombuds", r"office", r"board")
+REGULATOR = _rx(r"commission", r"authority", r"agency", r"inspectorate", r"ombuds", r"office", r"board",
+                r"regulator", r"superintend", r"agjenci")
 FOI_NAME = _rx(
     r"access to (public )?information", r"freedom of information", r"right to information",
     r"access to (public |official )?documents", r"open government", r"openbaarheid", r"open overheid",
@@ -104,6 +105,9 @@ def build(graph: dict) -> dict:
         if n["type"] in LEGAL and n.get("level") in NATIONAL:
             if targets(nid, {"implements-requirement-from"}) & GDPR_IDS or DP_NAME.search(names(n)):
                 dp_laws.add(nid)
+    # A data protection law may itself name the body that administers it (law -governed-by-> body), often a
+    # ministry whose name says nothing about data protection: Bahrain, Brunei Darussalam, Kiribati, Mexico.
+    named_by_law = {b for law in dp_laws for b in targets(law, {"governed-by"})}
 
     countries = {nid: {k: [] for k, _ in CATEGORIES}
                  for nid, n in nodes.items() if n["type"] == "country"}
@@ -128,7 +132,7 @@ def build(graph: dict) -> dict:
                     cats["cyber_law"].append(nid)
             elif t in ORG:
                 named_dpa = bool(targets(nid, {"participates-in", "member-of"}) & DP_FORA or DP_NAME.search(nm))
-                if (named_dpa
+                if (named_dpa or nid in named_by_law
                         or (targets(nid, {"governed-by", "applies-to"}) & dp_laws and REGULATOR.search(nm))):
                     cats["dp_authority"].append(nid)
                 if named_dpa:

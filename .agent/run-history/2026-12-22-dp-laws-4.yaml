@@ -2,5 +2,5 @@ date: "2026-12-22"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   Roadmap #1095, fourth batch: data protection laws of Belize (adopted, awaiting commencement), Bulgaria (with its Commission), Cyprus, Ethiopia, Jordan, Kazakhstan, Russia and Singapore (from the Commission's page; the Act's own text is blocked). Czechia's and Cyprus's authorities are linked to their law, so row 296 has only Lithuania left; Russia is settled in row 297; candidate C16 is done. 51 anchors are still without a data protection law (row 301).
-prs: []
-outcome: in-progress
+prs: [1234]
+outcome: merged

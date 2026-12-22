@@ -62,8 +62,8 @@ sources:
 
 ## Description
 
-Saudi Arabia (ISO 3166-1 alpha-2: **`SA`**) is a **base country anchor**. It carries the National Cybersecurity Authority ([[SA-NCA]]), the Royal Decree on its legal powers ([[SA-NCA-LEGAL-POWERS-2024]]), its Essential and Data Cybersecurity Controls ([[SA-NCA-ECC]], [[SA-NCA-DCC]]) and the National Cybersecurity Strategy ([[SA-NCSS]]), all from the Authority's own English site; no document's text was opened. The Personal Data Protection Law and the Saudi Data and Artificial Intelligence Authority (SDAIA) are not here: `sdaia.gov.sa` rejects the agent's requests.
+Saudi Arabia (ISO 3166-1 alpha-2: **`SA`**) is a **base country anchor**. It carries the National Cybersecurity Authority ([[SA-NCA]]), the Royal Decree on its legal powers ([[SA-NCA-LEGAL-POWERS-2024]]), its Essential and Data Cybersecurity Controls ([[SA-NCA-ECC]], [[SA-NCA-DCC]]) and the National Cybersecurity Strategy ([[SA-NCSS]]), all from the Authority's own English site; no document's text was opened. It also carries the Personal Data Protection Law ([[SA-PDPL]]) and the Saudi Data and Artificial Intelligence Authority ([[SA-SDAIA]]), the latter from its National Data Governance Platform: `sdaia.gov.sa` rejects the agent's requests.
 
 ## What this anchor does not yet carry
 
-Only the entities listed in [the country index](index.md). It is a first sourced slice, not a survey of the country's data governance: the Personal Data Protection Law, SDAIA and its National Data Management Office, the Communications, Space and Technology Commission and the Digital Government Authority are not in the Atlas yet (see `countries/README.md` on the participation model).
+Only the entities listed in [the country index](index.md). It is a first sourced slice, not a survey of the country's data governance: the National Data Management Office, the Communications, Space and Technology Commission and the Digital Government Authority are not in the Atlas yet (see `countries/README.md` on the participation model).

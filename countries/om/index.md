@@ -10,6 +10,7 @@ Anchor entity: [[OM]]
 ## Organisations
 
 - [[OM-TRA]]
+- [[OM-MTCIT]] — Ministry of Transport, Communications and Information Technology, Oman
 
 ## Legislation
 

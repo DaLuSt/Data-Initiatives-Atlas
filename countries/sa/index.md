@@ -10,6 +10,7 @@ Anchor entity: [[SA]]
 ## Organisations
 
 - [[SA-NCA]]
+- [[SA-SDAIA]] — Saudi Data and Artificial Intelligence Authority
 
 ## Legislation, standards, strategy
 
