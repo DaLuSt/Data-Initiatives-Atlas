@@ -10,7 +10,8 @@ description: >
   fundamental rights and freedoms, including the inviolability of private and
   family life and privacy, in the processing of personal data (Article 1). Its
   main provisions came into force on 1 March 2024, others on 1 June 2024 and
-  later; the Personal Data Protection Service supervises it.
+  later. The State Audit Office supervises it, since an amendment of 17 December
+  2025 gave it the tasks of the Personal Data Protection Service.
 
 level: national
 country: GE
@@ -18,11 +19,11 @@ region: null
 
 status: active
 confidence: high
-coverage: low
+coverage: medium
 verification: primary-source
 start_date: 2024-03-01
 end_date: null
-last_verified: "2026-12-19"
+last_verified: "2026-12-22"
 previous_version: null
 successor: null
 
@@ -36,12 +37,19 @@ relationships:
     confidence: high
     valid_from: 2024-03-01
     valid_until: null
+  - type: governed-by
+    target: GE-SAO
+    source: fact
+    evidence: "Read 2026-12-22, current consolidated text (Matsne). Article 49, as amended by Law No 1289 of 17 December 2025: 'The State Audit Office shall monitor the lawfulness of data processing in Georgia.'"
+    confidence: high
+    valid_from: null
+    valid_until: null
 
 sources:
   - title: "Law of Georgia on Personal Data Protection (consolidated, English)"
     url: "https://matsne.gov.ge/en/document/view/5827307"
     publisher: "Legislative Herald of Georgia (Matsne)"
-    accessed: "2026-12-19"
+    accessed: "2026-12-22"
 ---
 
 # Law of Georgia on Personal Data Protection (2023)
@@ -60,5 +68,17 @@ sources:
   processing of personal data."
 - **Entry into force:** most articles on 1 March 2024; Articles 31, 33, 80 and 82 from 1 June 2024; parts of
   Article 6 from 2025 and later. The `start_date` is 1 March 2024.
-- The text assigns duties to the **Personal Data Protection Service** (for example its educational activities on data
-  processing); see [[GE-PDPS]], added on 2026-12-22 from Articles 39 and 49.
+- **Supervision (Article 49):** "The State Audit Office shall monitor the lawfulness of data processing in Georgia"
+  ([[GE-SAO]]). Law No 1289 of 17 December 2025 replaced the Personal Data Protection Service ([[GE-PDPS]]) in this and the
+  other articles on supervision.
+- **Incidents (Article 29):** a controller notifies the State Audit Office "not later than 72 hours after the identification of the
+  incident", unless significant damage is unlikely.
+- **Data protection officers (Article 33):** required of public institutions, insurers, banks, telecom companies, airlines,
+  airports and medical institutions, among others.
+- **Children (Article 7):** consent is the minor's own from the age of 16; below that, a parent's.
+- **Transfers abroad (Article 37):** allowed where the receiving state or organisation has appropriate safeguards, or in listed
+  cases.
+- **Measures (Article 52):** the State Audit Office can order violations to be remedied and processing to be suspended or stopped.
+
+> **Corrected 2026-12-22.** An earlier note here named the Personal Data Protection Service as the supervisor, after a download of
+> the text as first published in 2023.

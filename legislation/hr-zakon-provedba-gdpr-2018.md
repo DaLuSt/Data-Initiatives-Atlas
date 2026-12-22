@@ -18,11 +18,11 @@ region: EU
 
 status: active
 confidence: high
-coverage: low
+coverage: medium
 verification: primary-source
 start_date: 2018-05-25
 end_date: null
-last_verified: "2026-11-30"
+last_verified: "2026-12-22"
 previous_version: null
 successor: null
 
@@ -54,7 +54,7 @@ sources:
   - title: "Zakon o provedbi Opće uredbe o zaštiti podataka (NN 42/2018-805)"
     url: "https://narodne-novine.nn.hr/clanci/sluzbeni/2018_05_42_805.html"
     publisher: "Narodne novine (official gazette of the Republic of Croatia)"
-    accessed: "2026-11-30"
+    accessed: "2026-12-22"
     note: "Read directly: the promulgation decision (3 May 2018), Articles 1, 4 to 6, 56 and 57, the class number and the gazette data (printed 9 May 2018)."
 ---
 
@@ -77,6 +77,14 @@ sources:
   to apply.
 - **Dates:** adopted by the Croatian Parliament on 27 April 2018; promulgated by President Kolinda Grabar-Kitarović on
   3 May 2018; printed in Narodne novine 42/2018 on 9 May 2018; in force 25 May 2018 (Article 57).
+
+## Further provisions, read 2026-12-22
+
+- **Children (Article 19):** a child's own consent to online services is valid from the age of 16.
+- **Genetic data (Article 20):** processing to calculate disease risk for life insurance is banned, and consent does not lift the ban.
+- **Biometric data (Article 21):** public authorities may process them only where a law provides for it and it is necessary.
+- **Video surveillance (Articles 25 to 30):** its own rules on purpose, access and workplaces; employees must be told in advance.
+- **Fines (Article 47):** "tijelu javne vlasti ne može se izreći upravna novčana kazna": a public authority cannot be fined.
 
 ## Which body (roadmap #770)
 

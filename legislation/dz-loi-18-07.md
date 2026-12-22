@@ -20,11 +20,11 @@ region: null
 
 status: active
 confidence: high
-coverage: low
+coverage: medium
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-12-19"
+last_verified: "2026-12-22"
 previous_version: null
 successor: null
 
@@ -58,3 +58,17 @@ sources:
 - **Authority (Article 22):** 'Il est créé, auprès du Président de la République, une autorité administrative indépendante de protection des données à caractère personnel', seated in Algiers, with legal personality and financial and administrative autonomy ([[DZ-ANPDP]]).
 - **Register (Article 28):** a national register of personal data protection kept by the authority.
 - **Transition (Article 75):** those already processing personal data at the law's promulgation must comply within at most one year from the date the national authority is installed.
+
+## Further provisions, read 2026-12-22
+
+- **Scope (Article 4):** processing by public bodies and private persons, automated or in manual files.
+- **Consent (Article 7):** processing requires "le consentement exprès de la personne concernée", who can withdraw it at any time.
+- **Children (Article 8):** the consent of the legal representative or, where needed, the judge's authorisation.
+- **Prior declaration or authorisation (Article 12):** every processing operation needs one or the other from the authority.
+- **Rights:** to be informed (Article 32), of access (Article 34), of rectification (Article 35) and to object (Article 36).
+- **Security (Article 38)** and **breaches (Article 43):** providers on public electronic networks warn the authority and the
+  person "sans délai".
+- **Transfers abroad (Article 44):** only with the authority's authorisation and to a state that "assure un niveau de protection
+  suffisant de la vie privée et des libertés et droits fondamentaux des personnes".
+- **Penalties:** for processing without the consent that Article 7 requires, one to three years' imprisonment and a fine of 100,000
+  to 300,000 dinars (Article 55).

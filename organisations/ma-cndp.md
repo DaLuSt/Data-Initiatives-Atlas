@@ -46,7 +46,7 @@ relationships:
     source: fact
     evidence: "Law No. 09-08 (Bulletin officiel No. 5714, 5 March 2009), read directly 2026-11-30 on cndp.ma, Article 27: 'Il est institué auprès du Premier ministre une Commission nationale de contrôle de la protection des données à caractère personnel, chargée de mettre en œuvre et de veiller au respect des dispositions de la présente loi et des textes pris pour son application.'"
     confidence: high
-    valid_from: 2009-02-18
+    valid_from: null
     valid_until: null
 sources:
   - title: "Commission nationale de contrôle de la protection des données à caractère personnel"

@@ -65,6 +65,7 @@ NOT_FOI = _rx(r"open government data", r"environment", r"availability and transp
 STATS_NAME = _rx(r"statisti", r"estadistic", r"estatistic", r"tilasto", r"\bistat\b", r"\bcbs\b",
                  r"\bons\b", r"census")
 SUPRA_EDGE = {"applies-in"}
+ENDED = {"superseded", "replaced", "archived"}
 GDPR_IDS = {"EU-GDPR"}
 DP_FORA = {"EU-EDPB"}
 
@@ -156,7 +157,9 @@ def build(graph: dict) -> dict:
 
     for cats in countries.values():
         for k in cats:
-            cats[k] = sorted(set(cats[k]), key=lambda i: fold(nodes[i].get("name_en") or nodes[i]["label"]))
+            # Current ones first: a body or law that was superseded stays listed, but after its successor.
+            cats[k] = sorted(set(cats[k]), key=lambda i: (nodes[i].get("status") in ENDED,
+                                                          fold(nodes[i].get("name_en") or nodes[i]["label"])))
     return {
         "generated_at": graph.get("generated_at"),
         "categories": [{"key": k, "label": lab} for k, lab in CATEGORIES],
