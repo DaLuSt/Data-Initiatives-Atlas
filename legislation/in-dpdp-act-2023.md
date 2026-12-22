@@ -20,12 +20,12 @@ country: IN
 region: null
 
 status: active
-confidence: medium
-coverage: low
+confidence: high
+coverage: medium
 verification: primary-source
 start_date: 2025-11-13
 end_date: null
-last_verified: "2026-12-04"
+last_verified: "2026-12-22"
 previous_version: null
 successor: null
 
@@ -61,6 +61,10 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "The Digital Personal Data Protection Act, 2023 (No. 22 of 2023), Gazette of India Extraordinary, 11 August 2023, PDF"
+    url: "https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf"
+    publisher: "Ministry of Electronics and Information Technology, India"
+    accessed: "2026-12-22"
   - title: "The Digital Personal Data Protection Act, 2023 — India Code record and section 1 (Short title and commencement)"
     url: "https://indiacode.gov.in/server/api/core/items/36286f63-f23d-42e0-abbc-096783609884"
     publisher: "India Code (Legislative Department, Ministry of Law and Justice), DSpace REST API"
@@ -74,10 +78,21 @@ sources:
 
 # The Digital Personal Data Protection Act, 2023
 
+> **Text read 2026-12-22** (roadmap #1095): selected sections of the Act as published in the Gazette of India, on the Ministry's site.
+
+## What the law says
+
+- **Scope (section 3):** digital personal data processed in India, and processing abroad "in connection with any activity
+  related to offering of goods or services to Data Principals within the territory of India". Personal or domestic use, and data
+  a person made public, are outside it.
+- **Board (section 18):** the Data Protection Board of India ([[IN-DPB]]), established by the Central Government.
+- **Transfers (section 16):** the Central Government may restrict transfers to countries it names.
+- **Penalties (Schedule):** up to 250 crore rupees for failing to take security safeguards.
+
 > **Created 2026-11-01** (roadmap #470, country group 1) from the Press Information Bureau's explainer. **Re-checked
 > 2026-12-04 on India Code** (`indiacode.gov.in`, the Legislative Department's database, through its public REST API;
 > the old `indiacode.nic.in` address now redirects there): section 1 and its commencement footnote and section 18
-> were read. The rest of the text was not.
+> were read. More sections were read on 2026-12-22, see below.
 
 ## Commencement (read 2026-12-04)
 

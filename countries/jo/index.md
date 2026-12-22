@@ -10,6 +10,7 @@ Anchor entity: [[JO]]
 ## Organisations
 
 - [[JO-TRC]]
+- [[JO-MODEE]] — Ministry of Digital Economy and Entrepreneurship, Jordan
 
 ## Legislation
 

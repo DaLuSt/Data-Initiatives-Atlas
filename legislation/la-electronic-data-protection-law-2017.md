@@ -40,6 +40,13 @@ relationships:
     confidence: high
     valid_from: null
     valid_until: null
+  - type: governed-by
+    target: LA-MTC
+    source: fact
+    evidence: "Law on Electronic Data Protection (2017), Article 40, read 2026-11-30 as a page image of the scan on mtc.gov.la: the Government assigns the Ministry of Posts, Telecommunications and Communications to be directly responsible and lead. LA-MTC is that ministry under its present name."
+    confidence: medium
+    valid_from: null
+    valid_until: null
 
 sources:
   - title: "ກົດໝາຍວ່າດ້ວຍການປົກປ້ອງຂໍ້ມູນເອເລັກໂຕຣນິກ (scan)"

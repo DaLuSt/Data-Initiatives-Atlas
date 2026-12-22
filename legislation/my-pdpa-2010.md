@@ -8,22 +8,21 @@ alternative_names:
   - "PDPA 2010"
   - "Akta 709"
 description: >
-  Malaysia's Personal Data Protection Act 2010 (Act 709), which the Personal Data Protection Department presents as one of the cyber
-  laws put in place with the Multimedia Super Corridor. It applies to people who process, control or authorise the processing of
-  personal data in respect of commercial transactions, and sets seven principles. Royal Assent 2 June 2010, published in the
-  Gazette 10 June 2010; in operation since 15 November 2013, the date the Minister appointed under section 1(2).
+  Malaysia's Personal Data Protection Act 2010 (Act 709), in operation since 15 November 2013. It covers people who process or control
+  personal data in commercial transactions, not the Federal and State Governments. Changes in force in 2025 added data protection
+  officers, breach notification and data portability.
 
 level: national
 country: MY
 region: null
 
 status: active
-confidence: medium
-coverage: low
+confidence: high
+coverage: medium
 verification: primary-source
 start_date: 2013-11-15
 end_date: null
-last_verified: "2026-11-28"
+last_verified: "2026-12-22"
 previous_version: null
 successor: null
 
@@ -38,12 +37,16 @@ relationships:
   - type: applies-in
     target: MY
     source: fact
-    evidence: "Scope anchor under metadata/relationship-types.md §2.3. The Department's home page (read 2026-10-16): 'Akta Perlindungan Data Peribadi 2010 (Akta 709) atau APDP merupakan salah satu bentuk perundangan siber yang diperakukan dalam pelaksanaan Koridor Raya Multimedia (MSC)'."
+    evidence: "Read 2026-12-22. Act 709, reprint as at 15 September 2026, section 2(1): 'This Act applies to— (a) any person who processes; and (b) any person who has control over or authorizes the processing of, any personal data in respect of commercial transactions.' The Department gives 15 November 2013 as the date of commencement. Scope anchor under metadata/relationship-types.md §2.3."
     confidence: high
     valid_from: 2013-11-15
     valid_until: null
 
 sources:
+  - title: "Personal Data Protection Act 2010 (Act 709), reprint as at 15 September 2026, PDF"
+    url: "https://www.pdp.gov.my/wp-content/uploads/2026/10/Akta-709-cetakan-semula-2026-BI.pdf"
+    publisher: "Jabatan Perlindungan Data Peribadi (Malaysia)"
+    accessed: "2026-12-22"
   - title: "Jabatan Perlindungan Data Peribadi (PDP), Malaysia — home page"
     url: "https://www.pdp.gov.my/"
     publisher: "Jabatan Perlindungan Data Peribadi (Malaysia)"
@@ -63,7 +66,18 @@ sources:
 
 # Personal Data Protection Act 2010 (Malaysia)
 
-> **Created 2026-10-16** (roadmap #483, Malaysia). Known from the Department's home page. **Dated 2026-11-28** (roadmap #775): the Act's bilingual text on the Department's site gives Royal Assent (2 June 2010) and Gazette publication (10 June 2010), and section 1(2) leaves commencement to the Minister; the Department's page on the commencement order gives 15 November 2013. Later amendments, including the Personal Data Protection (Amendment) Act 2024, are not described.
+> **Text read 2026-12-22** (roadmap #1095): the English reprint of the Act as at 15 September 2026, selected sections.
+
+## What the law says
+
+- **Scope (sections 2 and 3):** commercial transactions; "This Act shall not apply to the Federal Government and State
+  Governments."
+- **Commissioner (section 47):** the Minister appoints the Personal Data Protection Commissioner, a body corporate.
+- **Amendment (Act A1727):** in force in three stages, on 1 January, 1 April and 1 June 2025. The reprint now has
+  data protection officers (section 12A), breach notification (section 12B) and data portability (section 43A), and speaks of
+  "data controllers".
+
+> **Created 2026-10-16** (roadmap #483, Malaysia). Known from the Department's home page. **Dated 2026-11-28** (roadmap #775): the Act's bilingual text on the Department's site gives Royal Assent (2 June 2010) and Gazette publication (10 June 2010), and section 1(2) leaves commencement to the Minister; the Department's page on the commencement order gives 15 November 2013.
 
 ## What the page says
 

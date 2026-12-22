@@ -60,7 +60,7 @@ sources:
 
 ## Description
 
-Barbados (ISO 3166-1 alpha-2: **`BB`**) is a **base country anchor**. It carries the Data Protection Act, 2019-29 ([[BB-DPA-2019]]) and the Data Protection Commission ([[BB-DPC]]), both from the government's page on the Commission; the Act's text was not read.
+Barbados (ISO 3166-1 alpha-2: **`BB`**) is a **base country anchor**. It carries the Data Protection Act, 2019-29 ([[BB-DPA-2019]]) and the Data Protection Commission ([[BB-DPC]]), the Act read on the Attorney General's site and the Commission from the government's page.
 
 ## What this anchor does not yet carry
 

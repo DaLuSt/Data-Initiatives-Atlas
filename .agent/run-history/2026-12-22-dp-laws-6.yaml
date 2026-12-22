@@ -2,5 +2,5 @@ date: "2026-12-22"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   Roadmap #1095, sixth batch, on authorities: Bangladesh (its two 2026 acts read for the first time, on the official law portal, and the National Data Management Authority they set up), Viet Nam (implementing decree 356/2025 and the Ministry of Public Security), Mongolia (National Human Rights Commission), Congo (law 5-2025 and the CNPD it creates), China (Cyberspace Administration, medium confidence) and Uzbekistan (link from the law to its State Personalisation Centre). 25 countries have a data protection law but no authority in the Atlas (discovery/unresolved.md row 301).
-prs: []
-outcome: in-progress
+prs: [1236]
+outcome: merged

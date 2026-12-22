@@ -6,8 +6,9 @@ alternative_names:
   - "DPA 2020"
   - "Jamaica Data Protection Act"
 description: >
-  Jamaica's Data Protection Act, enacted in June 2020. Registration of data
-  controllers began on 1 December 2023. The Act's text was not read.
+  Jamaica's Data Protection Act, Act 7 of 2020. A first group of sections, including those on the Information Commissioner, came into
+  operation on 1 December 2021. Registration of data controllers began on 1 December 2023. Only the commencement notice was read, not
+  the Act.
 
 level: national
 country: JM
@@ -17,9 +18,9 @@ status: active
 confidence: medium
 coverage: low
 verification: primary-source
-start_date: null
+start_date: 2021-12-01
 end_date: null
-last_verified: "2026-10-11"
+last_verified: "2026-12-22"
 previous_version: null
 successor: null
 
@@ -33,12 +34,16 @@ relationships:
   - type: applies-in
     target: JM
     source: fact
-    evidence: "Scope anchor under metadata/relationship-types.md §2.3. The Office of the Prime Minister's page, read directly (2026-10-11): 'The OIC operates in accordance with the Data Protection Act (DPA) enacted in June 2020.'"
+    evidence: "Read 2026-12-22. The Data Protection Act, 2020 (Sections 2, 4, 56, 57, 60, 66, 74 and 77 and First Schedule) (Appointed Day) Notice, 2021, Jamaica Gazette Supplement No. 160 of 30 November 2021: 'The 1st day of December, 2021, is hereby appointed as the day on which sections 2, 4, 56, 57, 60, 66, 74 and 77, and the First Schedule, of the Data Protection Act, 2020, shall come into operation.' Scope anchor under metadata/relationship-types.md §2.3."
     confidence: high
-    valid_from: null
+    valid_from: 2021-12-01
     valid_until: null
 
 sources:
+  - title: "The Data Protection Act, 2020 (Appointed Day) Notice, 2021, Jamaica Gazette Supplement No. 160, 30 November 2021"
+    url: "https://www.mset.gov.jm/wp-content/uploads/2022/04/The-Data-Protection-Act-Appointed-Day-Notice.pdf"
+    publisher: "Ministry of Science, Energy, Telecommunications and Transport, Jamaica"
+    accessed: "2026-12-22"
   - title: "The Office of the Information Commissioner — Office of the Prime Minister (Jamaica)"
     url: "https://opm.gov.jm/the-office-of-the-information-commissioner/"
     publisher: "Office of the Prime Minister, Government of Jamaica"
@@ -46,6 +51,14 @@ sources:
 ---
 
 # Data Protection Act, 2020 (Jamaica)
+
+> **Text read 2026-12-22** (roadmap #1095): the notice in the Jamaica Gazette that brings the first sections into operation.
+> The Ministry of Justice's law library, which has the Act, fails its certificate check, so the Act itself was not read.
+
+## What the law says
+
+- **First commencement:** sections 2, 4, 56, 57, 60, 66, 74 and 77 and the First Schedule on 1 December 2021, by a notice dated 30 November
+  2021. The dates of the other sections were not read; the `start_date` is this first stage.
 
 > **Created 2026-10-11** (roadmap #476, Jamaica). Known from the Office of the Prime Minister's page on the Information Commissioner; the Act's text and its commencement notices were not read, so no section is described.
 
