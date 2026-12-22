@@ -5,9 +5,10 @@ name: "Personal Data Protection Office"
 alternative_names:
   - "PDPO"
 description: >
-  Uganda's personal-data protection office, listed on the site of the
-  National Information Technology Authority – Uganda with its own address
-  and domain (pdpo.go.ug). The Act behind it was not read.
+  Uganda's personal data protection office, set up by section 4 of the Data
+  Protection and Privacy Act, 2019 under the National Information Technology
+  Authority – Uganda (NITA-U). It reports directly to that Authority's board
+  and is headed by a national personal data protection director.
 
 level: national
 country: UG
@@ -20,7 +21,7 @@ coverage: low
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-10-11"
+last_verified: "2026-12-22"
 previous_version: null
 successor: null
 
@@ -31,6 +32,13 @@ related_entities:
   - UG
   - UG-NITA-U
 relationships:
+  - type: governed-by
+    target: UG-DPPA-2019
+    source: fact
+    evidence: "Read 2026-12-22. Data Protection and Privacy Act, 2019 (scanned copy on the Parliament of Uganda's site), section 4(1): 'There is established a personal data' protection office 'responsible for personal data protection under the Authority which shall report directly to the Board'."
+    confidence: high
+    valid_from: null
+    valid_until: null
   - type: part-of
     target: UG
     source: fact
@@ -41,7 +49,7 @@ relationships:
   - type: related-to
     target: UG-NITA-U
     source: fact
-    evidence: "Listed in NITA-U's own menu and footer (read 2026-10-11). Association only; the Act that sets out the Office's legal position was not read."
+    evidence: "Listed in NITA-U's own menu and footer (read 2026-10-11). The Data Protection and Privacy Act, 2019, section 4 (read 2026-12-22), places the Office 'under the Authority', which section 2 defines as NITA-U."
     confidence: medium
     valid_from: null
     valid_until: null
@@ -51,16 +59,23 @@ sources:
     url: "https://www.nita.go.ug/"
     publisher: "NITA-U"
     accessed: "2026-10-11"
+  - title: "The Data Protection and Privacy Act, 2019, scanned PDF"
+    url: "https://bills.parliament.ug/attachments/Data%20Protection%20and%20Privacy%20Act%202019.pdf"
+    publisher: "Parliament of Uganda"
+    accessed: "2026-12-22"
 ---
 
 # Personal Data Protection Office (Uganda)
 
-> **Created 2026-10-11** (roadmap #471, Uganda). Known from NITA-U's site only; the Office's own site `pdpo.go.ug` is a JavaScript shell (one character of text) for the agent and the runner, and the Data Protection and Privacy Act 2019 could not be read (`ulii.org` returns a 403 challenge).
+> **Created 2026-10-11** (roadmap #471, Uganda) from NITA-U's site. **Updated 2026-12-22** from the Act, in the scanned
+> copy on the Parliament of Uganda's site. The Office's own site `pdpo.go.ug` is built by script.
 
 ## Description
 
-Uganda's personal-data protection office. NITA-U's site lists it as a service with a Kampala address and its own domain. Secondary sources say the Data Protection and Privacy Act 2019 (assented 25 February 2019) created it as an independent office under NITA-U, that it became operational in August 2021 and that regulations followed in March 2021; **none of that was read** and none is asserted here.
+Uganda's personal data protection office. Section 4 of the Data Protection and Privacy Act, 2019 ([[UG-DPPA-2019]])
+establishes it under the National Information Technology Authority – Uganda, reporting directly to that Authority's board,
+and headed by a national personal data protection director. When it started work was not read.
 
 ## Relationships
 
-`part-of` [[UG]] (anchor edge); `related-to` [[UG-NITA-U]].
+`governed-by` [[UG-DPPA-2019]]; `part-of` [[UG]] (anchor edge); `related-to` [[UG-NITA-U]].

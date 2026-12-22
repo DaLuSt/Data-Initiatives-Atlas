@@ -17,6 +17,7 @@ Anchor entity: [[KM]]
 ## Legislation
 
 - [[KM-LOI-23-024]]
+- [[KM-LOI-DONNEES-PERSONNELLES-2014]] — Law of 26 June 2014 on the Protection of Personal Data, Union of the Comoros
 
 ## Frameworks and standards
 

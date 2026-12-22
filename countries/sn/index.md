@@ -11,8 +11,8 @@ Anchor entity: [[SN]]
 
 ## Organisations
 
-_None yet._
+- [[SN-CDP]] — Personal Data Commission, Senegal
 
 ## Legislation
 
-_None yet._
+- [[SN-LOI-2008-12]] — Law No. 2008-12 on the Protection of Personal Data, Senegal

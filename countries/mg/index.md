@@ -14,3 +14,4 @@ Anchor entity: [[MG]]
 ## Legislation
 
 - [[MG-LAW-2005-023]]
+- [[MG-LOI-2014-038]] — Law No. 2014-038 on the Protection of Personal Data, Madagascar

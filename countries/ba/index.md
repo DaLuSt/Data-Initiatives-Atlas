@@ -13,10 +13,12 @@ Anchor entity: [[BA]]
 ## Organisations
 
 - [[BA-BHAS]]
+- [[BA-AZLP]] — Personal Data Protection Agency in Bosnia and Herzegovina
 
 ## Legislation
 
 - [[BA-ZAKON-STATISTIKA-2004]]
+- [[BA-ZAKON-LICNI-PODACI-2025]] — Law on Personal Data Protection, Bosnia and Herzegovina
 
 ## Frameworks and standards
 
