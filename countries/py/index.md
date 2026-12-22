@@ -13,4 +13,4 @@ Anchor entity: [[PY]]
 
 ## Legislation
 
-_None yet._
+- [[PY-LEY-7593-2025]] — Law No. 7593/2025 on the Protection of Personal Data, Paraguay

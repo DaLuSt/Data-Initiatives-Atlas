@@ -59,4 +59,5 @@ sources:
 - **Processing abroad (section 19):** only where the other country's protection is at least equivalent, or with consent.
 - **Register (section 29):** the Authority registers everyone who collects or processes personal data, and why.
 
-The copy leaves the commencement date blank, so `start_date` is empty. Read as enacted.
+The copy leaves the commencement date blank, so `start_date` is empty. Read as enacted. The Office's
+site now cites it as Cap. 97 of the revised laws; that edition was not read.

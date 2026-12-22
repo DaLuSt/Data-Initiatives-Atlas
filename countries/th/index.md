@@ -10,7 +10,9 @@ Anchor entity: [[TH]]
 ## Organisations
 
 - [[TH-ETDA]]
+- [[TH-PDPC]] — Office of the Personal Data Protection Committee (Thailand)
 
 ## Legislation
 
 - [[TH-ETA-2001]]
+- [[TH-PDPA-2019]] — Personal Data Protection Act, B.E. 2562 (2019), Thailand

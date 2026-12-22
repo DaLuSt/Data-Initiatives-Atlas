@@ -14,3 +14,4 @@ Anchor entity: [[LS]]
 ## Legislation
 
 - [[LS-COMMUNICATIONS-ACT-2012]]
+- [[LS-DPA-2011]] — Data Protection Act, 2011 (Act No. 5 of 2012)

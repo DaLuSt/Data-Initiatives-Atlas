@@ -15,7 +15,7 @@ Anchor entity: [[CU]]
 
 ## Legislation
 
-_None yet._
+- [[CU-LEY-149-2022]] — Law No. 149/2022 on the Protection of Personal Data, Cuba
 
 ## Frameworks and standards
 

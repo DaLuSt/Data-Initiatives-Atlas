@@ -62,6 +62,10 @@ sources:
     url: "https://www.whitecase.com/insight-our-thinking/gdpr-guide-national-implementation-estonia"
     publisher: "White & Case LLP"
     accessed: "2026-08-26"
+  - title: "Personal Data Protection Act (IKS), consolidated English translation, in force from 1 October 2026"
+    url: "https://www.riigiteataja.ee/en/eli/ee/523012019001/consolide/current"
+    publisher: "Riigi Teataja"
+    accessed: "2026-12-22"
 ---
 
 # Isikuandmete kaitse seadus
@@ -71,6 +75,10 @@ sources:
 > surfaced a second, related act this entity did not previously carry:
 > a Personal Data Protection Act Implementation Act, in force 15 March
 > 2019 — mentioned here in prose rather than given its own entity.
+
+> **Read in the official text 2026-12-22** (Riigi Teataja, in a browser): § 76 confirms the entry into force on 15 January
+> 2019, § 1(2) that the act sets standards for implementing the GDPR and transposes Directive (EU) 2016/680, and § 51 that
+> the Data Protection Inspectorate is the supervisory authority.
 
 ## Description
 

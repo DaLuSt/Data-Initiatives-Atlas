@@ -48,6 +48,10 @@ sources:
     url: "https://www.wipo.int/wipolex/en/legislation/details/6229"
     publisher: "WIPO Lex, World Intellectual Property Organization"
     accessed: "2026-12-22"
+  - title: "Textes Législatifs"
+    url: "https://www.cdp.sn/legislation/textes-legislatifs"
+    publisher: "Commission de Protection des Données Personnelles, Sénégal"
+    accessed: "2026-12-22"
 ---
 
 # Personal Data Commission, Senegal
@@ -56,4 +60,4 @@ sources:
 
 ## What the source says
 
-Only the law was read; the Commission's own site is built by script.
+The Commission's own site (`cdp.sn`, read in a browser) lists this law first among its legislative texts.

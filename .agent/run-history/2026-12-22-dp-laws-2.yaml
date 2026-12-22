@@ -2,5 +2,5 @@ date: "2026-12-22"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   Roadmap #1095, second batch: data protection laws of Tunisia, Turkmenistan, Uganda, Djibouti, Mali, Mauritania, the Central African Republic, Comoros, Cabo Verde, Senegal, Cameroon, Madagascar, Bosnia and Herzegovina, Burundi and Serbia, with six regulators; the existing entities for Uganda's and Serbia's regulators are now governed by their law. Row 301 lists the countries still without one and what was tried. Two laws are adopted only (Djibouti, Comoros): their promulgation was not read.
-prs: []
-outcome: in-progress
+prs: [1232]
+outcome: merged

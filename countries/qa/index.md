@@ -14,3 +14,4 @@ Anchor entity: [[QA]]
 ## Legislation
 
 - [[QA-CSP-REGULATION]]
+- [[QA-LAW-13-2016]] — Law No. (13) of 2016 on Protecting Personal Data Privacy

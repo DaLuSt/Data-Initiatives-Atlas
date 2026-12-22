@@ -18,12 +18,12 @@ country: HU
 region: EU
 
 status: active
-confidence: medium
+confidence: high
 coverage: low
 verification: primary-source
 start_date: 2012-01-01
 end_date: null
-last_verified: "2026-11-30"
+last_verified: "2026-12-22"
 previous_version: null
 successor: null
 
@@ -35,6 +35,20 @@ related_entities:
   - HU
   - HU-NAIH
 relationships:
+  - type: implements-requirement-from
+    target: EU-DGA
+    source: fact
+    evidence: "Read 2026-12-22. Act CXII of 2011 (consolidated Hungarian text, Nemzeti Jogszabálytár), section 77/B: provisions needed to implement Regulation (EU) 2022/868, '(adatkormányzási rendelet) végrehajtásához szükséges rendelkezéseket állapít meg'."
+    confidence: high
+    valid_from: null
+    valid_until: null
+  - type: implements-requirement-from
+    target: EU-GDPR
+    source: fact
+    evidence: "Read 2026-12-22. Act CXII of 2011 (consolidated Hungarian text, Nemzeti Jogszabálytár), section 77/A: the listed provisions lay down what is needed to implement Regulation (EU) 2016/679, '(általános adatvédelmi rendelet) végrehajtásához szükséges rendelkezéseket állapít meg'."
+    confidence: high
+    valid_from: null
+    valid_until: null
   - type: applies-in
     target: HU
     source: fact
@@ -54,12 +68,16 @@ sources:
     publisher: "Nemzeti Adatvédelmi és Información­szabadság Hatóság (NAIH)"
     accessed: "2026-11-30"
     note: "Read directly: the page names the Act and an English version updated 1 March 2024, but its text is not on the page as served; the official text on njt.hu (linked from naih.hu) did not connect on 2026-11-30."
+  - title: "2011. évi CXII. törvény az információs önrendelkezési jogról és az információszabadságról (consolidated)"
+    url: "https://njt.jog.gov.hu/jogszabaly/2011-112-00-00"
+    publisher: "Nemzeti Jogszabálytár"
+    accessed: "2026-12-22"
 ---
 
 # Act CXII of 2011 on informational self-determination and freedom of information (Hungary)
 
-> **Created 2026-11-30** (deepening the authorities added that day). Known from the Authority's own pages; the Act's text
-> was not read, so `confidence` is `medium`.
+> **Created 2026-11-30** from the Authority's own pages. **Read in the official text 2026-12-22** (Nemzeti Jogszabálytár, in
+> Hungarian): sections 1, 2, 38, 77/A and 77/B.
 
 ## What is sourced
 
@@ -69,7 +87,10 @@ established the Authority and regulated its operation in detail." The Authority 
 organ" that "may not be instructed in its functions"; its tasks "may only be determined by an Act of Parliament"; its
 president is appointed by the President of the Republic on the Prime Minister's proposal for nine years. The Act "is
 comprehensive in scope, as it is applicable to all data processing operations undertaken in Hungary". The Authority's
-page also links Sections 64/E to 64/H of the Act, which relate to the EU Data Governance Act; those were not read.
+page also links Sections 64/E to 64/H of the Act, which relate to the EU Data Governance Act.
+
+**In the Act itself:** section 38 makes the Authority "autonóm államigazgatási szerv" (an autonomous state administration
+body). Section 77/A lists the provisions that implement [[EU-GDPR]], and section 77/B those that implement [[EU-DGA]].
 
 ## Which body (roadmap #770)
 
@@ -77,4 +98,4 @@ page also links Sections 64/E to 64/H of the Act, which relate to the EU Data Go
 
 ## Relationships
 
-Applies in [[HU]]; [[HU-NAIH]] is `governed-by` it.
+`implements-requirement-from` [[EU-GDPR]] and [[EU-DGA]]; applies in [[HU]]; [[HU-NAIH]] is `governed-by` it.

@@ -37,6 +37,13 @@ related_entities:
   - EU-EDPB
   - BE-GDPR-WET
 relationships:
+  - type: governed-by
+    target: BE-GBA-WET
+    source: fact
+    evidence: "Read 2026-12-22. Act of 3 December 2017 (copy published by the Authority), Article 3: 'Bij de Kamer van volksvertegenwoordigers wordt een \"Gegevensbeschermingsautoriteit\" opgericht.'"
+    confidence: high
+    valid_from: 2018-05-25
+    valid_until: null
   - type: participates-in
     target: EU-EDPB
     source: fact
@@ -76,6 +83,10 @@ sources:
     url: "https://www.dataprotectionauthority.be/citizen"
     publisher: "Gegevensbeschermingsautoriteit"
     accessed: "2026-10-07"
+  - title: "Wet van 3 december 2017 tot oprichting van de Gegevensbeschermingsautoriteit, PDF"
+    url: "https://www.gegevensbeschermingsautoriteit.be/publications/organieke-wet-van-de-gba.pdf"
+    publisher: "Gegevensbeschermingsautoriteit (GBA/APD)"
+    accessed: "2026-12-22"
 ---
 
 # Gegevensbeschermingsautoriteit (GBA / APD)
