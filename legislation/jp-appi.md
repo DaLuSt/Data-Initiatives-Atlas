@@ -12,7 +12,7 @@ description: >
   Japan's personal information protection statute (Act No. 57 of 2003), which the Personal Information Protection Commission
   supervises across the private sector, administrative agencies, incorporated administrative agencies and local governments. The
   Commission's site publishes a consolidated text as of 1 April 2023, when the amended Acts entered full force, and notes that only
-  the Japanese text has legal effect. The Act's text was not read.
+  the Japanese text has legal effect.
   Promulgated on 30 May 2003 and in force that day, except Chapters 4 to 6 (the obligations of businesses), which took effect on a day set by Cabinet Order within two years (e-Gov law data, Supplementary Provisions Article 1).
 
 level: national
@@ -21,11 +21,11 @@ region: null
 
 status: active
 confidence: high
-coverage: low
+coverage: medium
 verification: primary-source
 start_date: 2003-05-30
 end_date: null
-last_verified: "2026-11-22"
+last_verified: "2026-12-22"
 previous_version: null
 successor: null
 
@@ -50,7 +50,7 @@ sources:
   - title: "個人情報の保護に関する法律 (平成十五年法律第五十七号) — e-Gov law data"
     url: "https://laws.e-gov.go.jp/api/1/lawdata/415AC0000000057"
     publisher: "e-Gov (Digital Agency, Japan)"
-    accessed: "2026-11-22"
+    accessed: "2026-12-22"
   - title: "Roles and Responsibilities — Personal Information Protection Commission"
     url: "https://www.ppc.go.jp/en/aboutus/roles/"
     publisher: "Personal Information Protection Commission (Japan)"
@@ -73,6 +73,21 @@ sources:
 - Act No. 57 of 2003; the Commission's legal page lists the consolidated text "as of April 1, 2023. All the amended Acts entered into full force", an earlier text "fully put into effect on May 30, 2017", a Cabinet Order, Enforcement Rules and supplementary rules.
 - The Act has a triennial review provision (from the 2020 amendment), which led to [[JP-APPI-TRIENNIAL-REVIEW-2026]].
 - Scope per the Commission's role page: the private sector, administrative agencies, incorporated administrative agencies and local governments.
+
+## Further provisions, read 2026-12-22
+
+From the current Japanese text on e-Gov; translations are the Atlas's own.
+
+- **Purpose (Article 1):** to protect "個人の権利利益" (the rights and interests of individuals) while taking account of the usefulness
+  of personal information; it covers businesses and administrative bodies.
+- **Breaches (Article 26):** a business reports leaks, losses and other serious incidents set by the Commission's rules to the
+  Commission, and informs the person.
+- **Transfers abroad (Article 28):** the person's prior consent, unless the country is recognised as equivalent or the recipient
+  has a system that meets the Commission's standards.
+- **Commission (Article 130):** the Personal Information Protection Commission is set up under the Prime Minister's jurisdiction
+  ("内閣総理大臣の所轄に属する").
+- **Orders and penalties (Articles 148 and 178):** the Commission can recommend and order; breaking an order carries up to one year's
+  imprisonment or a fine of up to one million yen.
 
 ## Relationships
 

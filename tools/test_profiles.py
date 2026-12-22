@@ -53,6 +53,7 @@ GRAPH = {
         node("YY-MIN", "organisation", country="YY", label="Ministry of Justice"),
         node("YY-SUPER", "organisation", country="YY", label="Superintendencia de Industria"),
         node("YY-CLERK", "organisation", country="YY", label="Ministry of Health"),
+        node("YY-OLD-DPA", "organisation", country="YY", label="A former Data Protection Service", status="replaced"),
     ],
     "edges": [
         edge("XX-IMPL", "EU-GDPR", "implements-requirement-from"),
@@ -97,6 +98,9 @@ class ProfilesTest(unittest.TestCase):
         self.assertIn("YY-MIN", yy["dp_authority"])  # the law is governed by it, whatever its name
         self.assertIn("YY-SUPER", yy["dp_authority"])  # a superintendency is a regulator
         self.assertNotIn("YY-CLERK", yy["dp_authority"])  # a ministry merely governed by the law
+
+    def test_a_replaced_body_is_listed_after_the_current_ones(self):
+        self.assertEqual(self.p["countries"]["YY"]["dp_authority"], ["YY-MIN", "YY-SUPER", "YY-OLD-DPA"])
 
     def test_the_law_a_named_dpa_is_governed_by_is_a_dp_law(self):
         zz = self.p["countries"]["ZZ"]

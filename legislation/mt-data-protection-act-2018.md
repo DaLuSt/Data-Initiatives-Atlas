@@ -17,11 +17,11 @@ region: EU
 
 status: active
 confidence: high
-coverage: low
+coverage: medium
 verification: primary-source
 start_date: 2018-05-28
 end_date: null
-last_verified: "2026-12-04"
+last_verified: "2026-12-22"
 previous_version: null
 successor: null
 
@@ -77,6 +77,10 @@ sources:
     publisher: "Legislation Malta"
     accessed: "2026-12-01"
     note: "Read directly: article 5 defines 'commencement' and sets no default date of operation."
+  - title: "Data Protection Act, Chapter 586 (consolidated, English), PDF"
+    url: "https://legislation.mt/eli/cap/586/eng/pdf"
+    publisher: "Legislation Malta (Office of the State Advocate)"
+    accessed: "2026-12-22"
 ---
 
 # Data Protection Act (Cap. 586), Malta
@@ -106,6 +110,14 @@ sources:
   Malta's record of the Act (`legislation.mt/eli/act/2018/20`, read directly) gives "Gazzetta tal-Gvern ta' Malta Nru.
   19,997 – 28.05.2018" and a publication date of 2018-05-28. Assented and published the same day, it came into
   operation on 28 May 2018, which `start_date` already holds (roadmap #775; discovery/unresolved.md row #291).
+
+## Further provisions, read 2026-12-22
+
+- **Research and statistics (article 6):** controllers may derogate from Articles 15, 16, 18 and 21 of the GDPR where those rights
+  would seriously impair the purpose.
+- **Transfers (article 10):** without an EU adequacy decision, the Minister may limit transfers of specific categories of data.
+- **Fines on public bodies (article 21):** at most €25,000 for each violation, plus a daily fine of €25 while it lasts.
+- **Appeals (articles 24 and 26):** to the Information and Data Protection Appeals Tribunal, within twenty days.
 
 ## Which body (roadmap #770)
 

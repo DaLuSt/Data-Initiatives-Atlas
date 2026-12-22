@@ -13,7 +13,8 @@ Anchor entity: [[GE]]
 ## Organisations
 
 - [[GE-GEOSTAT]]
-- [[GE-PDPS]] — Personal Data Protection Service, Georgia
+- [[GE-SAO]] — State Audit Office, Georgia (data protection authority)
+- [[GE-PDPS]] — Personal Data Protection Service, Georgia _(replaced by the State Audit Office)_
 
 ## Legislation
 
