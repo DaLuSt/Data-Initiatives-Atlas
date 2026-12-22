@@ -121,6 +121,13 @@ fit to add at all.
     handbills on `emansion.gov.lr` (scans, use OCR); Bangladesh's on `bdlaws.minlaw.gov.bd` (allow several minutes per page,
     `act-print-<id>.html`); Viet Nam's Official Gazette on `congbaocdn.chinhphu.vn`; Congo's journal on `sgg.cg/JO/<year>/`;
     Mongolia's laws, some in English, on `legalinfo.mn`.
+  - **Computing an entry into force (2026-12-22):** `start_date` is the day the law takes effect, never the day it was signed
+    (`metadata/metadata-schema.md`). Where the law says "N months after promulgation", compute it with the country's own counting
+    rule, say so in the text and give the `applies-in` edge medium confidence. Korea: the first day is not counted (Civil Act,
+    Articles 157 and 160), so six months after 29 March is 30 September. Brazil: the day of publication and the last day are both
+    counted, and the law starts the day after (Lei Complementar 95/1998, art. 8, § 1).
+  - **Poland:** `api.sejm.gov.pl/eli/acts/DU/<year>/<position>/text.html`; **Portugal:** the gazette's PDFs at
+    `files.dre.pt/1s/<year>/<month>/<issue>00/<pages>.pdf`; **Costa Rica:** `pgrweb.go.cr` (headless browser).
   - **Denmark:** `retsinformation.dk/eli/lta/<year>/<number>/xml`.
   - **Sweden:** Riksdag open data, `data.riksdagen.se/dokumentlista/?sok=<SFS no>&doktyp=sfs&utformat=json`,
     then `data.riksdagen.se/dokument/sfs-<year>-<number>.text`.

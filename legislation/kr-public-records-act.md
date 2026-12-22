@@ -17,9 +17,9 @@ status: active
 confidence: high
 coverage: medium
 verification: primary-source
-start_date: 2006-10-04
+start_date: 2007-04-05
 end_date: null
-last_verified: "2026-12-10"
+last_verified: "2026-12-22"
 previous_version: null
 successor: null
 
@@ -33,11 +33,15 @@ relationships:
     target: KR
     source: fact
     evidence: "Read in the English translation on the Korea Legislation Research Institute's statutes service (elaw.klri.re.kr, hseq 71721, current to Act No. 21066, 1 October 2025; read 2026-12-10): 'PUBLIC RECORDS MANAGEMENT ACT, ... Wholly Amended by Act No. 8025, Oct. 4, 2006'; Article 1, its purpose is 'to prescribe matters necessary for the management of public records in order to realize transparent and responsible administration of public institutions as well as to safely keep and efficiently utilize public records'. Scope anchor under metadata/relationship-types.md §2.3."
-    confidence: high
-    valid_from: null
+    confidence: medium
+    valid_from: 2007-04-05
     valid_until: null
 
 sources:
+  - title: "Civil Act (Act No. 471 of 1958, current to Act No. 21454 of 17 March 2026), English translation"
+    url: "https://elaw.klri.re.kr/eng_service/lawView.do?hseq=74420&lang=ENG"
+    publisher: "Korea Legislation Research Institute"
+    accessed: "2026-12-22"
   - title: "PUBLIC RECORDS MANAGEMENT ACT (English translation, current to Act No. 21066, 1 October 2025)"
     url: "https://elaw.klri.re.kr/eng_service/lawView.do?hseq=71721&lang=ENG"
     publisher: "Korea Legislation Research Institute, Statutes of the Republic of Korea"
@@ -53,7 +57,8 @@ Read in the English translation published by the Korea Legislation Research Inst
 
 - **Enactment and commencement:** wholly amended by Act No. 8025 of 4 October 2006; Addenda, Article 1: "This Act
   shall enter into force six months after the date of its promulgation", with provisos. Amended many times since.
-  `start_date` is the date of the wholly amended Act.
+  Corrected 2026-12-22: `start_date` is 5 April 2007, computed as six months after promulgation on 4 October 2006
+  (Civil Act, Articles 157 and 160: the first day of a period is not counted).
 - **Purpose (Article 1):** "to realize transparent and responsible administration of public institutions as well as to
   safely keep and efficiently utilize public records." Article 2: it applies to public records, such as archival
   information and data.

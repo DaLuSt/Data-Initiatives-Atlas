@@ -17,7 +17,7 @@ status: active
 confidence: high
 coverage: medium
 verification: primary-source
-start_date: 2020-09-23
+start_date: 2020-09-24
 end_date: null
 last_verified: "2026-12-22"
 previous_version: null
@@ -36,7 +36,7 @@ relationships:
     source: fact
     evidence: "Read in the original publication text served by the Senate's federal legislation service (legis.senado.leg.br, norma 32811080; read 2026-12-10): Art. 1, 'Esta Lei dispõe sobre o uso de assinaturas eletrônicas em interações com entes públicos, em atos de pessoas jurídicas e em questões de saúde'. Scope anchor under metadata/relationship-types.md §2.3."
     confidence: high
-    valid_from: null
+    valid_from: 2020-09-24
     valid_until: null
   - type: references
     target: BR-LGPD
@@ -61,7 +61,7 @@ Read on 2026-12-10 in the text of the original publication served by the Brazili
 service (record 32811080, found through its open-data service). This is the text as published. The Senate's record, read again on 2026-12-22,
 lists the articles changed since: Article 17-A (Law 14.620/2023). None of the articles cited below is among them. Portuguese is the authoritative language.
 
-- **Dates:** signed 23 September 2020 (`start_date`); published in the DOU of 24 September 2020 with partial vetoes;
+- **Dates:** signed 23 September 2020; published in the DOU of 24 September 2020 (`start_date`, corrected 2026-12-22) with partial vetoes;
   "Esta Lei entra em vigor na data de sua publicação".
 - **Art. 1:** electronic signatures "em interações com entes públicos, em atos de pessoas jurídicas e em questões de
   saúde", and licences for software developed by public bodies, "com o objetivo de proteger as informações pessoais e

@@ -18,9 +18,9 @@ status: active
 confidence: high
 coverage: medium
 verification: primary-source
-start_date: 2021-10-19
+start_date: 2022-04-20
 end_date: null
-last_verified: "2026-12-10"
+last_verified: "2026-12-22"
 previous_version: null
 successor: null
 
@@ -35,8 +35,8 @@ relationships:
     target: KR
     source: fact
     evidence: "Read in the English translation on the Korea Legislation Research Institute's statutes service (elaw.klri.re.kr, hseq 72239, current to Act No. 21066, 1 October 2025; read 2026-12-10): 'FRAMEWORK ACT ON PROMOTION OF DATA INDUSTRY AND DATA UTILIZATION, Act No. 18475, Oct. 19, 2021'; Article 1, its purpose is 'to prescribe matters necessary for promoting the production, transaction, and utilization of data, thereby creating economic value from data and establishing a foundation for the development of the data industry'. Scope anchor under metadata/relationship-types.md §2.3."
-    confidence: high
-    valid_from: null
+    confidence: medium
+    valid_from: 2022-04-20
     valid_until: null
   - type: references
     target: KR-PUBLIC-DATA-ACT
@@ -47,6 +47,10 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "Civil Act (Act No. 471 of 1958, current to Act No. 21454 of 17 March 2026), English translation"
+    url: "https://elaw.klri.re.kr/eng_service/lawView.do?hseq=74420&lang=ENG"
+    publisher: "Korea Legislation Research Institute"
+    accessed: "2026-12-22"
   - title: "FRAMEWORK ACT ON PROMOTION OF DATA INDUSTRY AND DATA UTILIZATION (English translation, current to Act No. 21066, 1 October 2025)"
     url: "https://elaw.klri.re.kr/eng_service/lawView.do?hseq=72239&lang=ENG"
     publisher: "Korea Legislation Research Institute, Statutes of the Republic of Korea"
@@ -62,7 +66,8 @@ Read in the English translation published by the Korea Legislation Research Inst
 
 - **Enactment and commencement:** Act No. 18475, 19 October 2021; Addendum: "This Act shall enter into force six months
   after the date of its promulgation." Amended in October 2025 (Acts No. 21065 and 21066, both of 1 October 2025).
-  `start_date` is the date of the law.
+  Corrected 2026-12-22: `start_date` is 20 April 2022, computed as six months after promulgation on 19 October 2021
+  (Civil Act, Articles 157 and 160: the first day of a period is not counted).
 - **Purpose (Article 1):** "promoting the production, transaction, and utilization of data, thereby creating economic
   value from data and establishing a foundation for the development of the data industry, so as to contribute to the
   improvement of the lives of the people and the development of the national economy."

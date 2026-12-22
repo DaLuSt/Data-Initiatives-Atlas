@@ -1,0 +1,6 @@
+date: "2026-12-22"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  Start dates: 14 Korean and 5 Brazilian laws carried the signing date (one was a day off) although their text says when they start; all now carry the date of entry into force, computed with the country's own counting rule (Korea's Civil Act, Brazil's Lei Complementar 95/1998). Same fix for Portugal's Lei 58/2019; dates filled in for Kosovo's data protection law and Indonesia's Regulation 20/2016. Poland's data protection act read in full text for the first time (Sejm ELI API) and Portugal's in the official gazette, replacing unofficial sources. Kazakhstan's law linked to its ministry. Counting rules recorded in .agent/research-policy.md.
+prs: []
+outcome: in-progress

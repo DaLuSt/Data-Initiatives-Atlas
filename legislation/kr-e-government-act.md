@@ -18,9 +18,9 @@ status: active
 confidence: high
 coverage: medium
 verification: primary-source
-start_date: 2010-02-04
+start_date: 2010-05-05
 end_date: null
-last_verified: "2026-12-10"
+last_verified: "2026-12-22"
 previous_version: null
 successor: null
 
@@ -34,11 +34,15 @@ relationships:
     target: KR
     source: fact
     evidence: "Read in the English translation on the Korea Legislation Research Institute's statutes service (elaw.klri.re.kr, hseq 70830, current to Act No. 20654, 7 January 2025; read 2026-12-10): 'ELECTRONIC GOVERNMENT ACT, ... Wholly Amended by Act No. 10012, Feb. 4, 2010'; Article 1, its purpose is 'to facilitate the efficient realization of electronic government, enhance productivity, transparency and democracy in the public administration, and improve the quality of life of citizens'. Scope anchor under metadata/relationship-types.md §2.3."
-    confidence: high
-    valid_from: null
+    confidence: medium
+    valid_from: 2010-05-05
     valid_until: null
 
 sources:
+  - title: "Civil Act (Act No. 471 of 1958, current to Act No. 21454 of 17 March 2026), English translation"
+    url: "https://elaw.klri.re.kr/eng_service/lawView.do?hseq=74420&lang=ENG"
+    publisher: "Korea Legislation Research Institute"
+    accessed: "2026-12-22"
   - title: "ELECTRONIC GOVERNMENT ACT (English translation, current to Act No. 20654, 7 January 2025)"
     url: "https://elaw.klri.re.kr/eng_service/lawView.do?hseq=70830&lang=ENG"
     publisher: "Korea Legislation Research Institute, Statutes of the Republic of Korea"
@@ -56,7 +60,8 @@ Read in the English translation published by the Korea Legislation Research Inst
   shall enter into force three months after the date of its promulgation"), which also repealed the Act on the Efficient
   Introduction, Operation, etc. of Information Systems (Addenda, Article 2). The Act's earlier history (it dates from
   2001) is not in the translation's header and was not read. Amended many times since; current to Act No. 20654 of 7
-  January 2025. `start_date` is the date of the wholly amended Act.
+  January 2025. Corrected 2026-12-22: `start_date` is 5 May 2010, computed as three months after promulgation on 4 February 2010
+  (Civil Act, Articles 157 and 160: the first day of a period is not counted).
 - **Purpose (Article 1):** "to facilitate the efficient realization of electronic government, enhance productivity,
   transparency and democracy in the public administration, and improve the quality of life of citizens by providing for
   fundamental principles, procedures, methods of promotion, and other relevant matters for the electronic processing of

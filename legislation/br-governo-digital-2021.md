@@ -18,7 +18,7 @@ status: active
 confidence: high
 coverage: medium
 verification: primary-source
-start_date: 2021-03-29
+start_date: 2021-06-28
 end_date: null
 last_verified: "2026-12-22"
 previous_version: null
@@ -37,8 +37,8 @@ relationships:
     target: BR
     source: fact
     evidence: "Read in the original publication text served by the Senate's federal legislation service (legis.senado.leg.br, norma 33359128; read 2026-12-10): Art. 1, 'Esta Lei dispõe sobre princípios, regras e instrumentos para o aumento da eficiência da administração pública, especialmente por meio da desburocratização, da inovação, da transformação digital e da participação do cidadão'. Scope anchor under metadata/relationship-types.md §2.3."
-    confidence: high
-    valid_from: null
+    confidence: medium
+    valid_from: 2021-06-28
     valid_until: null
   - type: references
     target: BR-LGPD
@@ -56,6 +56,10 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "Lei Complementar nº 95, de 26 de fevereiro de 1998 (art. 8º, § 1º, counting of the period before entry into force)"
+    url: "https://www2.camara.leg.br/legin/fed/leicom/1998/leicomplementar-95-26-fevereiro-1998-363948-normaatualizada-pl.html"
+    publisher: "Câmara dos Deputados"
+    accessed: "2026-12-22"
   - title: "Lei nº 14.129, de 29 de março de 2021 (Senado Federal, Legislação Federal, norma 33359128)"
     url: "https://legis.senado.leg.br/norma/33359128"
     publisher: "Senado Federal, Legislação Federal (record found through its open-data service, legis.senado.leg.br/dadosabertos)"
@@ -70,7 +74,8 @@ Read on 2026-12-10 in the text of the original publication served by the Brazili
 service (record 33359128, found through its open-data service). This is the text as published. The Senate's record, read again on 2026-12-22,
 lists no lasting change to it other than the original vetoes. Portuguese is the authoritative language.
 
-- **Dates:** signed 29 March 2021 (`start_date`); published in the DOU of 30 March 2021, with partial vetoes. In force
+- **Dates:** signed 29 March 2021; in force for the Union since 28 June 2021 (`start_date`, corrected 2026-12-22,
+  counted under Lei Complementar 95/1998, art. 8, § 1, which includes the day of publication and the last day); published in the DOU of 30 March 2021, with partial vetoes. In force
   90 days after publication for the Union, 120 days for the States and Federal District, and 180 days for the
   Municipalities.
 - **Art. 1:** principles, rules and instruments for public efficiency "especialmente por meio da desburocratização, da
