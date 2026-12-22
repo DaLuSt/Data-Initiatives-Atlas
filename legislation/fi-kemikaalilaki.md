@@ -23,7 +23,7 @@ verification: primary-source
 
 start_date: 2013-09-01
 end_date: null
-last_verified: "2026-12-21"
+last_verified: "2026-12-22"
 previous_version: null
 successor: null
 
@@ -34,28 +34,28 @@ relationships:
   - type: applies-in
     target: "FI"
     source: fact
-    evidence: "Read 2026-12-21 in Finlex open data (the statute as served, 599/2013): section 61, 'Tämä laki tulee voimaan 1 päivänä syyskuuta 2013.' An act of the Finnish Parliament. Scope anchor under metadata/relationship-types.md §2.3."
+    evidence: "Read 2026-12-22 in Finlex open data (the current text of 599/2013, version of amending act 981/2025): section 61, 'Tämä laki tulee voimaan 1 päivänä syyskuuta 2013.' An act of the Finnish Parliament. Scope anchor under metadata/relationship-types.md §2.3."
     confidence: high
     valid_from: 2013-09-01
     valid_until: null
 
 sources:
-  - title: "Kemikaalilaki (599/2013) (as issued, Akoma Ntoso)"
-    url: "https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute/2013/599/fin@"
+  - title: "Kemikaalilaki (599/2013) (current text, version of 981/2025, Akoma Ntoso)"
+    url: "https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/2013/599/fin@20250981"
     publisher: "Ministry of Justice, Finland (Finlex open data)"
-    accessed: "2026-12-21"
+    accessed: "2026-12-22"
 ---
 
 # Kemikaalilaki (599/2013)
 
-> **Read 2026-12-21** in Finlex open data, the statute as issued. The English renderings are the Atlas's own.
+> **Read 2026-12-22** in Finlex open data, the current text (version of amending act 981/2025). The English renderings are the Atlas's own.
 
 ## What the source says
 
 - **Section 1:** 'Tämän lain tarkoituksena on terveyden ja ympäristön suojelu kemikaalien aiheuttamilta vaaroilta ja haitoilta.'
-- **Section 17 ('Turvallisuus- ja kemikaaliviraston rekisterit'):** 'Turvallisuus- ja kemikaalivirasto pitää rekistereitä sille tämän lain mukaan tehtävistä ilmoituksista, tekemistään biosidivalmisteiden hyväksymispäätöksistä'. The Agency is not an entity in the Atlas.
+- **Section 17 ('Turvallisuus- ja kemikaaliviraston rekisterit'):** 'Turvallisuus- ja kemikaalivirasto pitää rekistereitä sille tämän lain mukaan tehtävistä ilmoituksista, tekemistään biosidivalmisteiden hyväksymispäätöksistä'. The registers are a chemical product register, a biocide register and a register of qualifications and companies. The Agency is not an entity in the Atlas.
 - **Section 61:** 'Tämä laki tulee voimaan 1 päivänä syyskuuta 2013.' It repealed the 1989 Chemicals Act (744/1989).
 
 ## Not read
 
-- Later amendments; the REACH, CLP and Biocidal Products Regulations it supplements are not in the Atlas.
+- The REACH, CLP and Biocidal Products Regulations it supplements are not in the Atlas.

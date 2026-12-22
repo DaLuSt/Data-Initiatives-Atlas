@@ -90,8 +90,11 @@ fit to add at all.
     `govinfo.gov/content/pkg/USCODE-2023-title<T>/html/USCODE-2023-title<T>-<part/chapter path>-sec<N>.htm`,
     with statutory notes (enactment dates, short titles). uscode.house.gov URLs tried gave 404.
   - **Finland:** Finlex open data, Akoma Ntoso XML,
-    `opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/<year>/<number>/fin@`
-    (the finlex.fi pages are JavaScript-only).
+    `opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/<year>/<number>/fin@<version>`
+    (the finlex.fi pages are JavaScript-only). **`<version>` is the latest amending act, year plus four-digit number
+    (Act 530/2026 is `fin@20260530`). With nothing after `fin@` you get the act as first issued, or a 404, even on this
+    path** (corrected 2026-12-22). Amendments and their dates are listed at the top of the file. The text also carries
+    sections not yet in force, followed by "Aiempi sanamuoto kuuluu" (the wording that still applies): read that one.
   - **Denmark:** `retsinformation.dk/eli/lta/<year>/<number>/xml`.
   - **Sweden:** Riksdag open data, `data.riksdagen.se/dokumentlista/?sok=<SFS no>&doktyp=sfs&utformat=json`,
     then `data.riksdagen.se/dokument/sfs-<year>-<number>.text`.
@@ -115,8 +118,7 @@ fit to add at all.
   - **Added 2026-12-21 (C9):** Ireland, `irishstatutebook.ie/eli/<yyyy>/act/<n>/enacted/en/print`, with
     commencement dates section by section on `irishstatutebook.ie/eli/isbc/<yyyy>_<n>.html` (find act numbers with
     `api.oireachtas.ie/v1/legislation`); United Kingdom, `legislation.gov.uk/ukpga/<yyyy>/<n>/enacted/data.xml` for a
-    whole act in one file. Finlex's `statute-consolidated` path answers 404 for some acts (617/2009, 661/2009);
-    `.../act/statute/<yyyy>/<n>/fin@` then gives only the text as first enacted, so say so in the entity.
+    whole act in one file.
   - Not usable (2026-12-20): althingi.is (bot check), legis.md, officialgazette.gov.ph,
     kenyalaw.org and gov.il (403), bcn.cl LeyChile (script-built, its data service answers
     "Not Allowed"), pravno-informacioni-sistem.rs and riigiteataja.ee (script-built).

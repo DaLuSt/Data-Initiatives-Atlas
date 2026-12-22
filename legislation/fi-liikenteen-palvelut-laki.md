@@ -8,10 +8,11 @@ alternative_names:
   - "320/2017"
 description: >
   Finland's Act on Transport Services (320/2017), which entered into force in stages from 1 October 2017 (most of it
-  on 1 July 2018). Part III, chapter 2 on the interoperability of data and information systems requires providers of
-  mobility services to make essential up-to-date data on their services (at least routes, stops, timetables, prices,
-  availability and accessibility) available through an open interface, in a machine-readable, easily editable
-  standard format, free to use.
+  on 1 July 2018). Traffic control and management services must open their up-to-date traffic data through an open,
+  machine-readable interface (section 146), ticket and payment systems must give other mobility services access to
+  their sales interface (section 155), and the Transport and Communications Agency (Traficom) keeps the transport
+  register (section 216). Until 31 December 2025 it also required mobility providers to open their timetable, route
+  and price data; that rule moved to the act on the transport system's digital information services (992/2025).
 
 level: national
 country: "FI"
@@ -24,39 +25,52 @@ verification: primary-source
 
 start_date: 2017-10-01
 end_date: null
-last_verified: "2026-12-21"
+last_verified: "2026-12-22"
 previous_version: null
 successor: null
 
 domains:
   - DOMAIN-MOBILITY
   - DOMAIN-GOVERNMENT
+related_entities:
+  - EU-EFTI-REGULATION
 relationships:
   - type: applies-in
     target: "FI"
     source: fact
-    evidence: "Read 2026-12-21 in Finlex open data (the statute as served, 320/2017): Part VII, chapter 1, section 1, 'Tämä laki tulee voimaan 1 päivänä heinäkuuta 2018. Lain III osan 2 luvun 1–5 § tulevat kuitenkin voimaan 1 päivänä tammikuuta 2018 ja III osan 2 luvun 6 § sekä IV osan 1 luvun 11 § tulevat voimaan 1 päivänä lokakuuta 2017.' start_date is the first stage. An act of the Finnish Parliament. Scope anchor under metadata/relationship-types.md §2.3."
+    evidence: "Read 2026-12-22 in Finlex open data (the current text of 320/2017, version of amending act 613/2026): section 269, 'Tämä laki tulee voimaan 1 päivänä heinäkuuta 2018. Lain 154, 155 ja 157–159 § tulevat kuitenkin voimaan 1 päivänä tammikuuta 2018 ja 160 sekä 188 § tulevat voimaan 1 päivänä lokakuuta 2017.' start_date is the first stage. An act of the Finnish Parliament. Scope anchor under metadata/relationship-types.md §2.3."
     confidence: high
     valid_from: 2017-10-01
     valid_until: null
+  - type: references
+    target: EU-EFTI-REGULATION
+    source: fact
+    evidence: "Laki 320/2017, section 154 c, read 2026-12-22: 'Liikenne- ja viestintävirasto vastaa sähköisistä kuljetustiedoista annetussa Euroopan parlamentin ja neuvoston asetuksessa (EU) 2020/1056 tarkoitetusta kansallisesta tiedonvaihtojärjestelmästä.' The date this section took effect was not read."
+    confidence: high
+    valid_from: null
+    valid_until: null
 
 sources:
-  - title: "Laki liikenteen palveluista (320/2017) (as issued, Akoma Ntoso)"
-    url: "https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute/2017/320/fin@"
+  - title: "Laki liikenteen palveluista (320/2017) (current text, version of 613/2026, Akoma Ntoso)"
+    url: "https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/2017/320/fin@20260613"
     publisher: "Ministry of Justice, Finland (Finlex open data)"
-    accessed: "2026-12-21"
+    accessed: "2026-12-22"
 ---
 
 # Laki liikenteen palveluista (320/2017)
 
-> **Read 2026-12-21** in Finlex open data, the statute as issued. The English renderings are the Atlas's own.
+> **Read 2026-12-22** in Finlex open data, the current text (version of amending act 613/2026): chapters 16, 18 and 26 and
+> section 269. The English renderings are the Atlas's own.
 
 ## What the source says
 
-- **Part III, chapter 2 ('Tietojen ja tietojärjestelmien yhteentoimivuus'), section 1:** mobility service providers must ensure that essential up-to-date data 'ovat saatavissa tietojärjestelmään luodun yhteyden kautta koneluettavassa ja helposti muokattavassa vakiotietomuodossa vapaasti käytettäväksi ( avoin rajapinta )'.
-- **Essential data:** 'Olennaiset tiedot sisältävät ainakin reitti-, pysäkki-, aikataulu-, hinta- ja saatavuustiedot sekä esteettömyystiedot.'
-- **Entry into force:** in stages: some provisions on 1 October 2017 (`start_date`, the first stage), Part III chapter 2 sections 1-5 (including the open interface) on 1 January 2018, and the rest on 1 July 2018.
+- **Section 146 (open traffic data):** 'Liikenteen ohjaus- ja hallintapalvelun tarjoajan on avattava avoimen rajapinnan kautta koneluettavassa muodossa vapaasti käytettäväksi seuraavat omassa toiminnassaan syntyneet tai vapaasti käytettäväksi saadut ajantasaiset tiedot', among them traffic conditions, volumes, flow and disruptions.
+- **Section 154 (repealed):** the duty of mobility providers to open their essential service data was repealed by Act 994/2025 from 1 January 2026, when [[FI-LIIKENNEJARJESTELMAN-TIETOPALVELULAKI]] took over.
+- **Section 154 c:** Traficom answers for the national exchange system for electronic freight transport information under Regulation (EU) 2020/1056 ([[EU-EFTI-REGULATION]]).
+- **Section 155:** ticket and payment systems must open their sales interface to other mobility and combining services.
+- **Section 216:** 'Liikenne- ja viestintävirasto pitää sähköisesti liikenneasioiden rekisteriä'.
+- **Entry into force (section 269):** in stages; 1 October 2017 is the first (`start_date`).
 
 ## Not read
 
-- Later amendments and the consolidated text; whether the version served includes them was not checked.
+- The other chapters; Act 646/2026, which takes effect on 1 March 2028. Traficom is not an entity in the Atlas.
