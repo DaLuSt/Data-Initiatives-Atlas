@@ -24,7 +24,7 @@ coverage: low
 verification: primary-source
 start_date: 1999-12-01
 end_date: null
-last_verified: "2026-12-14"
+last_verified: "2026-12-22"
 previous_version: null
 successor: null
 
@@ -34,22 +34,22 @@ relationships:
   - type: applies-in
     target: FI
     source: fact
-    evidence: "Read 2026-12-14 in Finlex open data (the statute as issued, 621/1999): issued 1999-05-21; the entry-into-force provision, 'Tämä laki tulee voimaan 1 päivänä joulukuuta 1999.' An act of the Finnish Parliament. Scope anchor under metadata/relationship-types.md §2.3."
+    evidence: "Read 2026-12-22 in Finlex open data (the current text of 621/1999, version of amending act 1079/2025): issued 1999-05-21; the entry-into-force provision, 'Tämä laki tulee voimaan 1 päivänä joulukuuta 1999.' An act of the Finnish Parliament. Scope anchor under metadata/relationship-types.md §2.3."
     confidence: high
     valid_from: 1999-12-01
     valid_until: null
 
 sources:
-  - title: "Laki viranomaisten toiminnan julkisuudesta 621/1999 (as issued, Akoma Ntoso)"
-    url: "https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute/1999/621/fin@"
+  - title: "Laki viranomaisten toiminnan julkisuudesta 621/1999 (current text, version of 1079/2025, Akoma Ntoso)"
+    url: "https://opendata.finlex.fi/finlex/avoindata/v1/akn/fi/act/statute-consolidated/1999/621/fin@20251079"
     publisher: "Ministry of Justice, Finland (Finlex open data)"
-    accessed: "2026-12-14"
+    accessed: "2026-12-22"
 ---
 
 # Laki viranomaisten toiminnan julkisuudesta (621/1999)
 
-> **Read 2026-12-14** in Finlex open data, the statute as issued: sections 1 and 9 and the
-> entry-into-force provision. The consolidated (current) text was not read.
+> **Read 2026-12-22** in Finlex open data, the current text (version of amending act 1079/2025): sections 1 and 9 and the
+> entry-into-force provision.
 
 ## What the source says
 

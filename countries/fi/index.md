@@ -39,12 +39,13 @@ Anchor entity: [[FI]]
   Data (552/2019) _(the statutory basis for [[FI-FINDATA]]; **not** applied to
   clinical trials)_
 - [[FI-TULOTIETOJARJESTELMALAKI]] — Act on the Incomes Information System (53/2018) _(in force 16 January 2018; added 2026-12-21)_
-- [[FI-OPINTO-JA-TUTKINTOREKISTERILAKI]] — Act on the National Registers of Studies and Degrees (884/2017) _(in force 1 January 2018; added 2026-12-21)_
+- [[FI-OPINTO-JA-TUTKINTOREKISTERILAKI]] — Act on the National Registers of Studies, Education Offerings and Degrees (884/2017) _(in force 1 January 2018; added 2026-12-21)_
 - [[FI-RAKENNETUN-YMPARISTON-TIETOJARJESTELMALAKI]] — Act on the Built Environment Information System (431/2023) _(in force 1 January 2024; added 2026-12-21)_
 - [[FI-AVARUUSLAKI]] — Act on Space Activities (63/2018), with the public register of space objects _(in force 23 January 2018; added 2026-12-21)_
-- [[FI-LIIKENTEEN-PALVELUT-LAKI]] — Act on Transport Services (320/2017), open interfaces for mobility data _(in force from 1 October 2017; added 2026-12-21)_
+- [[FI-LIIKENTEEN-PALVELUT-LAKI]] — Act on Transport Services (320/2017), open traffic data and the transport register _(in force from 1 October 2017; added 2026-12-21)_
+- [[FI-LIIKENNEJARJESTELMAN-TIETOPALVELULAKI]] — Act on the Digital Information Services of the Transport System (992/2025), the national access point for mobility data _(in force 1 January 2026; added 2026-12-22)_
 - [[FI-KEMIKAALILAKI]] — Chemicals Act (599/2013) _(in force 1 September 2013; added 2026-12-21)_
 - [[FI-ELINTARVIKELAKI]] — Food Act (297/2021), with the joint food control register _(in force 21 April 2021; added 2026-12-21)_
 - [[FI-POSTILAKI]] — Postal Act (415/2011), with the postal address register _(in force 1 June 2011; added 2026-12-21)_
 - [[FI-ASIAKASTIETOLAKI]] — Client Data Act (703/2023) for healthcare and social welfare, with the national Kanta information system services _(in force 1 January 2024; added 2026-12-21)_
-- [[FI-TIEDONHALLINTALAKI]] — Information Management Act (906/2019): authorities' information management, APIs between authorities _(in force 1 January 2020; added 2026-12-21)_
+- [[FI-TIEDONHALLINTALAKI]] — Information Management Act (906/2019): authorities' information management, APIs between authorities, NIS 2 for public administration _(in force 1 January 2020; added 2026-12-21)_
