@@ -20,7 +20,7 @@ status: active
 confidence: medium
 coverage: low
 verification: primary-source
-start_date: 1999-04-13
+start_date: null
 end_date: null
 last_verified: "2026-12-01"
 previous_version: null
@@ -39,7 +39,7 @@ relationships:
     source: fact
     evidence: "Scope anchor under metadata/relationship-types.md §2.3. The National Institute of Statistics' compilation 'Lois et décrets relatifs à l'Institut National de la Statistique' (ins.tn, read directly 2026-12-01) reproduces 'Loi n° 99-32 du 13 avril 1999, relative au système national de la statistique', adopted by the Chamber of Deputies on 23 March 1999; Article 29: 'La présente loi sera publiée au Journal Officiel de la République Tunisienne et exécutée comme loi de l'Etat. Tunis le 13 avril 1999.' No date of entry into force is stated; start_date is the date of the law."
     confidence: high
-    valid_from: 1999-04-13
+    valid_from: null
     valid_until: null
 
 sources:
@@ -52,9 +52,12 @@ sources:
 
 # Law No. 99-32 of 13 April 1999 on the National Statistical System
 
+> **Start date emptied 2026-12-23.** `start_date` held 13 April 1999, the date of the law; no source read gives the day the law took effect. An unknown entry
+> into force is left empty (`metadata/metadata-schema.md`, `start_date`; roadmap #775).
+
 > **Created 2026-12-01** (deepening the bodies added on 2026-11-30). Read directly in French in the compilation the National Institute of Statistics publishes; the Arabic text in the
 > Journal Officiel was not read, and translations are the Atlas's own. The Law names no date of entry into force, so
-> `start_date` is the date of the Law.
+> `start_date` held the date of the Law.
 
 ## What the text says
 

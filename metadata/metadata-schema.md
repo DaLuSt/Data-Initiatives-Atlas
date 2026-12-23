@@ -129,6 +129,17 @@ sources:               # required for any entity making factual claims
   application), the date of application is given in prose, not in
   `start_date`. Decided by the repository owner on 2026-11-28 (roadmap #775),
   after a pass that found many entities carrying the signing date.
+  **When no source read gives that date, leave it `null`** and give the
+  date of the law (signature, adoption, promulgation or publication) in the
+  text, with what is missing. Never put the date of the law in the field
+  instead: it would read as the day the law took effect. Two ways to settle
+  an empty date are a source that states the date, and the country's own
+  general rule on when published laws take effect, read in its own text. An
+  instrument that is `adopted` and not yet in force has `null` too, unless
+  its entry into force is already fixed for a later day; then that day is
+  used. Decided by the repository owner on 2026-12-23, replacing the earlier
+  practice in `discovery/unresolved.md` row #291 of using the date of the
+  law.
   The same holds for Commission decisions, adequacy decisions included (the
   owner's decision of 2026-11-29): the date of entry into force, which CELLAR
   records as `cdm:resource_legal_date_entry-into-force`, not the date of the

@@ -21,7 +21,7 @@ status: adopted
 confidence: medium
 coverage: medium
 verification: primary-source
-start_date: 2010-02-16
+start_date: null
 end_date: null
 last_verified: "2026-12-04"
 previous_version: null
@@ -143,7 +143,10 @@ sources:
 
 # ECOWAS Supplementary Act A/SA.1/01/10 on Personal Data Protection (2010)
 
-> **Created 2026-10-23** (roadmap #549, Western Africa's regional bodies). The Act's text, as a copy on Statewatch's site (the official ECOWAS PDF was not found; the scan's text layer is noisy, so the quoted articles were checked by eye), and ECOWAS's own release on the revision, read directly. `status: adopted` because entry into force needs publication in the Community's Official Journal and each Member State's gazette (Article 48), which was not read. `start_date` is the date of signature.
+> **Start date emptied 2026-12-23.** `start_date` held 16 February 2010, the date of signature; it is adopted but not shown to be in force. An unknown entry
+> into force is left empty (`metadata/metadata-schema.md`, `start_date`; roadmap #775).
+
+> **Created 2026-10-23** (roadmap #549, Western Africa's regional bodies). The Act's text, as a copy on Statewatch's site (the official ECOWAS PDF was not found; the scan's text layer is noisy, so the quoted articles were checked by eye), and ECOWAS's own release on the revision, read directly. `status: adopted` because entry into force needs publication in the Community's Official Journal and each Member State's gazette (Article 48), which was not read. `start_date` held the date of signature.
 
 ## What it says
 

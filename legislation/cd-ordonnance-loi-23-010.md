@@ -21,7 +21,7 @@ status: active
 confidence: medium
 coverage: low
 verification: primary-source
-start_date: 2023-03-13
+start_date: null
 end_date: null
 last_verified: "2026-12-01"
 previous_version: null
@@ -52,6 +52,9 @@ sources:
 
 # Ordonnance-loi n° 23/010 du 13 mars 2023 portant code du numérique (DR Congo)
 
+> **Start date emptied 2026-12-23.** `start_date` held 13 March 2023, the date of the law; no source read gives the day the law took effect. An unknown entry
+> into force is left empty (`metadata/metadata-schema.md`, `start_date`; roadmap #775).
+
 > **Created 2026-12-01** (roadmap #483, first sourced entities for the Democratic Republic of the Congo). Read directly
 > in French on the Journal officiel de la RDC; only Articles 1 to 50, the text the record carries, were read.
 > Translations are the Atlas's own.
@@ -74,7 +77,7 @@ sources:
 - **National Digital Council (Articles 11 and 12):** a consultative body under the President of the Republic, bringing
   together government, the private sector, Parliament, academia, the courts and civil society.
 - **Date:** signed 13 March 2023 and published on 10 April 2023; the commencement provisions were not in the text read,
-  so `start_date` is the date of the Ordinance-Law (roadmap #775; discovery/unresolved.md row #291).
+  so `start_date` held the date of the Ordinance-Law (roadmap #775; discovery/unresolved.md row #291).
 
 ## Which body (roadmap #770)
 

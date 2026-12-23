@@ -18,7 +18,7 @@ status: adopted
 confidence: medium
 coverage: low
 verification: primary-source
-start_date: 2009-06-16
+start_date: null
 end_date: null
 last_verified: "2026-10-23"
 previous_version: null
@@ -56,6 +56,9 @@ sources:
 ---
 
 # SCO Agreement on Cooperation in the Field of Ensuring International Information Security (2009)
+
+> **Start date emptied 2026-12-23.** `start_date` held 16 June 2009, the date of signature; it is adopted but not shown to be in force. An unknown entry
+> into force is left empty (`metadata/metadata-schema.md`, `start_date`; roadmap #775).
 
 > **Created 2026-10-23** (roadmap #554). Known **only** from one SCO news item. **The agreement's text, parties and entry into force were not read** (an OSCE-hosted copy that a search points to did not load); `status: adopted` means signed. A news site (Kazakhstan Today, via search) reports that Kazakhstan's parliament ratified it; that is secondary and not recorded, and no country edges are drawn.
 

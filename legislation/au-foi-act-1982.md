@@ -15,7 +15,7 @@ status: active
 confidence: high
 coverage: medium
 verification: primary-source
-start_date: 1982-03-09
+start_date: 1982-12-01
 end_date: null
 last_verified: "2026-12-10"
 previous_version: null
@@ -49,7 +49,7 @@ sources:
 Read on 2026-12-10 in the compilation of **29 September 2026** served by the Federal Register of Legislation (title C2004A02562;
 title data from its public API, `api.prod.legislation.gov.au`).
 
-- **Dates:** made 9 March 1982 (`start_date`, the date of the law); section 2, "The several Parts of this Act shall come into operation on such respective dates as are fixed by Proclamation" (those dates were not read).
+- **Dates:** made 9 March 1982; section 2, "The several Parts of this Act shall come into operation on such respective dates as are fixed by Proclamation". Endnote 3 of the compilation (read 2026-12-23) gives the commencement as **1 December 1982** (Gazette 1982, No. G48), the `start_date`.
 - **Section 3(1):** "The objects of this Act are to give the Australian community access to information held by the Government of the Commonwealth, by: (a) requiring agencies to publish the information; and (b) providing for a right of access to documents."
 - **Section 3(2):** Parliament intends to promote "Australia's representative democracy", including by "increasing public participation in Government processes" and "increasing scrutiny, discussion, comment and review of the Government's activities".
 - Its oversight sits with the Information Commissioner; see [[AU-AIC-ACT-2010]], which `references` this Act.

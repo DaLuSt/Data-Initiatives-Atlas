@@ -59,8 +59,9 @@ sources:
 Read on 2026-12-10 in the United States Code, 2023 edition, published by the Government Publishing Office on
 govinfo.gov (5 U.S.C. 552a, with its statutory and editorial notes). Amendments after that edition were not read.
 
-- **Enactment:** added by Pub. L. 93–579, §3, of **31 December 1974** (`start_date`, the date of the law), 88 Stat.
-  1897; amended many times since, including by the Computer Matching and Privacy Protection Act provisions.
+- **Enactment:** added by Pub. L. 93–579, §3, of **31 December 1974**, 88 Stat.
+  1897. Its §8, quoted in the notes, made the Act effective on enactment, except the section that adds § 552a, which became
+  effective 270 days later; `start_date` is that first stage, 31 December 1974 (checked 2026-12-23). The section was amended many times since, including by the Computer Matching and Privacy Protection Act provisions.
 - **Congressional findings (Pub. L. 93–579, §2, in the notes):** "the privacy of an individual is directly affected by
   the collection, maintenance, use, and dissemination of personal information by Federal agencies", and "the increasing
   use of computers and sophisticated information technology ... has greatly magnified the harm to individual privacy".

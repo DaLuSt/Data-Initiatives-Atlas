@@ -19,7 +19,7 @@ status: active
 confidence: high
 coverage: medium
 verification: primary-source
-start_date: 1999-04-14
+start_date: null
 end_date: null
 last_verified: "2026-12-10"
 previous_version: null
@@ -50,12 +50,15 @@ sources:
 
 # Statistics Act 6 of 1999 (South Africa)
 
+> **Start date emptied 2026-12-23.** `start_date` held 14 April 1999, the date of the law; no source read gives the day the law took effect. An unknown entry
+> into force is left empty (`metadata/metadata-schema.md`, `start_date`; roadmap #775).
+
 ## Description
 
 Read in the Act **as first published** (Government Gazette No. 19957, 21 April 1999; gov.za PDF, read 2026-12-10;
 English and Afrikaans). Later amendments are not in it.
 
-- **Assent:** 14 April 1999 (`start_date`, the date of the law).
+- **Assent:** 14 April 1999 (the date of the law).
 - **Long title:** "To provide for a Statistician-General as head of Statistics South Africa, who is responsible for the
   collection, production and dissemination of official and other statistics, including the conducting of a census of
   the population, and for co-ordination among producers of statistics; to establish a Statistics Council and provide

@@ -28,7 +28,7 @@ confidence: high
 coverage: medium
 verification: primary-source
 
-start_date: 2024-12-20
+start_date: null
 end_date: null
 last_verified: "2026-12-09"
 previous_version: null
@@ -92,6 +92,9 @@ sources:
 ---
 
 # E-ID-Gesetz (BGEID)
+
+> **Start date emptied 2026-12-23.** `start_date` held 20 December 2024, the date of adoption; it is adopted but not shown to be in force. An unknown entry
+> into force is left empty (`metadata/metadata-schema.md`, `start_date`; roadmap #775).
 
 > **Created 2026-10-01**, closing a gap `countries/ch/index.md` itself
 > flagged: "The Swiss e-ID, legislated for and not yet an Atlas entity."
@@ -173,9 +176,9 @@ the first attempt's history, so the earlier law is not modelled.
 
 ## Adopted, not in force
 
-`status: adopted` and `start_date: 2024-12-20` follow the precedent of
-[[INTL-CONVENTION-108-PLUS]]: the date is the adoption date, not entry into
-force, which Art. 36 leaves to the Federal Council. **No `applies-in`
+`status: adopted` follows the precedent of [[INTL-CONVENTION-108-PLUS]]. The Act
+was adopted on 20 December 2024; Art. 36 leaves its entry into force to the
+Federal Council, so `start_date` is empty. **No `applies-in`
 edge to [[CH]] is asserted**, because applicability starts only when the Act
 enters into force. The Swiss link is carried by `country: CH` and a
 `related_entities` association only; the entity is connected into the graph

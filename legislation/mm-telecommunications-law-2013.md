@@ -20,7 +20,7 @@ status: active
 confidence: medium
 coverage: low
 verification: primary-source
-start_date: 2013-10-08
+start_date: null
 end_date: null
 last_verified: "2026-11-30"
 previous_version: null
@@ -51,6 +51,9 @@ sources:
 
 # Telecommunications Law, 2013 (Myanmar)
 
+> **Start date emptied 2026-12-23.** `start_date` held 8 October 2013, the date of the law; no source read gives the day the law took effect. An unknown entry
+> into force is left empty (`metadata/metadata-schema.md`, `start_date`; roadmap #775).
+
 > **Created 2026-11-29** (roadmap #451 country groups, Myanmar). Read directly in Burmese as the PDF the Posts and
 > Telecommunications Department publishes; only the passages cited were read. The translations below are the Atlas's
 > own and are kept literal.
@@ -70,7 +73,7 @@ sources:
 - **Rules (section 88):** the Ministry may issue rules, regulations and by-laws with the Union Government's approval,
   and notifications, orders, directives and procedures; the Department may issue orders and directives.
 - **Repeals (section 89):** "The Myanmar Telegraph Act 1885" and "The Myanmar Wireless Telegraphy Act 1934".
-- **Entry into force:** the Law, read to its end on 2026-11-30, has no commencement section, so `start_date` is the
+- **Entry into force:** the Law, read to its end on 2026-11-30, has no commencement section, so `start_date` held the
   date of the Law, 8 October 2013 (roadmap #775; discovery/unresolved.md row #291).
 
 ## Which body (roadmap #770)

@@ -19,7 +19,7 @@ status: active
 confidence: medium
 coverage: low
 verification: primary-source
-start_date: 2023-04-27
+start_date: null
 end_date: null
 last_verified: "2026-11-30"
 previous_version: null
@@ -52,6 +52,9 @@ sources:
 
 # Digital Signature Law (Law No. 7 of 2023), Syria
 
+> **Start date emptied 2026-12-23.** `start_date` held 27 April 2023, the date of the law; no source read gives the day the law took effect. An unknown entry
+> into force is left empty (`metadata/metadata-schema.md`, `start_date`; roadmap #775).
+
 > **Created 2026-11-30** (roadmap #482, Syria). Read directly in Arabic as the text the Ministry of Communications and
 > Information Technology publishes on moct.gov.sy; only the articles cited were read. Translations are the Atlas's own.
 
@@ -64,7 +67,7 @@ sources:
 - **Repeal (Article 42):** Law No. 4 of 2009 (on electronic signature and network services) is repealed, with any text
   that conflicts with this Law.
 - **Entry into force (Article 43):** "This Law shall be published in the Official Gazette", with no date of entry into
-  force, so `start_date` is the date of the Law (roadmap #775; discovery/unresolved.md row #291).
+  force, so `start_date` held the date of the Law (roadmap #775; discovery/unresolved.md row #291).
 
 ## Which body (roadmap #770)
 

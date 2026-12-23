@@ -18,7 +18,7 @@ status: active
 confidence: medium
 coverage: low
 verification: primary-source
-start_date: 1981-03-11
+start_date: null
 end_date: null
 last_verified: "2026-12-01"
 previous_version: null
@@ -53,6 +53,9 @@ sources:
 
 # Protection of Privacy Law, 5741-1981 (Israel)
 
+> **Start date emptied 2026-12-23.** `start_date` held 11 March 1981, the date of publication; no source read gives the day the law took effect. An unknown entry
+> into force is left empty (`metadata/metadata-schema.md`, `start_date`; roadmap #775).
+
 > **Created 2026-12-01** (roadmap #483, first sourced entities for Israel). From the Knesset's own parliamentary
 > database, read directly through its public OData service. The Knesset's web pages sit behind a bot check and gov.il,
 > including the Privacy Protection Authority's pages, answered with a Cloudflare block, so the text of the Law was not
@@ -64,7 +67,7 @@ sources:
 - **Publication:** 11 March 1981; the latest publication of an amendment is dated 14 August 2024.
 - **Status:** "תקף" (in force).
 - **History:** the record binds one original law and thirteen amending laws to it.
-- **Date:** the record gives no separate validity start date, so `start_date` is the publication date (roadmap #775;
+- **Date:** the record gives no separate validity start date, so `start_date` held the publication date (roadmap #775;
   discovery/unresolved.md row #291).
 
 ## Which body (roadmap #770)

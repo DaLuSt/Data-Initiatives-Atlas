@@ -17,7 +17,7 @@ status: active
 confidence: high
 coverage: medium
 verification: primary-source
-start_date: 2012-01-11
+start_date: null
 end_date: null
 last_verified: "2026-12-10"
 previous_version: null
@@ -47,12 +47,15 @@ sources:
 
 # Ley de Firma Electrónica Avanzada
 
+> **Start date emptied 2026-12-23.** `start_date` held 11 January 2012, the date of publication; no source read gives the day the law took effect. An unknown entry
+> into force is left empty (`metadata/metadata-schema.md`, `start_date`; roadmap #775).
+
 ## Description
 
 Read on 2026-12-10 in the consolidated text ("texto vigente") published by Mexico's Chamber of Deputies. Spanish is the
 authoritative language; quotations are the original Spanish.
 
-- **Dates:** published in the DOF on **11 January 2012** (`start_date`, the date of the law); its first transitory
+- **Dates:** published in the DOF on **11 January 2012** (the date of the law); its first transitory
   article: "La presente Ley entrará en vigor a los ciento veinte días hábiles siguientes al de su publicación" (the
   resulting date was not computed). Last reform: DOF 14 November 2025.
 - **Article 1:** it regulates "I. El uso de la firma electrónica avanzada en los actos previstos en esta Ley y la

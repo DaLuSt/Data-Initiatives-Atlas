@@ -51,9 +51,9 @@ sources:
 Read on 2026-12-10 in the United States Code, 2023 edition, published by the Government Publishing Office on
 govinfo.gov (44 U.S.C. 3501, with its statutory and editorial notes). Amendments after that edition were not read.
 
-- **Enactment:** Pub. L. 104–13 of **22 May 1995** (`start_date`, the date of the law); its §4 effective-date
-  provision is quoted in the notes ("this Act [enacting this chapter ...] and the amendments made by this Act shall"
-  take effect as it sets out). The notes say the chapter "is popularly known as the 'Paperwork Reduction Act'".
+- **Enactment:** Pub. L. 104–13 of **22 May 1995**. Its §4, quoted in the notes, has the Act take effect on
+  **1 October 1995**, except the section on appropriations, which took effect on the date of enactment. `start_date` is that
+  first stage, 22 May 1995 (checked 2026-12-23). The notes say the chapter "is popularly known as the 'Paperwork Reduction Act'".
 - **Section 3501, purposes (extract):** "(1) minimize the paperwork burden ... resulting from the collection of
   information by or for the Federal Government; (2) ensure the greatest possible public benefit from and maximize the
   utility of information created, collected, maintained, used, shared and disseminated by or for the Federal
