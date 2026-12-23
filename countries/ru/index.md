@@ -19,6 +19,7 @@ _None yet._
 ## Legislation
 
 - [[RU-FZ-152-2006]] — Federal Law No. 152-FZ on Personal Data, Russian Federation
+- [[RU-FZ-8-2009]] — Federal Law No. 8-FZ on Ensuring Access to Information on the Activities of State Bodies and Local Government Bodies, Russia
 
 ## Frameworks and standards
 

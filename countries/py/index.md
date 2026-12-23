@@ -14,3 +14,4 @@ Anchor entity: [[PY]]
 ## Legislation
 
 - [[PY-LEY-7593-2025]] — Law No. 7593/2025 on the Protection of Personal Data, Paraguay
+- [[PY-LEY-5282-2014]] — Law No. 5282 on Free Citizen Access to Public Information and Government Transparency, Paraguay
