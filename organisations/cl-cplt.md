@@ -7,13 +7,13 @@ alternative_names:
   - "Transparency Council, Chile"
   - "CPLT"
 description: >
-  Chile's Consejo para la Transparencia, an autonomous public corporation created by the access-to-information law of 2008. It promotes transparency, checks compliance and decides on complaints. Only the law was read.
+  Chile's Consejo para la Transparencia, an autonomous public corporation created by the access-to-information law of 2008. It promotes transparency, checks compliance and decides on complaints.
 
 level: national
 country: CL
 region: null
 
-status: unknown
+status: active
 organisation_role: regulatory
 confidence: high
 coverage: low
@@ -47,6 +47,10 @@ sources:
     url: "https://faolex.fao.org/docs/pdf/chi202923.pdf"
     publisher: "FAOLEX, Food and Agriculture Organization of the United Nations"
     accessed: "2026-12-23"
+  - title: "Consejo para la Transparencia, home page"
+    url: "https://www.consejotransparencia.cl/"
+    publisher: "Consejo para la Transparencia, Chile"
+    accessed: "2026-12-23"
 ---
 
 # Transparency Council, Chile
@@ -57,5 +61,4 @@ sources:
 
 - **Purpose (Article 32):** to promote transparency in public service and check compliance with the rules on transparency and publication.
 - **Complaints (Article 24):** from people whose request was refused or not answered in time.
-
-Whether it is working today was not read, so its status is `unknown`.
+- **At work today:** its site reports the results of its 2026 checks on how municipalities publish information (home page read 2026-12-23).

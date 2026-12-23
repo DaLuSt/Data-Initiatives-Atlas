@@ -7,13 +7,13 @@ alternative_names:
   - "National Information Commission, Nepal"
   - "NIC"
 description: >
-  Nepal's National Information Commission, constituted under section 11 of the Right to Information Act of 2007, with a Chief Information Commissioner and Information Commissioners. Only the act was read.
+  Nepal's National Information Commission, constituted under section 11 of the Right to Information Act of 2007, with a Chief Information Commissioner and Information Commissioners.
 
 level: national
 country: NP
 region: null
 
-status: unknown
+status: active
 organisation_role: regulatory
 confidence: high
 coverage: low
@@ -47,6 +47,10 @@ sources:
     url: "https://giwmscdnone.gov.np/media/pdf_upload/rti-act-2007_r5yzccq.pdf"
     publisher: "Government of Nepal"
     accessed: "2026-12-23"
+  - title: "National Information Commission, home page (in Nepali)"
+    url: "https://nic.gov.np/"
+    publisher: "National Information Commission, Nepal"
+    accessed: "2026-12-23"
 ---
 
 # National Information Commission, Nepal
@@ -56,5 +60,4 @@ sources:
 ## What the source says
 
 - **Members:** a Chief Information Commissioner and Information Commissioners.
-
-Whether it is working today was not read, so its status is `unknown`.
+- **At work today:** its site carries notices up to 12 Asoj 2083 in the Nepali calendar, late September 2026 (home page read 2026-12-23).
