@@ -19,6 +19,7 @@ Anchor entity: [[AL]]
 
 - [[AL-LAW-17-2018]]
 - [[AL-LIGJ-124-2024]] — Law No. 124/2024 on the Protection of Personal Data, Albania
+- [[AL-LIGJ-119-2014]] — Law No. 119/2014 on the Right to Information, Albania
 
 ## Frameworks and standards
 

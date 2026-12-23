@@ -10,8 +10,10 @@ Anchor entity: [[CL]]
 ## Organisations
 
 - [[CL-AGENCIA-PDP]]
+- [[CL-CPLT]] — Transparency Council, Chile
 
 ## Legislation
 
 - [[CL-LEY-21719]]
 - [[CL-LEY-21855]]
+- [[CL-LEY-20285]] — Law No. 20.285 on Access to Public Information, Chile
