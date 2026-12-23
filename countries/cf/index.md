@@ -13,10 +13,12 @@ Anchor entity: [[CF]]
 ## Organisations
 
 - [[CF-ARCEP]]
+- [[CF-ICASEES]] — Central African Institute of Statistics and Economic and Social Studies
 
 ## Legislation
 
 - [[CF-LOI-24-001]] — Law No. 24.001 on the Protection of Personal Data, Central African Republic
+- [[CF-LOI-01-008]] — Law No. 01.008 Regulating Statistical Activities, Central African Republic
 
 ## Frameworks and standards
 

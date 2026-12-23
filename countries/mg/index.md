@@ -10,8 +10,10 @@ Anchor entity: [[MG]]
 ## Organisations
 
 - [[MG-ARTEC]]
+- [[MG-INSTAT]] — National Institute of Statistics, Madagascar
 
 ## Legislation
 
 - [[MG-LAW-2005-023]]
 - [[MG-LOI-2014-038]] — Law No. 2014-038 on the Protection of Personal Data, Madagascar
+- [[MG-LOI-2018-004]] — Law No. 2018-004 on the Organisation and Regulation of Statistical Activities, Madagascar

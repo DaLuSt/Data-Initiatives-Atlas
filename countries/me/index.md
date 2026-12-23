@@ -12,10 +12,12 @@ Anchor entity: [[ME]]
 ## Organisations
 
 - [[ME-AZLP]]
+- [[ME-MONSTAT]] — Statistical Office of Montenegro (MONSTAT)
 
 ## Legislation
 
 - [[ME-ZZPL-2026]]
+- [[ME-LAW-OFFICIAL-STATISTICS-2012]] — Law on Official Statistics and Official Statistical System, 2012 (Montenegro)
 
 ## Frameworks and standards
 

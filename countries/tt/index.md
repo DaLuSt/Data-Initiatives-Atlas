@@ -10,8 +10,10 @@ Anchor entity: [[TT]]
 ## Organisations
 
 - [[TT-INFORMATION-COMMISSIONER]]
+- [[TT-CSO]] — Central Statistical Office, Trinidad and Tobago
 
 ## Legislation
 
 - [[TT-DPA-2011]]
 - [[TT-FOIA-1999]] — Freedom of Information Act, 1999 (Trinidad and Tobago)
+- [[TT-STATISTICS-ACT-1952]] — Statistics Act, 1952 (Trinidad and Tobago)

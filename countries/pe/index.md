@@ -11,6 +11,7 @@ Anchor entity: [[PE]]
 
 - [[PE-ANPD]]
 - [[PE-SGD]]
+- [[PE-INEI]] — National Institute of Statistics and Informatics, Peru
 
 ## Legislation
 
@@ -18,3 +19,4 @@ Anchor entity: [[PE]]
 - [[PE-DS-016-2024-JUS]]
 - [[PE-DL-1412]]
 - [[PE-LEY-27806]] — Law No. 27806 on Transparency and Access to Public Information, Peru
+- [[PE-DL-604-1990]] — Legislative Decree No. 604 on the National Institute of Statistics and Informatics, Peru

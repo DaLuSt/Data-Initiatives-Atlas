@@ -11,8 +11,10 @@ Anchor entity: [[MR]]
 
 - [[MR-ARE]]
 - [[MR-APD]] — Personal Data Protection Authority, Mauritania
+- [[MR-ANSADE]] — National Agency for Statistics and Demographic and Economic Analysis, Mauritania
 
 ## Legislation
 
 - [[MR-LOI-2013-025]]
 - [[MR-LOI-2017-020]] — Law No. 2017-020 on the Protection of Personal Data, Mauritania
+- [[MR-LOI-2005-017]] — Law No. 2005-017 on Public Statistics, Mauritania

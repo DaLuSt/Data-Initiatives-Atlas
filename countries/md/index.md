@@ -13,11 +13,13 @@ Anchor entity: [[MD]]
 
 - [[MD-NCPDP]]
 - [[MD-AVOCATUL-POPORULUI]] — People's Advocate (Ombudsman), Moldova
+- [[MD-BNS]] — National Bureau of Statistics of the Republic of Moldova
 
 ## Legislation
 
 - [[MD-LAW-195-2024]]
 - [[MD-LEGE-148-2023]] — Law No. 148/2023 on Access to Information of Public Interest, Moldova
+- [[MD-LEGE-93-2017]] — Law No. 93/2017 on Official Statistics, Moldova
 
 ## Frameworks and standards
 

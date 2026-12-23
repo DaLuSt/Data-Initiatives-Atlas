@@ -10,12 +10,14 @@ Anchor entity: [[PA]]
 ## Organisations
 
 - [[PA-ANTAI]]
+- [[PA-INEC]] — National Institute of Statistics and Census, Panama
 
 ## Legislation
 
 - [[PA-LEY-81-2019]]
 - [[PA-DE-285-2021]]
 - [[PA-LEY-6-2002]] — Law No. 6 of 2002 on Transparency in Public Administration, Panama
+- [[PA-LEY-10-2009]] — Law No. 10 of 2009 on the National Statistical System, Panama
 
 ## Policies
 

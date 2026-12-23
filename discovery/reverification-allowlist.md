@@ -7,11 +7,11 @@ Generated: 2026-12-23
 
 ## Why this exists
 
-**0 of the Atlas's 1931 entities have never had a cited source read.** Their `sources:` URLs were confirmed to exist by a search index and nothing more, which is what `verification: search-only` records.
+**0 of the Atlas's 1997 entities have never had a cited source read.** Their `sources:` URLs were confirmed to exist by a search index and nothing more, which is what `verification: search-only` records.
 
 Closing that debt — the re-verification pass — needs outbound HTTPS to the hosts those URLs point at. In an environment with a restricted egress policy, this is the allowlist to request. A denial shows up as `403 to CONNECT` from the proxy, which is an environment-level network policy and cannot be changed from inside a session. See `discovery/unresolved.md` for the standing record of the sourcing debt.
 
-The Atlas currently cites **5220 source URLs** across **1238 hosts**, collapsing to **873 registrable domains**.
+The Atlas currently cites **5323 source URLs** across **1257 hosts**, collapsing to **879 registrable domains**.
 
 ## Highest value first
 
@@ -29,18 +29,18 @@ A domain here is an **allowlist pattern**, not a URL. Most of them also happen t
 | `gov.pl` | 93 | 32 | `api.dane.gov.pl` | ✅ opens |  |
 | `gouv.fr` | 71 | 27 | `aide.monespacenis2.cyber.gouv.fr` | ✅ opens |  |
 | `overheid.nl` | 67 | 49 | `data.overheid.nl` | ✅ opens |  |
+| `afristat.org` | 62 | 37 | `www.afristat.org` |  |  |
 | `bund.de` | 55 | 27 | `bmds.bund.de` | ✅ opens | ✅ 2026-08-21 |
 | `boe.es` | 55 | 43 | `www.boe.es` | ✅ opens |  |
 | `admin.ch` | 51 | 16 | `fedlex.data.admin.ch` |  |  |
 | `digitaleoverheid.nl` | 48 | 33 | `www.digitaleoverheid.nl` | ✅ opens |  |
-| `fao.org` | 44 | 44 | `faolex.fao.org` |  |  |
+| `fao.org` | 47 | 47 | `faolex.fao.org` |  |  |
 | `gob.es` | 42 | 22 | `administracion.gob.es` | ⚠ namespace only — no site at the apex |  |
 | `government.nl` | 42 | 42 | `www.government.nl` | ✅ opens |  |
 | `cencenelec.eu` | 39 | 14 | `standards.cencenelec.eu` | ✅ opens |  |
 | `gv.at` | 35 | 12 | `data.bka.gv.at` |  |  |
 | `re.kr` | 33 | 20 | `elaw.klri.re.kr` |  |  |
 | `irishstatutebook.ie` | 33 | 17 | `www.irishstatutebook.ie` |  |  |
-| `public.lu` | 33 | 15 | `cnpd.public.lu` | ✅ opens |  |
 
 **`Opened` and `Content confirmed` are different claims.** The first says the citation points somewhere real. The second says the pages were read and the information on them confirmed correct, which is the only thing that licenses `verification: primary-source`. See `docs/re-verification.md` §"A link check is not a content check".
 
@@ -59,7 +59,7 @@ Two things about that list are worth stating precisely:
 - **`legifrance.gouv.fr`, not `gouv.fr`.** The confirmation names one host under the French government namespace. This table collapses all of `gouv.fr` into one row — `cyber.gouv.fr`, `numerique.gouv.fr`, `data.gouv.fr` and the rest — so that row is **not** marked confirmed, and it should not be.
 - **The Legifrance confirmation moved no entity.** Five entities cite it and every one of them also cites something unconfirmed, so none qualified. That is the partial-coverage rule doing its job rather than a defect: a confirmation is not required to yield anything.
 
-**Also checked, outside the table above:** `belgium.be`, `bundestag.de`, `gov.cz`, `gov.pt`, `iso.org`, `rijksoverheid.nl`, `unece.org` — the other government namespaces among the Atlas's citations. All serve a site at the apex, which settles the question `gob.es` raised: it is the **sole exception**, not the first of several.
+**Also checked, outside the table above:** `belgium.be`, `bundestag.de`, `gov.cz`, `gov.pt`, `iso.org`, `public.lu`, `rijksoverheid.nl`, `unece.org` — the other government namespaces among the Atlas's citations. All serve a site at the apex, which settles the question `gob.es` raised: it is the **sole exception**, not the first of several.
 
 ## Institutional domains
 
@@ -156,6 +156,7 @@ gov.lk
 gov.lr
 gov.lv
 gov.ma
+gov.md
 gov.mg
 gov.mm
 gov.mn
@@ -172,6 +173,7 @@ gov.pl
 gov.pt
 gov.py
 gov.qa
+gov.rs
 gov.rw
 gov.sa
 gov.sb
@@ -266,6 +268,7 @@ aepd.es
 afapdp.org
 afdsd.fr
 afnor.org
+afristat.org
 aftermarket-trends.de
 ager.st
 agoria.be
@@ -694,6 +697,7 @@ mobilithek.info
 mobility-data-space.de
 mobility-dataspace.eu
 moirouxavocats.com
+monstat.org
 myilr.lu
 mynewsdesk.com
 naegele.law
@@ -754,6 +758,7 @@ opennederland.nl
 or.ke
 or.th
 ordnancesurvey.co.uk
+org.bw
 org.ls
 org.mt
 org.mx
@@ -893,6 +898,7 @@ ttparliament.org
 tweedekamer.nl
 twobirds.com
 u.ae
+ubos.org
 uef.fi
 ufmsecretariat.org
 ugr.es

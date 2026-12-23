@@ -10,7 +10,9 @@ Anchor entity: [[GW]]
 ## Organisations
 
 - [[GW-ARN-TIC]]
+- [[GW-INE]] — National Institute of Statistics, Guinea-Bissau
 
 ## Legislation
 
 - [[GW-LEI-5-2010]]
+- [[GW-LEI-6-2007]] — Law No. 6/2007, Basic Law of the National Statistical System, Guinea-Bissau

@@ -10,7 +10,9 @@ Anchor entity: [[MY]]
 ## Organisations
 
 - [[MY-JPDP]]
+- [[MY-DOSM]] — Department of Statistics Malaysia
 
 ## Legislation
 
 - [[MY-PDPA-2010]]
+- [[MY-STATISTICS-ACT-1965]] — Statistics Act 1965 (Malaysia)

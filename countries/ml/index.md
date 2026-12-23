@@ -11,8 +11,10 @@ Anchor entity: [[ML]]
 
 - [[ML-AMRTP]]
 - [[ML-APDP]] — Personal Data Protection Authority, Mali
+- [[ML-INSTAT]] — National Institute of Statistics, Mali
 
 ## Legislation
 
 - [[ML-ORD-2011-024]]
 - [[ML-LOI-2013-015]] — Law No. 2013-015 on the Protection of Personal Data, Mali
+- [[ML-LOI-2016-005]] — Law No. 2016-005 Governing Public Statistics, Mali

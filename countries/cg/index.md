@@ -10,8 +10,10 @@ Anchor entity: [[CG]]
 ## Organisations
 
 - [[CG-CNPD]] — National Commission for the Protection of Personal Data, Congo
+- [[CG-INS]] — National Institute of Statistics, Republic of the Congo
 
 ## Legislation
 
 - [[CG-LAW-29-2019]]
 - [[CG-LOI-5-2025]] — Law No. 5-2025 creating the National Commission for the Protection of Personal Data, Congo
+- [[CG-LOI-36-2018]] — Law No. 36-2018 on Official Statistics, Congo
