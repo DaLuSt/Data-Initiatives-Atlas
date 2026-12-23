@@ -10,10 +10,12 @@ Anchor entity: [[BO]]
 ## Organisations
 
 - [[BO-AGETIC]]
+- [[BO-INE]] — National Institute of Statistics, Bolivia
 
 ## Legislation
 
 - [[BO-DS-5340]]
+- [[BO-LEY-1405-2021]] — Law No. 1405 on Official Statistics, Bolivia
 
 ## Strategies
 

@@ -66,7 +66,7 @@ FOI_NAME = _rx(
 # Not general access-to-information laws: open-data and data-sharing laws, environmental-only access.
 NOT_FOI = _rx(r"open government data", r"environment", r"availability and transparency")
 STATS_NAME = _rx(r"statisti", r"estadistic", r"estatistic", r"tilasto", r"\bistat\b", r"\bcbs\b",
-                 r"\bons\b", r"census")
+                 r"\bons\b", r"census", r"haut-commissariat au plan")
 SUPRA_EDGE = {"applies-in"}
 ENDED = {"superseded", "replaced", "archived"}
 GDPR_IDS = {"EU-GDPR"}

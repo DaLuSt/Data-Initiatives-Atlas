@@ -11,6 +11,7 @@ Anchor entity: [[MA]]
 
 - [[MA-CNDP]]
 - [[MA-CDAI]] — Commission on the Right of Access to Information, Morocco
+- [[MA-HCP]] — High Commission for Planning, Morocco
 
 ## Legislation
 

@@ -111,6 +111,12 @@ class ProfilesTest(unittest.TestCase):
     def test_foi_excludes_open_data_and_environment_only(self):
         self.assertEqual(self.xx["foi_law"], ["XX-FOI"])
 
+    def test_statistics_office_without_statistics_in_its_name(self):
+        """Morocco's statistics office is the Haut-Commissariat au Plan."""
+        import build_profiles
+        self.assertTrue(build_profiles.STATS_NAME.search("Haut-Commissariat au Plan"))
+        self.assertFalse(build_profiles.STATS_NAME.search("Commissariat général du Plan"))
+
     def test_statistics_strategy_cyber(self):
         self.assertEqual(self.xx["stats_office"], ["XX-NSO"])
         self.assertEqual(self.xx["stats_law"], ["XX-STAT"])

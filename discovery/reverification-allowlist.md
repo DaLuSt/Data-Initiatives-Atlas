@@ -7,11 +7,11 @@ Generated: 2026-12-23
 
 ## Why this exists
 
-**0 of the Atlas's 1997 entities have never had a cited source read.** Their `sources:` URLs were confirmed to exist by a search index and nothing more, which is what `verification: search-only` records.
+**0 of the Atlas's 2011 entities have never had a cited source read.** Their `sources:` URLs were confirmed to exist by a search index and nothing more, which is what `verification: search-only` records.
 
 Closing that debt — the re-verification pass — needs outbound HTTPS to the hosts those URLs point at. In an environment with a restricted egress policy, this is the allowlist to request. A denial shows up as `403 to CONNECT` from the proxy, which is an environment-level network policy and cannot be changed from inside a session. See `discovery/unresolved.md` for the standing record of the sourcing debt.
 
-The Atlas currently cites **5323 source URLs** across **1257 hosts**, collapsing to **879 registrable domains**.
+The Atlas currently cites **5343 source URLs** across **1264 hosts**, collapsing to **880 registrable domains**.
 
 ## Highest value first
 
@@ -29,12 +29,12 @@ A domain here is an **allowlist pattern**, not a URL. Most of them also happen t
 | `gov.pl` | 93 | 32 | `api.dane.gov.pl` | ✅ opens |  |
 | `gouv.fr` | 71 | 27 | `aide.monespacenis2.cyber.gouv.fr` | ✅ opens |  |
 | `overheid.nl` | 67 | 49 | `data.overheid.nl` | ✅ opens |  |
-| `afristat.org` | 62 | 37 | `www.afristat.org` |  |  |
+| `afristat.org` | 65 | 39 | `www.afristat.org` |  |  |
 | `bund.de` | 55 | 27 | `bmds.bund.de` | ✅ opens | ✅ 2026-08-21 |
 | `boe.es` | 55 | 43 | `www.boe.es` | ✅ opens |  |
 | `admin.ch` | 51 | 16 | `fedlex.data.admin.ch` |  |  |
+| `fao.org` | 49 | 49 | `faolex.fao.org` |  |  |
 | `digitaleoverheid.nl` | 48 | 33 | `www.digitaleoverheid.nl` | ✅ opens |  |
-| `fao.org` | 47 | 47 | `faolex.fao.org` |  |  |
 | `gob.es` | 42 | 22 | `administracion.gob.es` | ⚠ namespace only — no site at the apex |  |
 | `government.nl` | 42 | 42 | `www.government.nl` | ✅ opens |  |
 | `cencenelec.eu` | 39 | 14 | `standards.cencenelec.eu` | ✅ opens |  |
@@ -583,6 +583,7 @@ gub.uy
 guineaecuatorialpress.com
 gv.at
 haufe.de
+hcp.ma
 hdruk.ac.uk
 health-ri.nl
 heise.de

@@ -701,3 +701,22 @@ replacements (for example the UN M49 table for the ISO code). Others (`noraonlin
 - **Status `unknown`:** bodies known only from the law that names them. Eight were found to be working on 2026-12-23 from their own sites (Azerbaijan, Belize, Chile, Côte d'Ivoire, Kyrgyzstan, Moldova, Nepal, Pakistan). Still open: Bangladesh and Ethiopia (sites don't answer), El Salvador (403), Thailand (the page is empty without scripts), Zimbabwe (only a title), Vanuatu (its RTI Unit works, but the Commissioner's post was not confirmed), Fiji, Guyana, South Sudan and Togo (not looked up).
 
 Peru's Autoridad Nacional de Transparencia and its Tribunal have no entry yet: their own pages were not read.
+
+<a id="row-303"></a>
+## Row 303 — statistics offices and laws (world)
+
+*Area: Statistics offices and laws (world).*
+
+**Looked for on 2026-12-23 and not read:**
+
+- **The site refused the request (403, 404 on a link that should work, or "Request Rejected"):** the UN Statistics Division's index of statistics laws, Hungary (`ksh.hu`), Saudi Arabia (GASTAT), Bulgaria (the law's PDF on `nsi.bg`), Singapore, Samoa (the PDF on `palemene.ws`), and the Philippines (a bot check).
+- **The site did not answer:** Romania (`insse.ro`), Belarus (`belstat.gov.by`), Algeria, Ethiopia, Kenya, Rwanda, Mozambique, Ecuador's government site, and Paraguay (Law 6670/2020 on `bacn.gov.py`).
+- **Text found, but not usable:** Nepal (only the old act read; the Statistics Act of 2079 (2022) is in Nepali on the Law Commission's site, not read), Namibia (Act 9 of 2011: only copies on sites that are not official), Morocco (royal decree-law 370.67 of 1968: named on [[MA-HCP]]'s page, text not read).
+- **No official text found in searches:** Zimbabwe, Sierra Leone, Liberia, The Gambia, Jamaica, Guatemala, Honduras, Oman, Jordan and Palestine.
+- **Leads:** China (the law as amended on 13 September 2024, in Chinese on `stats.gov.cn`), Mongolia (law on statistics, English translation on `legalinfo.mn`), DR Congo (an ordinance-law of September 2026, seen only in the news).
+
+**In the Atlas with an open point:**
+
+- **Start date read from a date printed under the long title:** Guyana ([[GY-STATISTICS-ACT-1965]], [[GY-BOS-ACT-1991]]); the text does not label it as the commencement.
+- **Law that does not name the office:** Kazakhstan ([[KZ-BNS]]), and several African members of AFRISTAT, whose offices carry `related-to` instead of `governed-by`.
+- **Poor scans:** Nigeria ([[NG-STATISTICS-ACT-2007]]) and the Central African Republic ([[CF-LOI-01-008]]).
