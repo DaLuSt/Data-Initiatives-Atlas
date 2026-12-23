@@ -7,11 +7,11 @@ Generated: 2026-12-23
 
 ## Why this exists
 
-**0 of the Atlas's 1916 entities have never had a cited source read.** Their `sources:` URLs were confirmed to exist by a search index and nothing more, which is what `verification: search-only` records.
+**0 of the Atlas's 1926 entities have never had a cited source read.** Their `sources:` URLs were confirmed to exist by a search index and nothing more, which is what `verification: search-only` records.
 
 Closing that debt — the re-verification pass — needs outbound HTTPS to the hosts those URLs point at. In an environment with a restricted egress policy, this is the allowlist to request. A denial shows up as `403 to CONNECT` from the proxy, which is an environment-level network policy and cannot be changed from inside a session. See `discovery/unresolved.md` for the standing record of the sourcing debt.
 
-The Atlas currently cites **5194 source URLs** across **1225 hosts**, collapsing to **866 registrable domains**.
+The Atlas currently cites **5205 source URLs** across **1227 hosts**, collapsing to **868 registrable domains**.
 
 ## Highest value first
 
@@ -35,12 +35,12 @@ A domain here is an **allowlist pattern**, not a URL. Most of them also happen t
 | `digitaleoverheid.nl` | 48 | 33 | `www.digitaleoverheid.nl` | ✅ opens |  |
 | `gob.es` | 42 | 22 | `administracion.gob.es` | ⚠ namespace only — no site at the apex |  |
 | `government.nl` | 42 | 42 | `www.government.nl` | ✅ opens |  |
+| `fao.org` | 40 | 40 | `faolex.fao.org` |  |  |
 | `cencenelec.eu` | 39 | 14 | `standards.cencenelec.eu` | ✅ opens |  |
 | `gv.at` | 35 | 12 | `data.bka.gv.at` |  |  |
 | `re.kr` | 33 | 20 | `elaw.klri.re.kr` |  |  |
 | `irishstatutebook.ie` | 33 | 17 | `www.irishstatutebook.ie` |  |  |
 | `public.lu` | 33 | 15 | `cnpd.public.lu` | ✅ opens |  |
-| `fao.org` | 31 | 31 | `faolex.fao.org` |  |  |
 
 **`Opened` and `Content confirmed` are different claims.** The first says the citation points somewhere real. The second says the pages were read and the information on them confirmed correct, which is the only thing that licenses `verification: primary-source`. See `docs/re-verification.md` §"A link check is not a content check".
 
@@ -282,6 +282,7 @@ amazonaws.com
 ambitcompliance.ie
 amrtp.ml
 anabad.org
+anm.ro
 anp.ne
 anrtic.km
 antic.cm
@@ -849,6 +850,7 @@ slov-lex.sk
 smartcountry.berlin
 snl.no
 springerprofessional.de
+sri.ro
 ssb.no
 stat.ee
 stat.fi

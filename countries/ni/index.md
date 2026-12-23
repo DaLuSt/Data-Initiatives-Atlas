@@ -14,3 +14,4 @@ Anchor entity: [[NI]]
 ## Legislation
 
 - [[NI-LEY-1223]]
+- [[NI-LEY-621-2007]] — Law No. 621 on Access to Public Information, Nicaragua

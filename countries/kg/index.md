@@ -10,7 +10,9 @@ Anchor entity: [[KG]]
 ## Organisations
 
 - [[KG-DPA]]
+- [[KG-AKYIKATCHY]] — Akyikatchy (Ombudsman) of the Kyrgyz Republic
 
 ## Legislation
 
 - [[KG-LAW-58-2008]]
+- [[KG-LAW-217-2023]] — Law on the Right of Access to Information, Kyrgyzstan
