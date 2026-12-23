@@ -29,7 +29,7 @@ confidence: medium
 coverage: medium
 verification: primary-source
 
-start_date: 1981-01-28
+start_date: 1985-10-01
 end_date: null
 last_verified: "2026-11-22"
 previous_version: null
@@ -164,9 +164,15 @@ sources:
     url: "https://www.reedsmith.com/our-insights/blogs/technology-law-dispatch/102k2vr/convention-108-the-council-of-europe-releases-model-contractual-clauses-for-glo/"
     publisher: "Reed Smith — Technology Law Dispatch"
     accessed: "2026-08-28"
+  - title: "Council of Europe conventions and rights"
+    url: "https://cnpd.public.lu/en/legislation/droit-europ/conseil-europe.html"
+    publisher: "Commission nationale pour la protection des données (CNPD), Luxembourg"
+    accessed: "2026-12-23"
 ---
 
 # Convention 108
+
+> **Start date corrected 2026-12-23** (roadmap #775). Luxembourg's data protection authority states that the Convention 'came into force on 1 October 1985'. `start_date` is 1 October 1985; it held 28 January 1981.
 
 > **Promoted to `primary-source` 2026-08-28.** One of the six originally
 > cited sources was read directly in the prior pass: Wikipedia's article,

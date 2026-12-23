@@ -123,7 +123,8 @@ fit to add at all.
     Mongolia's laws, some in English, on `legalinfo.mn`.
   - **Computing an entry into force (2026-12-22):** `start_date` is the day the law takes effect, never the day it was signed;
     when no source read gives that day it is `null` and the date of the law goes in the text (`metadata/metadata-schema.md`, owner's
-    decision of 2026-12-23). Australia's consolidated acts give each act's commencement in Endnote 3, "Legislation history". Where the law says "N months after promulgation", compute it with the country's own counting
+    decision of 2026-12-23). Australia's consolidated acts give each act's commencement in Endnote 3, "Legislation history".
+    Other default rules read (France, Belgium, Portugal, United States) are in `discovery/unresolved/other.md` under row 291. Where the law says "N months after promulgation", compute it with the country's own counting
     rule, say so in the text and give the `applies-in` edge medium confidence. Korea: the first day is not counted (Civil Act,
     Articles 157 and 160), so six months after 29 March is 30 September. Brazil: the day of publication and the last day are both
     counted, and the law starts the day after (Lei Complementar 95/1998, art. 8, § 1).

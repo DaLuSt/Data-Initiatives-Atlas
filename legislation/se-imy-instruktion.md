@@ -20,7 +20,7 @@ status: active
 confidence: high
 coverage: medium
 verification: primary-source
-start_date: 2007-11-22
+start_date: 2008-01-01
 end_date: null
 last_verified: "2026-12-13"
 previous_version: null
@@ -67,12 +67,14 @@ sources:
 
 # Ordinance (2007:975) containing instructions for the Swedish Authority for Privacy Protection
 
+> **Start date corrected 2026-12-23** (roadmap #775). The transitional provisions say: 'Denna förordning träder i kraft den 1 januari 2008'. `start_date` is 1 January 2008; it held 22 November 2007.
+
 ## Description
 
 Read on 2026-12-13 in the consolidated text served by the Riksdag's open-data service (SFS 2007:975, amended up to
 SFS 2026:2011). Swedish is the authoritative language.
 
-- **Dates:** issued 22 November 2007 by the Ministry of Justice (`start_date`, the date of issue). The authority was
+- **Dates:** issued 22 November 2007 by the Ministry of Justice (the date of issue). The authority was
   then called Datainspektionen; the text now names it Integritetsskyddsmyndigheten.
 - **Section 1:** IMY's task is "att arbeta för att människors grundläggande fri- och rättigheter skyddas i samband
   med behandling av personuppgifter och att underlätta det fria flödet av sådana uppgifter inom Europeiska unionen".

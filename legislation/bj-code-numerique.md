@@ -20,7 +20,7 @@ status: active
 confidence: medium
 coverage: low
 verification: primary-source
-start_date: 2018-04-20
+start_date: null
 end_date: null
 last_verified: "2026-10-11"
 previous_version: null
@@ -49,6 +49,8 @@ sources:
 ---
 
 # Loi n° 2017-20 du 20 avril 2018 portant code du numérique en République du Bénin
+
+> **Start date emptied 2026-12-23** (roadmap #775). `start_date` held 20 April 2018, the date of the law; the page read gives only the date of the law. An unknown entry into force is left empty (`metadata/metadata-schema.md`).
 
 > **Created 2026-10-11** (roadmap #471, Benin). Only a citation on the Presidency's privacy page was read; the Code itself was not, so this entity says nothing about its contents.
 

@@ -26,7 +26,7 @@ confidence: medium
 coverage: medium
 verification: primary-source
 
-start_date: 2001-11-08
+start_date: 2004-07-01
 end_date: null
 last_verified: "2026-09-05"
 previous_version: null
@@ -46,7 +46,7 @@ relationships:
     source: fact
     evidence: "The Additional Protocol to Convention ETS No. 108 on supervisory authorities and transborder data flows, ETS No. 181, was opened for signature on 8 November 2001; parties regard its substantive articles as additional articles to the Convention (coe.int 'Convention 108 and Protocols'; coe.int 'Treaties — Data Protection'; rm.coe.int ETS 181 Explanatory Report). Confirmed independently by reading cnpd.public.lu directly (2026-08-28), Luxembourg's data protection authority, which states the Additional Protocol 'supplements Convention 108' and that Luxembourg ratified it on 24 February 2004, having ratified the Convention itself on 10 February 1988. Further corroborated by reading an independent IT-law blog directly this pass (2026-08-28, mbkaya.com): the protocol 'opened for signature on November 8, 2001' to address 'the increase in exchanges of personal data across national borders,' consistent with the framing of it as an addition to the base Convention. Both coe.int pages and rm.coe.int returned HTTP 403 on retry 2026-08-28 (domain-wide block, see INTL-COE) and stay unread; web.archive.org cannot be reached at all by this environment's tool."
     confidence: medium
-    valid_from: 2001-11-08
+    valid_from: 2004-07-01
     valid_until: null
   - type: maintained-by
     target: INTL-COE
@@ -75,9 +75,15 @@ sources:
     url: "https://www.assembly.coe.int/nw/xml/XRef/X2H-Xref-ViewHTML.asp?FileID=8870&lang=en"
     publisher: "Parliamentary Assembly of the Council of Europe"
     accessed: "2026-09-05"
+  - title: "Opinion of the Advocate General in Case C-317/04"
+    url: "https://publications.europa.eu/resource/celex/62004CC0317"
+    publisher: "Court of Justice of the European Union, via CELLAR"
+    accessed: "2026-12-23"
 ---
 
 # Additional Protocol to Convention 108 (ETS 181)
+
+> **Start date corrected 2026-12-23** (roadmap #775). An Advocate General's opinion at the EU Court of Justice (joined cases C-317/04 and C-318/04) says the Protocol 'was opened for signature on 8 November 2001 and entered into force on 1 July 2004'. `start_date` is 1 July 2004; it held 8 November 2001.
 
 > **Re-verification attempted 2026-08-28, genuinely stuck at borderline —
 > stayed `search-only`.** One of the three originally cited sources was

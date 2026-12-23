@@ -24,7 +24,7 @@ status: active
 confidence: medium
 coverage: medium
 verification: primary-source
-start_date: 2018-07-06
+start_date: 2018-07-20
 end_date: null
 last_verified: "2026-09-19"
 previous_version: null
@@ -46,28 +46,28 @@ relationships:
     source: fact
     evidence: "Confirmed verbatim by reading eur-lex.europa.eu's own text of the Decision directly (2026-08-22): 'Decision of the EEA Joint Committee No 154/2018 of 6 July 2018 amending Annex XI (Electronic communication, audiovisual services and information society) and Protocol 37 (containing the list provided for in Article 101) to the EEA Agreement [2018/1022] ... OJ L 183, 19.7.2018, pp. 23–26.' CLOSES discovery/unresolved.md row #178: efta.int's own PDF of the adopted decision, previously bot-walled via the eea-lex viewer, was read directly 2026-09-19 via the Secretariat's document-store path (efta.int/sites/default/files/documents/legal-texts/eea/other-legal-documents/adopted-joint-committee-decisions/2018 - English/154-2018.pdf) and confirms the same text verbatim, including the full operative adaptations (EFTA-state participation in the EDPB one-stop-shop and consistency mechanism, minus voting/chair rights)."
     confidence: medium
-    valid_from: 2018-07-06
+    valid_from: 2018-07-20
     valid_until: null
   - type: references
     target: EU-GDPR
     source: fact
     evidence: "Confirmed verbatim by reading eur-lex.europa.eu's own text directly (2026-08-22): 'Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016 on the protection of natural persons with regard to the processing of personal data and on the free movement of such data, and repealing Directive 95/46/EC (General Data Protection Regulation) ... is to be incorporated into the EEA Agreement.'"
     confidence: medium
-    valid_from: 2018-07-06
+    valid_from: 2018-07-20
     valid_until: null
   - type: applies-in
     target: "NO"
     source: fact
     evidence: "Confirmed by reading eur-lex.europa.eu's own text of the Decision directly (2026-08-22), which recites the EEA Agreement and its Article 98 as legal basis and amends Annex XI, applicable to the EFTA states party to the Agreement. Norway's Personal Data Act (lovdata.no LOV-2018-06-15-38, also read directly) confirms it gives this incorporation effect in Norwegian law: 'EØS-avtalen vedlegg XI nr. 5e (forordning (EU) 2016/679).'"
     confidence: medium
-    valid_from: 2018-07-06
+    valid_from: 2018-07-20
     valid_until: null
   - type: applies-in
     target: IS
     source: fact
     evidence: "Confirmed by reading eur-lex.europa.eu's own text of the Decision directly (2026-08-22), which provides that 'the texts of Regulation (EU) 2016/679 in the Icelandic and Norwegian languages ... shall be authentic' — naming Iceland specifically, not just 'the EFTA States' generically. `government.is` could not be read (JavaScript single-page application, no static content)."
     confidence: medium
-    valid_from: 2018-07-06
+    valid_from: 2018-07-20
     valid_until: null
   - type: applies-in
     target: LI
@@ -81,7 +81,7 @@ relationships:
     source: fact
     evidence: "Confirmed verbatim by reading eur-lex.europa.eu's own text directly (2026-08-22): 'This Decision provides that the supervisory authorities of the EFTA States shall participate fully in the one-stop-shop and the consistency mechanism and shall, but for the right to vote and to stand for election as chair or deputy chairs of the European Data Protection Board (the \"Board\"), established by Regulation (EU) 2016/679, have the same rights and obligations as supervisory authorities of the EU Member States in that Board.' Article 2 of the same text: 'The text of point 13 (Working Party on the Protection of Individuals with regard to the Processing of Personal Data) of Protocol 37 to the EEA Agreement shall be deleted.'"
     confidence: medium
-    valid_from: 2018-07-06
+    valid_from: 2018-07-20
     valid_until: null
 
 sources:
@@ -97,9 +97,15 @@ sources:
     url: "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:22018D1022"
     publisher: "EUR-Lex — Publications Office of the European Union"
     accessed: "2026-08-22"
+  - title: "Decision of the EEA Joint Committee No 154/2018, record with date of entry into force"
+    url: "https://publications.europa.eu/resource/celex/22018D1022"
+    publisher: "Publications Office of the European Union (CELLAR)"
+    accessed: "2026-12-23"
 ---
 
 # EEA Joint Committee Decision No 154/2018
+
+> **Start date corrected 2026-12-23** (roadmap #775). The EU Publications Office's record of the decision gives 20 July 2018 as its entry into force. `start_date` is 20 July 2018; it held 6 July 2018.
 
 > **Verified 2026-08-22.** `eur-lex.europa.eu` is no longer blocked in
 > this environment, and both EUR-Lex citations were read directly and

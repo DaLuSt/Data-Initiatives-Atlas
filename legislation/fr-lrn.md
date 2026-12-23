@@ -22,7 +22,7 @@ confidence: medium
 coverage: low
 verification: primary-source
 
-start_date: 2016-10-07
+start_date: 2016-10-09
 end_date: null
 last_verified: "2026-10-08"
 previous_version: null
@@ -83,9 +83,19 @@ sources:
   - title: "Chronologie de l'open data"
     url: "https://guides.etalab.gouv.fr/juridique/chronologie/"
     publisher: "Etalab — guides.etalab.gouv.fr"
+  - title: "Loi pour une République numérique, legislative file"
+    url: "https://www.senat.fr/dossier-legislatif/pjl15-325.html"
+    publisher: "Sénat"
+    accessed: "2026-12-23"
+  - title: "Code civil, article 1er, in: Textes relatifs aux pouvoirs publics"
+    url: "https://www.senat.fr/reglement/pouvoirs_publics18.html"
+    publisher: "Sénat"
+    accessed: "2026-12-23"
 ---
 
 # Loi pour une République numérique (2016)
+
+> **Start date corrected 2026-12-23** (roadmap #775). The law was published on 8 October 2016. Some articles of the adopted text set later dates; for the rest, by Article 1 of the French Civil Code, laws take effect on the date they set or, failing that, 'le lendemain de leur publication'. `start_date` is 9 October 2016, computed from that rule; it held 7 October 2016.
 
 > **Verified 2026-08-26.** `guides.data.gouv.fr` and `decideo.fr` were
 > read directly and confirm the open-data-by-default principle and the

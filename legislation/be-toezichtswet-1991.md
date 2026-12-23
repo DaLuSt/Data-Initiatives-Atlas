@@ -23,7 +23,7 @@ confidence: medium
 coverage: medium
 verification: primary-source
 
-start_date: 1991-07-18
+start_date: null
 end_date: null
 last_verified: "2026-08-27"
 previous_version: null
@@ -60,6 +60,8 @@ sources:
 ---
 
 # Wet van 18 juli 1991 tot regeling van het toezicht op politie- en inlichtingendiensten
+
+> **Start date emptied 2026-12-23** (roadmap #775). `start_date` held 18 July 1991, the date of the law; it was published on 26 July 1991, and whether the act sets its own start could not be read in the codified text. An unknown entry into force is left empty (`metadata/metadata-schema.md`).
 
 > **Verified 2026-08-27.** The ejustice.just.fgov.be Justel page — which
 > timed out on three separate attempts in the prior pass — succeeded on a

@@ -60,7 +60,7 @@ relationships:
     source: fact
     evidence: "Confirmed by reading cnctr.fr's own services page directly (2026-08-26): 'Service actif de la police nationale, la direction générale de la sécurité intérieure est chargée, sur l'ensemble du territoire de la République, de rechercher, de centraliser et d'exploiter le renseignement intéressant la sécurité nationale ou les intérêts fondamentaux de la Nation' (an active service of the national police, the DGSI is responsible, across the whole territory, for gathering, centralising and exploiting intelligence concerning national security) — a detail (DGSI as a police service) this entity did not previously carry. Independently confirmed by reading DGSI's founding decree itself directly on Légifrance (2026-08-28): Article 2 provides that DGSI 'peut recourir aux techniques de recueil de renseignement' (may use intelligence-gathering techniques) only for the missions the article enumerates — the decree does not itself name the 2015 law, but its techniques-de-renseignement clause is the provision the 2015 law's authorisation regime governs, read alongside CNCTR's own statement of oversight. DGSI's own site and interieur.gouv.fr remain genuinely bot-walled (403) even with an honest, identifying User-Agent, retried again this pass with the same result."
     confidence: medium
-    valid_from: 2015-07-24
+    valid_from: 2015-07-27
     valid_until: null
 
 sources:

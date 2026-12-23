@@ -20,7 +20,7 @@ status: active
 confidence: high
 coverage: medium
 verification: primary-source
-start_date: 2019-01-14
+start_date: 2019-07-13
 end_date: null
 last_verified: "2026-10-16"
 previous_version: null
@@ -39,22 +39,22 @@ relationships:
     target: US
     source: fact
     evidence: "Scope anchor under metadata/relationship-types.md §2.3. The enrolled act (read 2026-10-16) is Public Law 115-435, 132 Stat. 5529, dated Jan. 14, 2019 [H.R. 4174]; it amends titles 5 and 44 of the United States Code."
-    confidence: high
-    valid_from: 2019-01-14
+    confidence: medium
+    valid_from: 2019-07-13
     valid_until: null
   - type: amends
     target: US-E-GOV-ACT-2002
     source: fact
     evidence: "Sec. 302(c)(1) of the act (read 2026-10-16): 'Title V of the E-Government Act of 2002 (Public Law 107-347; 44 U.S.C. 3501 note) is repealed'."
     confidence: high
-    valid_from: 2019-01-14
+    valid_from: 2019-07-13
     valid_until: null
   - type: related-to
     target: US-DATA-GOV
     source: fact
     evidence: "Data.gov's About page (read 2026-10-16): 'Under the OPEN Government Data Act, which is Title II of the Foundations for Evidence-Based Policymaking Act, government data is required to be made available in open, machine-readable formats'."
     confidence: high
-    valid_from: 2019-01-14
+    valid_from: 2019-07-13
     valid_until: null
 
 sources:
@@ -71,7 +71,9 @@ sources:
 
 # Foundations for Evidence-Based Policymaking Act of 2018 (United States)
 
-> **Created 2026-10-16** (roadmap #482, United States). The enrolled text was read on govinfo.gov (table of contents, Titles I and II in part, Title III's repeal clause, and the chief data officer provisions); not every section was. `start_date` is the date of approval printed on the law. The act's effective-date section (Sec. 403) was not read in detail, so the dates on which its duties began to apply are not recorded.
+> **Start date corrected 2026-12-23** (roadmap #775). Section 403: 'Except as otherwise provided, this Act, and the amendments made by this Act, shall take effect on the date that is 180 days after the date of the enactment of this Act', which was 14 January 2019. `start_date` is 13 July 2019, computed from that rule; it held 14 January 2019.
+
+> **Created 2026-10-16** (roadmap #482, United States). The enrolled text was read on govinfo.gov (table of contents, Titles I and II in part, Title III's repeal clause, and the chief data officer provisions); not every section was. The date of approval printed on the law is 14 January 2019.
 
 ## What the text shows
 

@@ -42,7 +42,7 @@ relationships:
     source: fact
     evidence: "A research-queue pickup (2026-09-04) created the entity this file's own 2026-08-27 pass had deliberately deferred. The Wet van 4 juli 1962 betreffende de openbare statistiek, read directly on etaamb.openjustice.be, establishes the Nationaal Instituut voor de Statistiek — Statbel's founding name — the Coordination Committee, the Statistical Control Committee and the High Council for Statistics. Same pattern as NL-CBS's edge to NL-WET-CBS and DE-BSI's edge to DE-BSIG."
     confidence: medium
-    valid_from: 1962-07-04
+    valid_from: null
     valid_until: null
   - type: aligned-with
     target: BE-DCAT-AP-BE

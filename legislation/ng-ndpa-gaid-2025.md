@@ -23,7 +23,7 @@ status: active
 confidence: high
 coverage: medium
 verification: primary-source
-start_date: 2025-03-20
+start_date: 2025-09-19
 end_date: null
 last_verified: "2026-10-16"
 previous_version: null
@@ -43,14 +43,14 @@ relationships:
     source: fact
     evidence: "The directive's authority clause (read 2026-10-16): 'PURSUANT TO SECTION 37 OF THE 1999 CONSTITUTION ... SECTIONS 1(A), 6(C), 61 & 62 OF THE NIGERIA DATA PROTECTION ACT 2023' and its preamble: 'the Commission hereby issues the Nigeria Data Protection Act General Application and Implementation Directive'."
     confidence: high
-    valid_from: 2025-03-20
+    valid_from: 2025-09-19
     valid_until: null
   - type: applies-in
     target: NG
     source: fact
     evidence: "Scope anchor under metadata/relationship-types.md §2.3. Article 1 (read 2026-10-16): the directive concerns the personal data of data subjects in Nigeria, and extends to data controllers and processors not domiciled in Nigeria that process the data of people in Nigeria (s. 2(c) of the Act)."
     confidence: high
-    valid_from: 2025-03-20
+    valid_from: 2025-09-19
     valid_until: null
 
 sources:
@@ -63,11 +63,17 @@ sources:
     url: "https://ndpc.gov.ng/"
     publisher: "Nigeria Data Protection Commission"
     accessed: "2026-10-16"
+  - title: "NDPC Annual Report 2025, PDF"
+    url: "https://ndpc.gov.ng/wp-content/uploads/2026/06/NDPC-Annual-Report-2025-1.pdf"
+    publisher: "Nigeria Data Protection Commission"
+    accessed: "2026-12-23"
 ---
 
 # GAID 2025 (Nigeria)
 
-> **Created 2026-10-16** (roadmap #475, Nigeria). The PDF was read as text. `start_date` is the issue date on the last page ("Issued under my hand this 20th Day of March, 2025", signed by the National Commissioner/CEO); the text read does not state a separate commencement date. Nigeria has no row in `metadata/rank-basis.md`, so no `rank` is set.
+> **Start date corrected 2026-12-23** (roadmap #775). The Commission's annual report says that, after a grace period of six months, the directive 'formally came into force on 19th of September, 2025'. `start_date` is 19 September 2025; it held 20 March 2025.
+
+> **Created 2026-10-16** (roadmap #475, Nigeria). The PDF was read as text. The issue date is on the last page ("Issued under my hand this 20th Day of March, 2025", signed by the National Commissioner/CEO); the text read does not state a separate commencement date. Nigeria has no row in `metadata/rank-basis.md`, so no `rank` is set.
 
 ## What the table of articles shows
 

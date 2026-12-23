@@ -60,6 +60,8 @@ sources:
 
 # Building Safety Act 2022
 
+> **Start date checked 2026-12-23** (roadmap #775) and kept. Section 170 has several provisions, section 1 among them, take effect 'on the day on which this Act is passed', 28 April 2022; most of the act followed later.
+
 > **Verified 2026-10-09.** The contents page, the introduction and section 2 were read directly on legislation.gov.uk. The Act is not fully in force or unamended: the contents page lists outstanding changes, and section 2 was amended on 27 January 2026 by S.I. 2026/20 (The Building Safety Regulator (Establishment of New Body and Transfer of Functions etc.) Regulations 2026), which changed "the regulator" to "the Building Safety Regulator". That body is not modelled.
 
 ## Description

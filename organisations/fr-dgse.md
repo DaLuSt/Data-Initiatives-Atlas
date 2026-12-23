@@ -44,7 +44,7 @@ relationships:
     source: fact
     evidence: "Confirmed by reading dgse.gouv.fr's own tenth-anniversary page directly (2026-08-26): 'Il y a 10 ans, le 24 juillet 2015, la France s'est dotée d'un cadre juridique afin d'encadrer les activités de ses services de renseignement' (ten years ago, on 24 July 2015, France adopted a legal framework governing its intelligence services' activities), naming the precise codification — 'Art. L. 811-3 du code de la sécurité intérieure (CSI)' for the purposes and 'Titre V du livre VIII du CSI' for the techniques. Confirmed independently by cnctr.fr's own services page, which names DGSE among the six first-circle services. `legifrance.gouv.fr`'s JORF text of the law is genuinely bot-walled (403) even with an honest User-Agent."
     confidence: medium
-    valid_from: 2015-07-24
+    valid_from: 2015-07-27
     valid_until: null
 
 sources:

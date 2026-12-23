@@ -45,7 +45,7 @@ relationships:
     source: fact
     evidence: "Confirmed by reading the KSZ's own page directly (2026-08-26): its Article 1 establishes 'a public institution with legal personality' under the name Kruispuntbank van de sociale zekerheid; the KSZ's own GDPR register entry, also read directly, cites the same 1990 act as its legal basis for processing under Article 6(1)(c) GDPR."
     confidence: high
-    valid_from: 1990-01-15
+    valid_from: null
     valid_until: null
   - type: participates-in
     target: BE-BELGIF

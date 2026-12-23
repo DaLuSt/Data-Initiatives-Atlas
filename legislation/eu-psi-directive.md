@@ -24,7 +24,7 @@ confidence: medium
 coverage: medium
 verification: primary-source
 
-start_date: 2003-11-17
+start_date: 2003-12-31
 end_date: null
 last_verified: "2026-11-17"
 previous_version: null
@@ -45,7 +45,7 @@ relationships:
     source: fact
     evidence: "Directive 2003/98/EC of 17 November 2003 on the re-use of public sector information, read directly 2026-11-17 from its Official Journal text (Publications Office, CELEX 32003L0098, PDF of OJ L 345, 31.12.2003): Article 15, 'This Directive is addressed to the Member States.' Its repeal and recast by Directive (EU) 2019/1024 is recorded on [[EU-OPEN-DATA-DIRECTIVE]]."
     confidence: high
-    valid_from: 2003-11-17
+    valid_from: 2003-12-31
     valid_until: null
 
 identifiers:
@@ -72,6 +72,8 @@ sources:
 ---
 
 # PSI Directive (2003/98/EC)
+
+> **Start date corrected 2026-12-23** (roadmap #775). The EU Publications Office's record of the directive gives 31 December 2003 as its entry into force. `start_date` is 31 December 2003; it held 17 November 2003.
 
 > **Verified 2026-08-21.** Every source this entity cites is on a domain the
 > repository owner confirmed read and correct — `europa.eu`. `verification:

@@ -59,6 +59,8 @@ sources:
 
 # Justice and Security Act 2013
 
+> **Start date checked 2026-12-23** (roadmap #775) and kept. Section 20 has section 19(2) and some others take effect 'on the day on which this Act is passed', 25 April 2013; sections 1 to 18 followed by order.
+
 > **Verified 2026-08-22.** The statute text at legislation.gov.uk was read
 > directly and confirmed § 1, § 2 and the exact enactment date below.
 

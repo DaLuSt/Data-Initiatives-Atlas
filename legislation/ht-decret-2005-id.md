@@ -22,7 +22,7 @@ status: active
 confidence: high
 coverage: low
 verification: primary-source
-start_date: 2005-06-01
+start_date: null
 end_date: null
 last_verified: "2026-10-11"
 previous_version: null
@@ -55,6 +55,8 @@ sources:
 ---
 
 # Décret du 1er juin 2005 sur l'identification nationale (Haïti)
+
+> **Start date emptied 2026-12-23** (roadmap #775). `start_date` held 1 June 2005, the date of the law; the page read gives only the date of the decree. An unknown entry into force is left empty (`metadata/metadata-schema.md`).
 
 > **Created 2026-10-11** (roadmap #470, Haiti). The decree's full text was read directly on the ONI's own website; its title is not shown on that page (the heading is only "DÉCRET"), so this entity is named by its date and subject. The text read carries no date of publication in *Le Moniteur*.
 

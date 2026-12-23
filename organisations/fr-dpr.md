@@ -44,7 +44,7 @@ relationships:
     source: fact
     evidence: "CLOSES A PREVIOUSLY-FLAGGED GAP (FR-CNCTR's own 'Not modelled' section, which named the DPR explicitly as France's missing parliamentary counterpart to DE-PKGR, GB-ISC and PL-KSS). Confirmed by reading legifrance.gouv.fr's own JORF text of the law of 9 October 2007 directly (2026-09-06), corroborated independently by the Assemblée nationale's own page on the délégation, in full agreement on composition and mission."
     confidence: high
-    valid_from: 2007-10-09
+    valid_from: 2007-10-11
     valid_until: null
   - type: applies-to
     target: FR-DGSE

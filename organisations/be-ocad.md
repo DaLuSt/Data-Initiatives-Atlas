@@ -46,7 +46,7 @@ relationships:
     source: fact
     evidence: "CLOSES A PREVIOUSLY-FLAGGED GAP (BE-COMITE-I's own body text). Confirmed by reading etaamb.openjustice.be's own text of the law directly (2026-09-06), Article 5, and corroborated independently by VSSE's own page: 'opgericht door de wet van 10 juli 2006 betreffende de analyse van de dreiging' (established by the law of 10 July 2006 on the analysis of the threat)."
     confidence: high
-    valid_from: 2006-07-10
+    valid_from: 2006-12-01
     valid_until: null
   - type: part-of
     target: BE

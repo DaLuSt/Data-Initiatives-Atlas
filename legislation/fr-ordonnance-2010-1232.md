@@ -28,7 +28,7 @@ confidence: medium
 coverage: low
 verification: primary-source
 
-start_date: 2010-10-21
+start_date: null
 end_date: null
 last_verified: "2026-11-29"
 previous_version: null
@@ -46,7 +46,7 @@ relationships:
     source: fact
     evidence: "Confirmed by reading legifrance.gouv.fr's own text of the ordinance directly (2026-09-04): its Article 1 adds Chapter VII to the Code de l'environnement, applying to 'séries de données géographiques' covering the themes in 'annexes I, II et III de la directive 2007/2/CE' — the INSPIRE Directive by its own Official Journal number. This closes the gap EU-INSPIRE's own file had flagged: the ordinance's number was previously unestablished, sourced only to Etalab and data.gouv.fr legal chronologies not independently read."
     confidence: high
-    valid_from: 2010-10-21
+    valid_from: null
     valid_until: null
 
 sources:
@@ -57,6 +57,8 @@ sources:
 ---
 
 # Ordonnance n° 2010-1232
+
+> **Start date emptied 2026-12-23** (roadmap #775). `start_date` held 21 October 2010, the date of the law; the ordinance's text could not be read, so whether it sets its own start is not known. An unknown entry into force is left empty (`metadata/metadata-schema.md`).
 
 > **Added 2026-09-04, `verification: primary-source` from creation.**
 > [[EU-INSPIRE]]'s own file had recorded that France transposed the

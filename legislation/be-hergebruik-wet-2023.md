@@ -28,7 +28,7 @@ confidence: medium
 coverage: medium
 verification: primary-source
 
-start_date: 2023-12-25
+start_date: 2024-01-23
 end_date: null
 last_verified: "2026-11-29"
 previous_version: null
@@ -52,14 +52,14 @@ relationships:
     source: fact
     evidence: "Confirmed by reading the act's own text at etaamb.openjustice.be directly (2026-08-26): 'Loi modifiant la loi du 4 mai 2016 relative à la réutilisation des informations du secteur public', which transposes Directive (EU) 2019/1024. The act was adopted by the Chamber of Representatives on 20-21 December 2023, dated (promulgated) 25 December 2023, and — corrected this pass — published in the Moniteur belge on **23 January 2024**, not 25 December 2023 as previously recorded; the European Commission's own EUR-Lex register of national implementing measures for the Directive independently lists Belgium's federal measure as the '23 January 2024 law modifying the 4 May 2016 law'. news.belgium.be, cited originally, is bot-walled (403) and was not read this pass."
     confidence: high
-    valid_from: 2023-12-25
+    valid_from: 2024-01-23
     valid_until: null
   - type: amends
     target: BE-HERGEBRUIK-WET
     source: fact
     evidence: "Confirmed by reading the act's own text directly (2026-08-26): its title is 'Loi modifiant la loi du 4 mai 2016 relative à la réutilisation des informations du secteur public' / 'Wet tot wijziging van de wet van 4 mei 2016 inzake het hergebruik van overheidsinformatie'. Separately confirmed by reading the consolidated Justel text of the 2016 act (ejustice.just.fgov.be, 2026-08-26): its Article 1 now reads 'Deze wet vormt de omzetting in Belgisch recht van Richtlijn (EU) 2019/1024 ... (herschikking)', added by this 2023 amendment — the amended act's current title also appears there as 'Wet inzake open data en het hergebruik van overheidsinformatie', an apparent widening from its 2016 title."
     confidence: high
-    valid_from: 2023-12-25
+    valid_from: 2024-01-23
     valid_until: null
   - type: applies-in
     target: BE
@@ -99,6 +99,8 @@ sources:
 ---
 
 # Wet van 25 december 2023 (Belgian Open Data Directive transposition)
+
+> **Start date corrected 2026-12-23** (roadmap #775). Article 29 has the act take effect 'le jour de sa publication au Moniteur belge', which was 23 January 2024; Article 4, 5° followed on 1 April 2024. `start_date` is 23 January 2024; it held 25 December 2023.
 
 > **Verified 2026-08-26.** Read directly this pass: the act's own text
 > (etaamb.openjustice.be), the consolidated Justel text of the 2016 act it

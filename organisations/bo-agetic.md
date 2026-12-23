@@ -48,7 +48,7 @@ relationships:
     source: fact
     evidence: "DS 5340 (26 Feb 2025), arts. 5-6, read directly: AGETIC sets the technical guidelines for gob.bo and is responsible for hosting and administering it."
     confidence: high
-    valid_from: 2025-02-26
+    valid_from: null
     valid_until: null
 
 sources:

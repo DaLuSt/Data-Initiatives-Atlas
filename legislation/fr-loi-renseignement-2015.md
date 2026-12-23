@@ -26,7 +26,7 @@ confidence: medium
 coverage: medium
 verification: primary-source
 
-start_date: 2015-07-24
+start_date: 2015-07-27
 end_date: null
 last_verified: "2026-08-26"
 previous_version: null
@@ -62,9 +62,23 @@ sources:
   - title: "LOI n° 2015-912 du 24 juillet 2015 relative au renseignement — dossier législatif"
     url: "https://www.legifrance.gouv.fr/dossierlegislatif/JORFDOLE000030375694/"
     publisher: "Légifrance / Direction de l'information légale et administrative"
+  - title: "Loi relative au renseignement, legislative file"
+    url: "https://www.senat.fr/dossier-legislatif/pjl14-424.html"
+    publisher: "Sénat"
+    accessed: "2026-12-23"
+  - title: "Texte adopté n° 542, projet de loi relatif au renseignement"
+    url: "https://www.assemblee-nationale.fr/14/ta/ta0542.asp"
+    publisher: "Assemblée nationale"
+    accessed: "2026-12-23"
+  - title: "Code civil, article 1er, in: Textes relatifs aux pouvoirs publics"
+    url: "https://www.senat.fr/reglement/pouvoirs_publics18.html"
+    publisher: "Sénat"
+    accessed: "2026-12-23"
 ---
 
 # Loi du 24 juillet 2015 relative au renseignement
+
+> **Start date corrected 2026-12-23** (roadmap #775). The law was published on 26 July 2015. Article 26 of the adopted text has most of it wait for the decree naming the president of the CNCTR, except Articles 3, 4, 9, 16 to 20 and 22; for those, by Article 1 of the French Civil Code, laws take effect on the date they set or, failing that, 'le lendemain de leur publication'. `start_date` is 27 July 2015, computed from that rule; it held 24 July 2015.
 
 > **Verified 2026-08-26.** DGSE's own tenth-anniversary page and both
 > CNCTR pages were read directly. The codification is more precise

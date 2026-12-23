@@ -27,7 +27,7 @@ confidence: medium
 coverage: medium
 verification: primary-source
 
-start_date: 2005-03-07
+start_date: 2006-01-01
 end_date: null
 last_verified: "2026-09-04"
 previous_version: null
@@ -59,9 +59,15 @@ sources:
     url: "https://www.agid.gov.it/sites/default/files/repository_files/guida_riepilogo_diritti_cittadinanza_digitale_03-2022.pdf"
     publisher: "Agenzia per l'Italia Digitale (AgID)"
     accessed: "2026-08-25"
+  - title: "Decreto legislativo 7 marzo 2005, n. 82 — Codice dell'amministrazione digitale"
+    url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-03-07;82"
+    publisher: "Normattiva"
+    accessed: "2026-12-23"
 ---
 
 # Codice dell'Amministrazione Digitale
+
+> **Start date corrected 2026-12-23** (roadmap #775). Italy's official law database, Normattiva, states 'Entrata in vigore del provvedimento: 1/1/2006'. `start_date` is 1 January 2006; it held 7 March 2005.
 
 > **Verified 2026-08-25.** Both cited pages were read directly. The
 > decree's own Article 64 text confirms it establishes SPID "a cura
