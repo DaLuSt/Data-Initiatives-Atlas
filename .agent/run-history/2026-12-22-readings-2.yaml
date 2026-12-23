@@ -2,5 +2,5 @@ date: "2026-12-22"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   Read further provisions of the data protection laws of Moldova, North Macedonia and Rwanda; Moldova's law of 2024 repealed Law 133/2011. Restored Morocco's start date (18 February 2009), which #1240 emptied against the rule in row 291 for laws that name no start; the conflict between that rule and the metadata schema is noted there for the owner.
-prs: []
-outcome: in-progress
+prs: [1241]
+outcome: merged

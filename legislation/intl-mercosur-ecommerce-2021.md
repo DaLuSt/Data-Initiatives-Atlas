@@ -21,7 +21,7 @@ status: active
 confidence: medium
 coverage: medium
 verification: primary-source
-start_date: 2021-04-29
+start_date: null
 end_date: null
 last_verified: "2026-12-04"
 previous_version: null
@@ -110,7 +110,10 @@ sources:
 
 # MERCOSUR Agreement on Electronic Commerce (2021)
 
-> **Created 2026-10-23** (roadmap #545). The agreement's text (Uruguay's official copy, a scan with an OCR layer that is partly garbled, so quotes were checked by eye) and the subgroup's minutes of 22 May 2026, read directly. `start_date` is the signature date; the entry-into-force date for the bloc was not found.
+> **Start date emptied 2026-12-23.** `start_date` held 29 April 2021, the date of signature; no source read gives the day it entered into force. An unknown entry
+> into force is left empty (`metadata/metadata-schema.md`, `start_date`; roadmap #775).
+
+> **Created 2026-10-23** (roadmap #545). The agreement's text (Uruguay's official copy, a scan with an OCR layer that is partly garbled, so quotes were checked by eye) and the subgroup's minutes of 22 May 2026, read directly. `start_date` held the signature date; the entry-into-force date for the bloc was not found.
 
 ## What it says
 

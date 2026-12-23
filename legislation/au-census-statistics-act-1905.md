@@ -15,7 +15,7 @@ status: active
 confidence: high
 coverage: medium
 verification: primary-source
-start_date: 1905-12-08
+start_date: null
 end_date: null
 last_verified: "2026-12-10"
 previous_version: null
@@ -60,12 +60,15 @@ sources:
 
 # Census and Statistics Act 1905
 
+> **Start date emptied 2026-12-23.** `start_date` held 8 December 1905, the date of the law; no source read gives the day the law took effect. An unknown entry
+> into force is left empty (`metadata/metadata-schema.md`, `start_date`; roadmap #775).
+
 ## Description
 
 Read on 2026-12-10 in the compilation of **1 October 2020** served by the Federal Register of Legislation (title C1905A00015;
 title data from its public API, `api.prod.legislation.gov.au`).
 
-- **Date:** 8 December 1905 (`start_date`, the date of the law).
+- **Date:** 8 December 1905 (the date of the law).
 - **Section 8(1):** "The Census shall be taken in the year 1981 and in every fifth year thereafter, and at such other times as are prescribed"; the Statistician collects statistical information on the prescribed matters.
 - **Part III, section 9:** statistical information to be collected; **Part IV:** forms, answering of questions, publication and release of statistics, offences, **section 19 Secrecy** and **19A Non-disclosure of Census information**.
 - **Section 8A:** transfer of Census information to the National Archives.

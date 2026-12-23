@@ -29,7 +29,7 @@ confidence: medium
 coverage: medium
 verification: primary-source
 
-start_date: 2018-10-10
+start_date: null
 end_date: null
 last_verified: "2026-09-13"
 previous_version: null
@@ -95,6 +95,9 @@ sources:
 ---
 
 # Convention 108+
+
+> **Start date emptied 2026-12-23.** `start_date` held 10 October 2018, the date of opening for signature; it is adopted but not shown to be in force. An unknown entry
+> into force is left empty (`metadata/metadata-schema.md`, `start_date`; roadmap #775).
 
 > **Promoted to `primary-source` 2026-08-28.** One of the five originally
 > cited sources was read directly in the prior pass: iapp.org, confirming

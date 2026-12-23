@@ -19,7 +19,7 @@ status: active
 confidence: high
 coverage: medium
 verification: primary-source
-start_date: 2009-02-18
+start_date: null
 end_date: null
 last_verified: "2026-12-22"
 previous_version: null
@@ -51,6 +51,9 @@ sources:
 
 # Loi n° 09-08 (Morocco)
 
+> **Start date emptied 2026-12-23.** `start_date` held 18 February 2009, the date of the law; no source read gives the day the law took effect. An unknown entry
+> into force is left empty (`metadata/metadata-schema.md`, `start_date`; roadmap #775).
+
 > **Created 2026-11-30** (deepening the authorities added that day). Read directly in French, as the Bulletin officiel
 > text the Commission publishes; only the passages cited were read.
 
@@ -65,8 +68,8 @@ sources:
 - **Enforcement (Article 66):** Commission agents commissioned by its president and sworn may record offences.
 - **Transition (Article 67):** existing processors had two years from the Commission's installation, to be recorded by an
   administrative act in the Bulletin officiel, to comply.
-- **Entry into force:** the text has no separate entry-into-force article. `start_date` is the date of the promulgating
-  dahir, 18 February 2009, by the Atlas's rule for laws that name no start; the general rule on when Moroccan laws take effect was
+- **Entry into force:** the text has no separate entry-into-force article. `start_date` held the date of the promulgating
+  dahir, 18 February 2009, by the Atlas's earlier rule for laws that name no start; the general rule on when Moroccan laws take effect was
   not read (roadmap #775; discovery/unresolved.md row #291).
 
 ## Further provisions, read 2026-12-22

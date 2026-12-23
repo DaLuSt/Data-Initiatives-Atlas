@@ -18,7 +18,7 @@ status: adopted
 confidence: medium
 coverage: low
 verification: primary-source
-start_date: 2026-07-19
+start_date: null
 end_date: null
 last_verified: "2026-12-04"
 previous_version: null
@@ -61,6 +61,9 @@ sources:
 ---
 
 # ECOWAS Revised Supplementary Act on the Protection of Personal Data (2026)
+
+> **Start date emptied 2026-12-23.** `start_date` held 19 July 2026, the date of adoption; it is adopted but not shown to be in force. An unknown entry
+> into force is left empty (`metadata/metadata-schema.md`, `start_date`; roadmap #775).
 
 > **Created 2026-12-04** (discovery/unresolved.md row #260). Known from the Authority's final communiqué of 19 July 2026,
 > read directly, and the Commission's earlier releases on the draft. **The Act's text, its number and its entry into

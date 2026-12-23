@@ -19,7 +19,7 @@ status: adopted
 confidence: high
 coverage: low
 verification: primary-source
-start_date: 2024-10-09
+start_date: null
 end_date: null
 last_verified: "2026-10-14"
 previous_version: null
@@ -108,6 +108,9 @@ sources:
 ---
 
 # Decision No. 2/2024 of the CEFTA Joint Committee on Facilitation of Electronic Commerce
+
+> **Start date emptied 2026-12-23.** `start_date` held 9 October 2024, the date of adoption; it is adopted but not shown to be in force. An unknown entry
+> into force is left empty (`metadata/metadata-schema.md`, `start_date`; roadmap #775).
 
 > **Created 2026-10-14** (roadmap #542). The Decision's own PDF, read directly (44 pages); articles 1 to 43 were read in full, the rest by their headings.
 

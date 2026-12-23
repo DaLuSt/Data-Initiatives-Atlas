@@ -15,7 +15,7 @@ status: active
 confidence: high
 coverage: medium
 verification: primary-source
-start_date: 1975-06-19
+start_date: 1976-05-03
 end_date: null
 last_verified: "2026-12-10"
 previous_version: null
@@ -49,7 +49,7 @@ sources:
 Read on 2026-12-10 in the compilation of **3 May 2019** served by the Federal Register of Legislation (title C2004A00282;
 title data from its public API, `api.prod.legislation.gov.au`).
 
-- **Dates:** made 19 June 1975 (`start_date`, the date of the law); section 2, "This Act shall come into operation on a date to be fixed by Proclamation" (not read).
+- **Dates:** made 19 June 1975; section 2, "This Act shall come into operation on a date to be fixed by Proclamation". Endnote 3 of the compilation (read 2026-12-23) gives the commencement as **3 May 1976** (Gazette 1976, No. S23), the `start_date`.
 - **Section 5:** establishes the Australian Bureau of Statistics and the Australian Statistician, who "shall control the operations of the Bureau".
 - **Section 6(1):** the Bureau's functions include "(a) to constitute the central statistical authority for the Australian Government"; "(b) to collect, compile, analyse and disseminate statistics and related information"; and "(c) to ensure co-ordination of the operations of official bodies in the collection, compilation and dissemination of statistics", avoiding duplication and attaining compatibility.
 - **Section 17:** the Australian Statistics Advisory Council (not an Atlas entity).

@@ -1,0 +1,6 @@
+date: "2026-12-23"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  Owner's decision: when no source gives a law's entry into force, start_date is empty and the date of the law goes in the text. The rule is now the same in the metadata schema, the research policy and row 291. Emptied for 31 laws and agreements; two Australian acts got their real commencement dates from the official compilations. Row 291 lists 47 more start dates to check.
+prs: []
+outcome: in-progress

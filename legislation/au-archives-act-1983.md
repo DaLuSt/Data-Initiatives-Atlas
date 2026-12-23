@@ -15,7 +15,7 @@ status: active
 confidence: high
 coverage: medium
 verification: primary-source
-start_date: 1983-11-03
+start_date: null
 end_date: null
 last_verified: "2026-12-10"
 previous_version: null
@@ -44,12 +44,15 @@ sources:
 
 # Archives Act 1983
 
+> **Start date emptied 2026-12-23.** `start_date` held 3 November 1983, the date of the law; no source read gives the day the law took effect. An unknown entry
+> into force is left empty (`metadata/metadata-schema.md`, `start_date`; roadmap #775).
+
 ## Description
 
 Read on 2026-12-10 in the compilation of **1 June 2026** served by the Federal Register of Legislation (title C2004A02796;
 title data from its public API, `api.prod.legislation.gov.au`).
 
-- **Dates:** made 3 November 1983 (`start_date`, the date of the law); section 2, the Parts "shall come into operation on such respective dates as are fixed by Proclamation" (not read).
+- **Dates:** made 3 November 1983 (the date of the law); section 2, the Parts "shall come into operation on such respective dates as are fixed by Proclamation" (not read).
 - **Section 2A, objects:** "(a) to provide for a National Archives of Australia, whose functions include: (i) identifying the archival resources of the Commonwealth; and (ii) preserving and making publicly available the archival resources of the Commonwealth; and (iii) overseeing Commonwealth record-keeping, by determining standards and providing advice to Commonwealth institutions; and (b) to impose record-keeping obligations in respect of Commonwealth records."
 - The National Archives of Australia is not an Atlas entity.
 

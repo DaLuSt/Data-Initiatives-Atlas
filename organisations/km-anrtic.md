@@ -45,7 +45,7 @@ relationships:
     source: fact
     evidence: "Loi N°23-024/AU, read directly 2026-11-29 as the scan ANRTIC publishes: Article 1 leaves frequency planning for State needs 'du ressort de l'ANRTIC conformément aux dispositions de la présente loi'; Article 2.III: 'le Ministre en charge des communications électroniques et l'ANRTIC prennent ... des mesures raisonnables et proportionnées'; Article 92: offences are recorded by 'agents assermentés de l'ANRTIC'."
     confidence: high
-    valid_from: 2024-01-26
+    valid_from: null
     valid_until: null
 
 sources:

@@ -19,7 +19,7 @@ status: active
 confidence: high
 coverage: medium
 verification: primary-source
-start_date: 2000-02-02
+start_date: null
 end_date: null
 last_verified: "2026-12-10"
 previous_version: null
@@ -49,13 +49,16 @@ sources:
 
 # Promotion of Access to Information Act 2 of 2000 (South Africa)
 
+> **Start date emptied 2026-12-23.** `start_date` held 2 February 2000, the date of the law; no source read gives the day the law took effect. An unknown entry
+> into force is left empty (`metadata/metadata-schema.md`, `start_date`; roadmap #775).
+
 ## Description
 
 Read in the Act **as first published** (Government Gazette No. 20852, 3 February 2000; gov.za PDF, read 2026-12-10).
 The PDF's text layer is a poor scan, so quotations are kept short. It is the 2000 text, not a consolidation: later
 amendments, including those that moved PAIA's oversight to the Information Regulator under [[ZA-POPIA]], are not in it.
 
-- **Assent:** 2 February 2000 (`start_date`, the date of the law; the commencement provision, by proclamation, could
+- **Assent:** 2 February 2000 (the commencement provision, by proclamation, could
   not be read from the scan).
 - **Long title:** "To give effect to the constitutional right of access to any information held by the State and any
   information that is held by another person and that is required for the exercise or protection of any rights".

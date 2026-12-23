@@ -47,7 +47,7 @@ relationships:
     source: fact
     evidence: "Law No. 7 of 2023, Article 3(b): the Authority 'تَحل ... محل الهيئة الوطنية لخدمات الشبكة المُحدثة بموجب أحكام القانون رقم (4) لعام 2009' (takes the place of the National Agency for Network Services established under Law No. 4 of 2009); Article 4: 'تتولى الهيئة المهام التشغيلية والتنظيمية الآتية' (the Authority carries out the following operational and regulatory tasks), on digital signatures (regulating providers, managing the national and government digital signature authority, licences), electronic cards, the Syrian top-level domain, and information security (including managing 'فريق الاستجابة للطوارئ المعلوماتية', the computer emergency response team)."
     confidence: high
-    valid_from: 2023-04-27
+    valid_from: null
     valid_until: null
 
 sources:

@@ -20,7 +20,7 @@ status: active
 confidence: medium
 coverage: low
 verification: primary-source
-start_date: 2011-11-20
+start_date: null
 end_date: null
 last_verified: "2026-12-01"
 previous_version: null
@@ -39,7 +39,7 @@ relationships:
     source: fact
     evidence: "Scope anchor under metadata/relationship-types.md §2.3. The text published by INSTAD (instad.dj, 'Lois' section, file DJ01_Loi-124_AN_11_6L.pdf, read directly 2026-12-01): 'REPUBLIQUE DE DJIBOUTI ... Loi n° 124/AN/11/6ème L Portant organisation de l'activité statistique et l'organisation du Système Statistique National'; Article 1: it defines statistical activity 'de la République de Djibouti'; signed 'Fait à Djibouti, le 20 NOV. 2011'. No date of entry into force is stated; start_date is the date of the law."
     confidence: high
-    valid_from: 2011-11-20
+    valid_from: null
     valid_until: null
 
 sources:
@@ -52,7 +52,10 @@ sources:
 
 # Law No. 124/AN/11/6th L on statistical activity and the National Statistical System
 
-> **Created 2026-12-01** (deepening the bodies added on 2026-11-30). Read directly in French in the text INSTAD publishes. The Law names no date of entry into force, so `start_date` is
+> **Start date emptied 2026-12-23.** `start_date` held 20 November 2011, the date of the law; no source read gives the day the law took effect. An unknown entry
+> into force is left empty (`metadata/metadata-schema.md`, `start_date`; roadmap #775).
+
+> **Created 2026-12-01** (deepening the bodies added on 2026-11-30). Read directly in French in the text INSTAD publishes. The Law names no date of entry into force, so `start_date` held
 > the date of the Law.
 
 ## What the text says

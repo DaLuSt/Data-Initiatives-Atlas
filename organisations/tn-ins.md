@@ -48,7 +48,7 @@ relationships:
     source: fact
     evidence: "Loi n° 99-32 (INS compilation, read directly 2026-12-01), Article 12: the national statistical system comprises '... L'Institut National de la Statistique ...'; Article 19: 'L'Institut National de la Statistique a pour mission d'assurer, en coordination avec les autres structures statistiques publiques spécialisées, la collecte, le traitement, l'analyse et la diffusion de l'information statistique'."
     confidence: high
-    valid_from: 1999-04-13
+    valid_from: null
     valid_until: null
 sources:
   - title: "UNSD — Partners: national statistical offices"

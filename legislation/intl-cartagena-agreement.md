@@ -21,7 +21,7 @@ status: active
 confidence: medium
 coverage: low
 verification: primary-source
-start_date: 1969-05-26
+start_date: null
 end_date: null
 last_verified: "2026-11-01"
 previous_version: null
@@ -85,7 +85,10 @@ sources:
 
 # Cartagena Agreement
 
-> **Created 2026-11-01** (roadmap #545). The text was read in full as extracted from the Community's PDF (39 pages): preamble, objectives and mechanisms, institutions, annexes. `start_date` is the signing date the Community's own page gives; entry into force (Article 134, when all member countries have deposited) was not dated by any page read. The published text names Venezuela in its preamble: whether and when Venezuela left the Agreement is not on a page read, and no Venezuela anchor exists, so it carries no edge. The consolidated text carries no amendment history; the amending protocols are not modelled.
+> **Start date emptied 2026-12-23.** `start_date` held 26 May 1969, the date of signature; no source read gives the day it entered into force. An unknown entry
+> into force is left empty (`metadata/metadata-schema.md`, `start_date`; roadmap #775).
+
+> **Created 2026-11-01** (roadmap #545). The text was read in full as extracted from the Community's PDF (39 pages): preamble, objectives and mechanisms, institutions, annexes. `start_date` held the signing date the Community's own page gives; entry into force (Article 134, when all member countries have deposited) was not dated by any page read. The published text names Venezuela in its preamble: whether and when Venezuela left the Agreement is not on a page read, and no Venezuela anchor exists, so it carries no edge. The consolidated text carries no amendment history; the amending protocols are not modelled.
 
 ## Relationships
 
