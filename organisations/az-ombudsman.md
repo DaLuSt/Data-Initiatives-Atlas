@@ -5,13 +5,13 @@ name: "Commissioner for Human Rights (Ombudsman) of the Republic of Azerbaijan"
 alternative_names:
   - "Human Rights Commissioner (Ombudsman) of the Republic of Azerbaijan"
 description: >
-  Azerbaijan's Commissioner for Human Rights, or Ombudsman. The law on access to information gives it control over how that law is observed. Only that law was read.
+  Azerbaijan's Commissioner for Human Rights, or Ombudsman. The law on access to information gives it control over how that law is observed.
 
 level: national
 country: AZ
 region: null
 
-status: unknown
+status: active
 organisation_role: regulatory
 confidence: high
 coverage: low
@@ -45,6 +45,10 @@ sources:
     url: "https://uploads.cbar.az/assets/%C4%B0nfo.pdf"
     publisher: "Central Bank of the Republic of Azerbaijan"
     accessed: "2026-12-23"
+  - title: "Ombudsman, home page"
+    url: "https://ombudsman.az/en"
+    publisher: "Commissioner for Human Rights (Ombudsman) of the Republic of Azerbaijan"
+    accessed: "2026-12-23"
 ---
 
 # Commissioner for Human Rights (Ombudsman) of the Republic of Azerbaijan
@@ -54,5 +58,4 @@ sources:
 ## What the source says
 
 - **Own law:** a constitutional law on the Commissioner, named in Article 42 and not read.
-
-Whether it is working today was not read, so its status is `unknown`.
+- **At work today:** its site carries news up to 23 December 2026 (home page read 2026-12-23).

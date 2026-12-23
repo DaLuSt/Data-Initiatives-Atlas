@@ -7,13 +7,13 @@ alternative_names:
   - "People's Advocate (Ombudsman), Moldova"
   - "Ombudsmanul"
 description: >
-  Moldova's People's Advocate, or Ombudsman. The law of 2023 on access to information of public interest has it ensure respect for that right. Only that law was read.
+  Moldova's People's Advocate, or Ombudsman. The law of 2023 on access to information of public interest has it ensure respect for that right.
 
 level: national
 country: MD
 region: null
 
-status: unknown
+status: active
 organisation_role: regulatory
 confidence: high
 coverage: low
@@ -47,6 +47,10 @@ sources:
     url: "https://faolex.fao.org/docs/pdf/mol221241.pdf"
     publisher: "FAOLEX, Food and Agriculture Organization of the United Nations"
     accessed: "2026-12-23"
+  - title: "Avocatul Poporului, home page"
+    url: "https://ombudsman.md/"
+    publisher: "Oficiul Avocatului Poporului, Moldova"
+    accessed: "2026-12-23"
 ---
 
 # People's Advocate (Ombudsman), Moldova
@@ -56,5 +60,4 @@ sources:
 ## What the source says
 
 - **Own law:** No. 52/2014, named in Article 31 and not read.
-
-Whether it is working today was not read, so its status is `unknown`.
+- **At work today:** its site carries news and opinions up to December 2026 (home page read 2026-12-23).

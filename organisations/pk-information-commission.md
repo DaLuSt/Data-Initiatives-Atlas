@@ -5,13 +5,13 @@ name: "Pakistan Information Commission"
 alternative_names:
   - "Pakistan Commission on Access to Information"
 description: >
-  The commission that Pakistan's Right of Access to Information Act of 2017 has the Prime Minister establish, with three commissioners and operational and administrative autonomy. Only the act was read.
+  The commission that Pakistan's Right of Access to Information Act of 2017 has the Prime Minister establish, with three commissioners and operational and administrative autonomy.
 
 level: national
 country: PK
 region: null
 
-status: unknown
+status: active
 organisation_role: regulatory
 confidence: high
 coverage: low
@@ -45,6 +45,10 @@ sources:
     url: "https://pakistancode.gov.pk/pdffiles/administrator3599d65bc5ecb2dd1915d04c7db91e8f.pdf"
     publisher: "The Pakistan Code, Government of Pakistan"
     accessed: "2026-12-23"
+  - title: "Pakistan Information Commission, home page"
+    url: "https://rti.gov.pk/"
+    publisher: "Pakistan Information Commission"
+    accessed: "2026-12-23"
 ---
 
 # Pakistan Information Commission
@@ -55,5 +59,4 @@ sources:
 
 - **Members (section 18):** three commissioners appointed by the Prime Minister.
 - **Appeals (section 17):** hears applicants whose request was refused.
-
-Whether it is working today was not read, so its status is `unknown`.
+- **At work today:** its site publishes order sheets of its hearings up to June 2026 and a report on July to December 2025 (home page read 2026-12-23).

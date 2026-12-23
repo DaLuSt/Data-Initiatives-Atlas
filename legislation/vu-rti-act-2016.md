@@ -46,6 +46,10 @@ sources:
     url: "https://faolex.fao.org/docs/pdf/van172667.pdf"
     publisher: "FAOLEX, Food and Agriculture Organization of the United Nations"
     accessed: "2026-12-23"
+  - title: "Right to Information Unit, home page (amendments register)"
+    url: "https://rti.gov.vu/"
+    publisher: "Right to Information Unit, Government of Vanuatu"
+    accessed: "2026-12-23"
 ---
 
 # Right to Information Act No. 13 of 2016 (Vanuatu)
@@ -59,5 +63,7 @@ sources:
 - **Appeals (section 64):** to the Information Commissioner ([[VU-INFORMATION-COMMISSIONER]]).
 - **Which bodies:** named step by step by ministerial order, which was not read.
 - **Start:** the act's front page gives "Commencement: 06/02/2017".
+- **Amendments:** the Right to Information Unit lists Act No. 4 of 2019 (exemptions) and an act of 2025 (section 40A, on Council of
+  Ministers decisions). Neither was read.
 
 Read in FAOLEX, the law database of the UN's Food and Agriculture Organization.

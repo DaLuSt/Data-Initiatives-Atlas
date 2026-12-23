@@ -7,13 +7,13 @@ alternative_names:
   - "Akyikatchy (Ombudsman) of the Kyrgyz Republic"
   - "Ombudsman of the Kyrgyz Republic"
 description: >
-  Kyrgyzstan's Akyikatchy, or Ombudsman. Under the law of 2023 on the right of access to information, people can take a refusal to it. Only that law was read.
+  Kyrgyzstan's Akyikatchy, or Ombudsman. Under the law of 2023 on the right of access to information, people can take a refusal to it.
 
 level: national
 country: KG
 region: null
 
-status: unknown
+status: active
 organisation_role: regulatory
 confidence: high
 coverage: low
@@ -47,6 +47,10 @@ sources:
     url: "https://faolex.fao.org/docs/pdf/kyr228786.pdf"
     publisher: "FAOLEX, Food and Agriculture Organization of the United Nations"
     accessed: "2026-12-23"
+  - title: "Акыйкатчы, home page"
+    url: "https://ombudsman.kg/"
+    publisher: "Акыйкатчы (Омбудсмен) Кыргызской Республики"
+    accessed: "2026-12-23"
 ---
 
 # Akyikatchy (Ombudsman) of the Kyrgyz Republic
@@ -56,5 +60,4 @@ sources:
 ## What the source says
 
 - **Appeals (Article 44):** one of three routes, next to the higher body and the court.
-
-Whether it is working today was not read, so its status is `unknown`.
+- **At work today:** its site carries news up to 21 December 2026 (home page read 2026-12-23).

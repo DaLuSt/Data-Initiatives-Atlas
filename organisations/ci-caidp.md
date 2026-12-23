@@ -13,7 +13,7 @@ level: national
 country: CI
 region: null
 
-status: unknown
+status: active
 organisation_role: regulatory
 confidence: medium
 coverage: low
@@ -47,6 +47,10 @@ sources:
     url: "https://faolex.fao.org/docs/pdf/Ivc184741.pdf"
     publisher: "FAOLEX, Food and Agriculture Organization of the United Nations"
     accessed: "2026-12-23"
+  - title: "La CAIDP, home page"
+    url: "https://www.caidp.ci/"
+    publisher: "Commission d'accès à l'information d'intérêt public et aux documents publics, Côte d'Ivoire"
+    accessed: "2026-12-23"
 ---
 
 # Commission on Access to Information of Public Interest and Public Documents, Côte d'Ivoire
@@ -57,5 +61,4 @@ sources:
 
 - **Powers (Articles 20 and 21):** injunctions, fines and daily penalties.
 - **Appeals (Article 23):** applicants go to the commission before a court.
-
-Only the law was read, so whether the commission is working today is not recorded and its status is `unknown`.
+- **At work today:** its site reports activities up to June 2026 (home page read 2026-12-23).

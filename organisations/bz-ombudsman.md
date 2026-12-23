@@ -4,13 +4,13 @@ type: organisation
 name: "Ombudsman of Belize"
 alternative_names: []
 description: >
-  Belize's Ombudsman, established under the Ombudsman Act. It reviews refusals under the Freedom of Information Act and can make orders. Only the Freedom of Information Act was read.
+  Belize's Ombudsman, established under the Ombudsman Act. It reviews refusals under the Freedom of Information Act and can make orders.
 
 level: national
 country: BZ
 region: null
 
-status: unknown
+status: active
 organisation_role: regulatory
 confidence: high
 coverage: low
@@ -44,6 +44,10 @@ sources:
     url: "https://www.agm.gov.bz/uploads/laws/63976dad2084d_Cap_13_Freedom_of_Information_Act.pdf"
     publisher: "Attorney General's Ministry, Belize"
     accessed: "2026-12-23"
+  - title: "Annual Reports"
+    url: "https://ombudsman.gov.bz/annual-reports/"
+    publisher: "Office of the Ombudsman, Belize"
+    accessed: "2026-12-23"
 ---
 
 # Ombudsman of Belize
@@ -53,5 +57,4 @@ sources:
 ## What the source says
 
 - **Review (section 35):** of refusals, and of decisions to defer access.
-
-Whether it is working today was not read, so its status is `unknown`.
+- **At work today:** its site publishes annual reports, the latest for 2024 (reports page read 2026-12-23).
