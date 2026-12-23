@@ -45,9 +45,15 @@ sources:
     url: "https://www.govinfo.gov/content/pkg/USCODE-2023-title6/html/USCODE-2023-title6-chap1-subchapXVIII-partA-sec652.htm"
     publisher: "U.S. Government Publishing Office (govinfo)"
     accessed: "2026-12-19"
+  - title: "Gozlon-Peretz v. United States, 498 U.S. 395 (1991), PDF"
+    url: "https://tile.loc.gov/storage-services/service/ll/usrep/usrep498/usrep498395/usrep498395.pdf"
+    publisher: "Library of Congress, U.S. Reports"
+    accessed: "2026-12-23"
 ---
 
 # Cybersecurity and Infrastructure Security Agency Act of 2018
+
+> **Start date checked 2026-12-23** (roadmap #775) and kept. The act sets no general effective date; the US Supreme Court states the rule that 'absent a clear direction by Congress to the contrary, a law takes effect on the date of its enactment' (Gozlon-Peretz v. United States, 498 U.S. 395).
 
 > **Read 2026-12-19** on govinfo.gov: 6 U.S.C. 652 as codified in the 2023 edition of the US Code, with its source credit. The public law as enacted and the other sections it added were not read.
 

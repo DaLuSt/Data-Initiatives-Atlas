@@ -44,7 +44,7 @@ relationships:
     source: fact
     evidence: "Confirmed by reading cnctr.fr's own services page directly (2026-08-26): 'La direction du renseignement militaire a été créée par un décret du 16 juin 1992. Ses missions sont définies aux articles D.3126-10 et D.3126-14 du code de la défense, et son organisation est fixé par l'arrêté du 30 mars 2016' (the DRM was created by a decree of 16 June 1992; its missions are defined at articles D.3126-10 and D.3126-14 of the Code de la Défense, and its organisation set by the order of 30 March 2016). Independently confirmed by afdsd.fr's academic paper, read directly, which cites the exact decree: 'Décret n° 92-523 du 16 juin 1992 portant création de la direction du renseignement militaire (JORF n° 139 du 17 juin 1992, p. 7900)' and confirms the DRM is 'Rattachée au chef d'état-major des Armées (CEMA)' (attached to the Chief of Staff of the Armed Forces). Both sources also note DRM is one of two first-circle services (with TRACFIN) without access to the full range of intelligence-gathering techniques."
     confidence: medium
-    valid_from: 2015-07-24
+    valid_from: 2015-07-27
     valid_until: null
 
 sources:

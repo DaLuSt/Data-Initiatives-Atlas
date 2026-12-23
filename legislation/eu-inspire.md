@@ -170,6 +170,8 @@ sources:
 
 # INSPIRE Directive
 
+> **Start date checked 2026-12-23** (roadmap #775) and kept. The EU Publications Office's record of the directive gives 15 May 2007 as its entry into force.
+
 > **Re-verified 2026-08-28.** Four of five cited sources were read
 > directly this pass — the Commission's own INSPIRE Knowledge Base, a UK
 > National Archives mirror of the adopted text (both confirming the

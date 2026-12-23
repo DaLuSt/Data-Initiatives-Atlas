@@ -69,6 +69,8 @@ sources:
 
 # Investigatory Powers Act 2016
 
+> **Start date checked 2026-12-23** (roadmap #775) and kept. Section 272 has sections 260 to 269 and some others take effect 'on the day on which this Act is passed', 29 November 2016; most of the act followed by regulations.
+
 > **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 4 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
 > **Verified 2026-08-22.** The statute text at legislation.gov.uk and

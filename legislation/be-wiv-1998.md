@@ -24,7 +24,7 @@ confidence: medium
 coverage: medium
 verification: primary-source
 
-start_date: 1998-11-30
+start_date: 1999-02-01
 end_date: null
 last_verified: "2026-09-06"
 previous_version: null
@@ -55,9 +55,15 @@ sources:
     url: "https://vsse.be/nl/het-wettelijk-kader"
     publisher: "Veiligheid van de Staat (VSSE)"
     accessed: "2026-08-26"
+  - title: "Koninklijk besluit van 22 januari 1999, notice published on 30 January 1999"
+    url: "https://etaamb.openjustice.be/nl/koninklijk-besluit_n1999009120.html"
+    publisher: "Etaamb.openjustice.be (Belgisch Staatsblad)"
+    accessed: "2026-12-23"
 ---
 
 # Wet van 30 november 1998 houdende regeling van de inlichtingen- en veiligheidsdienst
+
+> **Start date corrected 2026-12-23** (roadmap #775). Article 48 leaves the date to the King; the notice of the royal decree of 22 January 1999, published on 30 January 1999, sets it at the first day of the month after its publication. `start_date` is 1 February 1999, computed from that rule; it held 30 November 1998.
 
 > **Verified 2026-08-26.** All three cited sources were read directly, and
 > the act's own text (via two independent statute-book mirrors) confirms

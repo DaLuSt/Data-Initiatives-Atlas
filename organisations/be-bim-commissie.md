@@ -43,7 +43,7 @@ relationships:
     source: fact
     evidence: "CLOSES A PREVIOUSLY-FLAGGED GAP (BE-WIV-1998's own body text). Confirmed by reading etaamb.openjustice.be's own official text of the law directly (2026-09-06): the commission is created by this Act to oversee the specific and exceptional methods it introduces (Article 18/2)."
     confidence: high
-    valid_from: 2010-02-04
+    valid_from: null
     valid_until: null
   - type: applies-to
     target: BE-VSSE

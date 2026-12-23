@@ -28,7 +28,7 @@ confidence: medium
 coverage: medium
 verification: primary-source
 
-start_date: 2015-12-28
+start_date: 2015-12-30
 end_date: null
 last_verified: "2026-11-29"
 previous_version: null
@@ -49,7 +49,7 @@ relationships:
     source: fact
     evidence: "Confirmed by reading senat.fr's own legislative dossier directly (2026-08-26): 'Loi relative à la gratuité et aux modalités de la réutilisation des informations du secteur public — Loi n° 2015-1779 du 28 décembre 2015 parue au JO n°0301 du 29 décembre 2015' (Law on the free-of-charge nature and arrangements for the re-use of public sector information — Law n° 2015-1779 of 28 December 2015, published in the Official Journal no. 0301 of 29 December 2015), confirming the exact title, number and date this entity's name field already carried. Directive 2013/37/EU is the amending directive within EU-PSI-DIRECTIVE, which the Atlas models as Directive 2003/98/EC as amended. `legifrance.gouv.fr`, which would carry the act's own text, is genuinely bot-walled (403) even with an honest User-Agent."
     confidence: medium
-    valid_from: 2015-12-28
+    valid_from: 2015-12-30
     valid_until: null
   - type: applies-in
     target: FR
@@ -77,9 +77,15 @@ sources:
   - title: "Titre II : LA RÉUTILISATION DES INFORMATIONS PUBLIQUES (Articles L321-1 à L327-1) — Code des relations entre le public et l'administration"
     url: "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000031366350/LEGISCTA000031367750/"
     publisher: "Légifrance (Direction de l'information légale et administrative)"
+  - title: "Code civil, article 1er, in: Textes relatifs aux pouvoirs publics"
+    url: "https://www.senat.fr/reglement/pouvoirs_publics18.html"
+    publisher: "Sénat"
+    accessed: "2026-12-23"
 ---
 
 # Loi Valter (2015)
+
+> **Start date corrected 2026-12-23** (roadmap #775). The law was published on 29 December 2015 and its adopted text sets no start; by Article 1 of the French Civil Code, laws take effect on the date they set or, failing that, 'le lendemain de leur publication'. `start_date` is 30 December 2015, computed from that rule; it held 28 December 2015.
 
 > **Verified 2026-08-26.** Both the Sénat's own legislative dossier and
 > the Commission compliance article were read directly and confirm the

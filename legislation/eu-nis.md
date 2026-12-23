@@ -21,7 +21,7 @@ confidence: medium
 coverage: medium
 verification: primary-source
 
-start_date: 2016-07-06
+start_date: 2016-08-08
 end_date: 2024-10-18
 last_verified: "2026-12-19"
 previous_version: null
@@ -48,9 +48,15 @@ sources:
   - title: "Directive (EU) 2022/2555 (NIS2) — Official Journal, repealing Directive (EU) 2016/1148"
     url: "https://eur-lex.europa.eu/eli/dir/2022/2555/2022-12-27/eng"
     publisher: "EUR-Lex (Publications Office of the European Union)"
+  - title: "Directive (EU) 2016/1148, record with date of entry into force"
+    url: "https://publications.europa.eu/resource/celex/32016L1148"
+    publisher: "Publications Office of the European Union (CELLAR)"
+    accessed: "2026-12-23"
 ---
 
 # NIS Directive (Directive (EU) 2016/1148)
+
+> **Start date corrected 2026-12-23** (roadmap #775). The EU Publications Office's record of the directive gives 8 August 2016 as its entry into force. `start_date` is 8 August 2016; it held 6 July 2016.
 
 > **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify.py`): all 3 cited sources opened again; they still carry the entity's official name and identifiers. It quotes no passage, so no wording was compared. Not found there: 'network and information security directive', translations of the official name.
 
@@ -70,7 +76,7 @@ Directive (EU) 2016/1148 set measures for a high common level of security of
 network and information systems across the Union — the EU's first
 cross-sector cybersecurity legislation. Confirmed by reading the
 Commission's own library page directly: it was **adopted by the European
-Parliament on 6 July 2016** (recorded here as `start_date`, closing this
+Parliament on 6 July 2016** (first recorded here as `start_date`, closing this
 entity's previous gap) with the aim of "bring[ing] cybersecurity
 capabilities at the same level of development in all the EU Member
 States." Member states had **21 months to transpose** it into national

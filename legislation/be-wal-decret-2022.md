@@ -24,7 +24,7 @@ confidence: high
 coverage: high
 verification: primary-source
 
-start_date: 2022-11-24
+start_date: null
 end_date: null
 last_verified: "2026-08-26"
 previous_version: null
@@ -45,14 +45,14 @@ relationships:
     source: fact
     evidence: "Confirmed by reading both WALLEX texts directly (2026-08-26), resolving which of the two ELI records is which. 2022207332 is 'Décret relatif à la diffusion et à la réutilisation des informations du secteur public (« Open Data »)', whose Article 1 states: 'Le présent décret transpose la directive (UE) 2019/1024 du Parlement européen et du Conseil du 20 juin 2019 ... concernant les données ouvertes et la réutilisation des informations du secteur public.' 2022206865 is a *different* instrument (see the `amends`-adjacent note below), confirming the entity's earlier caution that the mapping between the two ELI references was unconfirmed."
     confidence: high
-    valid_from: 2022-11-24
+    valid_from: null
     valid_until: null
   - type: applies-in
     target: BE
     source: fact
     evidence: "Confirmed by reading the WALLEX text directly (2026-08-26): the décret is an act of the Walloon Parliament and applies within the Walloon Region, a constituent unit of Belgium. Anchor edge under metadata/relationship-types.md §2.3; the Atlas has no sub-national anchor entities, so a subnational instrument anchors to its state."
     confidence: medium
-    valid_from: 2022-11-24
+    valid_from: null
     valid_until: null
 
 sources:
@@ -71,6 +71,8 @@ sources:
 ---
 
 # Walloon open data décret (24 November 2022)
+
+> **Start date emptied 2026-12-23** (roadmap #775). `start_date` held 24 November 2022, the date of the law; the Walloon law database did not answer on this day, and the text read earlier was not noted to give one. An unknown entry into force is left empty (`metadata/metadata-schema.md`).
 
 > **Verified 2026-08-26.** All three cited sources were read directly, and
 > the mapping between the two WALLEX ELI references — flagged as unconfirmed

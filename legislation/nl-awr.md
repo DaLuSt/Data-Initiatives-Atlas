@@ -22,7 +22,7 @@ confidence: medium
 coverage: low
 verification: primary-source
 
-start_date: 1959-07-02
+start_date: 1961-11-01
 end_date: null
 last_verified: "2026-11-22"
 previous_version: null
@@ -51,9 +51,15 @@ sources:
     publisher: "Overheid.nl (wetten.nl)"
     accessed: "2026-10-11"
     note: "Read directly; the table of contents lists Hoofdstuk IVA 'Basisregistratie inkomen (Artikelen 21-22i)'. The page gives the act's date but not the Staatsblad citation or the date Hoofdstuk IVA entered into force."
+  - title: "BWBR0002320, manifest of the Algemene wet inzake rijksbelastingen"
+    url: "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0002320/manifest.xml"
+    publisher: "KOOP, officiële overheidspublicaties"
+    accessed: "2026-12-23"
 ---
 
 # Algemene wet inzake rijksbelastingen (AWR)
+
+> **Start date corrected 2026-12-23** (roadmap #775). The government's open law repository gives 1 November 1961 as the act's date of entry into force (`datum_inwerkingtreding`). `start_date` is 1 November 1961; it held 2 July 1959.
 
 ## Description
 

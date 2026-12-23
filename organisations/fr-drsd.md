@@ -44,7 +44,7 @@ relationships:
     source: fact
     evidence: "Confirmed by reading defense.gouv.fr's own pages directly (2026-08-26): 'La DRSD (Direction du renseignement et de la sécurité de la Défense) est « le service dont dispose le ministre des Armées pour assumer ses responsabilités en matière de sécurité du personnel, des informations, du matériel et des installations sensibles », selon les termes de l'article D3126-5 du code de la Défense' (the DRSD is the service the Minister of the Armed Forces has for assuming responsibilities over the security of personnel, information, equipment and sensitive installations, per Article D3126-5 of the Code de la Défense) — a precise legal citation this entity did not previously carry. defense.gouv.fr's 'nous-connaitre' page, also read, confirms: 'La DRSD a pour cœur de métier la contre-ingérence (CI) défense. Elle fait partie du premier cercle de la communauté nationale du renseignement' (DRSD's core business is defence counter-intelligence; it is part of the first circle of the national intelligence community). afdsd.fr's academic paper, read for FR-DRM, independently confirms the DRSD was renamed from the DPSD by 'Décret n° 2016-1337 du 7 octobre 2016 portant changement d'appellation' — a renaming history this entity did not previously carry. `drsd.defense.gouv.fr` no longer resolves at all (checked https and http) — a dead domain, not a bot-wall."
     confidence: medium
-    valid_from: 2015-07-24
+    valid_from: 2015-07-27
     valid_until: null
 
 sources:

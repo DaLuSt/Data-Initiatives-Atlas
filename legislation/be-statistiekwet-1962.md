@@ -24,7 +24,7 @@ confidence: medium
 coverage: low
 verification: primary-source
 
-start_date: 1962-07-04
+start_date: null
 end_date: null
 last_verified: "2026-12-19"
 previous_version: null
@@ -42,7 +42,7 @@ relationships:
     source: fact
     evidence: "Confirmed by reading etaamb.openjustice.be's own text of the Wet van 4 juli 1962 betreffende de openbare statistiek directly (2026-08-27, carried forward from BE-STATBEL's own re-verification pass): the act establishes the Nationaal Instituut voor de Statistiek, a Coordination Committee for statistical programmes, a Statistical Control Committee for data-protection oversight, and a High Council for Statistics as advisory body. Anchor edge under metadata/relationship-types.md §2.3."
     confidence: medium
-    valid_from: 1962-07-04
+    valid_from: null
     valid_until: null
 
 sources:
@@ -54,6 +54,8 @@ sources:
 
 # Wet van 4 juli 1962 betreffende de openbare statistiek
 
+> **Start date emptied 2026-12-23** (roadmap #775). `start_date` held 4 July 1962, the date of the law; it was published on 20 July 1962, and whether the act sets its own start could not be read. An unknown entry into force is left empty (`metadata/metadata-schema.md`).
+
 > **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify.py`): all 1 cited sources opened again; they still carry the entity's official name and identifiers. It quotes no passage, so no wording was compared. Not found there: 'loi du 4 juillet 1962 relative à la statistique publique', 'belgian public statistics act', translations of the official name.
 
 > **Added 2026-09-04, `verification: primary-source` from creation.**
@@ -64,7 +66,7 @@ sources:
 
 ## Description
 
-Belgium's founding public-statistics law, in force since **4 July
+Belgium's founding public-statistics law, dated **4 July
 1962**. Reading `etaamb.openjustice.be`'s own text, carried over from
 [[BE-STATBEL]]'s own sourcing: the act establishes the **Nationaal
 Instituut voor de Statistiek** (National Statistical Institute) — the

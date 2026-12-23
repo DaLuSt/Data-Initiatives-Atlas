@@ -21,7 +21,7 @@ confidence: medium
 coverage: medium
 verification: primary-source
 
-start_date: 1990-01-15
+start_date: null
 end_date: null
 last_verified: "2026-09-06"
 previous_version: null
@@ -52,6 +52,8 @@ sources:
 ---
 
 # Wet van 15 januari 1990 (KSZ act)
+
+> **Start date emptied 2026-12-23** (roadmap #775). `start_date` held 15 January 1990, the date of the law; Article 94 leaves the date to the King, by royal decrees that were not read. An unknown entry into force is left empty (`metadata/metadata-schema.md`).
 
 > **Verified 2026-08-26; governance and funding closed 2026-09-06.** Both
 > originally cited sources were read directly. The KSZ's own page quotes

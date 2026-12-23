@@ -46,7 +46,7 @@ relationships:
     source: fact
     evidence: "Confirmed by reading cnctr.fr's own pages directly (2026-08-26): 'Les techniques de renseignement contrôlées par la CNCTR' and 'Les finalités' both describe the Prime Minister's authorisation process taken after the CNCTR's opinion, under the law of 24 July 2015. `legifrance.gouv.fr`'s JORF text of that law is genuinely bot-walled (403) even with an honest User-Agent, so the law's own text was not read."
     confidence: medium
-    valid_from: 2015-07-24
+    valid_from: 2015-07-27
     valid_until: null
   - type: applies-to
     target: FR-DGSE

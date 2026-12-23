@@ -23,7 +23,7 @@ confidence: medium
 coverage: low
 verification: primary-source
 
-start_date: 2007-10-09
+start_date: 2007-10-11
 end_date: null
 last_verified: "2026-09-06"
 previous_version: null
@@ -46,9 +46,19 @@ sources:
     url: "https://www.assemblee-nationale.fr/dyn/17/organes/offpar/delegation-parlementaire-au-renseignement"
     publisher: "Assemblée nationale"
     accessed: "2026-09-06"
+  - title: "Loi portant création d'une délégation parlementaire au renseignement, legislative file"
+    url: "https://www.senat.fr/dossier-legislatif/pjl06-326.html"
+    publisher: "Sénat"
+    accessed: "2026-12-23"
+  - title: "Code civil, article 1er, in: Textes relatifs aux pouvoirs publics"
+    url: "https://www.senat.fr/reglement/pouvoirs_publics18.html"
+    publisher: "Sénat"
+    accessed: "2026-12-23"
 ---
 
 # Loi n° 2007-1443 du 9 octobre 2007 portant création d'une délégation parlementaire au renseignement
+
+> **Start date corrected 2026-12-23** (roadmap #775). The law was published on 10 October 2007 and its adopted text sets no start; by Article 1 of the French Civil Code, laws take effect on the date they set or, failing that, 'le lendemain de leur publication'. `start_date` is 11 October 2007, computed from that rule; it held 9 October 2007.
 
 > **Created 2026-09-06**, closing a gap [[FR-CNCTR]] flagged explicitly in
 > its own "Not modelled" section: France's parliamentary oversight body,

@@ -48,7 +48,7 @@ relationships:
     source: fact
     evidence: "CLOSES A PREVIOUSLY-FLAGGED GAP (this entity's own 'not itself an Atlas entity' note). Confirmed by reading the Diário da República's own text of Lei n.º 43/2004 directly (2026-09-17, files.dre.pt, Série I-A, N.º 194, 18 August 2004, pp. 5251-5253): Article 1 states the law regulates the CNPD's organisation and functioning and the personal statute of its members; Article 2 defines the CNPD as 'uma entidade administrativa independente, com poderes de autoridade, que funciona junto da Assembleia da República' (an independent administrative entity, with authority powers, functioning alongside the Assembly of the Republic)."
     confidence: high
-    valid_from: "2004-08-18"
+    valid_from: 2004-08-23
     valid_until: null
   - type: participates-in
     target: EU-EDPB

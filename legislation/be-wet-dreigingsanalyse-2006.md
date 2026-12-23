@@ -22,7 +22,7 @@ confidence: medium
 coverage: low
 verification: primary-source
 
-start_date: 2006-07-10
+start_date: 2006-07-20
 end_date: null
 last_verified: "2026-12-19"
 previous_version: null
@@ -48,6 +48,8 @@ sources:
 ---
 
 # Wet van 10 juli 2006 betreffende de analyse van de dreiging
+
+> **Start date corrected 2026-12-23** (roadmap #775). Article 18 has Articles 1 and 18 take effect on publication, 20 July 2006; the royal decree of 28 November 2006 says that the rest takes effect on 1 December 2006. `start_date` is 20 July 2006; it held 10 July 2006.
 
 > **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify.py`): all 2 cited sources opened again; they still carry the entity's official name and identifiers. It quotes no passage, so no wording was compared. Not found there: 'loi du 10 juillet 2006 relative à l'analyse de la menace', 'belgian threat analysis act', translations of the official name.
 

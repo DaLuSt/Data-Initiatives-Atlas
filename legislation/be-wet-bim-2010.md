@@ -24,7 +24,7 @@ confidence: medium
 coverage: medium
 verification: primary-source
 
-start_date: 2010-02-04
+start_date: 2010-03-10
 end_date: null
 last_verified: "2026-12-19"
 previous_version: null
@@ -43,7 +43,7 @@ relationships:
     source: fact
     evidence: "CLOSES A PREVIOUSLY-FLAGGED GAP (BE-WIV-1998's own body text, which named the BIM-wet and BIM-commissie as unmodelled). Confirmed by reading etaamb.openjustice.be's own official text of the law directly (2026-09-06): it inserts Article 18/2 and Article 43/1 into the organic law of 30 November 1998 (BE-WIV-1998), rather than constituting the services afresh. Independently corroborated by the BIM-commissie's own Huishoudelijk Reglement (Rules of Procedure), also read directly, which defines 'de wet' throughout as 'de wet van 30 november 1998' and cites this 2010 act as the complementary instrument establishing the commission's oversight function under Article 43/1 of that organic law."
     confidence: high
-    valid_from: 2010-02-04
+    valid_from: 2010-03-10
     valid_until: null
 
 sources:
@@ -58,6 +58,8 @@ sources:
 ---
 
 # Wet van 4 februari 2010 betreffende de methoden voor het verzamelen van gegevens
+
+> **Start date corrected 2026-12-23** (roadmap #775). Article 40 has Articles 1 and 40 take effect on publication, 10 March 2010; the rest on a date set by the King, at the latest on the first day of the sixth month after the month of publication. `start_date` is 10 March 2010; it held 4 February 2010.
 
 > **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 2 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
 
