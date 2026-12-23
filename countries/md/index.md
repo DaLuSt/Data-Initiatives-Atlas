@@ -12,10 +12,12 @@ Anchor entity: [[MD]]
 ## Organisations
 
 - [[MD-NCPDP]]
+- [[MD-AVOCATUL-POPORULUI]] — People's Advocate (Ombudsman), Moldova
 
 ## Legislation
 
 - [[MD-LAW-195-2024]]
+- [[MD-LEGE-148-2023]] — Law No. 148/2023 on Access to Information of Public Interest, Moldova
 
 ## Frameworks and standards
 

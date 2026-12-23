@@ -16,3 +16,4 @@ Anchor entity: [[DO]]
 - [[DO-LEY-153-98]]
 - [[DO-LEY-172-13]]
 - [[DO-LEY-53-07]]
+- [[DO-LEY-200-04]] — General Law No. 200-04 on Free Access to Public Information, Dominican Republic

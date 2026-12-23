@@ -10,7 +10,9 @@ Anchor entity: [[SS]]
 ## Organisations
 
 - [[SS-NCA]]
+- [[SS-INFORMATION-COMMISSIONER]] — Information Commissioner, South Sudan
 
 ## Legislation
 
 - [[SS-NATIONAL-COMMUNICATION-ACT-2012]]
+- [[SS-RAI-ACT-2013]] — Right of Access to Information Act, 2013 (South Sudan)

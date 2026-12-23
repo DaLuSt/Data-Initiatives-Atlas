@@ -14,3 +14,4 @@ Anchor entity: [[GM]]
 ## Legislation
 
 - [[GM-PDPP-BILL-2024]]
+- [[GM-ATI-ACT-2021]] — Access to Information Act, 2021 (The Gambia)

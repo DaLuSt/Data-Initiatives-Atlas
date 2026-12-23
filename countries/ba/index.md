@@ -19,6 +19,7 @@ Anchor entity: [[BA]]
 
 - [[BA-ZAKON-STATISTIKA-2004]]
 - [[BA-ZAKON-LICNI-PODACI-2025]] — Law on Personal Data Protection, Bosnia and Herzegovina
+- [[BA-ZOSPI-2023]] — Law on Freedom of Access to Information at the Level of the Institutions of Bosnia and Herzegovina
 
 ## Frameworks and standards
 

@@ -2,5 +2,5 @@ date: "2026-12-23"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   Roadmap #1093: access-to-information laws of 40 countries and 20 bodies that oversee them; 74 countries now show such a law (34 before). Laws not read are in row 302. Two quotes were checked by eye because the PDF's text layer mixes margin notes into the sentence.
-prs: []
-outcome: in-progress
+prs: [1245]
+outcome: merged

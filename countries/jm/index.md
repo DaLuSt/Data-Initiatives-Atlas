@@ -14,3 +14,4 @@ Anchor entity: [[JM]]
 ## Legislation
 
 - [[JM-DPA-2020]]
+- [[JM-ATI-ACT-2002]] — Access to Information Act, 2002 (Jamaica)
