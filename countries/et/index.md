@@ -10,7 +10,9 @@ Anchor entity: [[ET]]
 ## Organisations
 
 - [[ET-ECA]]
+- [[ET-OMBUDSMAN]] — Institution of the Ombudsman, Ethiopia
 
 ## Legislation
 
 - [[ET-PDPP-2024]] — Personal Data Protection Proclamation No. 1321/2024, Ethiopia
+- [[ET-PROCLAMATION-590-2008]] — Freedom of the Mass Media and Access to Information Proclamation No. 590/2008 (Ethiopia)

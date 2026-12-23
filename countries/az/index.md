@@ -13,11 +13,13 @@ Anchor entity: [[AZ]]
 ## Organisations
 
 - [[AZ-SSC]]
+- [[AZ-OMBUDSMAN]] — Commissioner for Human Rights (Ombudsman) of the Republic of Azerbaijan
 
 ## Legislation
 
 - [[AZ-LAW-789-1994]]
 - [[AZ-LAW-998-2010]] — Law of the Republic of Azerbaijan on Personal Data (No. 998-IIIQ)
+- [[AZ-LAW-1024-IIQ-2005]] — Law on Access to Information, Azerbaijan
 
 ## Frameworks and standards
 

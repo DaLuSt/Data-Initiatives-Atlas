@@ -10,8 +10,10 @@ Anchor entity: [[SV]]
 ## Organisations
 
 - [[SV-ACE]]
+- [[SV-IAIP]] — Institute for Access to Public Information, El Salvador
 
 ## Legislation
 
 - [[SV-LEY-PDP-2024]]
 - [[SV-LEY-CIBERSEGURIDAD-2024]]
+- [[SV-LAIP]] — Law on Access to Public Information, El Salvador

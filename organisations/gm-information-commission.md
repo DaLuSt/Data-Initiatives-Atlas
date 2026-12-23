@@ -7,7 +7,7 @@ alternative_names:
 description: >
   The Gambia's Information Commission, established under the Access to Information Act (Act No. 10 of 2021), which the Data Protection and Privacy Bill, 2024 makes the data protection authority as well (section 38(1): it "shall also be responsible for data protection matters under this Act, in addition to its powers conferred by that law").
   The Bill requires it to act with complete independence (38(2)), to include a commissioner specialised in personal data protection (39), to monitor and ensure compliance and promote awareness (40), and gives it powers to request information, enter and search premises and enforce the Act (41).
-  The text read is the Bill as published by the National Assembly, whose bill page lists it as assented; the Access to Information Act itself and the Commission's own pages were not read.
+  The text read is the Bill as published by the National Assembly, whose bill page lists it as assented; the Commission's own pages were not read, and the Access to Information Act was read on 2026-12-23 ([[GM-ATI-ACT-2021]]).
 
 level: national
 country: GM

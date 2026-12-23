@@ -14,3 +14,4 @@ Anchor entity: [[CR]]
 ## Legislation
 
 - [[CR-LEY-8968]]
+- [[CR-LEY-10554]] — Framework Law No. 10554 on Access to Public Information, Costa Rica

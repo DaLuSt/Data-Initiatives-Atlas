@@ -10,9 +10,11 @@ Anchor entity: [[BZ]]
 ## Organisations
 
 - [[BZ-PUC]]
+- [[BZ-OMBUDSMAN]] — Ombudsman of Belize
 
 ## Legislation
 
 - [[BZ-TELECOMMUNICATIONS-ACT]]
 - [[BZ-PUC-ACT]]
 - [[BZ-DPA-2021]] — Data Protection Act, 2021
+- [[BZ-FOI-ACT-1994]] — Freedom of Information Act, 1994 (Belize)

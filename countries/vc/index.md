@@ -14,3 +14,4 @@ Anchor entity: [[VC]]
 ## Legislation
 
 - [[VC-TELECOMMUNICATIONS-ACT]]
+- [[VC-FOI-ACT-2003]] — Freedom of Information Act, 2003 (Saint Vincent and the Grenadines)

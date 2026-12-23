@@ -60,6 +60,7 @@ FOI_NAME = _rx(
     r"transparencia y acceso", r"administration transparente", r"accesso civico", r"civic access", r"transparent and open administration", r"dostep\w* do informacji", r"public information act",
     r"informacion publica", r"acesso a informacao", r"right to access information", r"freedom of government information",
     r"openness of the activities", r"transparency of public information", r"\binformationsgesetz",
+    r"transparencia en la gestion publica", r"official information act", r"access to public sector information",
 )
 # Not general access-to-information laws: open-data and data-sharing laws, environmental-only access.
 NOT_FOI = _rx(r"open government data", r"environment", r"availability and transparency")

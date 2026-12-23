@@ -11,8 +11,10 @@ Anchor entity: [[TH]]
 
 - [[TH-ETDA]]
 - [[TH-PDPC]] — Office of the Personal Data Protection Committee (Thailand)
+- [[TH-OIB]] — Official Information Board, Thailand
 
 ## Legislation
 
 - [[TH-ETA-2001]]
 - [[TH-PDPA-2019]] — Personal Data Protection Act, B.E. 2562 (2019), Thailand
+- [[TH-OIA-1997]] — Official Information Act, B.E. 2540 (1997) (Thailand)

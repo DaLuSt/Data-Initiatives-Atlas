@@ -15,6 +15,7 @@ Anchor entity: [[PA]]
 
 - [[PA-LEY-81-2019]]
 - [[PA-DE-285-2021]]
+- [[PA-LEY-6-2002]] — Law No. 6 of 2002 on Transparency in Public Administration, Panama
 
 ## Policies
 

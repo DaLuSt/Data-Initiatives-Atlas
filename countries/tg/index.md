@@ -10,7 +10,9 @@ Anchor entity: [[TG]]
 ## Organisations
 
 - [[TG-IPDCP]]
+- [[TG-MEDIATEUR]] — Mediator of the Republic, Togo
 
 ## Legislation
 
 - [[TG-LOI-2019-014]]
+- [[TG-LOI-2016-006]] — Law No. 2016-006 on Freedom of Access to Information and Public Documentation, Togo

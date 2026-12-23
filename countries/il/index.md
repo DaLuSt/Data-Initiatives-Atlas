@@ -17,6 +17,7 @@ Anchor entity: [[IL]]
 
 - [[IL-PROTECTION-OF-PRIVACY-LAW-1981]]
 - [[EU-IL-ADEQUACY]] (an EU instrument about Israel)
+- [[IL-FOI-LAW-1998]] — Freedom of Information Law, 1998 (Israel)
 
 ## Frameworks and standards
 
