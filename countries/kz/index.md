@@ -14,3 +14,4 @@ Anchor entity: [[KZ]]
 ## Legislation
 
 - [[KZ-LAW-94-V-2013]] — Law of the Republic of Kazakhstan No. 94-V on Personal Data and Their Protection
+- [[KZ-LAW-401-V-2015]] — Law on Access to Information, Kazakhstan

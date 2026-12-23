@@ -11,6 +11,11 @@ Anchor entity: [[PK]]
 
 - [[PK-MOITT]]
 - [[PK-PDA]]
+- [[PK-INFORMATION-COMMISSION]] — Pakistan Information Commission
+
+## Legislation
+
+- [[PK-RTI-ACT-2017]] — Right of Access to Information Act, 2017 (Pakistan)
 
 ## Policies
 

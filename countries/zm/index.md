@@ -13,10 +13,12 @@ Anchor entity: [[ZM]]
 ## Organisations
 
 - [[ZM-ZAMSTATS]]
+- [[ZM-HRC]] — Human Rights Commission, Zambia
 
 ## Legislation
 
 - [[ZM-STATISTICS-ACT-2018]]
+- [[ZM-ATIA-2023]] — Access to Information Act, 2023 (Zambia)
 
 ## Frameworks and standards
 

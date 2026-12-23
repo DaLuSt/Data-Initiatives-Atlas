@@ -14,11 +14,13 @@ Anchor entity: [[TR]]
 
 - [[TR-KVKK]] — Personal Data Protection Authority _(added 2026-12-13)_
 - [[TR-TUIK]]
+- [[TR-BEDK]] — Right to Information Review Board, Türkiye
 
 ## Legislation
 
 - [[TR-KVKK-6698]] — Law on the Protection of Personal Data (Law No. 6698) _(added 2026-12-13)_
 - [[TR-LAW-5429]]
+- [[TR-LAW-4982-2003]] — Law on the Right to Information (No. 4982), Türkiye
 
 ## Frameworks and standards
 

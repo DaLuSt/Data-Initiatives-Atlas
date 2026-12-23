@@ -18,6 +18,7 @@ Anchor entity: [[TW]]
 
 - [[TW-PDPA]] — Personal Data Protection Act, amended 11 November 2025 _(added 2026-12-19)_
 - [[TW-STATISTICS-ACT]] — Statistics Act _(enforced 1 May 1934, last amended 2018; added 2026-12-20)_
+- [[TW-FGIL-2005]] — Freedom of Government Information Law, Taiwan
 
 ## Frameworks and standards
 

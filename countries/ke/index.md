@@ -10,7 +10,9 @@ Anchor entity: [[KE]]
 ## Organisations
 
 - [[KE-ODPC]]
+- [[KE-CAJ]] — Commission on Administrative Justice (Office of the Ombudsman), Kenya
 
 ## Legislation
 
 - [[KE-DPA]]
+- [[KE-ATI-ACT-2016]] — Access to Information Act, 2016 (Kenya)

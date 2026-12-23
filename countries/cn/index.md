@@ -15,3 +15,4 @@ Anchor entity: [[CN]]
 
 - [[CN-DSL-2021]]
 - [[CN-PIPL-2021]]
+- [[CN-OGI-REGULATIONS]] — Open Government Information Regulations, China

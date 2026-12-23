@@ -15,3 +15,4 @@ Anchor entity: [[UZ]]
 
 - [[UZ-ZRU-547]]
 - [[UZ-ZRU-707-2021]] — Law on Official Statistics (ZRU-707) _(in force 12 August 2021; added 2026-12-20)_
+- [[UZ-ZRU-369-2014]] — Law on the Openness of the Activities of State Authorities (No. ZRU-369), Uzbekistan

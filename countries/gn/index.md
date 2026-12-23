@@ -15,3 +15,4 @@ Anchor entity: [[GN]]
 
 - [[GN-LOI-2015-018]]
 - [[GN-LOI-2015-037]]
+- [[GN-LOI-2020-0027]] — Law L/2020/0027/AN on the right of access to public information, Guinea

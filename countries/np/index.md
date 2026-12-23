@@ -9,8 +9,9 @@ Anchor entity: [[NP]]
 
 ## Organisations
 
-_None yet._
+- [[NP-NIC]] — National Information Commission, Nepal
 
 ## Legislation
 
 - [[NP-PRIVACY-ACT]]
+- [[NP-RTI-ACT-2007]] — Right to Information Act, 2007 (Nepal)

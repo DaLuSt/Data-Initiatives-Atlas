@@ -10,7 +10,9 @@ Anchor entity: [[GY]]
 ## Organisations
 
 - [[GY-DATA-PROTECTION-COMMISSIONER]]
+- [[GY-COMMISSIONER-OF-INFORMATION]] — Commissioner of Information, Guyana
 
 ## Legislation
 
 - [[GY-DPA]]
+- [[GY-ATIA-2011]] — Access to Information Act 2011 (Guyana)

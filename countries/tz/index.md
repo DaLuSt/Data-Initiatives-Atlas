@@ -14,3 +14,4 @@ Anchor entity: [[TZ]]
 ## Legislation
 
 - [[TZ-PDPA-2022]]
+- [[TZ-ATI-ACT-2016]] — Access to Information Act, 2016 (Tanzania)
