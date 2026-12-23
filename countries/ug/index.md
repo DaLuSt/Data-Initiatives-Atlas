@@ -11,8 +11,10 @@ Anchor entity: [[UG]]
 
 - [[UG-NITA-U]]
 - [[UG-PDPO]]
+- [[UG-UBOS]] — Uganda Bureau of Statistics
 
 ## Legislation
 
 - [[UG-DPPA-2019]] — Data Protection and Privacy Act, 2019
 - [[UG-ATIA-2005]] — Access to Information Act, 2005 (Uganda)
+- [[UG-UBOS-ACT-1998]] — Uganda Bureau of Statistics Act, 1998

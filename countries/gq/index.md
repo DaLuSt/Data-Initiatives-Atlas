@@ -11,7 +11,7 @@ Anchor entity: [[GQ]]
 
 ## Organisations
 
-_None yet._
+- [[GQ-INEGE]] — National Institute of Statistics of Equatorial Guinea
 
 ## Legislation
 

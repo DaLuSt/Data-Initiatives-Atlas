@@ -11,8 +11,10 @@ Anchor entity: [[NE]]
 
 - [[NE-ARCEP]]
 - [[NE-HAPDP]] — High Authority for the Protection of Personal Data, Niger
+- [[NE-INS]] — National Institute of Statistics, Niger
 
 ## Legislation
 
 - [[NE-LOI-2018-47]]
 - [[NE-LOI-2017-28]] — Law No. 2017-28 of 3 May 2017 on the protection of personal data, Niger
+- [[NE-LOI-2004-011]] — Law No. 2004-011 on Statistical Activity and Creating the National Institute of Statistics, Niger

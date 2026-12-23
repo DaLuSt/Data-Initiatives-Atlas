@@ -10,7 +10,9 @@ Anchor entity: [[GA]]
 ## Organisations
 
 - [[GA-APDPVP]]
+- [[GA-INSTAT]] — National Institute of Statistics, Gabon
 
 ## Legislation
 
 - [[GA-LOI-025-2023]]
+- [[GA-LOI-016-2022]] — Law No. 016/2022 on the National Statistical System, Gabon

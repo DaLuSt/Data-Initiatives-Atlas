@@ -11,6 +11,7 @@ Anchor entity: [[CI]]
 
 - [[CI-ARTCI]]
 - [[CI-CAIDP]] — Commission on Access to Information of Public Interest and Public Documents, Côte d'Ivoire
+- [[CI-ANSTAT]] — National Statistics Agency, Côte d'Ivoire
 
 ## Legislation
 
@@ -19,3 +20,4 @@ Anchor entity: [[CI]]
 - [[CI-LOI-2017-803]]
 - [[CI-LOI-2024-352]]
 - [[CI-LOI-2013-867]] — Law No. 2013-867 on access to information of public interest, Côte d'Ivoire
+- [[CI-LOI-2013-537]] — Law No. 2013-537 on the Organisation of the National Statistical System, Côte d'Ivoire

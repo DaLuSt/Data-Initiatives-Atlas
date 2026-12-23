@@ -11,6 +11,7 @@ Anchor entity: [[ST]]
 
 - [[ST-AGER]]
 - [[ST-ANPDP]] — Agência Nacional de Protecção de Dados Pessoais (National Personal Data Protection Agency)
+- [[ST-INE]] — National Institute of Statistics, São Tomé and Príncipe
 
 ## Legislation
 

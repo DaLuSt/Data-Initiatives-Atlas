@@ -13,11 +13,13 @@ Anchor entity: [[KM]]
 ## Organisations
 
 - [[KM-ANRTIC]]
+- [[KM-INSEED]] — National Institute of Statistics and Economic and Demographic Studies, Comoros
 
 ## Legislation
 
 - [[KM-LOI-23-024]]
 - [[KM-LOI-DONNEES-PERSONNELLES-2014]] — Law of 26 June 2014 on the Protection of Personal Data, Union of the Comoros
+- [[KM-LOI-11-003]] — Law No. 11-003/AU on the Organisation and Regulation of Statistical Activities, Comoros
 
 ## Frameworks and standards
 

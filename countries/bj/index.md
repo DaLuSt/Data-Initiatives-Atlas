@@ -10,7 +10,9 @@ Anchor entity: [[BJ]]
 ## Organisations
 
 - [[BJ-APDP]]
+- [[BJ-INSTAD]] — National Institute of Statistics and Demography, Benin
 
 ## Legislation
 
 - [[BJ-CODE-NUMERIQUE]]
+- [[BJ-LOI-2022-07]] — Law No. 2022-07 on the Organisation and Regulation of Statistical Activities, Benin

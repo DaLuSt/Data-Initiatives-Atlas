@@ -10,8 +10,10 @@ Anchor entity: [[CR]]
 ## Organisations
 
 - [[CR-PRODHAB]]
+- [[CR-INEC]] — National Institute of Statistics and Censuses, Costa Rica
 
 ## Legislation
 
 - [[CR-LEY-8968]]
 - [[CR-LEY-10554]] — Framework Law No. 10554 on Access to Public Information, Costa Rica
+- [[CR-LEY-9694-2019]] — Law No. 9694 on the National Statistics System, Costa Rica

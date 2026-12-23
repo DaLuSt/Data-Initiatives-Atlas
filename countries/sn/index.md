@@ -12,7 +12,9 @@ Anchor entity: [[SN]]
 ## Organisations
 
 - [[SN-CDP]] — Personal Data Commission, Senegal
+- [[SN-ANSD]] — National Agency of Statistics and Demography, Senegal
 
 ## Legislation
 
 - [[SN-LOI-2008-12]] — Law No. 2008-12 on the Protection of Personal Data, Senegal
+- [[SN-LOI-2004-21]] — Law No. 2004-21 on the Organisation of Statistical Activities, Senegal

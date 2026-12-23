@@ -10,7 +10,9 @@ Anchor entity: [[BW]]
 ## Organisations
 
 - [[BW-IDPC]]
+- [[BW-STATISTICS-BOTSWANA]] — Statistics Botswana
 
 ## Legislation
 
 - [[BW-DPA-2024]]
+- [[BW-STATISTICS-ACT-2009]] — Statistics Act, 2009 (Botswana)

@@ -10,9 +10,11 @@ Anchor entity: [[NG]]
 ## Organisations
 
 - [[NG-NDPC]]
+- [[NG-NBS]] — National Bureau of Statistics, Nigeria
 
 ## Legislation
 
 - [[NG-NDPA-2023]]
 - [[NG-NDPA-GAID-2025]]
 - [[NG-FOI-ACT-2011]] — Freedom of Information Act, 2011 (Nigeria)
+- [[NG-STATISTICS-ACT-2007]] — Statistics Act, 2007 (Nigeria)

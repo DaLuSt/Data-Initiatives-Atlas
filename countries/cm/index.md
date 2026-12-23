@@ -10,9 +10,11 @@ Anchor entity: [[CM]]
 ## Organisations
 
 - [[CM-ANTIC]]
+- [[CM-INS]] — National Institute of Statistics, Cameroon
 
 ## Legislation
 
 - [[CM-LOI-2010-012]]
 - [[CM-LOI-2023-009]]
 - [[CM-LOI-2024-017]] — Law No. 2024/017 on the Protection of Personal Data in Cameroon
+- [[CM-LOI-2020-010]] — Law No. 2020/010 Governing Statistical Activity in Cameroon
