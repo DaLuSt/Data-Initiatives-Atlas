@@ -11,8 +11,10 @@ Anchor entity: [[AO]]
 
 - [[AO-INACOM]]
 - [[AO-APD]] — Data Protection Agency, Angola
+- [[AO-INE]] — National Institute of Statistics, Angola
 
 ## Legislation
 
 - [[AO-LEI-23-11]]
 - [[AO-LEI-22-11]] — Law No. 22/11 on the Protection of Personal Data, Angola
+- [[AO-LEI-3-11]] — Law No. 3/11 on the National Statistical System (Angola)

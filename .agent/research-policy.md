@@ -126,6 +126,10 @@ fit to add at all.
     `leap.unep.org/en/countries/<cc>/national-legislation/`. Information commissions often host the act they apply
     (Sri Lanka, Maldives, Slovenia), and so do ministries and courts. Check that the copy is the version in force, and say in
     the entry when it is not. Laws not read are in `discovery/unresolved.md`, row 302.
+  - **Statistics laws (2026-12-23):** a statistics office usually hosts its own law, often under "About" or "Legal basis".
+    AFRISTAT, the intergovernmental statistics body of 22 African states, publishes its members' laws and decrees at
+    `afristat.org/lois-statistiques-des-etats-membres/` (many are scans, use OCR) and their offices' names at
+    `afristat.org/ins-etats-membres-2/`. FAOLEX holds others. Laws not read are in `discovery/unresolved.md`, row 303.
   - **Computing an entry into force (2026-12-22):** `start_date` is the day the law takes effect, never the day it was signed;
     when no source read gives that day it is `null` and the date of the law goes in the text (`metadata/metadata-schema.md`, owner's
     decision of 2026-12-23). Australia's consolidated acts give each act's commencement in Endnote 3, "Legislation history".

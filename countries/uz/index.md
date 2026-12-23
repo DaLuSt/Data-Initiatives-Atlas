@@ -10,6 +10,7 @@ Anchor entity: [[UZ]]
 ## Organisations
 
 - [[UZ-SPC]]
+- [[UZ-NSC]] — National Statistics Committee of the Republic of Uzbekistan
 
 ## Legislation
 

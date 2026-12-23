@@ -10,8 +10,10 @@ Anchor entity: [[KZ]]
 ## Organisations
 
 - [[KZ-MAIDD]]
+- [[KZ-BNS]] — Bureau of National Statistics, Kazakhstan
 
 ## Legislation
 
 - [[KZ-LAW-94-V-2013]] — Law of the Republic of Kazakhstan No. 94-V on Personal Data and Their Protection
 - [[KZ-LAW-401-V-2015]] — Law on Access to Information, Kazakhstan
+- [[KZ-LAW-257-IV-2010]] — Law No. 257-IV of 19 March 2010 on State Statistics (Kazakhstan)

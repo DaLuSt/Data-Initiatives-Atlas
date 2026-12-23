@@ -17,6 +17,7 @@ Anchor entity: [[DJ]]
 
 - [[DJ-LOI-124-AN-11]]
 - [[DJ-CODE-NUMERIQUE]] — Digital Code, Republic of Djibouti
+- [[DJ-LOI-26-AN-18]] — Law No. 26/AN/18 Creating the National Institute of Statistics of Djibouti
 
 ## Frameworks and standards
 
