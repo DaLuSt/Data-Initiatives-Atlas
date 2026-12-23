@@ -18,6 +18,7 @@ Anchor entity: [[SI]]
 
 - [[SI-ZINFP]]
 - [[SI-ZVOP-2]]
+- [[SI-ZDIJZ]] — Access to Public Information Act, Slovenia
 
 ## Frameworks and standards
 

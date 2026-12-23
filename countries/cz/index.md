@@ -43,6 +43,7 @@ Anchor entity: [[CZ]]
 - [[CZ-ZAKON-264-2025]] — Czechia's NIS2 transposition, in effect from
   1 November 2025, repealing the 2014 Cybersecurity Act
 - [[CZ-ZAKON-12-2020]] — Zákon o právu na digitální služby a o změně některých zákonů (Act on the Right to Digital Services)
+- [[CZ-ZAKON-106-1999]] — Act No. 106/1999 Coll. on Free Access to Information, Czechia
 
 ## Platforms
 

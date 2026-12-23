@@ -46,12 +46,23 @@ relationships:
     confidence: high
     valid_from: null
     valid_until: null
+  - type: governed-by
+    target: SC-ATIA-2018
+    source: fact
+    evidence: "Read 2026-12-23. Access to Information Act, 2018, section 36(1), read in a scan with a poor text layer: the Information Commission is established as a body corporate."
+    confidence: medium
+    valid_from: null
+    valid_until: null
 
 sources:
   - title: "Data Protection — Information Commission (Seychelles)"
     url: "https://www.infocom.sc/data-protection/"
     publisher: "Information Commission of Seychelles"
     accessed: "2026-10-16"
+  - title: "Access to Information Act, 2018 (Act 4 of 2018), scanned PDF"
+    url: "https://faolex.fao.org/docs/pdf/sey183178.pdf"
+    publisher: "FAOLEX, Food and Agriculture Organization of the United Nations"
+    accessed: "2026-12-23"
 ---
 
 # Information Commission (Seychelles)
@@ -60,8 +71,8 @@ sources:
 
 ## What the page says it can do
 
-Investigate complaints and data breaches; conduct audits and compliance reviews; issue enforcement notices requiring corrective action; impose administrative fines where appropriate; provide education and outreach. Its menu also lists the Access to Information Act, 2018 (and its 2021 amendment), which was not read.
+Investigate complaints and data breaches; conduct audits and compliance reviews; issue enforcement notices requiring corrective action; impose administrative fines where appropriate; provide education and outreach. Its menu also lists the Access to Information Act, 2018 (and its 2021 amendment). The Act was read on 2026-12-23: [[SC-ATIA-2018]] set the Commission up.
 
 ## Relationships
 
-Part of [[SC]]; `governed-by` [[SC-DPA-2023]].
+Part of [[SC]]; `governed-by` [[SC-DPA-2023]] and [[SC-ATIA-2018]].

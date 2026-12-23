@@ -10,7 +10,9 @@ Anchor entity: [[VU]]
 ## Organisations
 
 - [[VU-DIGITAL-SAFETY-AUTHORITY]]
+- [[VU-INFORMATION-COMMISSIONER]] — Office of the Information Commissioner, Vanuatu
 
 ## Legislation
 
 - [[VU-DPPA-2024]]
+- [[VU-RTI-ACT-2016]] — Right to Information Act No. 13 of 2016 (Vanuatu)

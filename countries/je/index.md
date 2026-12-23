@@ -17,6 +17,7 @@ Anchor entity: [[JE]]
 
 - [[JE-DPL-2018]] — Data Protection (Jersey) Law 2018
 - [[JE-DPAL-2018]] — Data Protection Authority (Jersey) Law 2018
+- [[JE-FOIL-2011]] — Freedom of Information (Jersey) Law 2011
 
 ## Frameworks and standards
 

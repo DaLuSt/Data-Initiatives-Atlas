@@ -17,3 +17,4 @@ Anchor entity: [[PE]]
 - [[PE-LEY-29733]]
 - [[PE-DS-016-2024-JUS]]
 - [[PE-DL-1412]]
+- [[PE-LEY-27806]] — Law No. 27806 on Transparency and Access to Public Information, Peru

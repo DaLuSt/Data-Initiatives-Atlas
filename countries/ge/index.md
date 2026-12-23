@@ -20,6 +20,7 @@ Anchor entity: [[GE]]
 
 - [[GE-LAW-PERSONAL-DATA-PROTECTION-2023]] — Law on Personal Data Protection (2023) _(main provisions in force 1 March 2024; added 2026-12-19)_
 - [[GE-LAW-OFFICIAL-STATISTICS-2023]]
+- [[GE-GAC-1999]] — General Administrative Code of Georgia
 
 ## Frameworks and standards
 

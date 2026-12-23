@@ -10,7 +10,9 @@ Anchor entity: [[MW]]
 ## Organisations
 
 - [[MW-MACRA]]
+- [[MW-HRC]] — Malawi Human Rights Commission
 
 ## Legislation
 
 - [[MW-DPA-2024]] — Data Protection Act, 2024 (Malawi)
+- [[MW-ATIA-2016]] — Access to Information Act, 2016 (Malawi)

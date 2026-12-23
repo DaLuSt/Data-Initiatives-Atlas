@@ -10,7 +10,9 @@ Anchor entity: [[EC]]
 ## Organisations
 
 - [[EC-SPDP]]
+- [[EC-DPE]] — Ombudsman's Office, Ecuador
 
 ## Legislation
 
 - [[EC-LOPDP]]
+- [[EC-LOTAIP-2023]] — Organic Law on Transparency and Access to Public Information, Ecuador

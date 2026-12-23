@@ -15,3 +15,4 @@ Anchor entity: [[UG]]
 ## Legislation
 
 - [[UG-DPPA-2019]] — Data Protection and Privacy Act, 2019
+- [[UG-ATIA-2005]] — Access to Information Act, 2005 (Uganda)

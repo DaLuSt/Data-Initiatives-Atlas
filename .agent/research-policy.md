@@ -121,6 +121,11 @@ fit to add at all.
     handbills on `emansion.gov.lr` (scans, use OCR); Bangladesh's on `bdlaws.minlaw.gov.bd` (allow several minutes per page,
     `act-print-<id>.html`); Viet Nam's Official Gazette on `congbaocdn.chinhphu.vn`; Congo's journal on `sgg.cg/JO/<year>/`;
     Mongolia's laws, some in English, on `legalinfo.mn`.
+  - **Access-to-information laws (2026-12-23):** FAOLEX (`faolex.fao.org/docs/pdf/<id>.pdf`, the UN's Food and Agriculture
+    Organization) and WIPO Lex hold copies of many of them. Find the FAOLEX number by web search or on the law's page at
+    `leap.unep.org/en/countries/<cc>/national-legislation/`. Information commissions often host the act they apply
+    (Sri Lanka, Maldives, Slovenia), and so do ministries and courts. Check that the copy is the version in force, and say in
+    the entry when it is not. Laws not read are in `discovery/unresolved.md`, row 302.
   - **Computing an entry into force (2026-12-22):** `start_date` is the day the law takes effect, never the day it was signed;
     when no source read gives that day it is `null` and the date of the law goes in the text (`metadata/metadata-schema.md`, owner's
     decision of 2026-12-23). Australia's consolidated acts give each act's commencement in Endnote 3, "Legislation history".

@@ -10,7 +10,9 @@ Anchor entity: [[MA]]
 ## Organisations
 
 - [[MA-CNDP]]
+- [[MA-CDAI]] — Commission on the Right of Access to Information, Morocco
 
 ## Legislation
 
 - [[MA-LOI-09-08]]
+- [[MA-LOI-31-13]] — Law No. 31-13 on the right of access to information, Morocco

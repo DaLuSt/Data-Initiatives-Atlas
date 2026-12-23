@@ -10,8 +10,10 @@ Anchor entity: [[ZW]]
 ## Organisations
 
 - [[ZW-POTRAZ]]
+- [[ZW-ZMC]] — Zimbabwe Media Commission
 
 ## Legislation
 
 - [[ZW-CDPA-2021]]
 - [[ZW-SI-155-2024]]
+- [[ZW-FOI-ACT-2020]] — Freedom of Information Act, 2020 (Zimbabwe)

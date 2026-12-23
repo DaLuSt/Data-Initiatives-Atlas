@@ -12,6 +12,7 @@ Anchor entity: [[BD]]
 - [[BD-ICT-DIVISION]]
 - [[BD-BBS]] — Bangladesh Bureau of Statistics _(added 2026-12-20)_
 - [[BD-NDM-AUTHORITY]] — National Data Management Authority, Bangladesh
+- [[BD-INFORMATION-COMMISSION]] — Information Commission, Bangladesh
 
 ## Legislation
 
@@ -20,3 +21,4 @@ Anchor entity: [[BD]]
 - [[BD-CPA-2026]]
 - [[BD-CPA-AMENDMENT-2026]]
 - [[BD-STATISTICS-ACT-2013]] — Statistics Act, 2013 (Act No. 12 of 2013) _(in force 3 March 2013; added 2026-12-20)_
+- [[BD-RTI-ACT-2009]] — Right to Information Act, 2009, Bangladesh

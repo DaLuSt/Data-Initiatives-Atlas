@@ -14,3 +14,4 @@ Anchor entity: [[TT]]
 ## Legislation
 
 - [[TT-DPA-2011]]
+- [[TT-FOIA-1999]] — Freedom of Information Act, 1999 (Trinidad and Tobago)

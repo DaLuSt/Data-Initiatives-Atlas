@@ -18,3 +18,4 @@ Anchor entity: [[MN]]
 - [[MN-LAW-ELECTRONIC-SIGNATURES-2021]]
 - [[MN-LAW-ELECTRONIC-SIGNATURES-2011]]
 - [[MN-LAW-COMMUNICATIONS-2001]]
+- [[MN-LAW-PUBLIC-INFORMATION-2021]] — Law on the Transparency of Public Information, Mongolia

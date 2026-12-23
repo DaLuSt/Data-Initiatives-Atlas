@@ -10,7 +10,9 @@ Anchor entity: [[SL]]
 ## Organisations
 
 - [[SL-NATCA]]
+- [[SL-RAIC]] — Right to Access Information Commission, Sierra Leone
 
 ## Legislation
 
 - [[SL-NATCA-ACT-2022]]
+- [[SL-RAIA-2013]] — Right to Access Information Act, 2013 (Sierra Leone)

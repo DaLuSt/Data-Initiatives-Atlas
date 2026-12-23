@@ -15,3 +15,4 @@ Anchor entity: [[NG]]
 
 - [[NG-NDPA-2023]]
 - [[NG-NDPA-GAID-2025]]
+- [[NG-FOI-ACT-2011]] — Freedom of Information Act, 2011 (Nigeria)

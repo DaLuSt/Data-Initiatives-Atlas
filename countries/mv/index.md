@@ -10,7 +10,9 @@ Anchor entity: [[MV]]
 ## Organisations
 
 - [[MV-CAM]]
+- [[MV-INFORMATION-COMMISSIONER]] — Information Commissioner's Office, Maldives
 
 ## Legislation
 
 - [[MV-TELECOM-LAW-2015]]
+- [[MV-RTI-ACT-2014]] — Right to Information Act, 2014 (Maldives)

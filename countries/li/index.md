@@ -32,6 +32,7 @@ Anchor entity: [[LI]]
 
 Applicable through the EEA route rather than scoped to Liechtenstein:
 [[INTL-EEA-AGREEMENT]], [[INTL-EEA-JCD-154-2018]], [[EU-GDPR]].
+- [[LI-INFORMATIONSGESETZ]] — Information Act, Liechtenstein
 
 ## Frameworks and standards
 

@@ -3,15 +3,15 @@
 > **Generated file — do not hand-edit.** Regenerate with
 > `python tools/source_hosts.py --markdown -o discovery/reverification-allowlist.md`
 
-Generated: 2026-12-13
+Generated: 2026-12-23
 
 ## Why this exists
 
-**0 of the Atlas's 1585 entities have never had a cited source read.** Their `sources:` URLs were confirmed to exist by a search index and nothing more, which is what `verification: search-only` records.
+**0 of the Atlas's 1895 entities have never had a cited source read.** Their `sources:` URLs were confirmed to exist by a search index and nothing more, which is what `verification: search-only` records.
 
 Closing that debt — the re-verification pass — needs outbound HTTPS to the hosts those URLs point at. In an environment with a restricted egress policy, this is the allowlist to request. A denial shows up as `403 to CONNECT` from the proxy, which is an environment-level network policy and cannot be changed from inside a session. See `discovery/unresolved.md` for the standing record of the sourcing debt.
 
-The Atlas currently cites **4580 source URLs** across **1121 hosts**, collapsing to **811 registrable domains**.
+The Atlas currently cites **5170 source URLs** across **1219 hosts**, collapsing to **864 registrable domains**.
 
 ## Highest value first
 
@@ -21,26 +21,26 @@ A domain here is an **allowlist pattern**, not a URL. Most of them also happen t
 
 | Domain | URLs | Entities | Example host | Opened | Content confirmed |
 |---|---|---|---|---|---|
-| `europa.eu` | 546 | 282 | `certification.enisa.europa.eu` | ✅ opens | ✅ 2026-08-21 |
-| `un.org` | 286 | 242 | `digitallibrary.un.org` | ✅ opens |  |
+| `europa.eu` | 610 | 301 | `certification.enisa.europa.eu` | ✅ opens | ✅ 2026-08-21 |
+| `un.org` | 339 | 242 | `digitallibrary.un.org` | ✅ opens |  |
 | `wikipedia.org` | 233 | 205 | `ca.wikipedia.org` | ✅ opens |  |
-| `gov.pl` | 88 | 30 | `api.dane.gov.pl` | ✅ opens |  |
-| `legislation.gov.uk` | 80 | 47 | `www.legislation.gov.uk` | ✅ opens |  |
-| `iso.org` | 78 | 69 | `committee.iso.org` | ✅ opens | ✅ 2026-08-21 |
-| `coe.int` | 75 | 43 | `edoc.coe.int` | ✅ opens | ✅ 2026-08-21 |
+| `coe.int` | 127 | 43 | `edoc.coe.int` | ✅ opens | ✅ 2026-08-21 |
+| `legislation.gov.uk` | 101 | 53 | `www.legislation.gov.uk` | ✅ opens |  |
+| `gov.pl` | 93 | 32 | `api.dane.gov.pl` | ✅ opens |  |
 | `gouv.fr` | 71 | 27 | `aide.monespacenis2.cyber.gouv.fr` | ✅ opens |  |
 | `overheid.nl` | 67 | 49 | `data.overheid.nl` | ✅ opens |  |
 | `bund.de` | 55 | 27 | `bmds.bund.de` | ✅ opens | ✅ 2026-08-21 |
+| `boe.es` | 55 | 43 | `www.boe.es` | ✅ opens |  |
+| `admin.ch` | 51 | 16 | `fedlex.data.admin.ch` |  |  |
 | `digitaleoverheid.nl` | 48 | 33 | `www.digitaleoverheid.nl` | ✅ opens |  |
-| `admin.ch` | 47 | 14 | `www.bacs.admin.ch` |  |  |
-| `boe.es` | 44 | 32 | `www.boe.es` | ✅ opens |  |
 | `gob.es` | 42 | 22 | `administracion.gob.es` | ⚠ namespace only — no site at the apex |  |
 | `government.nl` | 42 | 42 | `www.government.nl` | ✅ opens |  |
 | `cencenelec.eu` | 39 | 14 | `standards.cencenelec.eu` | ✅ opens |  |
+| `gv.at` | 35 | 12 | `data.bka.gv.at` |  |  |
+| `re.kr` | 33 | 20 | `elaw.klri.re.kr` |  |  |
+| `irishstatutebook.ie` | 33 | 17 | `www.irishstatutebook.ie` |  |  |
+| `public.lu` | 33 | 15 | `cnpd.public.lu` | ✅ opens |  |
 | `gesetze-im-internet.de` | 29 | 21 | `www.gesetze-im-internet.de` |  |  |
-| `apec.org` | 27 | 24 | `www.apec.org` |  |  |
-| `bundestag.de` | 25 | 16 | `dserver.bundestag.de` | ✅ opens |  |
-| `public.lu` | 25 | 11 | `cnpd.public.lu` | ✅ opens |  |
 
 **`Opened` and `Content confirmed` are different claims.** The first says the citation points somewhere real. The second says the pages were read and the information on them confirmed correct, which is the only thing that licenses `verification: primary-source`. See `docs/re-verification.md` §"A link check is not a content check".
 
@@ -59,7 +59,7 @@ Two things about that list are worth stating precisely:
 - **`legifrance.gouv.fr`, not `gouv.fr`.** The confirmation names one host under the French government namespace. This table collapses all of `gouv.fr` into one row — `cyber.gouv.fr`, `numerique.gouv.fr`, `data.gouv.fr` and the rest — so that row is **not** marked confirmed, and it should not be.
 - **The Legifrance confirmation moved no entity.** Five entities cite it and every one of them also cites something unconfirmed, so none qualified. That is the partial-coverage rule doing its job rather than a defect: a confirmation is not required to yield anything.
 
-**Also checked, outside the table above:** `belgium.be`, `gov.cz`, `gov.pt`, `rijksoverheid.nl`, `unece.org` — the other government namespaces among the Atlas's citations. All serve a site at the apex, which settles the question `gob.es` raised: it is the **sole exception**, not the first of several.
+**Also checked, outside the table above:** `belgium.be`, `bundestag.de`, `gov.cz`, `gov.pt`, `iso.org`, `rijksoverheid.nl`, `unece.org` — the other government namespaces among the Atlas's citations. All serve a site at the apex, which settles the question `gob.es` raised: it is the **sole exception**, not the first of several.
 
 ## Institutional domains
 
@@ -122,16 +122,21 @@ gov.bn
 gov.br
 gov.bt
 gov.by
+gov.bz
 gov.cn
 gov.co
+gov.cy
 gov.cz
 gov.ee
 gov.eg
+gov.et
 gov.fj
 gov.ge
 gov.gh
 gov.gn
 gov.gy
+gov.hr
+gov.hu
 gov.ie
 gov.il
 gov.in
@@ -148,9 +153,13 @@ gov.kz
 gov.la
 gov.lb
 gov.lk
+gov.lr
 gov.lv
+gov.ma
+gov.mg
 gov.mm
 gov.mn
+gov.mr
 gov.mv
 gov.my
 gov.mz
@@ -178,6 +187,8 @@ gov.tl
 gov.tm
 gov.to
 gov.tr
+gov.tt
+gov.tw
 gov.ua
 gov.uk
 gov.vn
@@ -193,6 +204,7 @@ government.is
 government.nl
 governo.it
 govinfo.gov
+govmu.org
 igad.int
 internationaldataspaces.org
 intnet.eu
@@ -270,6 +282,7 @@ amazonaws.com
 ambitcompliance.ie
 amrtp.ml
 anabad.org
+anp.ne
 anrtic.km
 antic.cm
 anwalt.org
@@ -351,10 +364,13 @@ ccdr-n.pt
 cci-paris-idf.fr
 cci.fr
 ccin.mc
+cdai.ma
+cdp.sn
 ceeac-eccas.org
 ceeds.energy
 cepal.org
 certificeringsadvies.nl
+chinhphu.vn
 ciberseguridad.blog
 ciberseguridad.com
 cil.bf
@@ -391,6 +407,7 @@ cyberfortgroup.com
 czso.cz
 d-velop.de
 dagdok.org
+dat.fo
 data-spaces-symposium.eu
 datactivist.coop
 datafordeler.dk
@@ -439,6 +456,7 @@ dnb.nl
 dnielectronico.es
 dnv.de
 dpa.gr
+dpa.mw
 dre.pt
 drupal.org
 ds4skills.eu
@@ -460,7 +478,6 @@ edibasics.com
 edustandaard.nl
 eerstekamer.nl
 eib.org
-emol.com
 eng.it
 eos-utvalget.no
 eosc.eu
@@ -481,6 +498,7 @@ eversheds-sutherland.com
 expressodasilhas.cv
 ey.com
 factory-x.org
+fao.org
 fas.org
 filesusr.com
 financialafrik.com
@@ -515,6 +533,7 @@ geonorge.no
 georgetown.edu
 geostandaarden.nl
 geostat.ge
+gesetze.li
 gipuzkoa.net
 gisresources.com
 github.com
@@ -527,6 +546,8 @@ go.id
 go.jp
 go.ke
 go.kr
+go.th
+go.tz
 go.ug
 gob.ar
 gob.bo
@@ -545,6 +566,8 @@ gob.ve
 gouv.bj
 gouv.fr
 gouv.ht
+gouv.km
+gouv.ne
 gouvernement.lu
 grenadaparliament.gd
 grunddata.dk
@@ -568,6 +591,7 @@ ibestuur.nl
 ibpt.be
 ibsa.brussels
 ico.org.uk
+icom.mv
 ictoblog.nl
 ictpolicyafrica.org
 ictu.nl
@@ -577,13 +601,16 @@ iis-statistics.be
 ilr.lu
 imo.org
 imy.se
+inai.tn
 incibe.es
 inclusiveias.com
+incv.cv
 indicators.be
 ine.cv
 ine.es
 ine.pt
 infocom.sc
+inforights.im
 informationssicherheitsbeauftragter-dresden.de
 ing-ism.de
 ins.tn
@@ -608,11 +635,15 @@ itpatagonia.com
 its-mobility.de
 itwiz.pl
 izfe.eus
+jerseylaw.je
 jonesday.com
+joradp.dz
 journalofficiel.cd
+journalofficiel.dj
 jtc1info.org
 juntadeandalucia.es
 juridicas.com
+justice.bg
 kadaster.nl
 kalaidos-fh.ch
 kartverket.no
@@ -621,8 +652,10 @@ kenyalaw.org
 klimadatastyrelsen.dk
 komora.cz
 kpmglaw.be
+kremlin.ru
 kvk.nl
 lawphil.net
+lawreform.ie
 lawsociety.ie
 leg.br
 legalgeek.pl
@@ -642,6 +675,7 @@ liblaw.org
 likumi.lv
 linklaters.com
 localret.cat
+logir.fo
 lovdata.no
 lsm.lv
 lydian.be
@@ -650,6 +684,7 @@ manufacturingdataspace-csa.eu
 mbkaya.com
 medialaws.eu
 mgm-tp.com
+mhrcmw.org
 mlex.com
 mobilithek.info
 mobility-data-space.de
@@ -692,6 +727,7 @@ ntrcdominica.dm
 nwo.nl
 odissei-data.nl
 odoserwis.pl
+odpa.gg
 oecd.org
 offenegesetze.de
 officiele-overheidspublicaties.nl
@@ -708,6 +744,7 @@ opendata.swiss
 openjustice.be
 openkritis.de
 opennederland.nl
+or.ke
 or.th
 ordnancesurvey.co.uk
 org.ls
@@ -717,12 +754,16 @@ org.nz
 org.sz
 org.tt
 org.za
+org.zm
 osborneclarke.com
 osce.org
 pap-mediaroom.pl
+parl.ca
 parlament.ch
 parldigi.ch
 parlementairemonitor.nl
+parliament.lk
+parliament.ug
 parliament.uk
 pdhj.tl
 pdok.nl
@@ -737,8 +778,11 @@ plan.be
 plattform-i40.de
 politykabezpieczenstwa.pl
 poverenik.rs
-ppc.land
+pravno-informacioni-sistem.rs
+pravosudje.ba
+prc.cm
 prebes.be
+pristupinfo.hr
 privacy-web.nl
 privacyworld.blog
 prodwaregroup.com
@@ -775,6 +819,7 @@ rivm.nl
 rlp.de
 rmiparliament.org
 roraonline.nl
+rticommission.lk
 rtp.pt
 rura.rw
 rvig.nl
@@ -793,11 +838,13 @@ securitymadein.lu
 senado.cl
 senat.fr
 service-architecture.com
+sgg-mali.ml
 sgg.cg
 sgrs.be
 shabait.com
 sidn.nl
 simontbraun.eu
+slov-lex.sk
 smartcountry.berlin
 snl.no
 springerprofessional.de
@@ -805,10 +852,13 @@ ssb.no
 stat.ee
 stat.fi
 stat.tj
+stat.uz
 statewatch.org
+statistics.gr
 statistik.at
 stcpservicos.pt
 stm.fi
+sud.rs
 sundhedsdatastyrelsen.dk
 suomi.fi
 surf.nl
@@ -831,6 +881,7 @@ tietosuoja.fi
 tno.nl
 toegangspuntmobiliteit.nl
 trecom.pl
+ttparliament.org
 tweedekamer.nl
 twobirds.com
 u.ae
@@ -858,6 +909,7 @@ unsceb.org
 urbact.eu
 urcabahamas.bs
 uv.es
+vaticanstate.va
 vbo-feb.be
 vde.com
 vdek.com
@@ -890,6 +942,7 @@ xeinkauf.de
 xoev.de
 zakonyprolidi.cz
 zambialii.org
+zan.kz
 ```
 
 ## After the pass
