@@ -83,4 +83,4 @@ Kazakhstan (ISO 3166-1 alpha-2: **`KZ`**) is a **base country anchor**. It carri
 
 ## What this anchor does not yet carry
 
-Only the entities listed in [the country index](index.md). It is a first sourced slice, not a survey of the country's data governance: the digital code and the national statistics bureau, among others, are not in the Atlas yet (see `countries/README.md` on the participation model).
+Only the entities listed in [the country index](index.md). It is a first sourced slice, not a survey of the country's data governance: its laws on cybersecurity and artificial intelligence, among others, are not in the Atlas yet (see `countries/README.md` on the participation model).

@@ -16,5 +16,7 @@ Anchor entity: [[SN]]
 
 ## Legislation
 
+- [[SN-LOI-2026-20]] — Law No. 2026-20 on critical information infrastructure and digital security, Senegal
 - [[SN-LOI-2008-12]] — Law No. 2008-12 on the Protection of Personal Data, Senegal
 - [[SN-LOI-2004-21]] — Law No. 2004-21 on the Organisation of Statistical Activities, Senegal
+- [[SN-LOI-2026-20]] — Law No. 2026-20 on the Protection of Critical Information Infrastructure and Digital Security, Senegal

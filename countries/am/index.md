@@ -17,8 +17,10 @@ Anchor entity: [[AM]]
 ## Legislation
 
 - [[AM-LAW-HO-194-N-2018]]
+- [[AM-LAW-HO-442-N-2025]] — Law on Cybersecurity (HO-442-N), Armenia
 - [[AM-LAW-HO-49-N-2015]] — Law of the Republic of Armenia on the Protection of Personal Data (HO-49-N)
 - [[AM-LAW-FOI-2003]] — Law on Freedom of Information, Armenia
+- [[AM-LAW-HO-442-N-2025]] — Law of the Republic of Armenia on Cybersecurity (HO-442-N)
 
 ## Frameworks and standards
 
