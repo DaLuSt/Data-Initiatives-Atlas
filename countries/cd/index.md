@@ -12,7 +12,7 @@ Anchor entity: [[CD]]
 
 ## Organisations
 
-_None yet._
+- [[CD-APD]] — Data Protection Authority, Democratic Republic of the Congo
 
 ## Legislation
 

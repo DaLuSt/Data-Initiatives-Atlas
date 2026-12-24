@@ -3,5 +3,5 @@ session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   Zambia's Office of the Data Protection Commissioner added. Kenya's, New Zealand's and Canada's (PIPEDA) data protection acts read
   further in a UN institute's database. 17 data protection laws are left with low coverage.
-prs: []
-outcome: in-progress
+prs: [1257]
+outcome: merged
