@@ -19,6 +19,7 @@ Anchor entity: [[RO]]
 - [[RO-LEGE-190-2018]] — Law No. 190/2018 implementing the GDPR _(added 2026-12-19)_
 - [[RO-LEGE-102-2005]]
 - [[RO-LEGE-544-2001]] — Law No. 544/2001 on Free Access to Information of Public Interest, Romania
+- [[RO-LEGE-242-2022]] — Law No. 242 of 20 July 2022 on the exchange of data between IT systems (Romania)
 
 ## Frameworks and standards
 

@@ -17,3 +17,4 @@ Anchor entity: [[SV]]
 - [[SV-LEY-PDP-2024]]
 - [[SV-LEY-CIBERSEGURIDAD-2024]]
 - [[SV-LAIP]] — Law on Access to Public Information, El Salvador
+- [[SV-LEY-MODERNIZACION-DIGITAL-2023]] — General Law for the Digital Modernisation of the State (El Salvador)

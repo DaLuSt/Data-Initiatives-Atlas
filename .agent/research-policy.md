@@ -126,6 +126,12 @@ fit to add at all.
     `leap.unep.org/en/countries/<cc>/national-legislation/`. Information commissions often host the act they apply
     (Sri Lanka, Maldives, Slovenia), and so do ministries and courts. Check that the copy is the version in force, and say in
     the entry when it is not. Laws not read are in `discovery/unresolved.md`, row 302.
+  - **Data governance laws (2026-12-24):** the European Commission's country factsheets sum up each country's digital laws, also for
+    the Western Balkans, Ukraine and the EEA: `joinup.ec.europa.eu/sites/default/files/inline-files/NIFO_2024%20Supporting%20Document_<Country>_vFinal.pdf`
+    (or `_vFINAL.pdf`). ESCAP has data governance profiles for Asia (row 305), and the Ibero-American secretariat (`segib.org`) a
+    study of digital governance. Use them when the law itself is blocked, with medium confidence, and say so. Texts: Peru's gazette at
+    `busquedas.elperuano.pe/api/visor_html/<id>`, Dominican decrees at `presidencia.gob.do//sites/default/files/decree/<yyyy-mm>/`,
+    Liechtenstein at `gesetze.li/konso/pdf/<lgbl>?version=<n>`, Serbia's e-government law at `ite.gov.rs`.
   - **More data protection laws (2026-12-24):** Madagascar's decrees are at `cnlegis.gov.mg/uploads/D<year>-<number>-VF.pdf` and
     answer only the page-reading workflow; Hungary's official English translations at `njt.jog.gov.hu/jogszabaly/en/<year>-<number>-00-00`;
     Benin's laws at `sgg.gouv.bj/doc/loi-<year>-<number>/download` (scans, use OCR); Chile's gazette at

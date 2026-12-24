@@ -2,5 +2,5 @@ date: "2026-12-24"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   Data governance laws outside the EU (#1263): China (government data sharing, network data security and the Cybersecurity Law), Albania, Argentina, Colombia, Ecuador, Uruguay (two decrees), Rwanda's data sharing policy, and Singapore's and Thailand's acts from ESCAP's country profiles; AGESIC and Thailand's DGA added.
-prs: []
-outcome: in-progress
+prs: [1269]
+outcome: merged

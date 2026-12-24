@@ -7,11 +7,11 @@ Generated: 2026-12-24
 
 ## Why this exists
 
-**0 of the Atlas's 2074 entities have never had a cited source read.** Their `sources:` URLs were confirmed to exist by a search index and nothing more, which is what `verification: search-only` records.
+**0 of the Atlas's 2092 entities have never had a cited source read.** Their `sources:` URLs were confirmed to exist by a search index and nothing more, which is what `verification: search-only` records.
 
 Closing that debt — the re-verification pass — needs outbound HTTPS to the hosts those URLs point at. In an environment with a restricted egress policy, this is the allowlist to request. A denial shows up as `403 to CONNECT` from the proxy, which is an environment-level network policy and cannot be changed from inside a session. See `discovery/unresolved.md` for the standing record of the sourcing debt.
 
-The Atlas currently cites **5483 source URLs** across **1284 hosts**, collapsing to **887 registrable domains**.
+The Atlas currently cites **5504 source URLs** across **1291 hosts**, collapsing to **889 registrable domains**.
 
 ## Highest value first
 
@@ -21,7 +21,7 @@ A domain here is an **allowlist pattern**, not a URL. Most of them also happen t
 
 | Domain | URLs | Entities | Example host | Opened | Content confirmed |
 |---|---|---|---|---|---|
-| `europa.eu` | 611 | 301 | `certification.enisa.europa.eu` | ✅ opens | ✅ 2026-08-21 |
+| `europa.eu` | 622 | 312 | `certification.enisa.europa.eu` | ✅ opens | ✅ 2026-08-21 |
 | `un.org` | 339 | 242 | `digitallibrary.un.org` | ✅ opens |  |
 | `wikipedia.org` | 233 | 205 | `ca.wikipedia.org` | ✅ opens |  |
 | `coe.int` | 127 | 43 | `edoc.coe.int` | ✅ opens | ✅ 2026-08-21 |
@@ -489,6 +489,7 @@ edibasics.com
 edustandaard.nl
 eerstekamer.nl
 eib.org
+elperuano.pe
 eng.it
 eos-utvalget.no
 eosc.eu
@@ -854,6 +855,7 @@ secjur.com
 sectsco.org
 security-insider.de
 securitymadein.lu
+segib.org
 senado.cl
 senat.fr
 service-architecture.com

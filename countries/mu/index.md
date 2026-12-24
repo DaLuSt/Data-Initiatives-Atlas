@@ -17,4 +17,4 @@ _None yet._
 ## Legislation
 
 - [[MU-DPA-2017]] — Data Protection Act 2017 _(in force 15 January 2018; added 2026-12-19)_
-_None yet._
+- [[MU-NATIONAL-OPEN-DATA-POLICY]] — National Open Data Policy (Mauritius)
