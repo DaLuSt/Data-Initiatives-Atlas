@@ -13,7 +13,7 @@ level: national
 country: ZM
 region: null
 
-status: adopted
+status: active
 confidence: high
 coverage: medium
 verification: primary-source
@@ -47,12 +47,12 @@ sources:
 
 ## What the source says
 
-- **Office (section 4):** "There is established in the Ministry responsible for communications the Office of the Data Protection Commissioner". Whether it works was not read in an official source, so it is not an entity.
+- **Office (section 4):** "There is established in the Ministry responsible for communications the Office of the Data Protection Commissioner". It is [[ZM-ODPC]].
 - **Grounds (section 13):** consent, a contract, a legal obligation, vital interests, a public task and legitimate interests.
 - **Breaches (section 49):** the Commissioner is notified within twenty-four hours.
 - **Rights (section 58 and following):** access and notification, rectification, erasure and objection.
 - **Data abroad (section 70):** personal data is processed and stored on a server in Zambia; the minister may allow categories to be stored abroad, but not sensitive data.
 - **Penalties:** for some offences by a company, up to one hundred million penalty units or two percent of annual turnover, whichever is higher.
-- **Start (section 1):** "on the date appointed by the Minister by statutory instrument". That order was not read in an official source, so `status` is `adopted` and `start_date` is empty.
+- **Start (section 1):** "on the date appointed by the Minister by statutory instrument". That order was not read in an official source, so `start_date` is empty. The act is treated as in force because the office it creates is at work.
 
 Read in the database of UNIDIR, a research institute of the United Nations, because the national sites refuse access or fail their certificate check. Only the provisions cited were read.
