@@ -20,11 +20,11 @@ region: null
 
 status: adopted
 confidence: medium
-coverage: low
+coverage: medium
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-11-01"
+last_verified: "2026-12-24"
 previous_version: null
 successor: null
 
@@ -55,13 +55,22 @@ sources:
   - title: "Data Protection Bill, 2023 (Attorney-General's final text, 8 March 2023)"
     url: "https://grenadaparliament.gd/wp-content/uploads/2023/03/FINAL-Data-Protection-Bill-2023-8-3-23.docx"
     publisher: "Parliament of Grenada"
-    accessed: "2026-11-01"
+    accessed: "2026-12-24"
     note: "A Word document of the Bill, read as text. The enacted Act's gazette copy (gazettes.gov.gd) answers 406 to the agent."
 ---
 
 # Data Protection Act, 2023 (Grenada)
 
 > **Created 2026-11-01** (roadmap #476, country group 7, Grenada). The explanatory notes and arrangement of clauses of the Bill were read; the clauses were not read one by one. `status: adopted` rests on the search-result evidence in the description; if the enacted text differs from the Bill (the press reported lawyers calling for amendments), this entity describes the Bill. `start_date` is empty.
+
+## What the law provides (read 2026-12-24)
+
+Read in the bill of 8 March 2023 (roadmap #1095): the provisions cited here, not every one.
+
+- **Commencement (clause 1):** "on a day to be appointed by the Minister by Order in the Gazette", with different dates possible for different provisions.
+- **General principle (clause 7):** no processing without the data subject's consent, with exceptions; sensitive data only under clause 21.
+- **Rights (clauses 15 to 19):** access and rectification.
+- **Penalty for unlawful processing of sensitive data (clause 21):** a fine of two hundred thousand dollars, up to two years in prison, or both.
 
 ## Relationships
 

@@ -19,11 +19,11 @@ region: null
 
 status: active
 confidence: high
-coverage: low
+coverage: medium
 verification: primary-source
 start_date: 2023-01-31
 end_date: null
-last_verified: "2026-11-01"
+last_verified: "2026-12-24"
 previous_version: null
 successor: null
 
@@ -55,7 +55,7 @@ sources:
   - title: "Data Protection Act (Revised Laws of Saint Lucia 2023)"
     url: "https://attorneygeneralchambers.com/laws-of-saint-lucia/data-protection-act/act"
     publisher: "Attorney General Chambers, Government of Saint Lucia"
-    accessed: "2026-11-01"
+    accessed: "2026-12-24"
   - title: "Short title and commencement — Data Protection Act (Revised Laws of Saint Lucia 2023)"
     url: "https://attorneygeneralchambers.com/laws-of-saint-lucia/data-protection-act/section-1"
     publisher: "Attorney General Chambers, Government of Saint Lucia"
@@ -65,6 +65,19 @@ sources:
 # Data Protection Act (Act 11 of 2011), Saint Lucia
 
 > **Created 2026-11-01** (roadmap #479, country group 10, Saint Lucia). The Revised Laws' contents, the commencement note and section 1 were read; the sections were not read one by one. `start_date` is the first commencement on record (31 January 2023, partial); `status: active` is accurate for the commenced provisions only. The Part on the Commissioner (Part 2) is not in the list of provisions in force as the page gives it.
+
+## What the law provides (read 2026-12-24)
+
+Read in the Revised Laws of Saint Lucia (2023) (roadmap #1095): the provisions cited here, not every one.
+
+- **Principles (section 32, in force):** the controller complies with the Data Protection Principles in Schedule 2.
+- **Sensitive data (section 35, in force):** processed only with explicit consent, when the person has published the data, or in listed cases.
+- **Security and destruction (sections 42 and 43, in force):** appropriate measures, and destruction once the purpose has lapsed.
+- **Transfers (section 45):** only to a place with comparable safeguards and with the Commissioner's authorisation, with exceptions such as consent.
+- **Registration (section 46):** nobody may act as a data controller without being registered; fine of up to $10,000.
+- **Rights (sections 52 to 57):** access, rectification, and a stop to processing for direct marketing.
+- **General penalties (section 71):** up to $10,000 for an individual and $100,000 for a company.
+- **What applies:** by the commencement note only Part I, sections 32 to 43, Part VI and parts of Schedule 2 are recorded as in force, so sections 45 and 46 and the rights are not.
 
 ## Relationships
 
