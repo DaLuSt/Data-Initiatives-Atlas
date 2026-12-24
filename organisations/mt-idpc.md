@@ -63,6 +63,14 @@ relationships:
     confidence: high
     valid_from: 2018-05-28
     valid_until: null
+  - type: governed-by
+    target: MT-DP-DATA-ACCESS-REGS-2025
+    source: fact
+    evidence: "Read 2026-12-24. Legal Notice 223 of 2025, regulation 3(1): the Commissioner is 'the competent authority responsible for monitoring the application of Regulation (EU) 2023/2854 insofar as the protection of personal data is concerned'."
+    confidence: high
+    valid_from: null
+    valid_until: null
+
 sources:
   - title: "European Data Protection Board - Members"
     url: "https://www.edpb.europa.eu/about-edpb/about-edpb/members_en"
@@ -79,6 +87,10 @@ sources:
     publisher: "Legislation Malta (Government of Malta)"
     accessed: "2026-11-30"
     note: "Read directly: articles 3 and 11 to 13."
+  - title: "Data Protection (Fair Access to and Use of Data) Regulations, 2025 (L.N. 223 of 2025), PDF"
+    url: "https://legislation.mt/eli/ln/2025/223/eng/pdf"
+    publisher: "Government of Malta, Legislation Malta"
+    accessed: "2026-12-24"
 ---
 
 # Office of the Information and Data Protection Commissioner (Malta)

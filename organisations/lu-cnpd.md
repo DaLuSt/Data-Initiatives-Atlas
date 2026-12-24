@@ -49,6 +49,13 @@ relationships:
     confidence: medium
     valid_from: null
     valid_until: null
+  - type: governed-by
+    target: LU-LOI-SOUVERAINETE-DONNEES-2025
+    source: fact
+    evidence: "Read 2026-12-24. Law of 19 December 2025, Article 12: 'La Commission nationale pour la protection des données (CNPD) est l’autorité compétente pour effectuer les tâches liées à la procédure de notification pour les services d’intermédiation de données'."
+    confidence: high
+    valid_from: 2025-12-26
+    valid_until: null
 
 sources:
   - title: "CNPD — Commission nationale pour la protection des données"
@@ -75,6 +82,10 @@ sources:
     url: "https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2018/08/01/a686/jo/fr/pdfa/eli-etat-leg-loi-2018-08-01-a686-jo-fr-pdfa.pdf"
     publisher: "Journal Officiel du Grand-Duché de Luxembourg (Legilux)"
     accessed: "2026-09-30"
+  - title: "Loi du 19 décembre 2025 portant création du Commissariat du Gouvernement à la souveraineté des données, Mémorial A 619"
+    url: "https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2025/12/19/a619/jo/fr/html/eli-etat-leg-loi-2025-12-19-a619-jo-fr-html.html"
+    publisher: "Journal officiel du Grand-Duché de Luxembourg (Legilux)"
+    accessed: "2026-12-24"
 ---
 
 # Commission nationale pour la protection des données

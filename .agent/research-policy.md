@@ -161,6 +161,10 @@ fit to add at all.
   - **Germany:** each act in the gazette since 2023 as a PDF, `recht.bund.de/bgbl/1/<year>/<number>/regelungstext.pdf?__blob=publicationFile&v=1`.
   - **Netherlands:** search `zoekservice.overheid.nl` (SRU, `x-connection=BWB`) by title; each result links the full text as XML on
     `repository.officiele-overheidspublicaties.nl/bwb/`. `zoek.officielebekendmakingen.nl` answers 403.
+  - **Hungary:** `njt.jog.gov.hu/jogszabaly/<year>-<number>-00-00`, the text in force with a footnote on publication.
+  - **Italy:** Normattiva `N2Ls?urn:nir:stato:decreto.legislativo:<date>;<number>!vig=` gives article 1 and the start date; the page's own links `caricaArticolo` give the other articles, with the page's cookie.
+  - **Luxembourg:** the SPARQL endpoint lists the acts of a day (`jolux:dateDocument`) with `dateEntryInForce`; texts are under `data.legilux.public.lu/filestore/eli/`.
+  - **Malta:** legal notices as `legislation.mt/eli/ln/<year>/<number>/eng/pdf`.
   - **Croatia:** `narodne-novine.nn.hr/clanci/sluzbeni/<year>_<month>_<issue>_<number>.html`.
   - **Sweden:** `data.riksdagen.se/dokument/sfs-<year>-<number>.html`; for an act never amended it leaves out the date of entry into force.
   - **Italy:** Normattiva shows one article per page; add `~art<n>` (e.g. `~art2bis`) to the

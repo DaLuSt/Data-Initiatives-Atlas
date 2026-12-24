@@ -13,10 +13,12 @@ Anchor entity: [[HU]]
 ## Organisations
 
 - [[HU-NAIH]]
+- [[HU-NAVU]] — National Data Assets Agency (Hungary)
 
 ## Legislation
 
 - [[HU-INFOTV]]
+- [[HU-NEMZETI-ADATVAGYON-2023]] — Act CI of 2023 on the use of national data assets (Hungary)
 
 ## Frameworks and standards
 

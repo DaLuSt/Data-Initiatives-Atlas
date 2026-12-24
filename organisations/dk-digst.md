@@ -45,6 +45,13 @@ relationships:
     confidence: high
     valid_from: 2025-12-17
     valid_until: null
+  - type: governed-by
+    target: DK-DATASTYRINGSLOVEN
+    source: fact
+    evidence: "Read 2026-12-24. Datastyringsloven, § 2: 'Digitaliseringsstyrelsen udpeges som kompetent myndighed, jf. artikel 13, stk. 1, i forordning om datastyring'."
+    confidence: high
+    valid_from: 2025-01-23
+    valid_until: null
 
 sources:
   - title: "Agency for Digital Government"
@@ -61,6 +68,10 @@ sources:
     accessed: "2026-12-19"
   - title: "Datadelingsloven, LOV nr 1618 af 16/12/2025, Lovtidende A, XML"
     url: "https://www.retsinformation.dk/eli/lta/2025/1618/xml"
+    publisher: "Retsinformation, Kingdom of Denmark"
+    accessed: "2026-12-24"
+  - title: "Datastyringsloven, LOV nr 42 af 21/01/2025, Lovtidende A, XML"
+    url: "https://www.retsinformation.dk/eli/lta/2025/42/xml"
     publisher: "Retsinformation, Kingdom of Denmark"
     accessed: "2026-12-24"
 ---
