@@ -17,11 +17,11 @@ region: null
 
 status: active
 confidence: high
-coverage: low
+coverage: medium
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-10-09"
+last_verified: "2026-12-24"
 previous_version: null
 successor: null
 
@@ -44,7 +44,7 @@ sources:
   - title: "Republic Act No. 10173, the Data Privacy Act of 2012"
     url: "https://lawphil.net/statutes/repacts/ra2012/ra_10173_2012.html"
     publisher: "The Lawphil Project (Arellano Law Foundation)"
-    accessed: "2026-10-09"
+    accessed: "2026-12-24"
 ---
 
 # Data Privacy Act of 2012
@@ -54,3 +54,13 @@ sources:
 ## Description
 
 Republic Act No. 10173, approved 15 August 2012 by President Benigno S. Aquino III. Its Chapter on the Commission creates [[PH-NPC]].
+
+## What the law provides (read 2026-12-24)
+
+Read in the text on Lawphil, a private law library (roadmap #1095): the provisions cited here, not every one.
+
+- **Grounds (sections 12 and 13):** consent and other listed conditions; stricter rules for sensitive and privileged information.
+- **Rights (sections 16 and 18):** to be informed, access and others, and data portability.
+- **Security and breaches (section 20):** reasonable and appropriate measures; the Commission and affected persons are notified promptly when a breach could enable identity fraud.
+- **Penalties (section 25 and following):** for unauthorised processing, one to three years in prison and a fine of 500,000 to 2,000,000 pesos.
+- **Entry into force (section 45):** "fifteen (15) days after its publication in at least two (2) national newspapers of general circulation". The dates of publication were not read, so `start_date` is empty. The National Privacy Commission's own copy was refused (403).

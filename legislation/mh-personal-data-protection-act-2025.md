@@ -18,11 +18,11 @@ region: null
 
 status: active
 confidence: medium
-coverage: low
+coverage: medium
 verification: primary-source
 start_date: 2026-10-07
 end_date: null
-last_verified: "2026-11-29"
+last_verified: "2026-12-24"
 previous_version: null
 successor: null
 
@@ -46,7 +46,7 @@ sources:
   - title: "Personal Data Protection Act 2025 (P.L. 2025-43)"
     url: "https://rmiparliament.org/cms/images/LEGISLATION/PRINCIPAL/2025/2025-0043/2025-0043_1.pdf"
     publisher: "Nitijela (Parliament) of the Republic of the Marshall Islands"
-    accessed: "2026-11-29"
+    accessed: "2026-12-24"
     note: "Read directly (12 pages, text layer): the long title, the header (Commencement October 7, 2025; P.L. 2025-43), sections 401, 402, the application section, 406, 407 and 418, and the index."
   - title: "Digital Transformation and Identity Verification Act 2025 (P.L. 2025-26)"
     url: "https://rmiparliament.org/cms/images/LEGISLATION/PRINCIPAL/2025/2025-0026/2025-0026_1.pdf"
@@ -79,6 +79,13 @@ sources:
   certification, as it is in the Digital Transformation and Identity Verification Act 2025, whose own effective-date
   section ties it to certification. Hence `start_date` 2026-10-07, at medium confidence because that reading is an
   inference.
+
+## What the law provides (read 2026-12-24)
+
+Read in the full text (roadmap #1095): the provisions cited here, not every one.
+
+- **Principles (section 409):** legitimate purpose, data minimisation, accuracy, retention, and integrity and security, among others.
+- **Private right of action (sections 410 and 411):** a resident injured by improper administration of the chapter may sue the ministry or agency; a court may order an injunction, mandamus or correction.
 
 ## Which body (roadmap #770)
 

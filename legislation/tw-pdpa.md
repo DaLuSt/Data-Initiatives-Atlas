@@ -18,11 +18,11 @@ region: null
 
 status: active
 confidence: high
-coverage: low
+coverage: medium
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-12-19"
+last_verified: "2026-12-24"
 previous_version: null
 successor: null
 
@@ -43,7 +43,7 @@ sources:
   - title: "Personal Data Protection Act (English), Laws & Regulations Database of The Republic of China (Taiwan)"
     url: "https://law.moj.gov.tw/ENG/LawClass/LawAll.aspx?pcode=I0050021"
     publisher: "Ministry of Justice (Taiwan)"
-    accessed: "2026-12-19"
+    accessed: "2026-12-24"
 ---
 
 # Personal Data Protection Act (Taiwan)
@@ -56,3 +56,14 @@ sources:
 - **Article 1-2:** central and local governments coordinate measures so that government agencies and supervised non-government agencies comply.
 - **Commencement (Article 56):** set by the Executive Yuan; the decision was not read, so `start_date` is empty. The same article says the deletion of Articles 19–22 and 43 on 26 May 2010 and the revision of Article 48 by the amendment of 16 May 2023 took effect on promulgation.
 - **Cross-border:** Taiwan, as Chinese Taipei, is a member of the [[INTL-GLOBAL-CBPR-FORUM]].
+
+## What the law provides (read 2026-12-24)
+
+Read in the English text with the amendments of 11 November 2025 (roadmap #1095): the provisions cited here, not every one.
+
+- **Rights (Article 3):** inquiry, a copy, correction, stopping the processing, and erasure; they cannot be waived in advance.
+- **Special data (Article 6):** medical, genetic, sex-life, physical examination and criminal records may be used only on listed bases.
+- **Breaches (Article 12):** the data subject is notified, and in specified cases also the authorities.
+- **Transfers (Article 21):** the competent authority may restrict them, for example when the receiving country lacks proper rules.
+- **Fines (Article 48):** from NT$20,000 up to NT$15,000,000 for security failures in serious cases.
+- **In force?** The database prints the text as amended. Which of the 2025 changes already apply was not established, because the Executive Yuan sets the date (Article 56).

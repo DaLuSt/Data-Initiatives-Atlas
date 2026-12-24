@@ -20,11 +20,11 @@ region: null
 
 status: active
 confidence: medium
-coverage: low
+coverage: medium
 verification: primary-source
 start_date: 2025-11-13
 end_date: null
-last_verified: "2026-12-04"
+last_verified: "2026-12-24"
 previous_version: null
 successor: null
 
@@ -71,8 +71,8 @@ sources:
   - title: "Digital Personal Data Protection Rules, 2025, G.S.R. 846(E) of 13 November 2025 (Gazette of India, Extraordinary, No. 760)"
     url: "https://indiacode.gov.in/server/api/core/bitstreams/618cd8f9-822a-42db-9e02-281753a56aa9/content"
     publisher: "India Code (text of the Gazette of India notification)"
-    accessed: "2026-12-04"
-    note: "Read directly: the preamble and rule 1 (commencement); the remaining rules were not read in full."
+    accessed: "2026-12-24"
+    note: "Read directly: the preamble and rule 1 (commencement); the remaining rules were read in part on 2026-12-24."
   - title: "DPDP Rules, 2025 Notified: A Citizen-Centric Framework for Privacy Protection and Responsible Data Use (17 November 2025)"
     url: "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251117695301.pdf"
     publisher: "Press Information Bureau, Government of India"
@@ -102,6 +102,17 @@ not read in full; what follows is still the PIB's summary.
 ## What is sourced
 
 Consent: "Every Data Fiduciary must issue a separate consent notice that is clear and easy to understand"; Consent Managers "must be companies based in India". Breaches: affected individuals are informed "without delay", in plain language, with contact details. Significant Data Fiduciaries: independent audits, impact assessments, stricter checks on new or sensitive technologies and, in some cases, "government directions on restricted categories of data, including local storage where needed". Data Principals: access, correction, update and erasure, and nominating someone to act for them; "Data Fiduciaries must respond to such requests within ninety days". The Board is "fully digital" with four members; appeals go to TDSAT.
+
+## What the law provides (read 2026-12-24)
+
+Read in the gazette text on India Code (roadmap #1095): the provisions cited here, not every one.
+
+- **Notice (rule 3) and consent managers (rule 4):** what the notice must contain, and registration of consent managers.
+- **Breaches (rule 7):** the persons concerned and the Board are told without delay; detailed information follows to the Board within seventy-two hours.
+- **Children (rule 10):** verifiable consent of the parent.
+- **Significant Data Fiduciaries (rule 13):** an impact assessment and an audit every twelve months.
+- **Rights (rule 14):** grievances are answered within a period the organisation publishes, at most ninety days.
+- **Transfers (rule 15):** allowed, subject to requirements the Central Government may set on making the data available to a foreign State.
 
 ## Relationships
 
