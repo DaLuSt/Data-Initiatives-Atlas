@@ -16,6 +16,8 @@ Anchor entity: [[MK]]
 ## Legislation
 
 - [[MK-LPDP-2020]]
+- [[MK-LAW-E-MANAGEMENT-2019]] — Law on Electronic Management and Electronic Services (North Macedonia)
+- [[MK-LAW-PUBLIC-SECTOR-DATA-2014]] — Law on Public Sector Data Use (North Macedonia)
 
 ## Frameworks and standards
 

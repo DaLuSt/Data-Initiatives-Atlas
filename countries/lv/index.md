@@ -26,6 +26,7 @@ _None yet._
 _None yet._
 - [[LV-IAL]] — Informācijas atklātības likums (Freedom of Information Law)
 - [[LV-STATISTIKAS-LIKUMS]] — Statistics Law (Statistikas likums) _(in force 1 January 2016; added 2026-12-20)_
+- [[LV-VIS-LIKUMS]] — State Information Systems Law (Latvia)
 
 ## Frameworks and standards
 

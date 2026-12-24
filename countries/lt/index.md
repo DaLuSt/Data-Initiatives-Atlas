@@ -13,10 +13,13 @@ Anchor entity: [[LT]]
 ## Organisations
 
 - [[LT-VDAI]]
+- [[LT-STATE-DATA-AGENCY]] — State Data Agency (Lithuania)
 
 ## Legislation
 
-_None yet._
+- [[LT-LAW-STATE-DATA-GOVERNANCE]] — Law on Official Statistics and State Data Governance (Lithuania)
+- [[LT-LAW-STATE-INFORMATION-RESOURCES]] — Law on the Management of State Information Resources (Lithuania)
+- [[LT-LAW-INFORMATION-REUSE]] — Law on the Right to Receive Information and Reuse Data (Lithuania)
 
 ## Frameworks and standards
 

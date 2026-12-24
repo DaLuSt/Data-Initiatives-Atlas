@@ -18,6 +18,7 @@ Anchor entity: [[CY]]
 
 - [[CY-LAW-125-I-2018]] — Law 125(I)/2018 on the Protection of Natural Persons with regard to the Processing of Personal Data, Cyprus
 - [[CY-NOMOS-184-2017]] — Right of Access to Public Sector Information Law of 2017, Cyprus
+- [[CY-LAW-143-I-2021]] — Open Data and Public Service Information Re-Use Law, Law No. 143(I)/2021 (Cyprus)
 
 ## Frameworks and standards
 

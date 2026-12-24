@@ -19,6 +19,7 @@ Anchor entity: [[RS]]
 - [[RS-ZZPL-2018]] — Law on Personal Data Protection, Serbia
 - [[RS-ZAKON-SPI-2004]] — Law on Free Access to Information of Public Importance, Serbia
 - [[RS-LAW-OFFICIAL-STATISTICS-2025]] — Law on Official Statistics, 2025 (Serbia)
+- [[RS-ZAKON-ELEKTRONSKA-UPRAVA]] — Law on Electronic Government (Serbia)
 
 ## Frameworks and standards
 

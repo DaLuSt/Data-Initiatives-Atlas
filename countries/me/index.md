@@ -18,6 +18,7 @@ Anchor entity: [[ME]]
 
 - [[ME-ZZPL-2026]]
 - [[ME-LAW-OFFICIAL-STATISTICS-2012]] — Law on Official Statistics and Official Statistical System, 2012 (Montenegro)
+- [[ME-LAW-ELECTRONIC-ADMINISTRATION]] — Law on Electronic Administration (Montenegro)
 
 ## Frameworks and standards
 
