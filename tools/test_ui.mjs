@@ -1323,10 +1323,16 @@ if (runs('rest')) {
   var spread = await page.evaluate(() => {
     const cy = document.getElementById('cy')._cyreg.cy;
     const bb = cy.elements().boundingBox();
-    return { w: Math.round(bb.w), h: Math.round(bb.h), distinctY: new Set(cy.nodes().map(n => Math.round(n.position().y))).size, n: cy.nodes().length };
+    const distinct = axis => new Set(cy.nodes().map(n => Math.round(n.position()[axis]))).size;
+    return { w: Math.round(bb.w), h: Math.round(bb.h), distinctX: distinct('x'), distinctY: distinct('y'), n: cy.nodes().length };
   });
+  // Positions are stored in whole pixels, so there can't be more distinct values than pixels: with
+  // 2,000 entities on 2,400 pixels many share one by chance. Compare with whichever is smaller.
+  // A grid of n entities has about √n distinct values on each axis, far below this.
+  var room = (values, size) => values > Math.min(spread.n, size) * 0.3;
   check('the stored layout is spread out, not a grid or a point',
-    spread.w > 400 && spread.h > 400 && spread.distinctY > spread.n * 0.5, JSON.stringify(spread));
+    spread.w > 400 && spread.h > 400 && room(spread.distinctX, spread.w) && room(spread.distinctY, spread.h),
+    JSON.stringify(spread));
 
   // A filtered view keeps each entity where it sits in the full picture.
   var posAll = await page.evaluate(() => {
