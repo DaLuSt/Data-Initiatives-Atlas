@@ -17,3 +17,4 @@ Anchor entity: [[PG]]
 - [[PG-DIGITAL-TRANSFORMATION-POLICY]]
 - [[PG-DIGITAL-GOVERNMENT-PLAN-2023-2027]]
 - [[PG-DATA-GOVERNANCE-POLICY]]
+- [[PG-DGDP-BILL-2026]] — draft bill on data governance and data protection, 2026

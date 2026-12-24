@@ -17,6 +17,7 @@ Anchor entity: [[TJ]]
 ## Legislation
 
 - [[TJ-LAW-588-2010]]
+- [[TJ-LAW-1537-2018]] — Law No. 1537 of 3 August 2018 on the Protection of Personal Data (Tajikistan)
 
 ## Frameworks and standards
 
