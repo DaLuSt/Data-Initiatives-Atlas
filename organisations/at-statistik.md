@@ -53,6 +53,13 @@ relationships:
     confidence: medium
     valid_from: null
     valid_until: null
+  - type: governed-by
+    target: AT-DZG
+    source: fact
+    evidence: "Read 2026-12-24. Datenzugangsgesetz, § 4(2): the single information point 'hat sich bei der Erfüllung der aus dem DGA resultierenden Aufgaben der Bundesanstalt Statistik Österreich zu bedienen'."
+    confidence: high
+    valid_from: null
+    valid_until: null
 
 sources:
   - title: "Statistics Austria"
@@ -67,6 +74,10 @@ sources:
     url: "https://www.statistik.at/impressum"
     publisher: "Statistik Austria"
     accessed: "2026-12-19"
+  - title: "Datenzugangsgesetz (DZG), text in force on 24 December 2026"
+    url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012941"
+    publisher: "Rechtsinformationssystem des Bundes (RIS), Republic of Austria"
+    accessed: "2026-12-24"
 ---
 
 # Statistics Austria

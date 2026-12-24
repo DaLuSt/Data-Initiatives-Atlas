@@ -65,6 +65,13 @@ relationships:
     confidence: medium
     valid_from: 2018-05-25
     valid_until: null
+  - type: governed-by
+    target: PL-USTAWA-ZARZADZANIE-DANYMI
+    source: fact
+    evidence: "Read 2026-12-24. Article 19: 'Organem właściwym do spraw usług pośrednictwa danych, o którym mowa w art. 13 rozporządzenia 2022/868, jest Prezes UODO.' Article 23 says the same for data altruism organisations."
+    confidence: high
+    valid_from: 2026-07-23
+    valid_until: null
 
 sources:
   - title: "Ustawa z dnia 10 maja 2018 r. o ochronie danych osobowych (Dz.U. 2018 poz. 1000), tekst ogłoszony"
@@ -93,6 +100,10 @@ sources:
   - title: "Generalny Inspektor Ochrony Danych Osobowych — archiwum GIODO (domain no longer resolves)"
     url: "https://archiwum.giodo.gov.pl/"
     publisher: "Generalny Inspektor Ochrony Danych Osobowych (archive)"
+  - title: "Ustawa z dnia 27 marca 2026 r. o zarządzaniu danymi, Dz.U. 2026 poz. 548, PDF"
+    url: "https://api.sejm.gov.pl/eli/acts/DU/2026/548/text.pdf"
+    publisher: "Sejm of the Republic of Poland, ELI service"
+    accessed: "2026-12-24"
 ---
 
 # UODO — Urząd Ochrony Danych Osobowych

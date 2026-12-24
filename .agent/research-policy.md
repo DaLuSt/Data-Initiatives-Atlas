@@ -158,6 +158,11 @@ fit to add at all.
   - **Norway:** Lovdata's whole-law page shows only the table of contents; each section is
     readable at `lovdata.no/lov/<date>-<number>/§<n>`.
   - **Austria:** RIS, `ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=<n>`.
+  - **Germany:** each act in the gazette since 2023 as a PDF, `recht.bund.de/bgbl/1/<year>/<number>/regelungstext.pdf?__blob=publicationFile&v=1`.
+  - **Netherlands:** search `zoekservice.overheid.nl` (SRU, `x-connection=BWB`) by title; each result links the full text as XML on
+    `repository.officiele-overheidspublicaties.nl/bwb/`. `zoek.officielebekendmakingen.nl` answers 403.
+  - **Croatia:** `narodne-novine.nn.hr/clanci/sluzbeni/<year>_<month>_<issue>_<number>.html`.
+  - **Sweden:** `data.riksdagen.se/dokument/sfs-<year>-<number>.html`; for an act never amended it leaves out the date of entry into force.
   - **Italy:** Normattiva shows one article per page; add `~art<n>` (e.g. `~art2bis`) to the
     `uri-res/N2Ls?urn:nir:...` URL.
   - Not usable: legislation.govt.nz (empty 202, a bot check), gesetze-im-internet.de (no

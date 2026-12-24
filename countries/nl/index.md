@@ -113,6 +113,8 @@ see `discovery/research-queue.md`._
 
 ## Organisations
 
+- [[NL-ACM]] — Authority for Consumers and Markets
+
 ### Government and governance
 
 - [[NL-BZK]] — Ministerie van Binnenlandse Zaken en Koninkrijksrelaties
@@ -247,6 +249,9 @@ Agriculture, Social Security and Built Environment remain below that
 threshold and are queued._
 
 ## Legislation
+
+- [[NL-UW-DATAVERORDENING]] — Data Act Implementation Act (Netherlands)
+- [[NL-UW-DATAGOVERNANCE]] — Data Governance Act Implementation Act (Netherlands)
 
 ### Dutch implementation legislation (EU-originated)
 

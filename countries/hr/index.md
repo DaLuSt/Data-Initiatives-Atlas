@@ -24,6 +24,7 @@ Anchor entity: [[HR]]
 - [[HR-ZAKON-SLUZBENA-STATISTIKA]] — Official Statistics Act, NN 25/2020 _(in force 14 March 2020; added 2026-12-20)_
 - [[HR-ZAKON-TRZISTU-EE-2021]] — Electricity Market Act, NN 111/2021 _(in force 22 October 2021; added 2026-12-21)_
 - [[HR-ZPPI-2013]] — Act on the Right of Access to Information, Croatia
+- [[HR-ZAKON-UPRAVLJANJE-PODACIMA-2025]] — Act on the Implementation of the Data Governance Act (Croatia)
 
 ## Frameworks and standards
 

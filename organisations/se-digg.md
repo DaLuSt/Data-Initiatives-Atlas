@@ -55,6 +55,10 @@ sources:
     url: "https://sv.wikipedia.org/wiki/Myndigheten_f%C3%B6r_digital_f%C3%B6rvaltning"
     publisher: "Wikipedia"
     accessed: "2026-08-25"
+  - title: "Förordning (2026:1769) med instruktion för Digitaliseringsmyndigheten"
+    url: "https://data.riksdagen.se/dokument/sfs-2026-1769.html"
+    publisher: "Sveriges riksdag"
+    accessed: "2026-12-24"
 ---
 
 # Agency for Digital Government
@@ -70,6 +74,9 @@ Sweden's digital government agency, and the custodian of
 mission" page directly (2026-08-25): "We coordinate and support the
 digitalisation of public administration. We are responsible for
 Sweden's digital infrastructure."
+
+**About to be replaced (read 2026-12-24):** Ordinance (2026:1769) enters into force on 1 January 2027 and repeals the
+ordinance with DIGG's instructions (2018:1486). The new authority is [[SE-DIGITALISERINGSMYNDIGHETEN]].
 
 ## Relationships
 

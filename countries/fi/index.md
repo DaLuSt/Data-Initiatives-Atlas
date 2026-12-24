@@ -23,6 +23,7 @@ Anchor entity: [[FI]]
 - [[FI-DVV]] — Digital and Population Data Services Agency
 - [[FI-TIETOSUOJA]] — Office of the Data Protection Ombudsman
 - [[FI-TILASTOKESKUS]] — Statistics Finland
+- [[FI-TRAFICOM]] — Finnish Transport and Communications Agency (Traficom)
 
 ## Platforms and portals
 
@@ -49,3 +50,4 @@ Anchor entity: [[FI]]
 - [[FI-POSTILAKI]] — Postal Act (415/2011), with the postal address register _(in force 1 June 2011; added 2026-12-21)_
 - [[FI-ASIAKASTIETOLAKI]] — Client Data Act (703/2023) for healthcare and social welfare, with the national Kanta information system services _(in force 1 January 2024; added 2026-12-21)_
 - [[FI-TIEDONHALLINTALAKI]] — Information Management Act (906/2019): authorities' information management, APIs between authorities, NIS 2 for public administration _(in force 1 January 2020; added 2026-12-21)_
+- [[FI-DATAN-VALVONTALAKI]] — Act on the Supervision of Data Governance and Data Sharing (Finland)

@@ -45,6 +45,13 @@ relationships:
     confidence: medium
     valid_from: null
     valid_until: null
+  - type: governed-by
+    target: AT-DZG
+    source: fact
+    evidence: "Read 2026-12-24. Datenzugangsgesetz, § 3(7): 'Der Bundeskanzler hat die Bundesrechenzentrum GmbH mit der Errichtung, dem Betrieb, der Umsetzung und Weiterentwicklung' of the national register of data altruism organisations to entrust."
+    confidence: high
+    valid_from: null
+    valid_until: null
 
 sources:
   - title: "Austrian Federal Computing Center - BRZ"
@@ -67,6 +74,10 @@ sources:
     url: "https://www.brz.gv.at/was-wir-tun/services-produkte/id-austria.html"
     publisher: "Bundesrechenzentrum (BRZ)"
     accessed: "2026-12-19"
+  - title: "Datenzugangsgesetz (DZG), text in force on 24 December 2026"
+    url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012941"
+    publisher: "Rechtsinformationssystem des Bundes (RIS), Republic of Austria"
+    accessed: "2026-12-24"
 ---
 
 # Bundesrechenzentrum

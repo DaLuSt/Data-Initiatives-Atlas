@@ -2,5 +2,5 @@ date: "2026-12-24"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   The monthly legal status check now also reads 13 national legal databases (tools/national_status.py) and reports an active national law whose cited text has ended; the first full run covered 126 laws and found none. The Batteries Regulation entry now cites its text of 11 November 2026.
-prs: []
-outcome: in-progress
+prs: [1266]
+outcome: merged

@@ -56,6 +56,13 @@ relationships:
     confidence: high
     valid_from: 2018-05-25
     valid_until: null
+  - type: governed-by
+    target: NL-UW-DATAVERORDENING
+    source: fact
+    evidence: "Read 2026-12-24. Uitvoeringswet dataverordening, Article 3(3): 'De Autoriteit persoonsgegevens is de bevoegde autoriteit, bedoeld in artikel 37, eerste lid, van de dataverordening' for the provisions listed there."
+    confidence: high
+    valid_from: 2025-11-21
+    valid_until: null
 
 sources:
   - title: "Autoriteit Persoonsgegevens (AP) — Contactgids"
@@ -74,6 +81,10 @@ sources:
     url: "https://gdpr-info.eu/art-68-gdpr/"
     publisher: "gdpr-info.eu (Intersoft Consulting)"
     accessed: "2026-08-27"
+  - title: "Uitvoeringswet dataverordening (BWBR0051796), text in force since 2025-11-21, XML"
+    url: "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0051796/2025-11-21_0/xml/BWBR0051796_2025-11-21_0.xml"
+    publisher: "Basiswettenbestand, Government of the Netherlands"
+    accessed: "2026-12-24"
 ---
 
 # Autoriteit Persoonsgegevens (AP)
