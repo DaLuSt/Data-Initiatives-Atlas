@@ -38,6 +38,13 @@ relationships:
     confidence: medium
     valid_from: null
     valid_until: null
+  - type: governed-by
+    target: DK-DATADELINGSLOVEN
+    source: fact
+    evidence: "Read 2026-12-24. Datadelingsloven, § 2: 'Digitaliseringsstyrelsen er kompetent myndighed i overensstemmelse med artikel 37, stk. 1, i dataforordningen.'"
+    confidence: high
+    valid_from: 2025-12-17
+    valid_until: null
 
 sources:
   - title: "Agency for Digital Government"
@@ -52,6 +59,10 @@ sources:
     url: "https://digst.dk/"
     publisher: "Digitaliseringsstyrelsen"
     accessed: "2026-12-19"
+  - title: "Datadelingsloven, LOV nr 1618 af 16/12/2025, Lovtidende A, XML"
+    url: "https://www.retsinformation.dk/eli/lta/2025/1618/xml"
+    publisher: "Retsinformation, Kingdom of Denmark"
+    accessed: "2026-12-24"
 ---
 
 # Agency for Digital Government

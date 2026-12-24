@@ -70,6 +70,14 @@ relationships:
     confidence: high
     valid_from: null
     valid_until: null
+  - type: governed-by
+    target: DE-DGG
+    source: fact
+    evidence: "Read 2026-12-24. Daten-Governance-Gesetz, § 2(3): 'Das Statistische Bundesamt ist 1. die zuständige Stelle nach Artikel 7 Absatz 1 des Daten-Governance-Rechtsakts'."
+    confidence: high
+    valid_from: 2026-05-19
+    valid_until: null
+
 sources:
   - title: "Statistisches Bundesamt — Organisation"
     url: "https://www.destatis.de/DE/Ueber-uns/Organisation/_inhalt.html"
@@ -97,6 +105,10 @@ sources:
     url: "https://ec.europa.eu/eurostat/documents/64157/4372828/DE-description.pdf/443916f8-e119-45d0-a04c-bafe2666c834"
     publisher: "Eurostat (European Commission)"
     accessed: "2026-09-17"
+  - title: "Daten-Governance-Gesetz (DGG), Bundesgesetzblatt 2026 I Nr. 141, PDF"
+    url: "https://www.recht.bund.de/bgbl/1/2026/141/regelungstext.pdf?__blob=publicationFile&v=1"
+    publisher: "Bundesgesetzblatt, Federal Republic of Germany"
+    accessed: "2026-12-24"
 ---
 
 # Statistisches Bundesamt (Destatis)

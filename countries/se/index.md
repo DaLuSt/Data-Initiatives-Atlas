@@ -16,6 +16,8 @@ Anchor entity: [[SE]]
 - [[SE-IMY]] — Swedish Authority for Privacy Protection
 - [[SE-SCB]] — Statistics Sweden
 - [[SE-ROS]] — Rådet för den officiella statistiken (Council for Official Statistics)
+- [[SE-PTS]] — Swedish Post and Telecom Authority
+- [[SE-DIGITALISERINGSMYNDIGHETEN]] — Digitaliseringsmyndigheten (Swedish digitalisation authority)
 
 ## Legislation
 
@@ -31,6 +33,7 @@ Anchor entity: [[SE]]
 - [[SE-POSTLAG]] — Postal Services Act (2010:1045), with the duty of confidentiality in postal activity _(issued 1 July 2010; added 2026-12-21)_
 - [[SE-ETIKPROVNINGSLAG]] — Ethical Review Act (2003:460), requiring ethical approval for research processing sensitive personal data _(in force 1 January 2004; added 2026-12-21)_
 - [[SE-OPPNA-DATA-LAG]] — Open Data Act (2022:818): public-sector data for re-use, alongside the Open Data Directive and the Data Governance Act _(in force 1 August 2022; added 2026-12-21)_
+- [[SE-LAG-2024-500]] — Act (2024:500) supplementing the EU Data Governance Regulation (Sweden)
 
 ## Platforms and portals
 

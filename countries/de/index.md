@@ -38,6 +38,8 @@ Anchor entity: [[DE]]
 - [[DE-GEMATIK]] — Telematikinfrastruktur _(defines the legally binding standards for health data exchange)_
 - [[DE-NFDI]] — national research data infrastructure _(e.V.; member of the [[EU-EOSC]] Association)_
 - [[DE-DFN]] — DFN-Verein, the national research and education network _(one of [[EU-GEANT]]'s 37 NRENs)_
+- [[DE-BNETZA]] — Federal Network Agency
+
 ### Ministries
 
 - [[DE-BMDS]] — Digital and State Modernisation _(created May 2025)_
@@ -83,6 +85,9 @@ Anchor entity: [[DE]]
 - [[DE-VDE]] — Verband der Elektrotechnik Elektronik Informationstechnik (Association for Electrical, Electronic and Information Technologies)
 
 ## Legislation
+
+- [[DE-DGG]] — Data Governance Act Implementation Act (Germany)
+- [[DE-DADG]] — Data Act Application and Enforcement Act (Germany)
 
 ### Health
 

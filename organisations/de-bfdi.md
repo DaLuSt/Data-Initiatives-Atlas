@@ -64,6 +64,13 @@ relationships:
     confidence: medium
     valid_from: null
     valid_until: null
+  - type: governed-by
+    target: DE-DADG
+    source: fact
+    evidence: "Read 2026-12-24. DADG, § 3(1): the Federal Commissioner is 'die für die Überwachung der Anwendung der Datenverordnung bezüglich des Schutzes personenbezogener Daten zuständige' supervisory authority for private bodies."
+    confidence: high
+    valid_from: 2026-05-30
+    valid_until: null
 
 sources:
   - title: "Bundesdatenschutzgesetz (BDSG), § 8 Errichtung"
@@ -98,6 +105,10 @@ sources:
     url: "https://www.edpb.europa.eu/about-edpb/about-edpb/members_en"
     publisher: "European Data Protection Board"
     accessed: "2026-10-06"
+  - title: "Gesetz zur Durchführung der Verordnung (EU) 2023/2854 (DADG), Bundesgesetzblatt 2026 I Nr. 157, PDF"
+    url: "https://www.recht.bund.de/bgbl/1/2026/157/regelungstext.pdf?__blob=publicationFile&v=1"
+    publisher: "Bundesgesetzblatt, Federal Republic of Germany"
+    accessed: "2026-12-24"
 ---
 
 # Bundesbeauftragte für den Datenschutz und die Informationsfreiheit (BfDI)

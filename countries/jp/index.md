@@ -23,6 +23,7 @@ Anchor entity: [[JP]]
 - [[JP-APPI]]
 - [[JP-MYNUMBER-ACT]]
 - [[JP-MEDICAL-INFO-ACT-2017]] — Act on Anonymously and Pseudonymously Processed Medical Information (Act No. 28 of 2017) _(added 2026-12-21)_
+- [[JP-DATA-UTILIZATION-ACT-2016]] — Basic Act on the Advancement of Public and Private Sector Data Utilization
 
 ## Other
 

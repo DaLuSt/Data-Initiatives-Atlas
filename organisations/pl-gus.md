@@ -65,6 +65,13 @@ relationships:
     confidence: medium
     valid_from: null
     valid_until: null
+  - type: governed-by
+    target: PL-USTAWA-ZARZADZANIE-DANYMI
+    source: fact
+    evidence: "Read 2026-12-24. Article 17: 'Właściwym podmiotem, o którym mowa w art. 7 ust. 1 rozporządzenia 2022/868, jest Prezes Głównego Urzędu Statystycznego'."
+    confidence: high
+    valid_from: 2026-07-23
+    valid_until: null
 
 sources:
   - title: "ESS — Europejski System Statystyczny oraz Eurostat"
@@ -82,6 +89,10 @@ sources:
   - title: "Rekomendacje międzynarodowe dotyczące doskonalenia jakości w statystyce publicznej"
     url: "https://bip.stat.gov.pl/dzialalnosc-statystyki-publicznej/jakosc-w-statystyce/rekomendacje-miedzynarodowe"
     publisher: "Główny Urząd Statystyczny (GUS)"
+  - title: "Ustawa z dnia 27 marca 2026 r. o zarządzaniu danymi, Dz.U. 2026 poz. 548, PDF"
+    url: "https://api.sejm.gov.pl/eli/acts/DU/2026/548/text.pdf"
+    publisher: "Sejm of the Republic of Poland, ELI service"
+    accessed: "2026-12-24"
 ---
 
 # GUS — Główny Urząd Statystyczny

@@ -739,6 +739,7 @@ Peru's Autoridad Nacional de Transparencia and its Tribunal have no entry yet: t
 - **Malaysia:** the Statistics Act 2026 replaces [[MY-STATISTICS-ACT-1965]] once it is brought into operation.
 - **Indonesia:** a new statistics law was passed in December 2026; [[ID-UU-16-1997]] stays until its text is read.
 - **Slovakia:** the text of [[SK-ACT-18-2018]] changes on 1 January 2027.
+- **Sweden:** [[SE-DIGG]] and [[SE-PTS]] lose their instructions on 1 January 2027, when [[SE-DIGITALISERINGSMYNDIGHETEN]] starts. All three entries say so; their status then has to change.
 - **Fiji:** the Statistics Act 2026 ([[FJ-STATISTICS-ACT-2026]]) waits for a commencement notice.
 
 **How the national laws were checked (2026-12-24):** 667 national laws were listed as in force or adopted. Status was read from official databases for about 125 of them: Australia (`api.prod.legislation.gov.au/v1/titles`), Austria (RIS), Denmark (`/xml` of each act, field `Status`), Japan (`laws.e-gov.go.jp/api/2/laws`), Latvia, Luxembourg and Switzerland (SPARQL), the Netherlands (BWB search service, `zoekservice.overheid.nl`), Norway, Poland (`api.sejm.gov.pl`), Spain (BOE), Sweden (`data.riksdagen.se`) and the United Kingdom. Web searches on selected countries covered part of the rest. Replaced laws found: Spain's order of 2005 on the Defence Staff ([[ES-ORDEN-DEF-1076-2005]]) and Oman's telecommunications law of 2002 ([[OM-TELECOM-LAW-2002]]).
@@ -756,14 +757,28 @@ Peru's Autoridad Nacional de Transparencia and its Tribunal have no entry yet: t
 
 **Scope:** national laws whose main subject is how data is governed, shared or re-used across government or the economy (roadmap #1263).
 
-**First count (2026-12-24, by law name only):** about 25 countries already have such a law in the Atlas. An exact list is the first step of #1263.
+**List of 2026-12-24.** From the Atlas's own entries, official databases and web searches. It is complete for what the Atlas holds, not for the world: searches found little on Africa, the Middle East and Latin America.
 
-**Read and added on 2026-12-24:** [[VN-LAW-60-2024]] and [[MY-DATA-SHARING-ACT-2025]]. [[ID-UU-28-2026]] was added the same day.
+| Kind of law | Countries with one in the Atlas |
+|---|---|
+| General data governance or data-sharing act | Australia, Bangladesh, Brazil (decree), Finland, Indonesia, Ireland, Japan, Malaysia, Papua New Guinea (bill), United Kingdom, United States ([[US-EVIDENCE-ACT-2018]]), Viet Nam |
+| Carries out the EU Data Governance Act | Austria, Croatia, Czechia, Finland, Germany, Netherlands, Poland, Sweden |
+| Carries out the EU Data Act | Denmark, Finland, Germany, Netherlands |
+| Digital code or digital government law | Benin, Brazil, Colombia, Democratic Republic of the Congo, Kazakhstan, Kiribati, Kyrgyzstan, Netherlands, Papua New Guinea, Peru |
+| Open data and re-use of public information | Belgium, France, Ireland, Netherlands, Poland, Republic of Korea, Spain, Sweden, United Kingdom |
 
-**Leads, not read:**
+**Read and added on 2026-12-24:** [[VN-LAW-60-2024]], [[MY-DATA-SHARING-ACT-2025]], [[DE-DGG]], [[DE-DADG]], [[DK-DATADELINGSLOVEN]], [[NL-UW-DATAVERORDENING]], [[NL-UW-DATAGOVERNANCE]], [[SE-LAG-2024-500]], [[PL-USTAWA-ZARZADZANIE-DANYMI]], [[AT-DZG]], [[HR-ZAKON-UPRAVLJANJE-PODACIMA-2025]], [[FI-DATAN-VALVONTALAKI]], [[JP-DATA-UTILIZATION-ACT-2016]], and [[ID-UU-28-2026]] before them.
 
-- **Germany:** the act implementing the EU Data Act (BGBl. 2026 I Nr. 157, from the gazette's feed) and an act implementing the Data Governance Act (19 May 2026, from a web search).
-- **Greece:** Law 5188/2025 on the Data Governance Act (web search).
-- **Denmark:** Law No. 1618 of 16 December 2025 on the Data Act (web search).
-- **Netherlands:** the implementation of the Data Act, October 2025 (web search).
+**Not read:**
+
+- **Greece:** Law 5188/2025 (Government Gazette A 49 of 28 March 2025) on the Data Governance Act. The parliament's site answers 403 and the National Printing House (et.gr) did not answer.
+- **Slovenia:** a law on the Data Governance Act (Uradni list 2024-01-3201). The gazette's site fails its certificate check.
+- **Lithuania:** a web search names its Communications Regulatory Authority as the Data Act authority; the law was not found.
+- **Ireland:** a General Scheme of a Data Bill was published on 4 February 2026; no bill was introduced by September 2026 (web search).
+- **Belgium and France:** laws on the Data Act were still in preparation (web search, September 2026).
 - **Viet Nam:** the consolidated Law on Electronic Transactions names the Cybersecurity Law No. 116/2025/QH15 and the Law on Digital Transformation No. 148/2025/QH15, both in force from 1 July 2026. A draft Data Security Law was published in August 2026.
+- **Not looked up country by country:** the other EU members (Bulgaria, Cyprus, Estonia, Hungary, Italy, Latvia, Luxembourg, Malta, Portugal, Romania, Slovakia, Spain), and most of Africa, the Middle East, Latin America and the Pacific.
+
+**To watch:** [[EU-DIGITAL-OMNIBUS]] proposes to repeal the Data Governance Act. If it is adopted, the national laws that carry it out will change too.
+
+**Start dates left empty:** [[AT-DZG]] and [[SE-LAG-2024-500]].
