@@ -11,23 +11,23 @@ description: >
   organisational structure. Its Article Sexto is dedicated to the Centro
   de Inteligencia de las Fuerzas Armadas (CIFAS), setting out its
   functions, joint character, and the rule that its Director must be a
-  General Officer from the Armed Forces or the Navy.
+  General Officer from the Armed Forces or the Navy. Repealed in 2015.
 
 level: national
 country: ES
 region: EU
 
-status: active
+status: superseded
 rank: delegated
 confidence: high
 coverage: medium
 verification: primary-source
 
 start_date: 2005-04-27
-end_date: null
-last_verified: "2026-11-28"
+end_date: 2015-02-09
+last_verified: "2026-12-24"
 previous_version: null
-successor: null
+successor: ES-ORDEN-DEF-710-2020
 
 domains:
   - DOMAIN-NATIONAL-SECURITY
@@ -39,6 +39,10 @@ relationships: []
 identifiers:
   eli: "https://www.boe.es/eli/es/o/2005/04/19/def1076"
 sources:
+  - title: "Orden DEF/166/2015, de 21 de enero, por la que se desarrolla la organización básica de las Fuerzas Armadas (repealed)"
+    url: "https://www.boe.es/buscar/act.php?id=BOE-A-2015-1232"
+    publisher: "Agencia Estatal Boletín Oficial del Estado (BOE)"
+    accessed: "2026-12-24"
   - title: "Orden DEF/1076/2005, de 19 de abril, por la que se desarrolla la estructura del Estado Mayor de la Defensa"
     url: "https://www.boe.es/buscar/act.php?id=BOE-A-2005-6655"
     publisher: "Agencia Estatal Boletín Oficial del Estado (BOE)"
@@ -46,6 +50,9 @@ sources:
 ---
 
 # Orden DEF/1076/2005 (CIFAS's structuring order)
+
+> **Repealed; found 2026-12-24** (roadmap #1092). The BOE marks this order as "Disposición derogada", repealed by Order DEF/166/2015, in force since
+> 10 February 2015. That order was repealed in turn by [[ES-ORDEN-DEF-710-2020]], which `successor` names because the 2015 order has no entry.
 
 > **Corrected 2026-11-28** (roadmap #775): `start_date` is the date of entry into force, **27 April 2005**, as the BOE's own page for BOE-A-2005-6655 states ("Publicado en: «BOE» núm. 99, de 26/04/2005", "Entrada en vigor: 27/04/2005"), read directly; it was 2005-04-19, the date of the instrument or of its publication.
 

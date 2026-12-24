@@ -726,3 +726,23 @@ Peru's Autoridad Nacional de Transparencia and its Tribunal have no entry yet: t
 - **Start date read from a date printed under the long title:** Guyana ([[GY-STATISTICS-ACT-1965]], [[GY-BOS-ACT-1991]]); the text does not label it as the commencement.
 - **Law that does not name the office:** Kazakhstan ([[KZ-BNS]]), and several African members of AFRISTAT, whose offices carry `related-to` instead of `governed-by`.
 - **Poor scans:** Nigeria ([[NG-STATISTICS-ACT-2007]]) and the Central African Republic ([[CF-LOI-01-008]]).
+
+<a id="row-304"></a>
+## Row 304 — laws due to be replaced, and the check of national laws
+
+*Area: Laws due to be replaced.*
+
+**Due soon (check in January 2027):**
+
+- **Germany:** the Gesetz zur Reform des Nachrichtendienstrechts (Bundesrat printed paper 694/26) ends [[DE-BVERFSCHG]], [[DE-BNDG]] and [[DE-G10]] on 31 December 2026 and brings new versions. A web search reports that the Bundesrat approved it on 18 December 2026. The federal law gazette's feed (`www.recht.bund.de/rss/feeds/rss_bgbl-1-2.xml`) had no entry for it up to 23 December 2026. [[DE-PKGRG]] is amended by it, and [[DE-G10-KOMMISSION]] is affected.
+- **Netherlands:** [[NL-ARCHIEFWET-1995]] gives way to [[NL-ARCHIEFWET-2026]] on 1 January 2027; both entries already say so, and their status then has to change.
+- **Malaysia:** the Statistics Act 2026 replaces [[MY-STATISTICS-ACT-1965]] once it is brought into operation.
+- **Indonesia:** a new statistics law was passed in December 2026; [[ID-UU-16-1997]] stays until its text is read.
+- **Slovakia:** the text of [[SK-ACT-18-2018]] changes on 1 January 2027.
+- **Fiji:** the Statistics Act 2026 ([[FJ-STATISTICS-ACT-2026]]) waits for a commencement notice.
+
+**How the national laws were checked (2026-12-24):** 667 national laws were listed as in force or adopted. Status was read from official databases for about 125 of them: Australia (`api.prod.legislation.gov.au/v1/titles`), Austria (RIS), Denmark (`/xml` of each act, field `Status`), Japan (`laws.e-gov.go.jp/api/2/laws`), Latvia, Luxembourg and Switzerland (SPARQL), the Netherlands (BWB search service, `zoekservice.overheid.nl`), Norway, Poland (`api.sejm.gov.pl`), Spain (BOE), Sweden (`data.riksdagen.se`) and the United Kingdom. Web searches on selected countries covered part of the rest. Replaced laws found: Spain's order of 2005 on the Defence Staff ([[ES-ORDEN-DEF-1076-2005]]) and Oman's telecommunications law of 2002 ([[OM-TELECOM-LAW-2002]]).
+
+**Not checked:** most laws of countries without a database that shows a status and answers from here, chiefly telecommunications and statistics laws in Africa, Asia, the Caribbean and the Pacific. Belgium's and France's laws were not checked either.
+
+**New German acts seen in the gazette feed, not in the Atlas:** BGBl. 2026 I Nr. 157 (implementing the EU Data Act), Nr. 355 (Cyber Resilience Act) and Nr. 372 (European Digital Identity Wallet).

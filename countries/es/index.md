@@ -86,6 +86,8 @@ Anchor entity: [[ES]]
 - [[ES-LEY-16-2003]] — Law 16/2003 on the National Health System, with its health information system and clinical-information exchange _(in force 30 May 2003; added 2026-12-21)_
 - [[ES-RD-203-2021]] — Royal Decree 203/2021 on the electronic operation of the public sector (Carpeta Ciudadana, data intermediation) _(in force 2 April 2021; added 2026-12-21)_
 - [[ES-LEY-6-2020]] — Law 6/2020 on electronic trust services, complementing eIDAS _(in force 13 November 2020; added 2026-12-21)_
+- [[ES-ORDEN-DEF-710-2020]] — Order DEF/710/2020 on the basic organisation of the Defence Staff (Spain)
+- [[ES-ORDEN-DEF-1076-2005]] — the order of 2005 on the Defence Staff, repealed
 
 ## Frameworks and standards
 
@@ -176,7 +178,7 @@ every other country here.
   autonomy and its own legal personality, reporting to the President of the
   Government.
 - [[ES-CIFAS]] — military intelligence, reporting through the JEMAD to the
-  Minister of Defence; `governed-by` [[ES-ORDEN-DEF-1076-2005]] _(added
+  Minister of Defence; `governed-by` [[ES-ORDEN-DEF-710-2020]] _(added
   2026-09-06)_.
 
 Legislation — two acts, **same day**, 6 May 2002:

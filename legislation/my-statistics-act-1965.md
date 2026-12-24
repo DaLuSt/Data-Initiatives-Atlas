@@ -19,7 +19,7 @@ coverage: medium
 verification: primary-source
 start_date: 1965-08-16
 end_date: null
-last_verified: "2026-12-23"
+last_verified: "2026-12-24"
 previous_version: null
 successor: null
 
@@ -35,6 +35,10 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "Statistics Bill 2026 will replace the Statistics Act 1965 [Act 415], media statement of 17 July 2026, PDF"
+    url: "https://www.dosm.gov.my/portal-main/downloads-log?id=10548"
+    publisher: "Department of Statistics Malaysia"
+    accessed: "2026-12-24"
   - title: "Statistics Act 1965 (Revised 1989), Act 415, PDF"
     url: "https://ilsm.dosm.gov.my/uploads/files/Statistics_Act.pdf"
     publisher: "Department of Statistics Malaysia"
@@ -42,6 +46,10 @@ sources:
 ---
 
 # Statistics Act 1965 (Malaysia)
+
+> **To be replaced; checked 2026-12-24** (roadmap #1092). The Department of Statistics' statement of 17 July 2026 is headed "STATISTICS BILL 2026 WILL REPLACE THE
+> STATISTICS ACT 1965 [ACT 415]"; the lower house passed the bill on 16 July 2026. A news report of 10 December 2026 expected the new act to start within days. No
+> official source read says that it has, so this act stays `active`. Check again in January 2027 (`discovery/unresolved.md`, row #304).
 
 > **Read 2026-12-23** (roadmap #1094).
 
