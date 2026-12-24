@@ -10,8 +10,7 @@ description: >
   it administered by the Attorney-General's Department and the Department of
   the Treasury; its latest compilation read is C104 of 4 June 2026. It
   contains the Australian Privacy Principles, the notifiable data-breach
-  scheme and the Consumer Data Right privacy safeguards. Only the
-  register's record and table of contents were read.
+  scheme and the Consumer Data Right privacy safeguards.
 
 level: national
 country: AU
@@ -19,11 +18,11 @@ region: null
 
 status: active
 confidence: high
-coverage: low
+coverage: medium
 verification: primary-source
 start_date: 1989-01-01
 end_date: null
-last_verified: "2026-11-30"
+last_verified: "2026-12-24"
 previous_version: null
 successor: null
 
@@ -58,7 +57,7 @@ sources:
   - title: "Privacy Act 1988 — Compilation No. 104 (C2026C00227), PDF via the Federal Register API"
     url: "https://api.prod.legislation.gov.au/v1/documents(titleid='C2004A03712',start=2026-06-04,retrospectivestart=2026-06-04,rectificationversionnumber=0,type='Primary',uniqueTypeNumber=0,volumeNumber=0,format='Pdf')"
     publisher: "Federal Register of Legislation (Australian Government)"
-    accessed: "2026-11-30"
+    accessed: "2026-12-24"
     note: "Read directly (472 pages, text layer): Endnote 3, Legislation history, first row: 'Privacy Act 1988 119, 1988 14 Dec 1988 1 Jan 1989 (s 2 and gaz 1988, No S399)'."
 ---
 
@@ -81,6 +80,17 @@ sources:
 - Latest compilation read: C2026C00227, compilation C104, 4 June 2026.
 - The table of contents shows an objects clause (s. 2A), extra-territorial operation (s. 5B), definitions including small business operators (s. 6D) and a "registered CR code" (s. 6BA), Division 2 "Australian Privacy Principles" (ss. 14-15), Part IIIC "Notification of eligible data breaches" and Part IV "Functions of the Information Commissioner" (s. 27 and following).
 - The Act has been amended by the Privacy and Other Legislation Amendment Act 2024, which the register also lists as amending the Data Availability and Transparency Act ([[AU-DATA-ACT-2022]]).
+
+## What the law provides (read 2026-12-24)
+
+Read in compilation C104 of 4 June 2026 (roadmap #1095): the provisions cited here, not every one.
+
+- **Collection (Australian Privacy Principle 3):** only information reasonably necessary for the entity's functions or activities.
+- **Disclosure abroad (Principle 8):** the entity first takes reasonable steps to ensure that the recipient does not breach the Principles.
+- **Rights (Principles 12 and 13):** access and correction.
+- **Breaches (Part IIIC):** a scheme for notifying eligible data breaches.
+- **Penalties (section 13G):** for serious interferences by a body corporate, the greatest of $50,000,000 and amounts based on the benefit gained or on turnover.
+- **Statutory tort (Schedule 2):** a right to sue for serious invasions of privacy.
 
 ## Relationships
 

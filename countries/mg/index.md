@@ -10,10 +10,12 @@ Anchor entity: [[MG]]
 ## Organisations
 
 - [[MG-ARTEC]]
+- [[MG-CMIL]] — Malagasy Commission on Data Processing and Liberties
 - [[MG-INSTAT]] — National Institute of Statistics, Madagascar
 
 ## Legislation
 
 - [[MG-LAW-2005-023]]
+- [[MG-DECRET-2023-1541]] — Decree No. 2023-1541 on the CMIL and the Processing of Personal Data, Madagascar
 - [[MG-LOI-2014-038]] — Law No. 2014-038 on the Protection of Personal Data, Madagascar
 - [[MG-LOI-2018-004]] — Law No. 2018-004 on the Organisation and Regulation of Statistical Activities, Madagascar
