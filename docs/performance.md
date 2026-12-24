@@ -6,10 +6,15 @@ older phone wait for the first graph, and what happens as the Atlas grows?
 ## How the page loads
 
 1. `index.html`, `app.css`, `app.js`, `csv.js`, `force-options.js` and `vendor/cytoscape.min.js`.
-2. `graph.json` (nodes and edges), and `layout.json` (the stored force layout, about 10 KB gzipped) fetched beside it. The first graph is drawn when both have arrived; a missing `layout.json` is not an error.
-3. `details.json` (the long evidence text). It is fetched **after** the first
-   graph, so the detail panel fills in a moment later. `TestLoadBudget` checks
-   that the boot code does not wait for it.
+2. `graph.json` (nodes and edges), and `layout.json` (the stored force layout, about 22 KB gzipped) fetched beside it. The first graph is drawn when both have arrived; a missing `layout.json` is not an error.
+
+That is all a plain visit downloads. The rest is fetched when it is needed (roadmap #1207):
+
+3. `entities/<ID>.json`, one small file per entity, when that entity is opened or its hover card is
+   shown: its description, dates, sources, evidence, research notes and the dates its timeline needs.
+4. `details.json` (every entity's description, dates and confidence), once, on the first search, use of the path
+   finder, List view, date filter or CSV download. A link that opens the List view or sets a date loads it at the start.
+   `TestLoadBudget` checks that the boot code does not fetch it, and `tools/test_ui.mjs` checks the same in a browser.
 
 GitHub Pages sends text files gzipped, so sizes below are gzipped.
 
@@ -64,17 +69,22 @@ each country add more over time.
 | Measure | Budget | Now |
 |---|---|---|
 | First graph, Slow 4G + 4x CPU | 5 s | 3.9 s (overview, 1,585 entities, 2026-12-13) |
-| `graph.json`, gzipped | 250 KB | 198 KB |
-| `details.json`, gzipped | 1 MB | 239 KB (sources, evidence and notes moved to `site/entities/`, #1100) |
-| Page + scripts + `graph.json`, gzipped | 450 KB | about 387 KB |
+| `graph.json`, gzipped | 250 KB | **246 KB** (98.4%) |
+| `details.json`, gzipped | 1 MB | 303 KB, not part of a plain visit (#1207) |
+| Page + scripts + `graph.json`, gzipped | 450 KB | 442 KB (98.1%) |
+| Each `entities/<ID>.json`, gzipped | 40 KB | 18 KB for the largest, 1.7 KB for the median |
 
-The three size lines are enforced by `TestLoadBudget` in
-`tools/test_build_graph.py`; they were set at about twice the sizes of 2026-10, and on 2026-11-29 the
-sizes stand at 65–77% of them. The time line is not a CI check (timings depend on the machine); re-measure with
-`tools/measure_load.mjs` at each further 250 entities (last done at 1,585 on 2026-12-13; next at about 1,800).
+The sizes are those of 2,074 entities on 2026-12-24. The first three size lines are enforced by `TestLoadBudget` in
+`tools/test_build_graph.py`; they were set at about twice the sizes of 2026-10. The entity-file line is enforced by
+`TestSplit` in `tools/test_entities.py`, and was set at about twice the largest file of 2026-12-24. The time line is
+not a CI check (timings depend on the machine); re-measure with `tools/measure_load.mjs` at each further 250 entities
+(last done at 1,585 on 2026-12-13, so it is due).
 
-**The time budget is met, with little room** (written at 855 entities; the overview of 2026-10-16 below moved the first graph from 4.7 s to about 3.3 s, and 1,032 entities measure 3.5 s). The size budget leaves room to
-double, but reading the table above, the time budget is reached at about 1,000
+**`graph.json` has 4,079 bytes left.** An entity adds about 100 to 120 bytes, so the build fails after roughly 35 to 40
+more entities. "What to do when the budget is missed" below lists the options.
+
+**The time budget is met, with little room** (written at 855 entities; the overview of 2026-10-16 below moved the first graph from 4.7 s to about 3.3 s, and 1,032 entities measure 3.5 s). The size budget left room to
+double then, but reading the table above, the time budget is reached at about 1,000
 entities, because time is dominated by CPU, not bytes. That is the first thing
 to fix when it comes, not the file sizes.
 
@@ -151,6 +161,28 @@ only what the list, search and hover card need. It must land before about 1,800 
 serve #1100 (notes in the panel) and #1103 (indexable pages). For `graph.json` and the first-graph path, the next
 step after that is the one already listed below: collapse each country into one node in the overview.
 
+### `details.json` only when it is needed (2026-12-24, roadmap #1207)
+
+Until now every visit downloaded `details.json` after the first graph, used or not. It is now fetched on first use, and
+each entity file carries what the detail panel and the hover card took from it (`details`, and `related_dates` for the
+timeline). The format and content of `graph.json` and `details.json` did not change.
+
+Sizes at 2,074 entities, from a build with the full git history (so with the `added` dates the live site has), gzip level 6:
+
+| What is downloaded, gzipped | Before | After |
+|---|---|---|
+| Page, scripts, `graph.json` and `layout.json` | 464 KB | 464 KB |
+| `details.json` on every visit | 303 KB | 0 |
+| **A plain visit** | **766 KB** | **464 KB** (39% less) |
+| Opening an entity: median / 95th percentile / largest (`EU-GDPR`) | 1.5 / 4.3 / 17.8 KB | 1.7 / 4.5 / 17.9 KB |
+| All entity files together (hosting and the release zip, not a visit) | 3.87 MB | 4.27 MB |
+
+These are sums of file sizes, without headers, and "after" does not count what the change adds to the page and
+`app.js`. **Not measured yet:** load times with this change, in the emulated profiles or on the live site. The time to
+the first graph is not expected to change much, because `details.json` was already fetched after it. What does change is
+the first search on a slow line: matches on names, types and places appear at once, and matches on descriptions follow
+when `details.json` has arrived.
+
 ## What to do when the budget is missed
 
 In order of expected effect:
@@ -173,6 +205,9 @@ node tools/build_layout.mjs
 npm install playwright-core
 CHROME_PATH=/path/to/chrome node tools/measure_load.mjs
 ```
+
+It prints, for each profile, the median time until the first graph, the gzipped KB downloaded, and whether
+`details.json` was requested. On a plain address it should not be; with `HASH='#view=list'` it should.
 
 `SITE=<folder>` measures another copy of the site; `HASH='#all=1'` loads a
 particular address (the default is the overview); `PROFILE=<regex>` keeps only

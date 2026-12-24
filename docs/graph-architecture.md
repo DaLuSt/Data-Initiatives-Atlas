@@ -101,7 +101,8 @@ becomes
  "type":"implements-requirement-from","provenance":"fact","confidence":"medium"}
 ```
 
-with `evidence` and validity dates moved to `details.json`.
+with the validity dates moved to `details.json` and `evidence` to the files of
+the two entities (`entities/<ID>.json`, section 5).
 
 - **The type must be in `metadata/schema.json` → `relationship_types`.** An
   unknown type is an error, not a new edge type. The generator never invents
@@ -173,26 +174,47 @@ and asserts the build refuses.
 
 ## 5. The payload split
 
-`graph.json` carries what rendering, search and filtering need.
-`details.json` carries description text, sources and relationship evidence.
+`graph.json` carries what rendering, filtering and the first search results
+need. `entities/<ID>.json` carries everything about one entity.
+`details.json` carries the descriptions, dates and confidence of all of them.
 
-|  | `graph.json` | `details.json` |
-|---|---|---|
-| Size (516 entities) | ~613 KB (~55 KB gzipped) | ~926 KB (~180 KB gzipped) |
-| When fetched | immediately, blocking first render | in the background after first paint |
-| Contains | ids, labels, types, levels, countries, regions, statuses, aliases, domains, degrees, paths, all edges | descriptions, sources, evidence, dates, verification, confidence, coverage, organisations, lineage |
+|  | `graph.json` | `entities/<ID>.json` | `details.json` |
+|---|---|---|---|
+| Size (2,074 entities) | 2.6 MB (246 KB gzipped) | median 1.7 KB gzipped, largest 18 KB | 1.3 MB (303 KB gzipped) |
+| When fetched | immediately, blocking first render | when the entity is opened or its hover card is shown | once, on the first search, path finder, List view, date filter or CSV download |
+| Contains | ids, labels, types, levels, countries, regions, statuses, aliases, domains, degrees, paths, all edges | sources, evidence, research notes, the entity's own record from `details.json`, the dates its timeline needs | descriptions, dates, verification, confidence, coverage, organisations, lineage, validity dates of relationships |
 
-Evidence strings dominate the payload — they are full sentences with
-citations — so keeping them out of the critical path is most of the win.
+A plain visit downloads only the first (roadmap #1207; the sizes are in
+`docs/performance.md`).
+
+An entity file (`tools/build_entities.py`) looks like this:
+
+```json
+{
+  "id": "EU-NIS",
+  "sources": [],
+  "evidence": {},
+  "notes_html": "...",
+  "details": {"description": "...", "confidence": "medium", "start_date": "2016-08-08", "successor": "EU-NIS2"},
+  "related_dates": {"EU-NIS2": {"start_date": "2023-01-16"}}
+}
+```
+
+- **`details`** is always there and equals the entity's record in
+  `details.json`. It repeats data on purpose: without it, opening or hovering
+  over one entity would need the whole of `details.json`.
+- **`related_dates`** holds the start and end dates of other records that the
+  timeline in the detail panel shows: for a country, every record of that
+  country; for anything else, the acts recorded as amending it and its
+  successor. A record without dates is left out, and so is the key when
+  nothing is left.
+- A key without a value is left out, never `null`. The notice for a retired ID
+  has neither of these two keys.
 
 `aliases` and `domains` deliberately stay in the light file: search must
 match them from the first keystroke, before `details.json` has landed. When
 it does land, its fields are folded onto the in-memory node records so the
 list view and search can use them too.
-
-At 516 entities this split is not strictly necessary. It is there because
-§24 asks the design to assume 1,000+ nodes, and at that size a single
-2 MB blob before first paint would be the wrong architecture.
 
 ---
 
