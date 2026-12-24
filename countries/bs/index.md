@@ -15,3 +15,4 @@ Anchor entity: [[BS]]
 
 - [[BS-URCA-ACT-2009]]
 - [[BS-COMMUNICATIONS-ACT-2009]]
+- [[BS-DPA-2003]] — Data Protection (Privacy of Personal Information) Act, 2003 (The Bahamas)

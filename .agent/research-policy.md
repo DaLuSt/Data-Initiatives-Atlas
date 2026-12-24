@@ -131,6 +131,8 @@ fit to add at all.
     Benin's laws at `sgg.gouv.bj/doc/loi-<year>-<number>/download` (scans, use OCR); Chile's gazette at
     `diariooficial.interior.gob.cl/publicaciones/<yyyy>/<mm>/<dd>/<issue>/01/<cve>.pdf`; Peru's decrees as PDFs on `cdn.www.gob.pe`, linked
     from the issuing body's `normas-legales` page. The AFAPDP lists its member authorities at `afapdp.org/membres`.
+    The Cyber Policy Portal database of UNIDIR, a UN institute (`database.cyberpolicyportal.org`, public search), holds copies of cyber
+    and data protection laws whose national sites are blocked, for example Zambia's and Nicaragua's.
   - **Statistics laws (2026-12-23):** a statistics office usually hosts its own law, often under "About" or "Legal basis".
     AFRISTAT, the intergovernmental statistics body of 22 African states, publishes its members' laws and decrees at
     `afristat.org/lois-statistiques-des-etats-membres/` (many are scans, use OCR) and their offices' names at

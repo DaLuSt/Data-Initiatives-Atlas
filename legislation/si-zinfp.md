@@ -18,11 +18,11 @@ region: EU
 
 status: active
 confidence: high
-coverage: low
+coverage: medium
 verification: primary-source
 start_date: 2005-12-31
 end_date: null
-last_verified: "2026-12-01"
+last_verified: "2026-12-24"
 previous_version: null
 successor: null
 
@@ -46,7 +46,7 @@ sources:
   - title: "Information Commissioner Act (English translation)"
     url: "https://ip-rs.si/en/legislation/information-commissioner-act"
     publisher: "Information Commissioner of the Republic of Slovenia"
-    accessed: "2026-11-30"
+    accessed: "2026-12-24"
     note: "Read directly: the whole text (Articles 1 to 20). The translation is for information only; the authentic text is the Slovene publication in the Official Gazette, which was not reached (uradni-list.si failed with a TLS error; pisrs.si serves a JavaScript application)."
   - title: "Zakon o Informacijskem pooblaščencu (ZInfP) — PISRS record ZAKO4498"
     url: "https://pisrs.si/pregledPredpisa?id=ZAKO4498"
@@ -79,6 +79,15 @@ sources:
   Ljubljana, 30 November 2005. The national legal register PISRS (record ZAKO4498) gives "Sprejeto: 30. 11. 2005 —
   Objavljeno: 16. 12. 2005 — Veljavno od: 31. 12. 2005" (Uradni list RS, št. 113/05 z dne 16. 12. 2005), so `start_date`
   is **31 December 2005**.
+
+## What the law provides (read 2026-12-24)
+
+Read in the Commissioner's English translation (roadmap #1095): the provisions cited here, not every one.
+
+- **Appointment (Article 6):** by the National Assembly on the proposal of the President of the Republic.
+- **Dismissal (Article 7):** only on listed grounds, such as the Commissioner's own request or permanent incapacity.
+- **Supervisors (Article 8):** National Supervisors for personal data protection, with a university degree and at least five years' experience.
+- **Funding (Article 5):** from the state budget, set by the National Assembly on the Commissioner's proposal.
 
 ## Which body (roadmap #770)
 

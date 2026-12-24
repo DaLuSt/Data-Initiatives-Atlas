@@ -3,5 +3,5 @@ session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   Four more data protection texts read (Benin's Digital Code, Peru's regulation, Zimbabwe's licensing regulations, Burkina Faso's organic
   law on the regulator). 23 laws are left with low coverage. The research policy records where the texts read today are published.
-prs: []
-outcome: in-progress
+prs: [1255]
+outcome: merged

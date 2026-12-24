@@ -19,6 +19,7 @@ Anchor entity: [[ZM]]
 
 - [[ZM-STATISTICS-ACT-2018]]
 - [[ZM-ATIA-2023]] — Access to Information Act, 2023 (Zambia)
+- [[ZM-DPA-2021]] — Data Protection Act, 2021 (Zambia)
 
 ## Frameworks and standards
 
