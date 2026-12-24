@@ -14,3 +14,4 @@ Anchor entity: [[SG]]
 ## Legislation
 
 - [[SG-PDPA-2012]] — Personal Data Protection Act 2012
+- [[SG-PSGA-2018]] — Public Sector (Governance) Act 2018

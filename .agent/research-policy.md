@@ -161,6 +161,9 @@ fit to add at all.
   - **Germany:** each act in the gazette since 2023 as a PDF, `recht.bund.de/bgbl/1/<year>/<number>/regelungstext.pdf?__blob=publicationFile&v=1`.
   - **Netherlands:** search `zoekservice.overheid.nl` (SRU, `x-connection=BWB`) by title; each result links the full text as XML on
     `repository.officiele-overheidspublicaties.nl/bwb/`. `zoek.officielebekendmakingen.nl` answers 403.
+  - **Uruguay:** IMPO, `impo.com.uy/bases/decretos/<number>-<year>` and `/bases/leyes/<number>-<year>/<article>`, updated text with notes (Latin-1).
+  - **China:** State Council regulations on `gov.cn/zhengce/content/` and in its gazette `gov.cn/gongbao/`; the Cybersecurity Law on `cac.gov.cn`.
+  - **Colombia:** `normograma.dian.gov.co/dian/compilacion/docs/decreto_<number>_<year>.htm`.
   - **Hungary:** `njt.jog.gov.hu/jogszabaly/<year>-<number>-00-00`, the text in force with a footnote on publication.
   - **Italy:** Normattiva `N2Ls?urn:nir:stato:decreto.legislativo:<date>;<number>!vig=` gives article 1 and the start date; the page's own links `caricaArticolo` give the other articles, with the page's cookie.
   - **Luxembourg:** the SPARQL endpoint lists the acts of a day (`jolux:dateDocument`) with `dateEntryInForce`; texts are under `data.legilux.public.lu/filestore/eli/`.

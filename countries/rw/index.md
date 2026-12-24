@@ -16,3 +16,4 @@ Anchor entity: [[RW]]
 ## Legislation
 
 - [[RW-LAW-058-2021]]
+- [[RW-NATIONAL-DATA-SHARING-POLICY-2025]] — The National Data Sharing Policy (Rwanda)
