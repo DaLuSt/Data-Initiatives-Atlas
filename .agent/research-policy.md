@@ -119,7 +119,7 @@ fit to add at all.
     the new site is script-built; Ethiopia's proclamations on `mint.gov.et` and `justice.gov.et`; Jordan's on the Central
     Bank's laws page (`cbj.gov.jo`; garbled text layer, use Arabic OCR); Belize's on `egov.gov.bz`; Liberia's
     handbills on `emansion.gov.lr` (scans, use OCR); Bangladesh's on `bdlaws.minlaw.gov.bd` (allow several minutes per page,
-    `act-print-<id>.html`); Viet Nam's Official Gazette on `congbaocdn.chinhphu.vn`; Congo's journal on `sgg.cg/JO/<year>/`;
+    `act-print-<id>.html`); Viet Nam's Official Gazette on `congbaocdn.chinhphu.vn` and laws as printed in it on `datafiles.chinhphu.vn/cpp/files/vbpq/<year>/<month>/`; Congo's journal on `sgg.cg/JO/<year>/`;
     Mongolia's laws, some in English, on `legalinfo.mn`.
   - **Access-to-information laws (2026-12-23):** FAOLEX (`faolex.fao.org/docs/pdf/<id>.pdf`, the UN's Food and Agriculture
     Organization) and WIPO Lex hold copies of many of them. Find the FAOLEX number by web search or on the law's page at

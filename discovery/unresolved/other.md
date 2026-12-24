@@ -746,3 +746,22 @@ Peru's Autoridad Nacional de Transparencia and its Tribunal have no entry yet: t
 **Not checked:** most laws of countries without a database that shows a status and answers from here, chiefly telecommunications and statistics laws in Africa, Asia, the Caribbean and the Pacific. Belgium's and France's laws were not checked either.
 
 **New German acts seen in the gazette feed, not in the Atlas:** BGBl. 2026 I Nr. 157 (implementing the EU Data Act), Nr. 355 (Cyber Resilience Act) and Nr. 372 (European Digital Identity Wallet).
+
+<a id="row-305"></a>
+## Row 305 — national data governance and data-sharing laws
+
+*Area: National data governance and data-sharing laws.*
+
+**Scope:** national laws whose main subject is how data is governed, shared or re-used across government or the economy (roadmap #1263).
+
+**First count (2026-12-24, by law name only):** about 25 countries already have such a law in the Atlas. An exact list is the first step of #1263.
+
+**Read and added on 2026-12-24:** [[VN-LAW-60-2024]] and [[MY-DATA-SHARING-ACT-2025]]. [[ID-UU-28-2026]] was added the same day.
+
+**Leads, not read:**
+
+- **Germany:** the act implementing the EU Data Act (BGBl. 2026 I Nr. 157, from the gazette's feed) and an act implementing the Data Governance Act (19 May 2026, from a web search).
+- **Greece:** Law 5188/2025 on the Data Governance Act (web search).
+- **Denmark:** Law No. 1618 of 16 December 2025 on the Data Act (web search).
+- **Netherlands:** the implementation of the Data Act, October 2025 (web search).
+- **Viet Nam:** the consolidated Law on Electronic Transactions names the Cybersecurity Law No. 116/2025/QH15 and the Law on Digital Transformation No. 148/2025/QH15, both in force from 1 July 2026. A draft Data Security Law was published in August 2026.

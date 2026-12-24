@@ -15,3 +15,4 @@ Anchor entity: [[VN]]
 
 - [[VN-LAW-91-2025]]
 - [[VN-DECREE-356-2025]] — Decree No. 356/2025/ND-CP implementing the Law on Personal Data Protection, Viet Nam
+- [[VN-LAW-60-2024]] — Law on Data No. 60/2024/QH15

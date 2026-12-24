@@ -11,8 +11,10 @@ Anchor entity: [[MY]]
 
 - [[MY-JPDP]]
 - [[MY-DOSM]] — Department of Statistics Malaysia
+- [[MY-JDN]] — National Digital Department
 
 ## Legislation
 
 - [[MY-PDPA-2010]]
 - [[MY-STATISTICS-ACT-1965]] — Statistics Act 1965 (Malaysia)
+- [[MY-DATA-SHARING-ACT-2025]] — Data Sharing Act 2025
