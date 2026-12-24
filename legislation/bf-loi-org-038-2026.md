@@ -21,11 +21,11 @@ region: null
 
 status: adopted
 confidence: medium
-coverage: low
+coverage: medium
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-11-09"
+last_verified: "2026-12-24"
 previous_version: null
 successor: null
 
@@ -69,7 +69,7 @@ sources:
   - title: "Décret N° 2026-1035/PF promulguant la loi organique n° 038-2026/ALP du 03 août 2026 (scanned PDF, read as page images)"
     url: "https://cil.bf/wp-content/uploads/2026/10/DECRET-N%C2%B02026-1035-PF-1.pdf"
     publisher: "Commission de l'Informatique et des Libertés (Burkina Faso), copy of the decree"
-    accessed: "2026-11-09"
+    accessed: "2026-12-24"
 ---
 
 # Loi organique n° 038-2026/ALP (Burkina Faso)
@@ -77,6 +77,14 @@ sources:
 > **Read 2026-11-09** (re-verification). The decree was downloaded from the CIL's own list and read as page images: decree of 22 September 2026; articles 1 to 5 name the body ARCOD and set its mission; article 72 keeps the CIL and the Conseil supérieur de la communication competent until the ARCOD is effectively set up; article 73 repeals organic law 041-2023/ALT on the Conseil supérieur. Its entry into force and the ARCOD's actual set-up date were not read. `status` stays `adopted`.
 
 > **Created 2026-10-17** (roadmap #477, Burkina Faso). Known only from the title on the CIL's "Lois" page; the promulgation decree (No. 2026-1035/PF) is a scanned PDF with no text. **Nothing about its content, its commencement or whether it merges the CIL with a communications regulator is recorded**; the title speaks of one "organe de régulation de la communication et de la protection des données à caractère personnel".
+
+## What the law provides (read 2026-12-24)
+
+Read in the scan of the decree and the law with text recognition (roadmap #1095): the provisions cited here, not every one.
+
+- **Fields (Article 5):** audiovisual, press and online information, and the processing of personal data.
+- **Working (Articles 14 to 21):** checks after the fact, may take up a matter itself or on a complaint, helps settle disputes, collects information from administrations, and publishes recommendations and decisions.
+- **Members (Articles 24 to 29):** called Conseillers, five-year terms that cannot be renewed, sworn in before the Constitutional Council.
 
 ## Relationships
 

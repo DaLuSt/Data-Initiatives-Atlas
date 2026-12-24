@@ -126,6 +126,11 @@ fit to add at all.
     `leap.unep.org/en/countries/<cc>/national-legislation/`. Information commissions often host the act they apply
     (Sri Lanka, Maldives, Slovenia), and so do ministries and courts. Check that the copy is the version in force, and say in
     the entry when it is not. Laws not read are in `discovery/unresolved.md`, row 302.
+  - **More data protection laws (2026-12-24):** Madagascar's decrees are at `cnlegis.gov.mg/uploads/D<year>-<number>-VF.pdf` and
+    answer only the page-reading workflow; Hungary's official English translations at `njt.jog.gov.hu/jogszabaly/en/<year>-<number>-00-00`;
+    Benin's laws at `sgg.gouv.bj/doc/loi-<year>-<number>/download` (scans, use OCR); Chile's gazette at
+    `diariooficial.interior.gob.cl/publicaciones/<yyyy>/<mm>/<dd>/<issue>/01/<cve>.pdf`; Peru's decrees as PDFs on `cdn.www.gob.pe`, linked
+    from the issuing body's `normas-legales` page. The AFAPDP lists its member authorities at `afapdp.org/membres`.
   - **Statistics laws (2026-12-23):** a statistics office usually hosts its own law, often under "About" or "Legal basis".
     AFRISTAT, the intergovernmental statistics body of 22 African states, publishes its members' laws and decrees at
     `afristat.org/lois-statistiques-des-etats-membres/` (many are scans, use OCR) and their offices' names at
