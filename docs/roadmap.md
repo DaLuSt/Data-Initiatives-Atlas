@@ -163,7 +163,7 @@ programme.
 |---|---|
 | **2027.01** | #1088 the EU and EEA data protection layer (Bulgaria, Cyprus, Lithuania and Romania's GDPR laws; Hungary's GDPR link; 13 authorities with no `governed-by`); #1089 the G20 data protection laws (Indonesia, Saudi Arabia, Türkiye, Russia); #1090 the load budget at 1,600 entities (`graph.json` at 79%, `details.json` at 83% of budget); #1091 the owner's decision on non-UN anchors, starting with Taiwan (C15) — done 2026-12-19: the own-law rule, Taiwan anchored; Hong Kong and Macao wait on readable sources (C17) |
 | **2027.02** | #1092 a report of repeals and replacements from the official legal databases with machine-readable access |
-| **2027.03** | #1263 national data governance and data-sharing laws (added 2026-12-24; 14 laws read, list in row 305) |
+| **2027.03** | #1263 national data governance and data-sharing laws (added 2026-12-24; 21 laws read, list in row 305) |
 | **2027.04** | #1093 access-to-information laws (99 countries on 2026-12-23) |
 | **2027.05** | #1094 national statistics offices and their laws (102 countries with an office and 90 with a law on 2026-12-23) |
 | **2027.06** | #1095 a data protection law for every country that has one (about 108 of 202 anchors now) |

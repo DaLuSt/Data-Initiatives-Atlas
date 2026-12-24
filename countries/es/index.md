@@ -88,6 +88,7 @@ Anchor entity: [[ES]]
 - [[ES-LEY-6-2020]] — Law 6/2020 on electronic trust services, complementing eIDAS _(in force 13 November 2020; added 2026-12-21)_
 - [[ES-ORDEN-DEF-710-2020]] — Order DEF/710/2020 on the basic organisation of the Defence Staff (Spain)
 - [[ES-ORDEN-DEF-1076-2005]] — the order of 2005 on the Defence Staff, repealed
+- [[ES-ORDEN-TDF-1207-2025]] — Order TDF/1207/2025 on the Trusted List of Data Spaces (Spain)
 
 ## Frameworks and standards
 

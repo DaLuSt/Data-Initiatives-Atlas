@@ -50,6 +50,13 @@ relationships:
     confidence: medium
     valid_from: null
     valid_until: null
+  - type: governed-by
+    target: IT-DLGS-144-2024
+    source: fact
+    evidence: "Read 2026-12-24. D.Lgs. 144/2024, Article 2(1): 'l'Agenzia per l'Italia digitale, di seguito denominata «AgID», è designata quale autorità competente'."
+    confidence: high
+    valid_from: 2024-10-25
+    valid_until: null
 
 sources:
   - title: "Agenzia per l'Italia Digitale"
@@ -68,6 +75,10 @@ sources:
     url: "https://it.wikipedia.org/wiki/Agenzia_per_l%27Italia_digitale"
     publisher: "Wikipedia"
     accessed: "2026-08-25"
+  - title: "Decreto legislativo 7 ottobre 2024, n. 144, text in force"
+    url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-10-07;144!vig="
+    publisher: "Normattiva, Presidency of the Council of Ministers of Italy"
+    accessed: "2026-12-24"
 ---
 
 # Agenzia per l'Italia Digitale

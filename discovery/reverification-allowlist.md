@@ -7,11 +7,11 @@ Generated: 2026-12-24
 
 ## Why this exists
 
-**0 of the Atlas's 2049 entities have never had a cited source read.** Their `sources:` URLs were confirmed to exist by a search index and nothing more, which is what `verification: search-only` records.
+**0 of the Atlas's 2060 entities have never had a cited source read.** Their `sources:` URLs were confirmed to exist by a search index and nothing more, which is what `verification: search-only` records.
 
 Closing that debt — the re-verification pass — needs outbound HTTPS to the hosts those URLs point at. In an environment with a restricted egress policy, this is the allowlist to request. A denial shows up as `403 to CONNECT` from the proxy, which is an environment-level network policy and cannot be changed from inside a session. See `discovery/unresolved.md` for the standing record of the sourcing debt.
 
-The Atlas currently cites **5445 source URLs** across **1279 hosts**, collapsing to **886 registrable domains**.
+The Atlas currently cites **5462 source URLs** across **1279 hosts**, collapsing to **886 registrable domains**.
 
 ## Highest value first
 
@@ -31,7 +31,7 @@ A domain here is an **allowlist pattern**, not a URL. Most of them also happen t
 | `overheid.nl` | 67 | 49 | `data.overheid.nl` | ✅ opens |  |
 | `afristat.org` | 65 | 39 | `www.afristat.org` |  |  |
 | `bund.de` | 61 | 30 | `bmds.bund.de` | ✅ opens | ✅ 2026-08-21 |
-| `boe.es` | 59 | 44 | `www.boe.es` | ✅ opens |  |
+| `boe.es` | 60 | 45 | `www.boe.es` | ✅ opens |  |
 | `fao.org` | 51 | 51 | `faolex.fao.org` |  |  |
 | `admin.ch` | 51 | 16 | `fedlex.data.admin.ch` |  |  |
 | `digitaleoverheid.nl` | 48 | 33 | `www.digitaleoverheid.nl` | ✅ opens |  |
@@ -39,8 +39,8 @@ A domain here is an **allowlist pattern**, not a URL. Most of them also happen t
 | `government.nl` | 42 | 42 | `www.government.nl` | ✅ opens |  |
 | `gv.at` | 39 | 14 | `data.bka.gv.at` |  |  |
 | `cencenelec.eu` | 39 | 14 | `standards.cencenelec.eu` | ✅ opens |  |
+| `public.lu` | 36 | 17 | `cnpd.public.lu` | ✅ opens |  |
 | `re.kr` | 33 | 20 | `elaw.klri.re.kr` |  |  |
-| `irishstatutebook.ie` | 33 | 17 | `www.irishstatutebook.ie` |  |  |
 
 **`Opened` and `Content confirmed` are different claims.** The first says the citation points somewhere real. The second says the pages were read and the information on them confirmed correct, which is the only thing that licenses `verification: primary-source`. See `docs/re-verification.md` §"A link check is not a content check".
 
@@ -59,7 +59,7 @@ Two things about that list are worth stating precisely:
 - **`legifrance.gouv.fr`, not `gouv.fr`.** The confirmation names one host under the French government namespace. This table collapses all of `gouv.fr` into one row — `cyber.gouv.fr`, `numerique.gouv.fr`, `data.gouv.fr` and the rest — so that row is **not** marked confirmed, and it should not be.
 - **The Legifrance confirmation moved no entity.** Five entities cite it and every one of them also cites something unconfirmed, so none qualified. That is the partial-coverage rule doing its job rather than a defect: a confirmation is not required to yield anything.
 
-**Also checked, outside the table above:** `belgium.be`, `bundestag.de`, `gov.cz`, `gov.pt`, `iso.org`, `public.lu`, `rijksoverheid.nl`, `unece.org` — the other government namespaces among the Atlas's citations. All serve a site at the apex, which settles the question `gob.es` raised: it is the **sole exception**, not the first of several.
+**Also checked, outside the table above:** `belgium.be`, `bundestag.de`, `gov.cz`, `gov.pt`, `iso.org`, `rijksoverheid.nl`, `unece.org` — the other government namespaces among the Atlas's citations. All serve a site at the apex, which settles the question `gob.es` raised: it is the **sole exception**, not the first of several.
 
 ## Institutional domains
 
