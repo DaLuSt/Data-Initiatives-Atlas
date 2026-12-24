@@ -16,11 +16,11 @@ region: null
 
 status: adopted
 confidence: medium
-coverage: low
+coverage: medium
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-11-23"
+last_verified: "2026-12-24"
 previous_version: null
 successor: null
 
@@ -44,7 +44,7 @@ sources:
   - title: "Data Protection and Privacy Bill, 2024 (Personal Data Protection and Privacy Bill, 2024) — National Assembly of The Gambia"
     url: "https://assembly.gm/documents/364/download"
     publisher: "National Assembly of The Gambia"
-    accessed: "2026-10-11"
+    accessed: "2026-12-24"
   - title: "Data Protection and Privacy Bill, 2024 — bill page (current stage Assented)"
     url: "https://assembly.gm/bills/364"
     publisher: "National Assembly of The Gambia"
@@ -64,6 +64,16 @@ Parts on basic principles and lawful processing (including special categories an
 ## Status
 
 The interim framework, per a secondary source, is Part XIII of the Information and Communications Act 2009 with the Public Utilities Regulatory Authority as regulator; that was not read.
+
+## What the law provides (read 2026-12-24)
+
+Read in the full text of the bill on the National Assembly's site (roadmap #1095): the provisions cited here, not every one.
+
+- **Grounds (section 5):** processing provided for by law, explicit consent, and others.
+- **Rights (sections 9 to 15):** access, rectification, erasure and restriction, objection, no automated decision making, and a remedy.
+- **Breaches (section 32):** notified to the Commission "no later than 72 hours after becoming aware of a personal data breach", unless a high risk is unlikely.
+- **Transfers (section 37):** allowed when an appropriate level of protection is ensured.
+- **Penalties:** offences such as selling personal data (section 17), and warnings, notices and fines by the Commission (section 42).
 
 ## Relationships
 

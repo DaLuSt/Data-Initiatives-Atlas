@@ -18,11 +18,11 @@ region: null
 
 status: active
 confidence: high
-coverage: low
+coverage: medium
 verification: primary-source
 start_date: 2018-09-18
 end_date: null
-last_verified: "2026-10-09"
+last_verified: "2026-12-24"
 previous_version: null
 successor: null
 
@@ -44,7 +44,7 @@ sources:
   - title: "The Privacy Act, 2075 (2018) — English text (Act Number 14 of the year 2075)"
     url: "https://lpr.adb.org/sites/default/files/resource/%5Bnid%5D/nepal-the-privacy-act-2075-2018-english.pdf"
     publisher: "Nepal Law Commission text, hosted by the Asian Development Bank"
-    accessed: "2026-10-09"
+    accessed: "2026-12-24"
   - title: "वैयक्तिक गोपनीयता सम्बन्धी ऐन, २०७५ (The Privacy Act, 2075)"
     url: "https://lawcommission.gov.np/content/12261/the-privacy-act-2075/"
     publisher: "Nepal Law Commission"
@@ -58,3 +58,12 @@ sources:
 ## Description
 
 Preamble: "to ensure the right to privacy of the matters relating to body, residence, property, document, data, correspondence and character of every person, to manage the protection and safe use of personal information remained in any public body or institution, and to prevent encroachment on the privacy of every person". Enacted by the Federal Parliament; in force on authentication. The English text is a translation; the Nepali text is the authoritative one.
+
+## What the law provides (read 2026-12-24)
+
+Read in the English text (roadmap #1095): the provisions cited here, not every one.
+
+- **Collection (section 23):** only an official authorised by law, or a person that official permits, may collect and process personal information.
+- **Use (section 26):** personal information held by a public body or body corporate may not be used or passed on without consent, with listed exceptions.
+- **Sensitive information (section 27):** public bodies may not process it, with exceptions.
+- **Penalties (sections 29 to 31):** up to three years in prison, a fine of up to thirty thousand rupees, or both; a complaint within three months; compensation.

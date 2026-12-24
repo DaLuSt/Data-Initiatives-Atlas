@@ -20,11 +20,11 @@ region: null
 
 status: active
 confidence: high
-coverage: low
+coverage: medium
 verification: primary-source
 start_date: 2019-03-12
 end_date: null
-last_verified: "2026-12-22"
+last_verified: "2026-12-24"
 previous_version: null
 successor: null
 
@@ -52,7 +52,7 @@ sources:
   - title: "Ligji Nr. 06/L-082 për Mbrojtjen e të Dhënave Personale (Gazeta Zyrtare e Republikës së Kosovës, Nr. 6/2019)"
     url: "https://gzk.rks-gov.net/ActDocumentDetail.aspx?ActID=18616"
     publisher: "Zyra e Kryeministrit, Gazeta Zyrtare e Republikës së Kosovës"
-    accessed: "2026-12-19"
+    accessed: "2026-12-24"
 ---
 
 # Ligji Nr. 06/L-082 për Mbrojtjen e të Dhënave Personale
@@ -65,3 +65,12 @@ sources:
 - **GDPR (Article 1(2)):** the law states it is in line with Regulation (EU) 2016/679; fines in Article 105 follow the GDPR's turnover-based model (2% to 4% of annual turnover).
 - **Authority (Article 57):** the Agjencia për Informim dhe Privatësi ([[XK-AIP]]) is an independent authority answering to the Assembly of Kosovo.
 - **Repeal (Article 110):** Law No. 03/L-172 on Protection of Personal Data, which the Atlas does not hold; the staff of the former State Agency for the Protection of Personal Data transfer to the new Agency.
+
+## What the law provides (read 2026-12-24)
+
+Read in the Albanian text in the Official Gazette; translations are the Atlas's own (roadmap #1095): the provisions cited here, not every one.
+
+- **Grounds (Article 5):** at least one listed criterion, starting with consent for specific purposes.
+- **Breaches (Article 33):** reported to the Agency, where possible within seventy-two hours.
+- **Transfers (Article 44 and following):** to other states and international organisations only under the law's conditions.
+- **Fines (Article 105):** for serious and large-scale breaches 20,000 to 40,000 euros, or 2% to 4% of a company's turnover of the previous year.

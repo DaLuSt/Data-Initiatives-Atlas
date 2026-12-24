@@ -4,5 +4,5 @@ summary: >
   Twenty-three data protection laws known only from a mention or a few articles were read in their full texts: grounds, rights,
   transfers, breaches and penalties are now in each entry, with article numbers. Row 301 updated with countries checked and found to
   have no general law or only a draft.
-prs: []
-outcome: in-progress
+prs: [1252]
+outcome: merged

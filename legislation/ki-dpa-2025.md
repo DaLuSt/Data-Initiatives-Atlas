@@ -18,11 +18,11 @@ region: null
 
 status: adopted
 confidence: medium
-coverage: low
+coverage: medium
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-11-01"
+last_verified: "2026-12-24"
 previous_version: null
 successor: null
 
@@ -53,7 +53,7 @@ sources:
   - title: "Data Protection Act 2025 (PDF)"
     url: "https://www.mict.gov.ki/sites/default/files/publications/Data%20Protection%20Act%202025.pdf"
     publisher: "Ministry of Information, Communication and Transport (MICT), Kiribati"
-    accessed: "2026-11-01"
+    accessed: "2026-12-24"
   - title: "Ministry of Information, Communication and Transport — home page"
     url: "https://www.mict.gov.ki/"
     publisher: "Ministry of Information, Communication and Transport (MICT), Kiribati"
@@ -63,6 +63,15 @@ sources:
 # Data Protection Act 2025 (Kiribati)
 
 > **Created 2026-11-01** (roadmap #477). The full text (62 KB as extracted) was read for the contents, sections 1 to 8 and the definitions. `status: adopted`, not `active`: the commencement date is blank on the Ministry's copy, and a separate Data Protection Bill 2025 PDF is published beside the Act. `start_date` is empty. The assent date is not on the copy.
+
+## What the law provides (read 2026-12-24)
+
+Read in the copy on the Ministry's site (roadmap #1095): the provisions cited here, not every one.
+
+- **Grounds (section 11):** consent, data the person has voluntarily provided, and other conditions.
+- **Rights (sections 15 to 17):** confirmation, access, correction and deletion, withdrawal of consent, and no decision based solely on automated processing.
+- **Transfers (sections 23 and 24):** reasonable steps to ensure adequate protection, or another listed basis.
+- **Offences (section 29):** a fine of up to $100,000, up to ten years in prison, or both.
 
 ## Relationships
 
