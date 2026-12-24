@@ -26,7 +26,7 @@ coverage: medium
 verification: primary-source
 start_date: 1990-12-30
 end_date: null
-last_verified: "2026-11-28"
+last_verified: "2026-12-24"
 previous_version: null
 successor: null
 
@@ -41,6 +41,10 @@ related_entities:
 relationships: []
 
 sources:
+  - title: "Gesetzesbeschluss des Deutschen Bundestages: Gesetz zur Reform des Nachrichtendienstrechts, Bundesrat printed paper 694/26, PDF"
+    url: "https://dserver.bundestag.de/brd/2026/0694-26.pdf"
+    publisher: "Bundesrat"
+    accessed: "2026-12-24"
   - title: "BNDG — Gesetz über den Bundesnachrichtendienst"
     url: "https://www.gesetze-im-internet.de/bndg/BJNR029790990.html"
     publisher: "Bundesministerium der Justiz / juris (Gesetze im Internet)"
@@ -64,6 +68,11 @@ sources:
 ---
 
 # BND-Gesetz (BNDG)
+
+> **Due to end on 31 December 2026; checked 2026-12-24** (roadmap #1092). On 13 November 2026 the Bundestag passed the Gesetz zur Reform des
+> Nachrichtendienstrechts. Its Article 23 says "Am 31. Dezember 2026 treten außer Kraft" and lists this act; new acts take over the subject. The federal law
+> gazette's feed did not contain the reform on 24 December 2026, with entries up to 23 December, so the act is still in force and `end_date` is empty.
+> Check the gazette again in January 2027 (`discovery/unresolved.md`, row #304).
 
 > **Dated 2026-11-28** (roadmap #775), from the footnote on gesetze-im-internet.de, read directly: "Das G wurde als Art. 4 G v. 20.12.1990 I 2954 vom Bundestag mit Zustimmung des Bundesrates beschlossen. Es ist gem. Art. 6 Abs. 1 dieses G am 30.12.1990 in Kraft getreten."
 

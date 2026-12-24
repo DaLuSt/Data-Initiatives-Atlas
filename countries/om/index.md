@@ -15,4 +15,6 @@ Anchor entity: [[OM]]
 ## Legislation
 
 - [[OM-PDPL-2022]] — Personal Data Protection Law (Royal Decree 6/2022), amended by Royal Decree 68/2026 _(added 2026-12-19)_
-- [[OM-TELECOM-LAW-2002]]
+- [[OM-TELECOM-IT-LAW-2026]] — Telecommunications and Information Technology Regulation Law (Royal Decree 107/2026)
+- [[OM-TELECOM-LAW-2002]] — superseded
+- [[OM-TELECOM-IT-LAW-2026]] — Telecommunications and Information Technology Regulation Law, Oman (Royal Decree 107/2026)

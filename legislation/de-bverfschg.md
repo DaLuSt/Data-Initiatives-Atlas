@@ -23,7 +23,7 @@ coverage: medium
 verification: primary-source
 start_date: 1990-12-30
 end_date: null
-last_verified: "2026-11-28"
+last_verified: "2026-12-24"
 previous_version: null
 successor: null
 
@@ -38,6 +38,10 @@ related_entities:
 relationships: []
 
 sources:
+  - title: "Gesetzesbeschluss des Deutschen Bundestages: Gesetz zur Reform des Nachrichtendienstrechts, Bundesrat printed paper 694/26, PDF"
+    url: "https://dserver.bundestag.de/brd/2026/0694-26.pdf"
+    publisher: "Bundesrat"
+    accessed: "2026-12-24"
   - title: "Die Arbeit der Nachrichtendienste"
     url: "https://www.bundestag.de/webarchiv/Ausschuesse/ausschuesse20/weitere_gremien/parlamentarisches_kontrollgremium/nachrichtendienste-867434"
     publisher: "Deutscher Bundestag"
@@ -62,6 +66,11 @@ sources:
 ---
 
 # Bundesverfassungsschutzgesetz (BVerfSchG)
+
+> **Due to end on 31 December 2026; checked 2026-12-24** (roadmap #1092). On 13 November 2026 the Bundestag passed the Gesetz zur Reform des
+> Nachrichtendienstrechts. Its Article 23 says "Am 31. Dezember 2026 treten außer Kraft" and lists this act; new acts take over the subject. The federal law
+> gazette's feed did not contain the reform on 24 December 2026, with entries up to 23 December, so the act is still in force and `end_date` is empty.
+> Check the gazette again in January 2027 (`discovery/unresolved.md`, row #304).
 
 > **Verified 2026-08-22.** The Bundestag's "Die Arbeit
 > der Nachrichtendienste" page and the BfDI's "Kontrolllandschaft

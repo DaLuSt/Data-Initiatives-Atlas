@@ -136,6 +136,9 @@ fit to add at all.
     English with their effective dates: `arlis.am/en/acts/<id>`. FAOLEX also carries general laws of 2025 and 2026, for example Kyrgyzstan's
     Digital Code and the issue of Senegal's gazette with its cybersecurity law.
     Jamaica's Parliament serves the bill of the Data Protection Act, not the Act, under the Act's name.
+  - **Is a law still in force? (2026-12-24):** official services with a status per law, and how to query them, are listed in
+    `discovery/unresolved/other.md`, row 304. Oman's decrees in full: `qanoon.om/p/<year>/rd<year><number>/`. Indonesia's laws: a ministry's
+    legal site such as `jdih.kemenkoinfra.go.id`. Germany's new laws: the gazette feed `www.recht.bund.de/rss/feeds/rss_bgbl-1-2.xml`.
   - **Statistics laws (2026-12-23):** a statistics office usually hosts its own law, often under "About" or "Legal basis".
     AFRISTAT, the intergovernmental statistics body of 22 African states, publishes its members' laws and decrees at
     `afristat.org/lois-statistiques-des-etats-membres/` (many are scans, use OCR) and their offices' names at

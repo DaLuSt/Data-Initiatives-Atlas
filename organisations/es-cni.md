@@ -175,7 +175,7 @@ through a body that was already present.
 ## Not modelled
 
 - ~~**CIFAS**, the armed forces' intelligence centre~~ — closed 2026-09-06,
-  now [[ES-CIFAS]], `governed-by` [[ES-ORDEN-DEF-1076-2005]]. Spain is no
+  now [[ES-CIFAS]], `governed-by` [[ES-ORDEN-DEF-710-2020]]. Spain is no
   longer the one-service country in the batch — see below.
 - ~~The information services of the **National Police** and **Guardia
   Civil**~~ — closed 2026-09-19, now [[ES-COMISARIA-GENERAL-DE-INFORMACION]]
