@@ -20,11 +20,11 @@ region: null
 
 status: active
 confidence: high
-coverage: low
+coverage: medium
 verification: primary-source
 start_date: 2018-12-28
 end_date: null
-last_verified: "2026-11-28"
+last_verified: "2026-12-24"
 previous_version: null
 successor: null
 
@@ -57,7 +57,7 @@ sources:
   - title: "Lei nº 13.709, de 14 de agosto de 2018 — texto atualizado (Câmara dos Deputados, Legislação Informatizada)"
     url: "https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html"
     publisher: "Câmara dos Deputados"
-    accessed: "2026-11-28"
+    accessed: "2026-12-24"
     note: "Read directly: Article 65 as amended by Medida Provisória nº 869/2018 (converted into Lei nº 13.853/2019) and Lei nº 14.010/2020. The page notes that it does not replace the text published in the Diário Oficial da União."
   - title: "Lei nº 13.709, de 14 de agosto de 2018 — publicação original"
     url: "https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-publicacaooriginal-156212-pl.html"
@@ -92,6 +92,17 @@ sources:
 ## What is sourced
 
 Law No. 13.709 of 14 August 2018. Art. 55-J lists the Agency's competences (the Agency's Competências page quotes it: protect personal data and trade and industrial secrets, guidelines for the National Policy, supervise and sanction, among others). Personal data protection is a fundamental right under Constitutional Amendment No. 115 of 2022 (same pages).
+
+## What the law provides (read 2026-12-24)
+
+Read in the updated text on the Câmara dos Deputados' database (roadmap #1095): the provisions cited here, not every one.
+
+- **Grounds (Article 7):** consent, a legal obligation, public policies and others; "O tratamento de dados pessoais somente poderá ser realizado nas seguintes hipóteses".
+- **Rights (Article 18):** among others confirmation, access, correction, anonymisation or deletion, and portability.
+- **Transfers (Article 33):** to countries with an adequate level of protection, or with safeguards such as contractual clauses.
+- **Incidents (Article 48):** reported to the authority and the data subject within a reasonable time that the authority defines.
+- **Penalties (Article 52):** a fine of up to 2% of the company's turnover in Brazil, at most 50 million reais per infraction.
+- **Authority (Article 55-A):** the Agência Nacional de Proteção de Dados, a special autarchy linked to the Ministry of Justice.
 
 ## Relationships
 

@@ -16,11 +16,11 @@ region: null
 
 status: active
 confidence: high
-coverage: low
+coverage: medium
 verification: primary-source
 start_date: 2012-01-06
 end_date: null
-last_verified: "2026-12-22"
+last_verified: "2026-12-24"
 previous_version: null
 successor: null
 
@@ -48,7 +48,7 @@ sources:
   - title: "Data Protection Act, No. 13 of 2011 (copy hosted by the Central Bank of Trinidad and Tobago)"
     url: "https://www.central-bank.org.tt/cbtt_storage/pdf/Data-Protection-Act-No-13-2011.pdf"
     publisher: "Parliament of Trinidad and Tobago, copy hosted by the Central Bank of Trinidad and Tobago"
-    accessed: "2026-10-16"
+    accessed: "2026-12-24"
     note: "Read as text. The copy's assent line is blank ('Assented to , 2011'), so it may be the passed Bill rather than the gazetted Act."
 ---
 
@@ -80,3 +80,11 @@ established.
 ## The body it sets up (2026-11-22)
 
 Part II establishes the Office of the Information Commissioner ([[TT-INFORMATION-COMMISSIONER]], sections 7 to 9, read directly).
+
+## What the law provides (read 2026-12-24)
+
+Read in the full copy (roadmap #1095): the provisions cited here, not every one.
+
+- **General Privacy Principles (section 6):** apply "to all persons who handle, store or process personal information belonging to another person". Data disclosed abroad need comparable safeguards there.
+- **Penalties (section 95):** on summary conviction a fine of up to fifty thousand dollars or three years in prison; on indictment up to one hundred thousand dollars or five years.
+- **Not all in force:** the two proclamations bring only part of the Act into operation; see above.

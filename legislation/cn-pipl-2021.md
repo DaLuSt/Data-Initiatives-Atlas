@@ -17,11 +17,11 @@ region: null
 
 status: active
 confidence: medium
-coverage: low
+coverage: medium
 verification: primary-source
 start_date: 2021-11-01
 end_date: null
-last_verified: "2026-11-28"
+last_verified: "2026-12-24"
 previous_version: null
 successor: null
 
@@ -51,7 +51,7 @@ sources:
   - title: "中华人民共和国个人信息保护法 (Personal Information Protection Law of the People's Republic of China)"
     url: "https://www.cac.gov.cn/2021-08/20/c_1631050028355286.htm"
     publisher: "Cyberspace Administration of China (cac.gov.cn), reproducing the text from npc.gov.cn"
-    accessed: "2026-11-28"
+    accessed: "2026-12-24"
     note: "The law's full Chinese text, read directly: Article 60 on the departments responsible, Article 74 ('本法自2021年11月1日起施行')."
   - title: "China adopts new law to protect personal information (Xinhua, 20 August 2021)"
     url: "http://www.npc.gov.cn/englishnpc/c2759/c23934/202108/t20210823_385168.html"
@@ -67,6 +67,15 @@ sources:
 
 - Adopted at the closing meeting of a regular session of the Standing Committee, on Friday 20 August 2021; takes effect 1 November.
 - It "clarifies rules on the processing and cross-border providing of personal information". Reported provisions: a ban on excessive collection and on big-data-enabled price discrimination against existing customers; large internet platforms must set up an independent body, mainly outsiders, to supervise how personal information is handled; automated decision-making must offer options not based on personal characteristics or a way to refuse; signs are required where image-capture and identification equipment is installed in public places, and the images may be used only to safeguard public security; and personal information of minors under 14 is sensitive and needs special processing rules.
+
+## What the law provides (read 2026-12-24)
+
+Read in the Chinese text on cac.gov.cn (roadmap #1095): the provisions cited here, not every one. Translations are the Atlas's own.
+
+- **Grounds (Article 13):** consent, a contract or lawful human resources management, legal duties, emergencies, news reporting in the public interest, and others.
+- **Sending data abroad (Article 38):** needs a security assessment by the cyberspace department, a certification, or its standard contract, or must meet another condition set by law or the department.
+- **Breaches (Article 57):** immediate remedial measures, and notice to the authorities and the individuals.
+- **Penalties (Article 66):** in serious cases a fine of up to 50 million yuan or 5% of the previous year's turnover.
 
 ## Which body (roadmap #770), read 2026-11-28
 
