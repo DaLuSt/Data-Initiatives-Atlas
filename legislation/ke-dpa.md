@@ -18,11 +18,11 @@ region: null
 
 status: active
 confidence: high
-coverage: low
+coverage: medium
 verification: primary-source
 start_date: 2019-11-25
 end_date: null
-last_verified: "2026-10-09"
+last_verified: "2026-12-24"
 previous_version: null
 successor: null
 
@@ -42,6 +42,10 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "Data Protection Act, No. 24 of 2019, Kenya Gazette Supplement No. 181, PDF"
+    url: "https://database.cyberpolicyportal.org/api/files/16693861421777453oze88rg.pdf"
+    publisher: "UNIDIR Cyber Policy Portal Database, United Nations Institute for Disarmament Research"
+    accessed: "2026-12-24"
   - title: "Data Protection Act, Cap. 411C (Act No. 24 of 2019), revised to 31 December 2022"
     url: "https://new.kenyalaw.org/akn/ke/act/2019/24/eng@2022-12-31"
     publisher: "Kenya Law (National Council for Law Reporting)"
@@ -59,6 +63,17 @@ sources:
 ## Description
 
 The text states: "AN ACT of Parliament to give effect to Article 31(c) and (d) of the Constitution; to establish the Office of the Data Protection Commissioner; to make provision for the regulation of the processing of personal data; to provide for the rights of data subjects and obligations of data controllers and processors; and for connected purposes." Published in the Kenya Gazette on 15 November 2019, assented to on 8 November 2019, commenced on 25 November 2019. The page reads "This is the latest version of this Act" and shows revision to 31 December 2022 (Legal Notice 221 of 2023). Section 18 requires data controllers and processors to be registered with the Data Commissioner.
+
+## What the law provides (read 2026-12-24)
+
+Read in the Act as first published in the gazette supplement of 11 November 2019, in the database of UNIDIR, a UN institute (roadmap #1095): the provisions cited here, not every one.
+
+- **Rights (section 26):** to be informed of the use, access, objection, correction and deletion.
+- **Grounds (section 30):** consent, a contract and other listed necessities.
+- **Breaches (section 43):** the Data Commissioner is notified within seventy-two hours of becoming aware; the data subject in writing within a reasonable period.
+- **Transfers (section 48):** with proof to the Data Commissioner of appropriate safeguards, or another listed condition.
+- **Fines (section 63):** up to five million shillings, or for an undertaking up to one per centum of its annual turnover, "whichever is lower".
+- **Version:** later amendments are not in this copy. Section 18 on registration was read earlier in the consolidated text.
 
 ## Relationships
 

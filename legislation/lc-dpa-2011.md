@@ -77,7 +77,7 @@ Read in the Revised Laws of Saint Lucia (2023) (roadmap #1095): the provisions c
 - **Registration (section 46):** nobody may act as a data controller without being registered; fine of up to $10,000.
 - **Rights (sections 52 to 57):** access, rectification, and a stop to processing for direct marketing.
 - **General penalties (section 71):** up to $10,000 for an individual and $100,000 for a company.
-- **What applies:** by the commencement note only Part I, sections 32 to 43, Part VI and parts of Schedule 2 are recorded as in force, so sections 45 and 46 and the rights are not.
+- **What applies:** by the commencement note only Part I, sections 32 to 43, Part VI and parts of Schedule 2 are recorded as in force, so sections 45 and 46, the rights and the general penalties of section 71 are not.
 
 ## Relationships
 

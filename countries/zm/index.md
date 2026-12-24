@@ -14,6 +14,7 @@ Anchor entity: [[ZM]]
 
 - [[ZM-ZAMSTATS]]
 - [[ZM-HRC]] — Human Rights Commission, Zambia
+- [[ZM-ODPC]] — Office of the Data Protection Commissioner, Zambia
 
 ## Legislation
 

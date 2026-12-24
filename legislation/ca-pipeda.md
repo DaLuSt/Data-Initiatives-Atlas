@@ -18,11 +18,11 @@ region: null
 
 status: active
 confidence: high
-coverage: low
+coverage: medium
 verification: primary-source
 start_date: 2000-05-01
 end_date: null
-last_verified: "2026-11-17"
+last_verified: "2026-12-24"
 previous_version: null
 successor: null
 
@@ -43,6 +43,10 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "Personal Information Protection and Electronic Documents Act, consolidation current to 1 June 2022, PDF"
+    url: "https://database.cyberpolicyportal.org/api/files/1659689680391wehkqtqd16.pdf"
+    publisher: "UNIDIR Cyber Policy Portal Database, United Nations Institute for Disarmament Research"
+    accessed: "2026-12-24"
   - title: "Personal Information Protection and Electronic Documents Act (S.C. 2000, c. 5) — Justice Laws Website"
     url: "https://laws-lois.justice.gc.ca/eng/acts/P-8.6/"
     publisher: "Department of Justice Canada"
@@ -66,6 +70,16 @@ sources:
 S.C. 2000, c. 5, current to 21 September 2026. **Part 1 ("Protection of Personal Information in the Private Sector")**: section 3 gives its purpose, "to establish, in an era in which technology increasingly facilitates the circulation and exchange of information, rules to govern the collection, use and disclosure of personal information in a manner that recognizes the right of privacy of individuals with respect to their personal information and the need of organizations to collect, use or disclose personal information for purposes that a reasonable person would consider appropriate in the circumstances". Section 4(1) applies Part 1 to every organization in respect of personal information it collects, uses or discloses in the course of commercial activities, and to employee information of the organization.
 
 The Office of the Privacy Commissioner ([[CA-OPC]]) describes PIPEDA as Canada's federal private-sector privacy law and says its duties were extended to private businesses in 2001. The Act's other parts (electronic documents) were not read.
+
+## What the law provides (read 2026-12-24)
+
+Read in the consolidation current to 1 June 2022, in the database of UNIDIR, a UN institute (roadmap #1095): the provisions cited here, not every one.
+
+- **Fair information principles (Schedule 1):** among them accountability, identifying purposes, consent (4.3) and individual access (4.9).
+- **Consent (principle 4.3):** "The knowledge and consent of the individual are required for the collection, use, or disclosure of personal information, except where inappropriate."
+- **Breaches (section 10.1):** reported to the Commissioner and to the individual when they create a real risk of significant harm.
+- **Penalties (section 28):** a fine of up to $100,000 on indictment for the offences listed there.
+- **Version:** the Justice Laws site refused access on 2026-12-22, so changes since June 2022 were not checked.
 
 ## Relationships
 

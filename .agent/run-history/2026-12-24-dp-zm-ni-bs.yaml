@@ -4,5 +4,5 @@ summary: >
   Data protection laws of Zambia and Nicaragua (read in a UN institute's database) and the Bahamas (from the Commonwealth and the Prime
   Minister's office) added. Saint Lucia's and Grenada's laws and Slovenia's Information Commissioner Act read further. 161 of 204
   countries and territories now have a data protection law.
-prs: []
-outcome: in-progress
+prs: [1256]
+outcome: merged
