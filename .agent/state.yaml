@@ -17,11 +17,11 @@ updated: "2026-12-24"
 updated_by_session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 
 graph:
-  entity_count: 2092
-  relationship_edges: 4589
-  association_edges: 7713
+  entity_count: 2101
+  relationship_edges: 4607
+  association_edges: 7722
   wikilink_edges: 6893
-  edges_total: 19195
+  edges_total: 19222
   countries: 204
   regions: 1
 

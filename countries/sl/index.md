@@ -16,3 +16,4 @@ Anchor entity: [[SL]]
 
 - [[SL-NATCA-ACT-2022]]
 - [[SL-RAIA-2013]] — Right to Access Information Act, 2013 (Sierra Leone)
+- [[SL-NATIONAL-DATA-STRATEGY-2023]] — National Data Strategy: Development of an Inclusive Data Economy

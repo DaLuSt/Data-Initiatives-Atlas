@@ -16,3 +16,4 @@ Anchor entity: [[BJ]]
 
 - [[BJ-CODE-NUMERIQUE]]
 - [[BJ-LOI-2022-07]] — Law No. 2022-07 on the Organisation and Regulation of Statistical Activities, Benin
+- [[BJ-DECRET-COLLECTE-UNIQUE-2026]] — Decree on the single collection and reuse of administrative data

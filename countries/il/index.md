@@ -18,6 +18,7 @@ Anchor entity: [[IL]]
 - [[IL-PROTECTION-OF-PRIVACY-LAW-1981]]
 - [[EU-IL-ADEQUACY]] (an EU instrument about Israel)
 - [[IL-FOI-LAW-1998]] — Freedom of Information Law, 1998 (Israel)
+- [[IL-RESOLUTION-1933-2016]] — Government Resolution 1933: Improving the transfer of government information and making government databases accessible to the public
 
 ## Frameworks and standards
 
