@@ -743,6 +743,8 @@ Peru's Autoridad Nacional de Transparencia and its Tribunal have no entry yet: t
 
 **How the national laws were checked (2026-12-24):** 667 national laws were listed as in force or adopted. Status was read from official databases for about 125 of them: Australia (`api.prod.legislation.gov.au/v1/titles`), Austria (RIS), Denmark (`/xml` of each act, field `Status`), Japan (`laws.e-gov.go.jp/api/2/laws`), Latvia, Luxembourg and Switzerland (SPARQL), the Netherlands (BWB search service, `zoekservice.overheid.nl`), Norway, Poland (`api.sejm.gov.pl`), Spain (BOE), Sweden (`data.riksdagen.se`) and the United Kingdom. Web searches on selected countries covered part of the rest. Replaced laws found: Spain's order of 2005 on the Defence Staff ([[ES-ORDEN-DEF-1076-2005]]) and Oman's telecommunications law of 2002 ([[OM-TELECOM-LAW-2002]]).
 
+**Now checked every month (since 2026-12-24):** `tools/national_status.py`, run by the monthly legal status workflow, asks 13 of these databases for the status of the 126 active laws that cite them. It would not notice the items above for Germany, Malaysia, Indonesia and Fiji, whose laws are not in these databases.
+
 **Not checked:** most laws of countries without a database that shows a status and answers from here, chiefly telecommunications and statistics laws in Africa, Asia, the Caribbean and the Pacific. Belgium's and France's laws were not checked either.
 
 **New German acts seen in the gazette feed, not in the Atlas:** BGBl. 2026 I Nr. 157 (implementing the EU Data Act), Nr. 355 (Cyber Resilience Act) and Nr. 372 (European Digital Identity Wallet).

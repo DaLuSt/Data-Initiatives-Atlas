@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Report legal instruments whose official status or text has moved on from the Atlas (roadmap #1092).
 
-It reads two official sources with machine-readable status, compares with each entity's `status`, and
+It reads official sources with machine-readable status, compares with each entity's `status`, and
 prints a Markdown report. For EU acts it also reports a newer consolidated text than the one the entity
 cites. It changes no entity: a session or a person reads the report and acts.
 
@@ -18,6 +18,9 @@ cites. It changes no entity: a session or a person reads the report and acts.
 - **Brazilian federal norms** cited by their Senate record (legis.senado.leg.br/norma/<id>): the record
   says "Norma revogada" when the norm has been repealed. Brazil's Decree 10.046/2019 was found revoked
   this way on 2026-12-10, a day after it happened.
+- **National laws** that cite one of 13 national legal databases with a status per law: see
+  tools/national_status.py. Spain's Order DEF/1076/2005, repealed in 2015, was found this way on
+  2026-12-24.
 
     python tools/legal_status.py                 # print the report
     python tools/legal_status.py -o report.md    # and write it to a file
@@ -243,6 +246,7 @@ def main(argv: list[str] | None = None) -> int:
     args = ap.parse_args(argv)
     sys.path.insert(0, str(REPO_ROOT / "tools"))
     import build_graph
+    import national_status
     payload, errors, _ = build_graph.build()
     if errors:
         print("legal_status: the build has errors", file=sys.stderr)
@@ -254,12 +258,17 @@ def main(argv: list[str] | None = None) -> int:
     rows = compare(graph, eu, eu_found, br, br_found)
     versions = compare_versions(graph, details, eu, eu_versions(sorted(set(eu.values()))),
                                 dt.date.today().isoformat())
-    text = report(rows, len(eu), len(br)) + "\n" + report_versions(versions, len(eu))
+    national = national_status.candidates(graph, details, LEGAL_TYPES)
+    states = national_status.read_all(national)
+    national_rows = national_status.compare(national, states)
+    text = "\n".join([report(rows, len(eu), len(br)), report_versions(versions, len(eu)),
+                      national_status.report(national_rows, len(national), len(states))])
     print(text)
     if args.out:
         args.out.write_text(text, encoding="utf-8")
     disagreements = [r for r in rows if r["official"] not in ("not found", "could not be read")]
     disagreements += [r for r in versions if r["newer"]]
+    disagreements += [r for r in national_rows if r["kind"] == "ended"]
     return 1 if args.fail_on_disagreement and disagreements else 0
 
 

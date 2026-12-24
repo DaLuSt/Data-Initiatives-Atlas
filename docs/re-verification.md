@@ -63,6 +63,14 @@ clear a row: read the new text, correct the entity, and add the text as a source
 <date> (CELEX <number>-<yyyymmdd>)`, even when nothing needed correcting. Never add it unread. It covers EU acts
 with a CELEX number; amendments to national laws are still found only by re-reading.
 
+**National laws that have ended** (roadmap #1092). The same command and workflow ask 13 national databases for the status
+of every law shown as `active` that cites them (`tools/national_status.py`): Australia, Austria, Denmark, Japan, Latvia,
+Luxembourg, the Netherlands, Norway, Poland, Spain, Sweden, Switzerland and the United Kingdom. On 2026-12-24 that was
+126 laws. A law is a finding, and fails the workflow, when a document it cites has ended and none it cites is in force.
+An ended text beside one in force, and a record that could not be read, are listed but do not fail it. To clear a
+finding: read the official record, set `status: superseded` with its `end_date`, and add the law that replaced it.
+Laws of other countries, and laws that cite another copy, are not covered.
+
 **Replacing a blocked source** (owner's decision, 2026-12-20, roadmap #1096). When a cited source answers 403 or a
 bot check for good, it may be replaced, never worked around, by another source for the same fact, and only by an
 **official source that uses international standards**: an intergovernmental body or a government, publishing in a

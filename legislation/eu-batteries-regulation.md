@@ -51,6 +51,10 @@ sources:
     url: "https://publications.europa.eu/resource/celex/02023R1542-20260813"
     publisher: "Publications Office of the European Union"
     accessed: "2026-12-22"
+  - title: "Consolidated text of 2026-11-11 (CELEX 02023R1542-20261111)"
+    url: "https://publications.europa.eu/resource/celex/02023R1542-20261111"
+    publisher: "Publications Office of the European Union"
+    accessed: "2026-12-24"
 ---
 
 # Regulation (EU) 2023/1542 concerning batteries and waste batteries
@@ -70,6 +74,9 @@ Read in the Official Journal text served by the Publications Office's CELEX reso
   public and part accessible only to notified bodies, market surveillance authorities and the Commission.
 - **Amended by** [[EU-ECODESIGN-REGULATION]], whose digital product passport registry also stores the battery passports'
   unique identifiers.
+- **Text of 11 November 2026** (compared with that of 13 August 2026 on 2026-12-24): Delegated Regulation (EU) 2026/1770
+  adds products to the exemptions from the rule that users must be able to remove and replace portable batteries, such as
+  some wearable devices and, until 31 July 2030, some electric toys. The battery passport is unchanged.
 
 ## Not researched
 
