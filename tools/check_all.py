@@ -43,6 +43,8 @@ CHECKS: list[tuple[str, list[str], str]] = [
     ("Test the country profiles", ["python", "tools/test_profiles.py"], "."),
     # The legal status check against official sources (tools/legal_status.py, roadmap #1092). No network.
     ("Test the legal status check", ["python", "tools/test_legal_status.py"], "."),
+    # Its part on national laws: one reader per national legal database (tools/national_status.py). No network.
+    ("Test the national law status readers", ["python", "tools/test_national_status.py"], "."),
     # The DCAT-AP 3.0.1 description of the Atlas (tools/build_dcat_ap.py, roadmap #1111), against SEMIC's shapes.
     ("Test the DCAT-AP description", ["python", "tools/test_dcat_ap.py"], "."),
     # The FAIR assessment script and its monthly workflow (tools/fair_assessment.py, roadmap #1108). No network.
