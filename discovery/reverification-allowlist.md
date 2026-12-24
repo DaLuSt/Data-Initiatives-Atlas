@@ -7,11 +7,11 @@ Generated: 2026-12-24
 
 ## Why this exists
 
-**0 of the Atlas's 2020 entities have never had a cited source read.** Their `sources:` URLs were confirmed to exist by a search index and nothing more, which is what `verification: search-only` records.
+**0 of the Atlas's 2021 entities have never had a cited source read.** Their `sources:` URLs were confirmed to exist by a search index and nothing more, which is what `verification: search-only` records.
 
 Closing that debt — the re-verification pass — needs outbound HTTPS to the hosts those URLs point at. In an environment with a restricted egress policy, this is the allowlist to request. A denial shows up as `403 to CONNECT` from the proxy, which is an environment-level network policy and cannot be changed from inside a session. See `discovery/unresolved.md` for the standing record of the sourcing debt.
 
-The Atlas currently cites **5373 source URLs** across **1271 hosts**, collapsing to **885 registrable domains**.
+The Atlas currently cites **5379 source URLs** across **1273 hosts**, collapsing to **885 registrable domains**.
 
 ## Highest value first
 
@@ -33,7 +33,7 @@ A domain here is an **allowlist pattern**, not a URL. Most of them also happen t
 | `bund.de` | 55 | 27 | `bmds.bund.de` | ✅ opens | ✅ 2026-08-21 |
 | `boe.es` | 55 | 43 | `www.boe.es` | ✅ opens |  |
 | `admin.ch` | 51 | 16 | `fedlex.data.admin.ch` |  |  |
-| `fao.org` | 49 | 49 | `faolex.fao.org` |  |  |
+| `fao.org` | 50 | 50 | `faolex.fao.org` |  |  |
 | `digitaleoverheid.nl` | 48 | 33 | `www.digitaleoverheid.nl` | ✅ opens |  |
 | `gob.es` | 42 | 22 | `administracion.gob.es` | ⚠ namespace only — no site at the apex |  |
 | `government.nl` | 42 | 42 | `www.government.nl` | ✅ opens |  |

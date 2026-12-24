@@ -5,8 +5,8 @@ name: "State Agency for Personal Data Protection"
 alternative_names:
   - "DPA Kyrgyzstan"
 description: >
-  Kyrgyzstan's authorized state body for personal data under Law No. 58 of
-  2008. The Atlas knows it from its register site and from secondary
+  Kyrgyzstan's authorized state body for personal data, first under Law No. 58 of
+  2008 and now under the Digital Code of 2025. The Atlas knows it from its register site and from secondary
   sources; its own pages were not read.
 
 level: national
@@ -20,7 +20,7 @@ coverage: low
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-10-11"
+last_verified: "2026-12-24"
 previous_version: null
 successor: null
 
@@ -31,6 +31,13 @@ related_entities:
   - KG
   - KG-LAW-58-2008
 relationships:
+  - type: governed-by
+    target: KG-DIGITAL-CODE-2025
+    source: fact
+    evidence: "Read 2026-12-24. The National Investment Agency's guide, on personal data, names the Digital Code as the key law and as 'Authorized Body' the 'State Agency for Personal Data Protection under the Cabinet of Ministers of the Kyrgyz Republic'. Article 90 of the Code sets the regulator's powers without naming it."
+    confidence: high
+    valid_from: null
+    valid_until: null
   - type: part-of
     target: KG
     source: fact
@@ -47,6 +54,10 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "Invest Compass: Personal Data"
+    url: "https://invest.gov.kg/en/invest-compass/assets/personal-data"
+    publisher: "National Investment Agency under the President of the Kyrgyz Republic"
+    accessed: "2026-12-24"
   - title: "Law of the Kyrgyz Republic No. 58 of April 14, 2008 'On personal data' (as amended by Laws No. 129 of 2017 and No. 142 of 2021) — register of normative acts"
     url: "https://reestr.dpa.gov.kg/en/npa/4"
     publisher: "State Agency for Personal Data Protection (Kyrgyz Republic), reestr.dpa.gov.kg"

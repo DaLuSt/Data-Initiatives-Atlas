@@ -7,8 +7,8 @@ alternative_names:
   - "Protection of Privacy Law, 5741-1981"
 description: >
   Israel's Protection of Privacy Law, 5741-1981, published on 11 March 1981 and in force according to the Knesset's
-  law database, which records the original law and thirteen amending laws, the latest published on 14 August 2024. Only
-  the database record was read; the text of the Law was not.
+  law database, which records the original law and thirteen amending laws, the latest published on 14 August 2024. It
+  protects privacy in general and regulates databases. Read in a translation of 2014, without the later amendments.
 
 level: national
 country: IL
@@ -16,11 +16,11 @@ region: null
 
 status: active
 confidence: medium
-coverage: low
+coverage: medium
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-12-01"
+last_verified: "2026-12-24"
 previous_version: null
 successor: null
 
@@ -39,6 +39,10 @@ relationships:
     valid_from: null
     valid_until: null
 sources:
+  - title: "Protection of Privacy Law, 5741-1981, English translation prepared by WIPO, 2014"
+    url: "https://www.wipo.int/wipolex/en/text/347462"
+    publisher: "WIPO Lex, World Intellectual Property Organization"
+    accessed: "2026-12-24"
   - title: "Knesset parliamentary database — KNS_IsraelLaw record 2000234"
     url: "https://knesset.gov.il/Odata/ParliamentInfo.svc/KNS_IsraelLaw(2000234)?$format=json"
     publisher: "הכנסת (The Knesset)"
@@ -69,6 +73,17 @@ sources:
 - **History:** the record binds one original law and thirteen amending laws to it.
 - **Date:** the record gives no separate validity start date, so `start_date` held the publication date (roadmap #775;
   discovery/unresolved.md row #291).
+
+## What the law provides (read 2026-12-24)
+
+Read in the English translation that WIPO prepared in 2014, which says that the Hebrew version is controlling. Later amendments, including the one published on 14 August 2024, are not in it (roadmap #1095): the provisions cited here, not every one.
+
+- **Privacy (section 1):** "No person shall infringe the privacy of another without his consent."
+- **Databases (section 8):** those that must be registered may only be run once registered, or under the other conditions listed, and only for the purposes for which they were set up.
+- **Rights (sections 13 and 14):** to inspect information about oneself in a database, and to ask for it to be amended or deleted.
+- **Security (sections 17 and 17B):** the owner, holder and manager of a database are each responsible for protecting it; public bodies, banks, insurers and others must appoint a security officer.
+- **Penalties (sections 5 and 31A):** up to five years' imprisonment for the listed infringements of privacy, and up to one year for the listed database offences.
+- **Start (section 37):** "Chapter Two shall take effect six months from the date of publication of this Law." Nothing read says when the other chapters took effect, so `start_date` stays empty.
 
 ## Which body (roadmap #770)
 
