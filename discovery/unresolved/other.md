@@ -761,14 +761,16 @@ Peru's Autoridad Nacional de Transparencia and its Tribunal have no entry yet: t
 
 | Kind of law | Countries with one in the Atlas |
 |---|---|
-| General data governance or data-sharing act | Australia, Bangladesh, Brazil (decree), Finland, Indonesia, Ireland, Japan, Malaysia, Papua New Guinea (bill), United Kingdom, United States ([[US-EVIDENCE-ACT-2018]]), Viet Nam |
+| General data governance or data-sharing act | Australia, Bangladesh, Brazil (decree), China (two sets of regulations), Colombia (decree), Finland, Indonesia, Ireland, Japan, Malaysia, Papua New Guinea (bill), Rwanda (policy), Singapore, United Kingdom, United States ([[US-EVIDENCE-ACT-2018]]), Uruguay (decree), Viet Nam |
 | Carries out the EU Data Governance Act | Austria, Croatia, Czechia, Denmark, Finland, Germany, Hungary, Italy, Luxembourg, Netherlands, Poland, Sweden |
 | Carries out the EU Data Act | Denmark, Finland, Germany, Malta (two sets of regulations), Netherlands |
 | Data spaces | Spain ([[ES-ORDEN-TDF-1207-2025]]) |
-| Digital code or digital government law | Benin, Brazil, Colombia, Democratic Republic of the Congo, Kazakhstan, Kiribati, Kyrgyzstan, Netherlands, Papua New Guinea, Peru |
-| Open data and re-use of public information | Belgium, France, Ireland, Netherlands, Poland, Republic of Korea, Spain, Sweden, United Kingdom |
+| Digital code or digital government law | Benin, Brazil, Colombia, Democratic Republic of the Congo, Ecuador, Kazakhstan, Kiribati, Kyrgyzstan, Netherlands, Papua New Guinea, Peru, Thailand |
+| Open data and re-use of public information | Albania, Argentina (decree), Belgium, France, Ireland, Netherlands, Poland, Republic of Korea, Spain, Sweden, United Kingdom, Uruguay (decree) |
 
-**Read and added on 2026-12-24:** [[VN-LAW-60-2024]], [[MY-DATA-SHARING-ACT-2025]], [[DE-DGG]], [[DE-DADG]], [[DK-DATADELINGSLOVEN]], [[NL-UW-DATAVERORDENING]], [[NL-UW-DATAGOVERNANCE]], [[SE-LAG-2024-500]], [[PL-USTAWA-ZARZADZANIE-DANYMI]], [[AT-DZG]], [[HR-ZAKON-UPRAVLJANJE-PODACIMA-2025]], [[FI-DATAN-VALVONTALAKI]], [[JP-DATA-UTILIZATION-ACT-2016]], [[DK-DATASTYRINGSLOVEN]], [[IT-DLGS-144-2024]], [[HU-NEMZETI-ADATVAGYON-2023]], [[LU-LOI-SOUVERAINETE-DONNEES-2025]], [[MT-DATA-ACCESS-REGS-2025]], [[MT-DP-DATA-ACCESS-REGS-2025]], [[ES-ORDEN-TDF-1207-2025]], and [[ID-UU-28-2026]] before them.
+**Read and added on 2026-12-24:** [[VN-LAW-60-2024]], [[MY-DATA-SHARING-ACT-2025]], [[DE-DGG]], [[DE-DADG]], [[DK-DATADELINGSLOVEN]], [[NL-UW-DATAVERORDENING]], [[NL-UW-DATAGOVERNANCE]], [[SE-LAG-2024-500]], [[PL-USTAWA-ZARZADZANIE-DANYMI]], [[AT-DZG]], [[HR-ZAKON-UPRAVLJANJE-PODACIMA-2025]], [[FI-DATAN-VALVONTALAKI]], [[JP-DATA-UTILIZATION-ACT-2016]], [[DK-DATASTYRINGSLOVEN]], [[IT-DLGS-144-2024]], [[HU-NEMZETI-ADATVAGYON-2023]], [[LU-LOI-SOUVERAINETE-DONNEES-2025]], [[MT-DATA-ACCESS-REGS-2025]], [[MT-DP-DATA-ACCESS-REGS-2025]], [[ES-ORDEN-TDF-1207-2025]], [[CN-GOVERNMENT-DATA-SHARING-REGS-2025]], [[CN-NETWORK-DATA-SECURITY-REGS-2024]], [[AL-LAW-33-2022]], [[CO-DECRETO-1389-2022]], [[EC-LEY-TRANSFORMACION-DIGITAL-2023]], [[UY-DECRETO-178-2013]], [[UY-DECRETO-54-2017]], [[AR-DECRETO-117-2016]], [[RW-NATIONAL-DATA-SHARING-POLICY-2025]], and [[ID-UU-28-2026]] before them.
+
+**Known only from a UN profile:** [[SG-PSGA-2018]] and [[TH-DIGITALIZATION-ACT-2019]] rest on the country profiles by ESCAP (May 2024). Profiles were also found for Fiji, India, Indonesia, Malaysia, Mongolia, Nepal, Pakistan, the Philippines and Tajikistan (`unescap.org/sites/default/d8files/event-documents/<Country>-data-governance-profile.pdf`).
 
 **Not read:**
 
@@ -784,8 +786,17 @@ Peru's Autoridad Nacional de Transparencia and its Tribunal have no entry yet: t
 - **Belgium and France:** laws on the Data Act were still in preparation (web search, September 2026).
 - **Viet Nam:** the consolidated Law on Electronic Transactions names the Cybersecurity Law No. 116/2025/QH15 and the Law on Digital Transformation No. 148/2025/QH15, both in force from 1 July 2026. A draft Data Security Law was published in August 2026.
 - **Searched, nothing found:** Cyprus, Estonia, Latvia, Slovakia, and Spain for a law that names an authority. On 16 December 2024 the European Commission sent ten members, among them Cyprus, Estonia, Portugal and Slovenia, a reasoned opinion because they had not given an authority the powers the Data Governance Act needs.
-- **Not looked up country by country:** most of Africa, the Middle East, Latin America and the Pacific.
+- **Pakistan:** the Digital Nation Pakistan Act 2025 (Act No. I of 2025). The National Assembly's site did not answer here and fails its certificate check on GitHub.
+- **Philippines:** the E-Governance Act, Republic Act No. 12254 of 5 September 2025. The Official Gazette shows a bot check; other copies are unofficial.
+- **Saudi Arabia:** the National Data Governance Interim Regulations of 2020. sdaia.gov.sa rejects the request and the Ministry of Finance's copy did not answer.
+- **Zambia:** the Electronic Government Act No. 41 of 2021 has sections on data sharing (web search); parliament.gov.zm did not answer.
+- **Moldova:** Law No. 142/2018 on data exchange and interoperability (web search); legis.md and parlament.md show a bot check.
+- **Tanzania:** the e-Government Act No. 10 of 2019 (web search); no official copy was found.
+- **Taiwan:** a bill to promote the use of data was put out for comment in June 2025 (web search); no act was found.
+- **Norway:** a bill on the Data Governance Act went to parliament in spring 2026 (web search).
+- **Chile:** Law No. 21.180 of 2019 was seen in the official gazette. It is about electronic procedures in government, so it was left out.
+- **Not looked up country by country:** the rest of Africa, the Middle East, Latin America and the Pacific.
 
 **To watch:** [[EU-DIGITAL-OMNIBUS]] proposes to repeal the Data Governance Act. If it is adopted, the national laws that carry it out will change too.
 
-**Start dates left empty:** [[AT-DZG]], [[SE-LAG-2024-500]], [[MT-DATA-ACCESS-REGS-2025]] and [[MT-DP-DATA-ACCESS-REGS-2025]].
+**Start dates left empty:** [[AT-DZG]], [[SE-LAG-2024-500]], [[MT-DATA-ACCESS-REGS-2025]], [[MT-DP-DATA-ACCESS-REGS-2025]], [[AL-LAW-33-2022]], [[SG-PSGA-2018]], [[TH-DIGITALIZATION-ACT-2019]], [[UY-DECRETO-178-2013]] and [[UY-DECRETO-54-2017]].

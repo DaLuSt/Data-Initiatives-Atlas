@@ -16,3 +16,4 @@ Anchor entity: [[EC]]
 
 - [[EC-LOPDP]]
 - [[EC-LOTAIP-2023]] — Organic Law on Transparency and Access to Public Information, Ecuador
+- [[EC-LEY-TRANSFORMACION-DIGITAL-2023]] — Organic Law for the Digital and Audiovisual Transformation (Ecuador)

@@ -2,5 +2,5 @@ date: "2026-12-24"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
   The other EU members looked up for national data governance laws (#1263): Denmark, Hungary, Italy, Luxembourg, Malta (two sets of regulations) and Spain's order on data spaces added, with the National Data Assets Agency, the Commission for Data Sovereignty, MDIA and MCA; row 305 says what was not found or not readable.
-prs: []
-outcome: in-progress
+prs: [1268]
+outcome: merged

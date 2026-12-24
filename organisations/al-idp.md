@@ -41,12 +41,23 @@ relationships:
     confidence: high
     valid_from: null
     valid_until: null
+  - type: governed-by
+    target: AL-LAW-33-2022
+    source: fact
+    evidence: "Read 2026-12-24. Law No. 33/2022, Article 19(1): the Commissioner 'shall be responsible for protecting, supervising and promoting the right to reuse documents pursuant to this law'."
+    confidence: high
+    valid_from: null
+    valid_until: null
 
 sources:
   - title: "Ligj nr. 124/2024 për mbrojtjen e të dhënave personale (corrected text), PDF"
     url: "https://www.instat.gov.al/media/04phlcjc/ligj-2024-12-19-124-korrigjuar.pdf"
     publisher: "INSTAT, Institute of Statistics of Albania"
     accessed: "2026-12-22"
+  - title: "Law No. 33/2022 on Open Data and the Re-use of Public Sector Information, English text, PDF"
+    url: "https://idp.al/wp-content/uploads/2024/11/LAW-Nr.-33-2022-ON-OPEN-DATA-AND-THE-RE-USE-OF-PUBLIC-SECTOR-INFORMATION.pdf"
+    publisher: "Information and Data Protection Commissioner, Albania"
+    accessed: "2026-12-24"
 ---
 
 # Commissioner for the Right to Information and Protection of Personal Data, Albania
