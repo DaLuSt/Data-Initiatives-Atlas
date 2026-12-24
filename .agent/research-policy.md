@@ -132,7 +132,8 @@ fit to add at all.
     `diariooficial.interior.gob.cl/publicaciones/<yyyy>/<mm>/<dd>/<issue>/01/<cve>.pdf`; Peru's decrees as PDFs on `cdn.www.gob.pe`, linked
     from the issuing body's `normas-legales` page. The AFAPDP lists its member authorities at `afapdp.org/membres`.
     The Cyber Policy Portal database of UNIDIR, a UN institute (`database.cyberpolicyportal.org`, public search), holds copies of cyber
-    and data protection laws whose national sites are blocked, for example Zambia's and Nicaragua's. Tajikistan's laws in Russian: `ncz.tj/legislation?title=<word>`.
+    and data protection laws whose national sites are blocked, for example Zambia's and Nicaragua's. Tajikistan's laws in Russian: `ncz.tj/legislation?title=<word>`. Slovakia's consolidated laws: `static.slov-lex.sk/pdf/SK/ZZ/<year>/<number>/ZZ_<year>_<number>_<yyyymmdd>.pdf`, where the date is the first day of the version.
+    Jamaica's Parliament serves the bill of the Data Protection Act, not the Act, under the Act's name.
   - **Statistics laws (2026-12-23):** a statistics office usually hosts its own law, often under "About" or "Legal basis".
     AFRISTAT, the intergovernmental statistics body of 22 African states, publishes its members' laws and decrees at
     `afristat.org/lois-statistiques-des-etats-membres/` (many are scans, use OCR) and their offices' names at

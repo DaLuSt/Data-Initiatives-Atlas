@@ -83,7 +83,7 @@ sources:
 
 ## Description
 
-Kyrgyzstan (ISO 3166-1 alpha-2: **`KG`**) is a **base country anchor**. It carries the 2008 personal-data law ([[KG-LAW-58-2008]]) and the authorized body it defines ([[KG-DPA]]), read on the agency's register of normative acts.
+Kyrgyzstan (ISO 3166-1 alpha-2: **`KG`**) is a **base country anchor**. It carries the Digital Code of 2025 ([[KG-DIGITAL-CODE-2025]]), the 2008 personal-data law it took over from ([[KG-LAW-58-2008]]) and the authority for personal data ([[KG-DPA]]).
 
 ## What this anchor does not yet carry
 
