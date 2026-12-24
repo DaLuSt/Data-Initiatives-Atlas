@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""One small file per entity, fetched when the entity is opened (roadmaps #1090, #1100).
+"""One small file per entity, fetched when the entity is opened (roadmaps #1090, #1100, #1207).
 
 `details.json` had grown to 84% of its 1 MB budget (docs/performance.md, 2026-12-13), mostly because
 it carried every entity's sources and every relationship's evidence. Those are only read when a
@@ -9,11 +9,22 @@ visitor opens an entity, so they move here:
         "id": ...,
         "sources": [...],                         # title, url, publisher, accessed
         "evidence": {"SRC|TGT|type": "...", ...}, # every typed relationship touching the entity
-        "notes_html": "..."                       # the Markdown body (research notes), rendered safely
+        "notes_html": "...",                      # the Markdown body (research notes), rendered safely
+        "details": {...},                         # the entity's own record in details.json, unchanged
+        "related_dates": {"ID": {"start_date": "...", "end_date": "..."}, ...}
     }
 
-`details.json` keeps what the list, search and hover card need (description, dates, confidence and
-the like, and each relationship's dates). The JSON-LD export is still built from the full payload.
+`details.json` keeps what search and the list need (description, dates, confidence and the like, and
+each relationship's dates), and the site fetches it only when one of those is used (roadmap #1207).
+So that the detail panel, its timeline and the hover card do not need it, each entity file repeats
+the entity's own record (`details`) and carries the dates of the other records its timeline shows
+(`related_dates`):
+
+- for a country, every other record of that country;
+- for anything else, the acts recorded as amending it, and its successor.
+
+A record without a date is left out, and so is `related_dates` when nothing is left. The JSON-LD
+export is still built from the full payload.
 
 The notes are rendered here, in Python, from a small Markdown subset (headings, paragraphs, bullet
 lists, tables, **bold**, *italic*, `code`, [text](https://...) links and [[ID]] links). Everything is
@@ -29,10 +40,43 @@ import shutil
 from pathlib import Path
 
 EVIDENCE_KEEP_IN_DETAILS = ("valid_from", "valid_until")
+TIMELINE_DATES = ("start_date", "end_date")
 
 
-def split(details: dict, bodies: dict[str, str], ids: set[str]) -> tuple[dict, dict[str, dict]]:
-    """(details.json without sources and evidence, {id: per-entity document})."""
+def related_dates(slim_nodes: dict[str, dict], nodes: list[dict], edges: list[dict]) -> dict[str, dict]:
+    """{id: {other id: its start and end date}}: the dates of other records an entity's timeline shows."""
+    of_country: dict[str, set[str]] = {}
+    amended_by: dict[str, set[str]] = {}
+    for n in nodes:
+        if n.get("country"):
+            of_country.setdefault(n["country"], set()).add(n["id"])
+    for ed in edges:
+        if ed.get("class") == "relationship" and ed.get("type") == "amends":
+            amended_by.setdefault(ed["target"], set()).add(ed["source"])
+
+    out = {}
+    for n in nodes:
+        i = n["id"]
+        if n.get("type") == "country":
+            others = of_country.get(i, set()) - {i}
+        else:
+            others = amended_by.get(i, set()) | {slim_nodes.get(i, {}).get("successor")}
+        dates = {}
+        for other in sorted(o for o in others if o):
+            own = {k: slim_nodes[other][k] for k in TIMELINE_DATES if slim_nodes.get(other, {}).get(k)}
+            if own:
+                dates[other] = own
+        if dates:
+            out[i] = dates
+    return out
+
+
+def split(details: dict, bodies: dict[str, str], ids: set[str], nodes: list[dict],
+          edges: list[dict]) -> tuple[dict, dict[str, dict]]:
+    """(details.json without sources and evidence, {id: per-entity document}).
+
+    `nodes` and `edges` are graph.json's lists: they hold each entity's type and country and the typed
+    relationships, which `related_dates` needs."""
     slim_nodes = {i: {k: v for k, v in n.items() if k != "sources"} for i, n in details["nodes"].items()}
     slim_edges = {}
     evidence_by_entity: dict[str, dict[str, str]] = {}
@@ -47,6 +91,7 @@ def split(details: dict, bodies: dict[str, str], ids: set[str]) -> tuple[dict, d
     slim = {k: v for k, v in details.items() if k not in ("nodes", "edges")}
     slim["nodes"], slim["edges"] = slim_nodes, slim_edges
 
+    dates = related_dates(slim_nodes, nodes, edges)
     docs = {}
     for i in sorted(details["nodes"]):
         doc = {"id": i}
@@ -57,6 +102,9 @@ def split(details: dict, bodies: dict[str, str], ids: set[str]) -> tuple[dict, d
         notes = render_notes(bodies.get(i, ""), ids)
         if notes:
             doc["notes_html"] = notes
+        doc["details"] = slim_nodes[i]
+        if i in dates:
+            doc["related_dates"] = dates[i]
         docs[i] = doc
     return slim, docs
 
