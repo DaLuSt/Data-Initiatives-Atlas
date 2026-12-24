@@ -16,11 +16,11 @@ region: null
 
 status: adopted
 confidence: high
-coverage: low
+coverage: medium
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-11-30"
+last_verified: "2026-12-24"
 previous_version: null
 successor: null
 
@@ -45,7 +45,7 @@ sources:
   - title: "Privacy Act 2025 (Act 34 of 2025)"
     url: "https://ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2025/2025-0052/PrivacyAct2025_1.pdf"
     publisher: "Attorney General's Office, Kingdom of Tonga"
-    accessed: "2026-11-29"
+    accessed: "2026-12-24"
     note: "Read directly (48 pages, text layer): the long title, the assent, sections 1 and 2, the definitions of 'Commission' and 'Commissioner', and section 7."
   - title: "Tonga Government Gazette Supplement Extraordinary No. 17, 17 December 2025"
     url: "https://ago.gov.to/cms/images/LEGISLATION/GAZETTES/2025/2025-0044/GazetteSupplementExtraordinaryNo.172025.pdf"
@@ -74,6 +74,16 @@ sources:
   independently"; a Privacy Commissioner is appointed under section 11 ([[TO-PRIVACY-COMMISSION]]).
 - **Related law:** the [[TO-CRDI-ACT-2025]], assented the same day, refers to this Act for definitions such as
   "biometric data" and sets the Registrar General's responsibilities under it (section 57).
+
+## What the law provides (read 2026-12-24)
+
+Read in the full text (roadmap #1095): the provisions cited here, not every one.
+
+- **Grounds (section 27):** consent that has not been withdrawn, or necessity, for example for a contract.
+- **Rights (Part IV, sections 42 to 47):** to be informed, access and correction, to object, to withdraw consent, to portability, and not to be subject to a decision based solely on automated processing.
+- **Breaches (section 37):** the controller notifies the Commission within seventy-two hours of becoming aware.
+- **Transfers (section 39):** with the Commission's written consent, or to a recipient bound to an adequate level of protection.
+- **Civil penalties (section 53):** for a first contravention up to $5000 for an individual and $30,000 for an organisation or public authority; up to $100,000 for a later one by an organisation.
 
 ## Which body (roadmap #770)
 

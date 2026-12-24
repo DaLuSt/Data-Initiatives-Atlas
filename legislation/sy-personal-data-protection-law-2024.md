@@ -17,11 +17,11 @@ region: null
 
 status: active
 confidence: high
-coverage: low
+coverage: medium
 verification: primary-source
 start_date: 2025-01-01
 end_date: null
-last_verified: "2026-11-30"
+last_verified: "2026-12-24"
 previous_version: null
 successor: null
 
@@ -46,7 +46,7 @@ sources:
   - title: "قانون حماية البيانات الشخصية رقم 12 لعام 2024 (full text)"
     url: "https://moct.gov.sy/api/file/download/73"
     publisher: "Ministry of Communications and Information Technology, Syrian Arab Republic"
-    accessed: "2026-11-30"
+    accessed: "2026-12-24"
     note: "Read directly (33 pages, Arabic, text layer): the introduction, the preamble, Article 1 (definitions), Article 19, Articles 43 to 46 and the date. Listed on the Ministry's laws page (moct.gov.sy, API /api/laws), read 2026-11-30."
 ---
 
@@ -75,6 +75,16 @@ sources:
   instructions, which were not read.
 - **Entry into force (Article 46):** published in the Official Gazette and "in force from 1 January 2025"; dated
   Damascus, 28 March 2024.
+
+## What the law provides (read 2026-12-24)
+
+Read in the Arabic text (roadmap #1095): the provisions cited here, not every one. Translations are the Atlas's own.
+
+- **Grounds (Articles 3 and 7):** the person's explicit consent, or the cases the law allows, such as a contract.
+- **Breaches (Article 8):** the controller and the processor report to the Authority immediately.
+- **Sensitive data (Article 13):** only with a licence or permit from the Authority and the person's written, explicit consent.
+- **Transfers (Article 15):** only once the Authority accepts the level of protection and licenses the transfer.
+- **Fines (Article 36):** from 1 million to 15 million Syrian pounds, imposed by the Authority. The Ministry's introduction speaks of up to 12 million.
 
 ## Which body (roadmap #770)
 

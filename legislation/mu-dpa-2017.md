@@ -18,11 +18,11 @@ region: null
 
 status: active
 confidence: high
-coverage: low
+coverage: medium
 verification: primary-source
 start_date: 2018-01-15
 end_date: null
-last_verified: "2026-12-19"
+last_verified: "2026-12-24"
 previous_version: null
 successor: null
 
@@ -43,7 +43,7 @@ sources:
   - title: "The Data Protection Act 2017 (Act 20/2017), PDF"
     url: "https://dataprotection.govmu.org/Documents/DPA_2017.pdf"
     publisher: "Data Protection Office, Republic of Mauritius"
-    accessed: "2026-12-19"
+    accessed: "2026-12-24"
 ---
 
 # Data Protection Act 2017 (Mauritius)
@@ -61,3 +61,13 @@ sources:
   Protection Office. (2) In the discharge of its functions under this Act, the Office shall act with complete
   independence and impartiality ..."; (3) its head is the Data Protection Commissioner. See [[MU-DPO]].
 - **Sections 56 and 57:** repeal and transitional provisions; the "repealed Act" is the Data Protection Act.
+
+## What the law provides (read 2026-12-24)
+
+Read in the full text (roadmap #1095): the provisions cited here, not every one.
+
+- **Grounds (section 28):** consent, a contract, a legal obligation, vital interests and others.
+- **Rights (sections 37 to 41):** access, safeguards for automated decisions, rectification, erasure or restriction, and objection.
+- **Breaches (sections 25 and 26):** reported to the Commissioner within 72 hours where feasible, and to the data subject when the risk is high.
+- **Transfers (section 36):** with proof of appropriate safeguards given to the Commissioner, explicit consent, or necessity.
+- **Penalties (section 43):** where no other is set, a fine of up to 200,000 rupees and up to five years in prison.

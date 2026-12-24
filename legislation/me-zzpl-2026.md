@@ -19,11 +19,11 @@ region: null
 
 status: active
 confidence: medium
-coverage: low
+coverage: medium
 verification: primary-source
 start_date: 2026-09-19
 end_date: null
-last_verified: "2026-11-30"
+last_verified: "2026-12-24"
 previous_version: null
 successor: null
 
@@ -47,7 +47,7 @@ sources:
   - title: "Zakon o zaštiti podataka o ličnosti (\"Službeni list Crne Gore\", br. 133/26 od 11.09.2026)"
     url: "https://www.azlp.me/storage/docs/zajednicka/zakoni/Zakon%20o%20zastiti%20podataka%20o%20licnosti%202026.doc"
     publisher: "Agencija za zaštitu ličnih podataka i slobodan pristup informacijama (Montenegro)"
-    accessed: "2026-11-30"
+    accessed: "2026-12-24"
     note: "Read directly (RTF document, converted to text, Montenegrin): the promulgation decree, Article 2 (definition of supervisory authority), Article 52, Articles 104 to 106 and the signature. Linked from https://www.azlp.me/me/propisi."
 ---
 
@@ -69,6 +69,15 @@ sources:
   apply when this law starts to apply, except its articles 35 to 40a on video surveillance.
 - **Dates (Article 106):** in force on the eighth day after publication, so `start_date` is 19 September 2026; it applies
   six months later, from 19 March 2027. Both are computed, hence `confidence: medium`.
+
+## What the law provides (read 2026-12-24)
+
+Read in the full text in Montenegrin (roadmap #1095): the provisions cited here, not every one.
+
+- **Grounds (Article 7):** "Obrada je zakonita samo ako je ispunjen najmanje jedan od sljedećih uslova", starting with consent and a contract.
+- **Breaches (Article 34):** reported to the Agency within 72 hours where possible.
+- **Transfers (Article 45 and following):** to third countries and international organisations only under the law's conditions.
+- **Fines (Article 88):** up to 1 million euros or 2% of worldwide turnover, and up to 2 million or 4% for the more serious breaches. State bodies and public institutions are exempt from the administrative fines.
 
 ## Which body (roadmap #770)
 

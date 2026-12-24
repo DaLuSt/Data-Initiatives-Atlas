@@ -16,11 +16,11 @@ region: null
 
 status: adopted
 confidence: medium
-coverage: low
+coverage: medium
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-11-01"
+last_verified: "2026-12-24"
 previous_version: null
 successor: null
 
@@ -45,12 +45,20 @@ sources:
   - title: "Data Protection Act, 2013 (No. 10 of 2013), laws.gov.ag"
     url: "https://laws.gov.ag/wp-content/uploads/2019/02/a2013-10.pdf"
     publisher: "Government of Antigua and Barbuda (laws.gov.ag)"
-    accessed: "2026-11-01"
+    accessed: "2026-12-24"
 ---
 
 # Data Protection Act, 2013 (Antigua and Barbuda)
 
 > **Created 2026-11-01** (roadmap #478). Read in full from laws.gov.ag. Assent 28 October 2013; gazetted 7 November 2013. `start_date` empty: the text contains no commencement section and no commencement order was found.
+
+## What the law provides (read 2026-12-24)
+
+Read in the full text (roadmap #1095): the provisions cited here, not every one.
+
+- **Principles (sections 5 to 11):** general, notice and choice, disclosure, security, detention, data integrity and access. Processing needs consent, with exceptions.
+- **Rights (sections 12 to 16):** access and rectification, on written request.
+- **Sensitive data (section 18):** a breach is an offence with a fine of up to two hundred thousand dollars, up to three years in prison, or both.
 
 ## Relationships
 

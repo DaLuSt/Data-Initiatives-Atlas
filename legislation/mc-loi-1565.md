@@ -18,11 +18,11 @@ region: null
 
 status: active
 confidence: medium
-coverage: low
+coverage: medium
 verification: primary-source
 start_date: 2024-12-14
 end_date: null
-last_verified: "2026-12-01"
+last_verified: "2026-12-24"
 previous_version: null
 successor: null
 
@@ -46,7 +46,7 @@ sources:
   - title: "Loi n° 1.565 du 3 décembre 2024 relative à la protection des données personnelles"
     url: "https://legimonaco.mc/tnc/loi/2024/12-03-1.565/"
     publisher: "Legimonaco — Gouvernement Princier de Monaco"
-    accessed: "2026-11-30"
+    accessed: "2026-12-24"
     note: "Read directly: the record (date, Journal de Monaco publication), Articles 1, 2, 37, 107, 108 and 112 to 118."
   - title: "Constitution de la Principauté (17 décembre 1962), Article 69"
     url: "https://legimonaco.mc/constitution/"
@@ -83,6 +83,15 @@ sources:
   Constitution"; Article 69 of the Constitution: "Les lois et Ordonnances Souveraines ne sont opposables aux tiers qu'à
   compter du lendemain de leur publication au Journal de Monaco". `start_date` is therefore **14 December 2024**, the day
   after publication, from which the Law binds third parties; it is computed, so the entity is held at medium confidence.
+
+## What the law provides (read 2026-12-24)
+
+Read in the full text on Legimonaco (roadmap #1095): the provisions cited here, not every one.
+
+- **Grounds (Article 5):** at least one of consent, a legal obligation, a contract and others.
+- **Breaches (Article 32):** reported to the Authority within 72 hours where possible.
+- **Transfers (Articles 96 and 97):** allowed to a country, territory or organisation with an adequate level of protection.
+- **Fines (Articles 53 and 54):** up to 5 million euros or 2% of worldwide turnover, and up to 10 million or 4%, among others for breaches of the rules on lawfulness, consent and information.
 
 ## Which body (roadmap #770)
 

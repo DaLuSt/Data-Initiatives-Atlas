@@ -4,5 +4,5 @@ summary: >
   Statistics laws of Angola, Bolivia, Guyana (two acts), Kazakhstan and Kyrgyzstan and Djibouti's law creating its institute, with six
   statistics offices plus Morocco's High Commission for Planning and Uzbekistan's National Statistics Committee. Row 303 now tracks the
   countries still without a statistics law or office. Profile rule extended to Morocco's office.
-prs: []
-outcome: in-progress
+prs: [1251]
+outcome: merged
