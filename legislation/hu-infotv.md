@@ -10,8 +10,7 @@ alternative_names:
 description: >
   Hungary's Act CXII of 2011 on informational self-determination and freedom of information, in force since 1 January
   2012, which established the National Authority for Data Protection and Freedom of Information and regulates its
-  operation, and governs data processing in Hungary together with access to data of public interest. Known from the
-  Authority's own description; the Act's text (njt.hu) did not connect.
+  operation, and governs data processing in Hungary together with access to data of public interest.
 
 level: national
 country: HU
@@ -19,11 +18,11 @@ region: EU
 
 status: active
 confidence: high
-coverage: low
+coverage: medium
 verification: primary-source
 start_date: 2012-01-01
 end_date: null
-last_verified: "2026-12-22"
+last_verified: "2026-12-24"
 previous_version: null
 successor: null
 
@@ -58,6 +57,10 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "Act CXII of 2011, English translation as in force on 1 March 2024, PDF"
+    url: "https://njt.jog.gov.hu/jogszabaly/en/2011-112-00-00"
+    publisher: "Nemzeti Jogszabálytár (National Legislation Database), Hungary"
+    accessed: "2026-12-24"
   - title: "About the Authority — Nemzeti Adatvédelmi és Információszabadság Hatóság"
     url: "https://naih.hu/about-the-authority"
     publisher: "Nemzeti Adatvédelmi és Információszabadság Hatóság (NAIH)"
@@ -91,6 +94,15 @@ page also links Sections 64/E to 64/H of the Act, which relate to the EU Data Go
 
 **In the Act itself:** section 38 makes the Authority "autonóm államigazgatási szerv" (an autonomous state administration
 body). Section 77/A lists the provisions that implement [[EU-GDPR]], and section 77/B those that implement [[EU-DGA]].
+
+## What the law provides (read 2026-12-24)
+
+Read in the state's own English translation, as in force on 1 March 2024 (roadmap #1095): the provisions cited here, not every one.
+
+- **Purpose (section 1):** rules for processing data that respect privacy, and transparency in public affairs through access to data of public interest.
+- **Rights (section 14):** prior information, access, rectification, restriction and erasure, for the processing this Act covers.
+- **Breaches (section 25/J):** reported to the Authority within seventy-two hours at most, unless a risk is unlikely.
+- **Fines (section 61):** from one hundred thousand to twenty million forints in the cases listed there, among them GDPR fines on budgetary organs.
 
 ## Which body (roadmap #770)
 

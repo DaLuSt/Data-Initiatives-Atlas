@@ -37,6 +37,10 @@ sources:
     url: "https://extranet.who.int/cpcd/sites/default/files/public_file_repository/LSO_Lesotho_Data-Protection-Act_2011.pdf"
     publisher: "World Health Organization, Health Legislation Repository"
     accessed: "2026-12-22"
+  - title: "Urgent gaps in cyber security, data protection outlined (21 April 2026)"
+    url: "https://www.lena.gov.ls/urgent-gaps-in-cyber-security-data-protection-outlined/"
+    publisher: "Lesotho News Agency (LENA), Government of Lesotho"
+    accessed: "2026-12-24"
 ---
 
 # Data Protection Act, 2011 (Act No. 5 of 2012)
@@ -50,4 +54,4 @@ sources:
   members appointed by the Prime Minister; it monitors and enforces compliance.
 - **Transfers (section 52):** no transfer to a third party in a foreign country except in the listed cases.
 
-Whether the Commission has actually been appointed was not read, so it is not an entity. Read as enacted.
+The Commission had not been set up by 21 April 2026: Lesotho's state news agency quotes an advocate saying that it "has not yet been established". It is therefore not an entity. Read as enacted.
