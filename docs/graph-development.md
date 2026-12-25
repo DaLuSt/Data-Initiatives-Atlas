@@ -263,9 +263,17 @@ Two things worth knowing when you get there:
 ### A new node property
 
 Add it in `build_graph.py`'s node construction. Decide whether it belongs on
-the critical path (`graph.json`) or in `NODE_DETAIL_FIELDS`
-(`details.json`): if search or filtering needs it, it must be in the light
-payload.
+the critical path (`graph.json`) or in `NODE_DETAIL_FIELDS`: if filtering or
+the first search results need it, it must be in the light payload, which has
+almost no room left (`docs/performance.md`).
+
+A field in `NODE_DETAIL_FIELDS` goes to two places by itself: `details.json`,
+which the site loads only for search, the path finder, the List view, the date
+filter and the CSV download, and `details` in the entity's own
+`entities/<ID>.json`. In the detail panel and the hover card, read it from the
+entity file, so that opening an entity does not load `details.json`. If the
+panel needs a field of **another** entity, add it to the entity file in
+`tools/build_entities.py`, as `related_dates` does for the timeline.
 
 ### A new view
 

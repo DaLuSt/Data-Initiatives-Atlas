@@ -40,9 +40,12 @@ FORCE_OPTIONS_JS = REPO_ROOT / "site" / "force-options.js"
 
 # The payload is split so the graph can render before the heavy prose has
 # loaded (brief §24: design for 1,000+ nodes). `graph.json` carries only what
-# rendering, search and filtering need; `details.json` carries description,
-# sources and relationship evidence, fetched in the background and consumed by
-# the detail panel.
+# rendering, filtering and the first search results need. The fields below are
+# the rest: `details.json` carries them for every entity (without sources and
+# evidence) and is fetched only when search, the path finder, the List view or
+# the date filter is first used; `entities/<ID>.json` carries one entity's, with
+# its sources and evidence, and is fetched for the detail panel and the hover
+# card (tools/build_entities.py, roadmap #1207).
 #
 # `aliases` and `domains` deliberately stay in the light payload: search must
 # match aliases and domains from the first keystroke (brief §7), so they are
@@ -607,11 +610,13 @@ def build(strict_wikilinks: bool = True) -> tuple[dict, list[str], list[str]]:
         "edges": edge_details,
     }
     # Sources, evidence and the research notes go to one file per entity, fetched when the entity is
-    # opened; details.json keeps the rest (roadmaps #1090, #1100). The JSON-LD export still gets the
-    # full payload ("details_full").
+    # opened; details.json keeps the rest (roadmaps #1090, #1100). The entity's own part of
+    # details.json, and the dates its timeline needs, are in its file too, so opening an entity does
+    # not need details.json (roadmap #1207). The JSON-LD export still gets the full payload
+    # ("details_full").
     import build_entities
     slim, entity_docs = build_entities.split(
-        detail_payload, {eid: e.body for eid, e in by_id.items()}, ids)
+        detail_payload, {eid: e.body for eid, e in by_id.items()}, ids, light_nodes, light_edges)
     return ({"graph": graph, "details": slim, "details_full": detail_payload,
              "entities": entity_docs}, errors, warnings)
 

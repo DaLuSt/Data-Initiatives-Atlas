@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Tests for tools/build_entities.py: the per-entity files and the notes renderer (roadmaps #1090, #1100).
+"""Tests for tools/build_entities.py: the per-entity files and the notes renderer (roadmaps #1090, #1100, #1207).
 
     python tools/test_entities.py
 """
@@ -73,6 +73,8 @@ class TestContentSecurityPolicy(unittest.TestCase):
 
 
 class TestSplit(unittest.TestCase):
+    ENTITY_MAX = 40_000   # one entity file, gzipped; about twice the largest of 2026-12-24 (docs/performance.md)
+
     @classmethod
     def setUpClass(cls):
         payload, errors, _ = build_graph.build()
@@ -100,6 +102,107 @@ class TestSplit(unittest.TestCase):
         docs = self.p["entities"]
         self.assertGreater(sum(1 for d in docs.values() if d.get("notes_html")), len(docs) * 0.9)
         self.assertIn("<h4>", docs["EU-GDPR"]["notes_html"])
+
+    # The detail panel, its timeline and the hover card read an entity's own file, so that the site
+    # does not have to load details.json for them (roadmap #1207).
+
+    def _dates(self, i):
+        n = self.p["details_full"]["nodes"].get(i) or {}
+        return {k: n[k] for k in ("start_date", "end_date") if n.get(k)}
+
+    def test_every_file_repeats_the_entitys_own_record(self):
+        nodes, docs = self.p["details"]["nodes"], self.p["entities"]
+        self.assertEqual(set(docs), {n["id"] for n in self.p["graph"]["nodes"]})
+        for i, doc in docs.items():
+            self.assertEqual(doc["details"], nodes[i], i)
+            self.assertEqual(list(doc["details"]), list(nodes[i]), i)   # the same order of keys
+            self.assertNotIn("sources", doc["details"], i)
+            self.assertNotIn(None, doc["details"].values(), i)
+
+    def test_a_country_has_the_dates_of_its_records(self):
+        nodes, docs = self.p["graph"]["nodes"], self.p["entities"]
+        countries = [n["id"] for n in nodes if n["type"] == "country"]
+        self.assertGreater(len(countries), 190)
+        for c in countries:
+            want = {n["id"]: self._dates(n["id"]) for n in nodes
+                    if n.get("country") == c and n["id"] != c and self._dates(n["id"])}
+            self.assertEqual(docs[c].get("related_dates", {}), want, c)
+        self.assertGreater(len(docs["NL"]["related_dates"]), 10)
+
+    def test_another_entity_has_the_dates_of_its_amending_acts_and_its_successor(self):
+        docs, full = self.p["entities"], self.p["details_full"]["nodes"]
+        amends = [(e["source"], e["target"]) for e in self.p["graph"]["edges"]
+                  if e["class"] == "relationship" and e["type"] == "amends"]
+        found = {"amending act": 0, "successor": 0}
+        for n in self.p["graph"]["nodes"]:
+            i = n["id"]
+            if n["type"] == "country":
+                continue
+            want = {}
+            for src, tgt in amends:
+                if tgt == i and self._dates(src):
+                    want[src] = self._dates(src)
+                    found["amending act"] += 1
+            succ = full[i].get("successor")
+            if succ and self._dates(succ):
+                want[succ] = self._dates(succ)
+                found["successor"] += 1
+            self.assertEqual(docs[i].get("related_dates", {}), want, i)
+        self.assertTrue(all(found.values()), found)
+
+    def test_related_dates_hold_only_dates_and_are_sorted(self):
+        import re
+        with_dates = 0
+        for i, doc in self.p["entities"].items():
+            if "related_dates" not in doc:
+                continue
+            with_dates += 1
+            rd = doc["related_dates"]
+            self.assertTrue(rd, f"{i}: an empty related_dates should be left out")
+            self.assertEqual(list(rd), sorted(rd), i)
+            for other, dates in rd.items():
+                self.assertTrue(dates, f"{i}: {other} has no date and should be left out")
+                self.assertLessEqual(set(dates), {"start_date", "end_date"}, f"{i}: {other}")
+                for v in dates.values():
+                    self.assertTrue(isinstance(v, str) and re.match(r"\d{4}", v), f"{i}: {other}: {v!r}")
+        self.assertGreater(with_dates, 100)
+
+    def test_the_related_dates_rules_on_a_small_example(self):
+        # Cases the real data may not have: a dated country anchor, an amending act that is only a
+        # shared-context link, a record without dates.
+        nodes = [{"id": "XX", "type": "country", "country": "XX"},
+                 {"id": "XX-B", "type": "act", "country": "XX"}, {"id": "XX-A", "type": "act", "country": "XX"},
+                 {"id": "XX-NONE", "type": "act", "country": "XX"}, {"id": "YY-C", "type": "act", "country": "YY"}]
+        own = {"XX": {"start_date": "1900-01-01"},
+               "XX-B": {"start_date": "2001-01-01", "end_date": "2002-01-01", "successor": "YY-C"},
+               "XX-A": {"end_date": "2003-01-01", "rank": "ordinary", "successor": "XX-NONE"},
+               "XX-NONE": {"confidence": "high"}, "YY-C": {"start_date": "2004-01-01"}}
+        edges = [{"source": "XX-A", "target": "XX-B", "class": "relationship", "type": "amends"},
+                 {"source": "XX-NONE", "target": "XX-B", "class": "relationship", "type": "amends"},
+                 {"source": "XX-B", "target": "YY-C", "class": "relationship", "type": "related-to"},
+                 {"source": "XX-A", "target": "YY-C", "class": "association", "field": "successor"},
+                 {"source": "XX-A", "target": "XX", "class": "relationship", "type": "amends"}]
+        _, docs = be.split({"nodes": own, "edges": {}}, {}, set(own), nodes, edges)
+        b = {"start_date": "2001-01-01", "end_date": "2002-01-01"}
+        self.assertEqual({i: d["related_dates"] for i, d in docs.items() if "related_dates" in d}, {
+            "XX": {"XX-A": {"end_date": "2003-01-01"}, "XX-B": b},
+            "XX-B": {"XX-A": {"end_date": "2003-01-01"}, "YY-C": {"start_date": "2004-01-01"}}})
+
+    def test_every_entity_file_is_within_its_budget(self):
+        import gzip, json
+        for i, doc in self.p["entities"].items():
+            raw = json.dumps(doc, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+            if len(raw) <= self.ENTITY_MAX:
+                continue   # gzip would only make it smaller
+            size = len(gzip.compress(raw, 6))
+            self.assertLessEqual(size, self.ENTITY_MAX,
+                                 f"entities/{i}.json is {size:,} bytes gzipped; budget {self.ENTITY_MAX:,}")
+
+    def test_details_json_keeps_its_format(self):
+        d = self.p["details"]
+        self.assertEqual(set(d), {"generated_at", "license", "repository", "nodes", "edges"})
+        described = sum(1 for n in d["nodes"].values() if n.get("description"))
+        self.assertGreater(described, len(d["nodes"]) * 0.9)
 
 
 class TestPages(unittest.TestCase):
@@ -162,6 +265,8 @@ class TestRetired(unittest.TestCase):
                                "note": "<b>x</b>"}], {"NEW": {"id": "NEW", "label": "New one"}}, site)
             doc = json.loads((site / "entities" / "OLD-1.json").read_text(encoding="utf-8"))
             self.assertEqual(doc["successor"], "NEW")
+            self.assertNotIn("details", doc)
+            self.assertNotIn("related_dates", doc)
             page = (site / "entity" / "OLD-1.html").read_text(encoding="utf-8")
             self.assertIn('href="NEW.html"', page)
             self.assertIn("noindex", page)
