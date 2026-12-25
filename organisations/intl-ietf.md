@@ -19,7 +19,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-25"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -39,7 +39,7 @@ relationships:
   - type: part-of
     target: INTL-ISOC
     source: fact
-    evidence: "Confirmed by reading all three cited pages directly (2026-08-28): ietf.org/administration/overview states 'The IETF Administration LLC (IETF LLC) provides the corporate legal home for the IETF, the Internet Architecture Board (IAB), and the Internet Research Task Force (IRTF)' and that 'The IETF LLC is a single member LLC disregarded entity of the Internet Society'; RFC 8712 (datatracker.ietf.org draft-ietf-iasa2-rfc2031bis-08, 'The IETF-ISOC Relationship') states 'Under the terms of the Operating Agreement between ISOC and the IETF, ISOC has agreed to provide significant funding support for the IETF' and 'The IETF LLC is managed by a Board of Directors, one of whom is appointed by the ISOC's Board of Trustees'; ietf.org/blog/isoc-financial-commitment confirms a specific figure, that ISOC committed 'up to $71,400,000 over the term of th[e] agreement' announced 30 November 2020. The IETF LLC is not modelled, so this edge simplifies IETF → IETF LLC → ISOC to IETF → ISOC; see INTL-ISOC. Anchor edge — added under the rule in metadata/relationship-types.md §2.3 that every entity must reach its scope anchor."
+    evidence: "Confirmed by reading all three cited pages directly (2026-08-28): ietf.org/administration/overview states 'The IETF Administration LLC (IETF LLC) provides the corporate legal home for the IETF, the Internet Architecture Board (IAB), and the Internet Research Task Force (IRTF)' and that 'The IETF LLC is a single member LLC disregarded entity of the Internet Society'; RFC 8712 (datatracker.ietf.org draft-ietf-iasa2-rfc2031bis-08, 'The IETF-ISOC Relationship') states 'Under the terms of the Operating Agreement between ISOC and the IETF, ISOC has agreed to provide significant funding support for the IETF' and 'The IETF LLC is managed by a Board of Directors, one of whom is appointed by the ISOC's Board of Trustees'; ietf.org/blog/isoc-financial-commitment confirms a specific figure, that ISOC committed 'up to $71,400,000 over the term of this agreement' announced 30 November 2020. The IETF LLC is not modelled, so this edge simplifies IETF → IETF LLC → ISOC to IETF → ISOC; see INTL-ISOC. Anchor edge — added under the rule in metadata/relationship-types.md §2.3 that every entity must reach its scope anchor."
     confidence: high
     valid_from: null
     valid_until: null
@@ -48,19 +48,19 @@ sources:
   - title: "Standards overview: the global digital standardisation ecosystem"
     url: "https://epc.ac.uk/toolkit/standards-overview-the-global-digital-standardisation-ecosystem/"
     publisher: "Engineering Professors Council"
-    accessed: "2026-08-28"
+    accessed: "2026-12-25"
   - title: "IETF Administration — overview"
     url: "https://www.ietf.org/administration/overview/"
     publisher: "Internet Engineering Task Force (IETF)"
-    accessed: "2026-08-28"
+    accessed: "2026-12-25"
   - title: "Internet Society extends major financial support commitment to the IETF"
     url: "https://www.ietf.org/blog/isoc-financial-commitment/"
     publisher: "Internet Engineering Task Force (IETF)"
-    accessed: "2026-08-28"
+    accessed: "2026-12-25"
   - title: "The Updated IETF-ISOC Relationship (RFC 8712 / draft-ietf-iasa2-rfc2031bis)"
     url: "https://datatracker.ietf.org/doc/draft-ietf-iasa2-rfc2031bis/08/"
     publisher: "IETF Datatracker"
-    accessed: "2026-08-28"
+    accessed: "2026-12-25"
 ---
 
 # IETF (Internet Engineering Task Force)

@@ -61,6 +61,14 @@ class TestQuotes(unittest.TestCase):
         self.assertTrue(any("application/xhtml+xml" in x for x in h))
         self.assertEqual(rq.accept_headers("https://example.org/resource/"), [])
 
+    def test_cloudflares_background_script_is_not_a_block_but_its_challenge_page_is(self):
+        body = b"<p>" + b"The page itself, served in full. " * 80 + b"</p>"
+        script = b"<script>var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=1'</script>"
+        self.assertFalse(rq.looks_blocked(script + body, rq.page_text(script + body)))
+        for marker in (b"<script>window._cf_chl_opt={}</script>",
+                       b"<script src='/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1'></script>"):
+            self.assertTrue(rq.looks_blocked(marker + body, rq.page_text(marker + body)))
+
     def test_a_captcha_setting_in_a_script_is_not_a_block(self):
         raw = b'<script>var wgConfirmEditCaptcha = 1;</script><p>' + b"y" * 2000 + b"</p>"
         self.assertFalse(rq.looks_blocked(raw, rq.page_text(raw)))

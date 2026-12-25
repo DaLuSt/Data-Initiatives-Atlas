@@ -27,7 +27,7 @@ verification: primary-source
 
 start_date: 2012-11-01
 end_date: null
-last_verified: "2026-09-25"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -51,15 +51,15 @@ sources:
   - title: "RFC 9110 — HTTP Semantics"
     url: "https://datatracker.ietf.org/doc/html/rfc9110"
     publisher: "IETF Datatracker"
-    accessed: "2026-09-25"
+    accessed: "2026-12-25"
   - title: "RFC 6797 — HTTP Strict Transport Security (HSTS)"
     url: "https://datatracker.ietf.org/doc/html/rfc6797"
     publisher: "IETF Datatracker"
-    accessed: "2026-09-25"
+    accessed: "2026-12-25"
   - title: "HTTPS en HSTS — Beveiligde websiteverbinding"
     url: "https://www.forumstandaardisatie.nl/open-standaarden/verplicht"
     publisher: "Forum Standaardisatie"
-    accessed: "2026-09-25"
+    accessed: "2026-12-25"
 ---
 
 # HTTPS and HSTS

@@ -33,10 +33,12 @@ import yaml
 REPO_ROOT = Path(__file__).resolve().parent.parent
 MIN_CHARS = 1500
 # Looked for in the page's visible text (not its scripts, where Wikipedia, for one, names its captcha
-# settings), except Cloudflare's challenge marker, which only appears in the markup.
+# settings), except the marker of Cloudflare's challenge page, which only appears in the markup. The
+# script /cdn-cgi/challenge-platform/scripts/... is not a sign of a block: Cloudflare adds it to
+# ordinary pages that it serves in full.
 BLOCK_TEXT = re.compile(r"verify you are human|access denied|request rejected|just a moment|complete the captcha|"
                         r"are you a robot|unusual traffic", re.I)
-BLOCK_MARKUP = re.compile(r"cf-chl|challenge-platform", re.I)
+BLOCK_MARKUP = re.compile(r"_cf_chl_opt|/cdn-cgi/challenge-platform/h/", re.I)
 QUOTE = re.compile(r"(?<![A-Za-z])'([^'\n]{20,}?)'(?![A-Za-z])")
 
 

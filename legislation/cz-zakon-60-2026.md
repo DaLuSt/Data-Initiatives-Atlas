@@ -26,7 +26,7 @@ verification: primary-source
 
 start_date: 2026-05-27
 end_date: null
-last_verified: "2026-08-26"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -41,14 +41,14 @@ relationships:
   - type: applies-in
     target: CZ
     source: fact
-    evidence: "Confirmed by reading zakonyprolidi.cz's own legal-text record directly (2026-08-26): 'Zákon č. 60/2026 Sb. ... 60 ZÁKON ze dne 15. dubna 2026 o správě dat, o řízeném přístupu k datům a o změně některých souvisejících zákonů' (Act No. 60 of 15 April 2026 on data management, controlled access to data, and amending certain related acts). The same record gives 'Platnost od 12.05.2026' (published/valid from 12 May 2026) and 'Účinnost od 27.05.2026' (in effect from 27 May 2026), noting 'Předpis má dělenou účinnost' (the act has staggered effectiveness). data.gov.cz's own homepage, read independently, corroborates the 12 May 2026 publication date: 'Dne 12. května 2026 vyšel ve Sbírce zákonů dlouho očekávaný Zákon o správě dat a řízeném přístupu k datům pod č. 60/2026 Sb.'"
+    evidence: "Confirmed by reading zakonyprolidi.cz's own legal-text record directly (2026-08-26): 'Zákon č. 60/2026 Sb. ... 60 ZÁKON ze dne 15. dubna 2026 o správě dat, o řízeném přístupu k datům a o změně některých souvisejících zákonů' (Act No. 60 of 15 April 2026 on data management, controlled access to data, and amending certain related acts). The same record gives 'Platnost od 12.05.2026' (published/valid from 12 May 2026) and 'Účinnost od 27.05.2026' (in effect from 27 May 2026), noting 'Předpis má dělenou účinnost' (the act has staggered effectiveness). The Digital and Information Agency's news item (dia.gov.cz) confirms the publication: 'Nový zákon o správě dat a řízeném přístupu k datům byl zveřejněn ve Sbírce zákonů tento týden' (was published in the Collection of Laws this week)."
     confidence: medium
     valid_from: "2026-05-27"
     valid_until: null
   - type: implements-requirement-from
     target: EU-DGA
     source: fact
-    evidence: "Confirmed in the Act's own statutory text, read directly on zakonyprolidi.cz (2026-08-26): § 1(1) states 'Tento zákon upravuje v návaznosti na přímo použitelný předpis Evropské unie upravující správu dat (dále jen „nařízení o evropské správě dat“)...' (This Act regulates, in connection with the directly applicable European Union regulation governing data governance (hereinafter the 'European Data Governance Regulation')...) — the Act's own first section names the Data Governance Act as what it implements. isvs.cz's report, read independently, states the same thing in plainer terms: 'V českém prostředí implementuje evropské nařízení Digital Governance Act (Akt o správě dat), a výrazně jej rozšiřuje o specifické nástroje' (In the Czech context it implements the European Digital Governance Act (Data Governance Act), and substantially extends it with specific tools)."
+    evidence: "Confirmed in the Act's own statutory text, read directly on zakonyprolidi.cz (2026-08-26): § 1(1) states 'Tento zákon upravuje v návaznosti na přímo použitelný předpis Evropské unie upravující správu dat (dále jen „nařízení o evropské správě dat“)...' (This Act regulates, in connection with the directly applicable European Union regulation governing data governance (hereinafter the European Data Governance Regulation)...) — the Act's own first section names the Data Governance Act as what it implements. isvs.cz's report, read independently, states the same thing in plainer terms: 'V českém prostředí implementuje evropské nařízení Digital Governance Act (Akt o správě dat), a výrazně jej rozšiřuje o specifické nástroje' (In the Czech context it implements the European Digital Governance Act (Data Governance Act), and substantially extends it with specific tools)."
     confidence: medium
     valid_from: "2026-05-27"
     valid_until: null
@@ -57,15 +57,15 @@ sources:
   - title: "Zákon č. 60/2026 Sb. — Zákon o správě dat, o řízeném přístupu k datům a o změně některých souvisejících zákonů"
     url: "https://www.zakonyprolidi.cz/cs/2026-60"
     publisher: "Zákony pro lidi (AION CS)"
-    accessed: "2026-08-26"
+    accessed: "2026-12-25"
   - title: "Zákon o správě dat a řízeném přístupu otevírá cestu státu k efektivnímu rozhodování"
     url: "https://www.dia.gov.cz/cs/aktuality/zakon-o-sprave-dat-a-rizenem-pristupu-otevira-cestu-statu-k-efektivnimu-rozhodovani"
     publisher: "Digitální a informační agentura (DIA)"
-    accessed: "2026-08-26"
+    accessed: "2026-12-25"
   - title: "DIA: Zákon o správě dat a řízeném přístupu otevírá cestu státu k efektivnímu rozhodování"
     url: "https://www.isvs.cz/dia-zakon-o-sprave-dat-a-rizenem-pristupu-otevira-cestu-statu-k-efektivnimu-rozhodovani/"
     publisher: "ISVS.CZ"
-    accessed: "2026-08-26"
+    accessed: "2026-12-25"
 ---
 
 # Zákon o správě dat a řízeném přístupu
