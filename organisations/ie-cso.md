@@ -21,7 +21,7 @@ verification: primary-source
 organisation_role: executive
 start_date: null
 end_date: null
-last_verified: "2026-09-13"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -51,19 +51,27 @@ sources:
   - title: "Statistics Act, 1993, section 8"
     url: "https://www.irishstatutebook.ie/1993/en/act/pub/0021/sec0008.html"
     publisher: "Office of the Attorney General (irishstatutebook.ie)"
-    accessed: "2026-11-23"
+    accessed: "2026-12-25"
   - title: "Central Statistics Office"
     url: "https://www.cso.ie/en/"
     publisher: "Central Statistics Office (Ireland)"
-    accessed: "2026-08-21"
+    accessed: "2026-12-25"
   - title: "European Statistical System (ESS)"
     url: "https://ec.europa.eu/eurostat/web/european-statistical-system"
     publisher: "Eurostat / European Commission"
-    accessed: "2026-08-21"
+    accessed: "2026-12-25"
   - title: "Central Statistics Office (Ireland)"
     url: "https://en.wikipedia.org/wiki/Central_Statistics_Office_(Ireland)"
     publisher: "Wikipedia"
-    accessed: "2026-08-21"
+    accessed: "2026-12-25"
+  - title: "Statistics Act, 1993, section 10"
+    url: "https://www.irishstatutebook.ie/1993/en/act/pub/0021/sec0010.html"
+    publisher: "electronic Irish Statute Book (Office of the Attorney General)"
+    accessed: "2026-12-25"
+  - title: "Statistics Act, 1993, section 13"
+    url: "https://www.irishstatutebook.ie/1993/en/act/pub/0021/sec0013.html"
+    publisher: "electronic Irish Statute Book (Office of the Attorney General)"
+    accessed: "2026-12-25"
 ---
 
 # Central Statistics Office (CSO)

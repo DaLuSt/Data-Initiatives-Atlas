@@ -22,7 +22,7 @@ coverage: medium
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-09-17"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -68,19 +68,19 @@ sources:
   - title: "Security Service Act 1989"
     url: "https://www.legislation.gov.uk/ukpga/1989/5"
     publisher: "The National Archives (legislation.gov.uk)"
-    accessed: "2026-08-22"
+    accessed: "2026-12-25"
   - title: "Security Service Act 1989"
     url: "https://en.wikipedia.org/wiki/Security_Service_Act_1989"
     publisher: "Wikipedia"
-    accessed: "2026-08-22"
+    accessed: "2026-12-25"
   - title: "Roles and Responsibilities of the Security Service and Secret Intelligence Service"
     url: "https://tile.loc.gov/storage-services/service/ll/llglrd/2024555215/2024555215.pdf"
     publisher: "Law Library of Congress"
-    accessed: "2026-08-22"
+    accessed: "2026-12-25"
   - title: "National Intelligence Machinery"
     url: "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/61808/nim-november2010.pdf"
     publisher: "Cabinet Office"
-    accessed: "2026-08-22"
+    accessed: "2026-12-25"
   - title: "Data Protection Act 2018, section 82 (processing to which Part 4 applies)"
     url: "https://www.legislation.gov.uk/ukpga/2018/12/section/82"
     publisher: "The National Archives (legislation.gov.uk)"

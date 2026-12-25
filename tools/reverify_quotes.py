@@ -46,7 +46,8 @@ def norm(s: str) -> str:
 
 
 def letters(s: str) -> str:
-    return re.sub(r"[^\w ]", "", norm(s))
+    """Letters, digits and single spaces only: "Factur-X , the" and "Factur-X, the" are the same."""
+    return re.sub(r" +", " ", re.sub(r"[^\w ]", "", norm(s)))
 
 
 class _TextOnly(HTMLParser):
@@ -73,9 +74,26 @@ class _TextOnly(HTMLParser):
             self.parts.append(data)
 
 
+def decode(raw: bytes) -> str:
+    """UTF-8 when the bytes are valid UTF-8; otherwise the encoding the page declares in its markup,
+    or Windows-1252 (which covers Latin-1), as older official sites still use."""
+    try:
+        return raw.decode("utf-8")
+    except UnicodeDecodeError:
+        pass
+    m = re.search(rb"charset=[\"']?([\w-]+)", raw[:5000], re.I)
+    declared = m.group(1).decode("ascii") if m else "cp1252"
+    if declared.lower() in ("utf-8", "utf8"):
+        return raw.decode("utf-8", "replace")
+    try:
+        return raw.decode("cp1252" if declared.lower() == "iso-8859-1" else declared, "replace")
+    except LookupError:
+        return raw.decode("cp1252", "replace")
+
+
 def page_text(raw: bytes) -> str:
     parser = _TextOnly()
-    parser.feed(raw.decode("utf-8", "replace"))
+    parser.feed(decode(raw))
     parser.close()
     return norm(" ".join(parser.parts))
 

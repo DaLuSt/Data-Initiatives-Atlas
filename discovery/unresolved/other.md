@@ -643,13 +643,13 @@ own wording in quote marks (a gap note, another entity's text), or an early para
 UN-WHO's 'The WHO is the United Nations agency dedicated to advancing global health', not on who.int/about). Each needs a
 person to read the page and either re-quote it word for word or drop the quote marks, then re-date. 
 
-**2026-12-25:** 41 more re-dated after their paraphrased quotes were replaced by the pages' own words. The pass also found real changes: DMARC has new standards (RFC 9989 to 9991), DCAT-AP-NL 3.0 is mandatory from 1 January 2027, and the AI Act's Annex I date was wrong. Left of group A (36), most of them with a source that no longer answers: [[BE-ADIV]], [[BE-VL-BESTUURSDECREET-2021]], [[BE-VSSE]], [[DE-BFV]], [[DE-BMDS]], [[DE-IT-NRW]], [[ES-AGENCIA-DIGITAL-ANDALUCIA]], [[ES-CCN]], [[ES-DNIE]], [[EU-EGOV-BENCHMARK]], [[EU-EMDS]], [[EU-EOSC]], [[EU-INTEROPERABLE-EUROPE-BOARD]], [[EU-LEGAL-DATA-SPACE]], [[FR-CIUS-FR]], [[FR-FRANCE-IDENTITE]], [[FR-INSEE]], [[GB-MI5]], [[INTL-IDS-CONNECTOR]], [[INTL-OECD-CSSP]], [[IT-ISTAT]], [[LU-GOVCERT]], [[NL-API-STRATEGIE]], [[NL-BRP]], [[NL-CBW]], [[NL-DCAT-AP-NL]], [[NL-DIGIGO]], [[NL-ENSIA]], [[NL-ISHARE]], [[NL-MONITOR-BREDE-WELVAART-SDG]], [[NL-NDW]], [[PL-COI]], [[UN-CCL]], [[UN-UNSD]], [[UN-WHO-GHO]], [[XK]]
+**2026-12-25:** 41 more re-dated after their paraphrased quotes were replaced by the pages' own words. The pass also found real changes: DMARC has new standards (RFC 9989 to 9991), DCAT-AP-NL 3.0 is mandatory from 1 January 2027, and the AI Act's Annex I date was wrong. Left of group A (29), most of them with a source that no longer answers: [[BE-ADIV]], [[BE-VL-BESTUURSDECREET-2021]], [[BE-VSSE]], [[DE-BFV]], [[DE-BMDS]], [[DE-IT-NRW]], [[ES-AGENCIA-DIGITAL-ANDALUCIA]], [[EU-EGOV-BENCHMARK]], [[EU-EMDS]], [[EU-EOSC]], [[EU-INTEROPERABLE-EUROPE-BOARD]], [[EU-LEGAL-DATA-SPACE]], [[FR-FRANCE-IDENTITE]], [[FR-INSEE]], [[INTL-IDS-CONNECTOR]], [[INTL-OECD-CSSP]], [[IT-ISTAT]], [[NL-API-STRATEGIE]], [[NL-BRP]], [[NL-CBW]], [[NL-DCAT-AP-NL]], [[NL-ENSIA]], [[NL-ISHARE]], [[NL-MONITOR-BREDE-WELVAART-SDG]], [[PL-COI]], [[UN-CCL]], [[UN-UNSD]], [[UN-WHO-GHO]], [[XK]]
 
 **B. Every source read, but the entity quotes nothing** (16 of these were re-dated the same evening through `tools/reverify.py`, which found their names and identifiers on every source: #1185; left are BE-KSZ-WET, NL-BZK, NL-CIO-RIJK, BE-OSLO, IT-DATI-GOV-IT and EU-CYBERSECURITY-STRATEGY, whose official names were not found)
 
 **2026-12-25, group B:** BE-KSZ-WET, NL-CIO-RIJK, IT-DATI-GOV-IT and EU-CYBERSECURITY-STRATEGY were read by hand and re-dated.
-Left: [[NL-BZK]] (digitaleoverheid.nl now shows a bot check) and [[BE-OSLO]] (the Commission's catalogue answered 429, "too many
-requests"; its `maintained-by` link still rests on a search result and needs a source).
+Left: [[NL-BZK]] (digitaleoverheid.nl now shows a bot check). [[BE-OSLO]] followed later that day:
+its `maintained-by` link now rests on the Flemish OSLO register.
 
 **B, as measured (22).** The checker cannot judge these; read by hand. [[BE-AGG]], [[BE-KSZ-WET]], [[BE-OSLO]], [[BE-STATISTIEKWET-1962]], [[BE-WET-DREIGINGSANALYSE-2006]], [[DE-ITZBUND]], [[ES-SGAD]], [[EU-CYBERSECURITY-STRATEGY]], [[EU-DSSC]], [[EU-DSSC-BLUEPRINT]], [[EU-ETSI]], [[EU-EURO-7]], [[EU-NIS]], [[IE-DATA-GOV-IE]], [[IT-DATI-GOV-IT]], [[IT-GARANTE]], [[LU-HCPN]], [[NL-ACICT]], [[NL-BZK]], [[NL-CIO-RIJK]], [[NL-ICTU]], [[NL-RVIG]]
 
@@ -674,6 +674,14 @@ membership and EU-candidate status: while they stay blocked, no anchor can be re
 replacements (for example the UN M49 table for the ISO code). Others (`noraonline.nl`, `wetten.overheid.nl`,
 `digitaleoverheid.nl`, `legifrance.gouv.fr`) are bot-checked or script-built; a few (`github.com`, `datatracker.ietf.org`,
 `interoperable-europe.ec.europa.eu`) may only have been rate-limited and are worth one slow re-run.
+
+**2026-12-25, third pass:** the 263 entities still dated before October 2026 were read again, leaving out 55 that cite a site known
+to refuse automated reading. 13 were re-dated: [[EU-CJEU]], [[GB-MI5]], [[ES-CCN]], [[LU-CSSF]], [[NL-NEN-3610]], [[NL-NDW]],
+[[FR-CIUS-FR]], [[ES-DNIE]], [[NL-GEONOVUM]], [[LU-GOVCERT]], [[IE-CSO]], [[NL-WHO]] and [[NL-DIGIGO]] (whose link to [[NL-DSGO]] is now
+medium: its site presents the scheme as its own, but does not say so outright). Of the other 195, 181 had at least one source that did not
+answer with a readable page that day, most often `eur-lex.europa.eu` (12), `legifrance.gouv.fr` (11) and `noraonline.nl` (10). The country
+anchors [[TN]], [[MU]], [[CV]] and [[MX]] now cite the membership pages their evidence quotes; they were not re-dated, because other
+memberships they list rest on pages they do not cite.
 
 <a id="row-301"></a>
 ## Row 301 — data protection laws (world)

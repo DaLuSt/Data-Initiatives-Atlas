@@ -20,7 +20,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-04"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -36,7 +36,7 @@ relationships:
   - type: aligned-with
     target: NL-BOMOS
     source: fact
-    evidence: "Confirmed by reading docs.geostandaarden.nl's own 'Beheer basis geo-standaarden' page directly (2026-08-27), which quotes Geonovum in its own words: 'Geonovum uses BOMOS for all standards it manages, to guarantee that these are open according to the definition that BOMOS gives to this.' The same page states Geonovum received the 'excellent management process' ('voorbeeldig beheerproces') designation from Forum Standaardisatie and the Nationaal Beraad Digitale Overheid in 2014 for its geo-standards management — previously recorded as 'December 2014'; the page read this pass gives the year 2014 without a specific month, so the date precision has been reduced to match what was actually confirmed."
+    evidence: "Confirmed by reading docs.geostandaarden.nl's own 'Beheerplan geo-standaarden' (version 2.0.0, 24 June 2025) directly (2026-08-27), which quotes Geonovum in its own words: 'Geonovum gebruikt BOMOS voor alle standaarden die het in beheer heeft, om te garanderen dat deze open zijn volgens de definitie die BOMOS hieraan geeft' (Geonovum uses BOMOS for all standards it manages, to guarantee that they are open as BOMOS defines it). The same page states Geonovum received the designation 'uitstekend beheerproces' (excellent management process) from Forum Standaardisatie and the Nationaal Beraad Digitale Overheid in 2014 for its geo-standards management — previously recorded as 'December 2014'; the page read this pass gives the year 2014 without a specific month, so the date precision has been reduced to match what was actually confirmed."
     confidence: high
     valid_from: null
     valid_until: null
@@ -52,15 +52,15 @@ sources:
   - title: "Over Geonovum"
     url: "https://www.geonovum.nl/over-geonovum"
     publisher: "Geonovum"
-    accessed: "2026-08-27"
+    accessed: "2026-12-25"
   - title: "Geo-standaarden"
     url: "https://www.geonovum.nl/geo-standaarden"
     publisher: "Geonovum"
-    accessed: "2026-08-27"
-  - title: "Beheer basis geo-standaarden"
+    accessed: "2026-12-25"
+  - title: "Beheerplan geo-standaarden 2.0.0"
     url: "https://docs.geostandaarden.nl/gbd/gsb/"
     publisher: "Geonovum"
-    accessed: "2026-08-27"
+    accessed: "2026-12-25"
   - title: "Geonovum Uitvoeringsplan 2025, versie 1.0, 1 november 2024"
     url: "https://www.geonovum.nl/uploads/documents/Geonovum%20Uitvoeringsplan%202025%20v1.0.pdf"
     publisher: "Geonovum"
