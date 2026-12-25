@@ -279,74 +279,72 @@ Explore: https://dalust.github.io/Data-Initiatives-Atlas/
 #knowledgegraph #metadata #datamodelling #linkeddata
 ```
 
-### Post 8. The junk drawer: related-to
+### Post 8. Core, important, other
 
-*Kind: Confession. Atlas entities: metadata/relationship-types.md, site statistics.*
+*Kind: Policy. Atlas entities: VN-LAW-60-2024, CN-DSL-2021.*
 
 ```text
-A confession from the data model of the Data Initiatives Atlas.
+If you hold data in Viet Nam, the law has given you homework: sort it by how much the country depends on it.
 
-We have 30 relationship types. The most common is "applies-in" (952), then "member-of" (727) and "part-of" (521). "related-to" comes fifth, with 324 (December 2026).
+The Law on Data (No. 60/2024/QH15) has been in force since 1 July 2025. Article 13 sets a scale with three steps, and private owners have to use it as well as the state: core data, important data, everything else. Important data can affect defence, security, foreign affairs, the wider economy, social stability or public health. Core data affects them directly. The Prime Minister issues the lists.
 
-In November it was third, with 364, about 14 percent of all typed relationships. Now it is 8.5 percent. Since November the Atlas gained more than 1,200 typed relationships, and the junk drawer still got smaller.
+The label decides how easily the data can travel. Bringing data into Viet Nam is free. Sending core or important data out has to be squared with defence, security and the national interest, and processing it on a platform abroad counts as a cross-border move (Article 23).
 
-"related-to" is the junk drawer. It is what you reach for when you know two things belong together and cannot yet say how. Every data model has one: "other", "misc", "see also", "linked".
+China's Data Security Law of 2021 works with "important data" and "core data" too, and has a catalogue drawn up for the first. In my reading, these words are starting to travel.
 
-The honest approach we try to follow: use it when nothing more precise is sourced, and treat each one as a to-do. When a source later says "this decision implements that law", the vague edge becomes a precise one. When it never does, at least it is labelled as vague.
+What strikes me, sitting in Europe, is the question behind the scale. The first thing we ask about a dataset is whether it says something about a person. If it doesn't, most of us relax. A load profile of a power grid or a forecast of the rice harvest passes that test without a blink, and in Hanoi it might be the most sensitive file in the building.
 
-It works. Since the end of November, 84 "related-to" edges have been replaced by a precise type, each with its own evidence. 48 new vague ones came in. None was simply deleted.
+If you had to name the three datasets your country could least afford to lose, would your data catalogue help you find them?
 
-The danger is not having a junk drawer. The danger is not knowing how full it is.
-
-What percentage of your relationships are "other"? And does anyone own shrinking it?
-
-#datamodelling #metadata #knowledgegraph #ontology
+#Vietnam #datagovernance #dataclassification #dataflows
 ```
 
-### Post 9. A map of data governance is mostly a map of government
+### Post 9. The merger planned for New Year's Day
 
-*Kind: Confession. Atlas entities: site facets (domains).*
+*Kind: Fact. Atlas entities: SE-DIGITALISERINGSMYNDIGHETEN, SE-PTS, SE-DIGG, DK-DIGITAL-SUNDHED-DANMARK, DK-SUNDHEDSDATASTYRELSEN.*
 
 ```text
-A coverage confession.
+Two Nordic countries picked the same opening day for a new digital authority: 1 January 2027.
 
-Of the 1,675 entities in the Data Initiatives Atlas (December 2026), 1,180 are tagged with the domain "government". Cybersecurity has 148, health 35, finance 18, energy 10, space 6, chemicals 6, and built environment just 4.
+Sweden's Digitaliseringsmyndigheten has overall responsibility for the digitalisation of society. The ordinance behind it repeals the instructions of two older bodies, the telecom regulator PTS and the digital government agency DIGG. It also inherits a job from PTS: supervising data intermediaries under the EU Data Governance Act.
 
-That is not because data governance in energy or health does not matter. It is because we started where the sources are open and the instruments are visible: public-sector data, interoperability, open data and NIS2. The sector annexes of the NIS2 national laws then pulled in some food, chemicals, postal and space.
+Denmark's Digital Sundhed Danmark is about health data, and the state, the regions and the municipalities own it together. It takes over the Danish Health Data Authority, the health portal sundhed.dk and MedCom, plus tasks from three regions, down to the MinSundhed app.
 
-A map shows what its makers could reach. When you look at any data catalogue or knowledge graph, ask the same question: where is it dense, and is that because the world is dense there, or because that is where the cartographer happened to walk?
+My favourite part is in the small print of the Danish transfer order. By 15 October 2026, every organisation involved had to hand in an inventory of all it would bring along: assets, debts, rights, obligations, staff. They were to get a template for it six weeks earlier. Anyone who has ever merged two systems will recognise the wisdom of that order: agree on the format, make the list, and only then move.
 
-If you work in energy, finance, health or the built environment and you know where the data rules live, that is exactly where we want to hear from you.
+There is homework for the rest of us as well. Publisher names, contact points and web addresses all change on such a day. The Danish Health Data Authority announced that its English site would close for good on 1 January 2027, and every catalogue that links to it has some tidying to do.
+
+How do you find out that an organisation in your data has merged into another one?
 
 Explore: https://dalust.github.io/Data-Initiatives-Atlas/
 
-#datagovernance #opendata #coverage #crowdsourcing
+#Sweden #Denmark #digitalgovernment #healthdata #metadata
 ```
 
-### Post 10. Our database is a Git repository
+### Post 10. One rule, three price tags
 
-*Kind: Process. Atlas entities: README, CONTRIBUTING.*
+*Kind: Fact. Atlas entities: EU-DGA, LU-LOI-SOUVERAINETE-DONNEES-2025, DE-DGG, IT-DLGS-144-2024.*
 
 ```text
-The Data Initiatives Atlas has no database.
+What does it cost to misuse data you were only meant to pass along? In the EU, that depends on the country.
 
-Every entity is a Markdown file with YAML frontmatter. Every relationship, with its provenance and its evidence, sits in that file. The whole thing lives in a Git repository, is released under CC0, and the website is generated from the files.
+The Data Governance Act says that a data intermediary may not use the data for its own purposes (Article 12). It applies in every Member State, word for word. The fine is left to national law, so I looked it up in three of them:
 
-What you get for free:
-• History. Every change to what we say about a law has an author, a date and a reason.
-• Review. A correction is a pull request, and a reviewer sees exactly which sentence changed.
-• Diffs. When a bill becomes an act, the change is one line in a status field and everyone can see it.
-• No lock-in. Take the repository and walk away.
+• Luxembourg: 500 to 100,000 euro.
+• Germany: up to 500,000 euro.
+• Italy: 10,000 to 100,000 euro or, for a company, up to 6% of its worldwide annual turnover.
 
-It also suits the subject. Legislation is itself versioned text: acts are amended, repealed and consolidated, and the Atlas holds 31 "amends" relationships between them (December 2026). A repository is a natural home for a thing that is mostly diffs.
+Take a company with a turnover of one billion euro. In Luxembourg the ceiling is 100,000 euro. In Italy it is 60 million.
 
-The price: no fancy queries until you build them, and humans have to be disciplined about frontmatter. We have validators for that.
+The authors of the regulation saw this coming. Recital 55 warns that "large discrepancies between rules on penalties could lead to distortion of competition in the digital single market". Then Article 34 asks each country to write its own rules anyway, by 24 September 2023. Italy's came into force in October 2024, Luxembourg's in December 2025 and Germany's in May 2026.
 
-Would you keep your policy register in Git? What would stop you?
+I used to file EU regulations under "same everywhere" and keep the column per country for directives. These days I give regulations that column too, and the penalty article is the first cell I fill in.
+
+Where have you seen the widest gap between one European rule and its national price tags?
 
 Explore: https://dalust.github.io/Data-Initiatives-Atlas/
 
-#opendata #git #metadata #datagovernance #CC0
+#DataGovernanceAct #EUlaw #compliance #datagovernance
 ```
 
 ### Post 11. Three Dutch laws, three end dates
