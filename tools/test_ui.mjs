@@ -1972,6 +1972,21 @@ if (runs('rest')) {
       for (const [w, id] of found) if (id && !light.includes(w) && all.split(w).length === 2) return { w, id };
       throw new Error('no word stands in one description only');
     })();
+    // Words in the names of three to eight entities and in at least two more descriptions,
+    // picked from today's data, so that renaming or retiring an entity cannot break the test.
+    const shared = await (async () => {
+      const get = f => fetch(BASE + '/' + f).then(r => r.json());
+      const [g, d] = await Promise.all([get('graph.json'), get('details.json')]);
+      const nodes = g.nodes.map(n => ({ label: n.label.toLowerCase(), all: JSON.stringify(n).toLowerCase(),
+        text: ((d.nodes[n.id] || {}).description || '').toLowerCase() }));
+      const found = [], words = new Set(nodes.flatMap(n => n.label.match(/\b[a-z]{7,}\b/g) || []));
+      for (const w of [...words].sort()) {
+        const named = nodes.filter(n => n.all.includes(w));
+        if (named.length >= 3 && named.length <= 8 && named.every(n => n.label.includes(w)) &&
+            nodes.filter(n => !n.all.includes(w) && n.text.includes(w)).length >= 2) found.push(w);
+      }
+      return found;
+    })();
     const ids = ul => page.$$eval(`#${ul} li[data-id]`, els => els.map(e => e.dataset.id));
     const lastRow = ul => page.$eval(`#${ul} li:last-child`, e => e.textContent);
     const marked = () => page.evaluate(() => {
@@ -1985,9 +2000,14 @@ if (runs('rest')) {
     await page.fill('#search', '  ');
     await page.waitForTimeout(300);
     check('late details: a search box with only spaces asks for nothing', count(seen) === 0);
-    await search(page, 'archives');   // in a few names, and in more descriptions
-    const early = await ids('suggestions');
-    check('late details: names are found before the descriptions arrive', early.length > 1, early.join());
+    // The search also matches country names and the like, so take the first word that leaves room in the list of 12.
+    let early = [];
+    for (const w of shared) {
+      await search(page, w);
+      early = await ids('suggestions');
+      if (early.length > 1 && early.length < 11) break;
+    }
+    check('late details: names are found before the descriptions arrive', early.length > 1 && early.length < 11, early.join());
     check('late details: the last row says descriptions are still being searched',
       /Also searching descriptions/.test(await lastRow('suggestions')), await lastRow('suggestions'));
     check('late details: the wait is announced', /Loading descriptions/.test(await text(page, 'search-status')));
@@ -2107,9 +2127,16 @@ if (runs('rest')) {
     await page.fill('#search', '');
     await page.waitForTimeout(200);
 
+    // A CSV message that no longer holds goes as soon as the dates do load, not when its 10 s are over.
+    await page.click('#view-list');
+    await says(page, 'list-count', 'Dates and descriptions could not be loaded. Choose List again to retry.');
+    await page.click('#list-csv');
+    await says(page, 'csv-status', 'The dates could not be loaded, so nothing was downloaded. Try again.');
     await page.unroute(DETAILS);
     await page.click('#view-list');
     await page.waitForFunction(() => !/Loading|could not/.test(document.getElementById('list-count').textContent), null, { timeout: 8000 });
+    check('failed details: the CSV message goes once the dates are there',
+      (await text(page, 'list-csv')) === 'Download these rows as CSV' && (await text(page, 'csv-status')) === '', await text(page, 'list-csv'));
     check('failed details: choosing List again loads the dates',
       /records shown/.test(await text(page, 'asof-note')) &&
       (await page.$$eval('#list-body tr td:nth-child(8)', els => els.some(e => /^\d{4}-/.test(e.textContent)))));

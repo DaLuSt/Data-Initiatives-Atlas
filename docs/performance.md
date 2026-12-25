@@ -68,26 +68,26 @@ each country add more over time.
 
 | Measure | Budget | Now |
 |---|---|---|
-| First graph, Slow 4G + 4x CPU | 5 s | 3.9 s (overview, 1,585 entities, 2026-12-13) |
-| `graph.json`, gzipped | 250 KB | **246 KB** (98.4%) |
+| First graph, Slow 4G + 4x CPU | 5 s | **5.0 s** (overview, 2,101 entities, 2026-12-25; median of 15 runs, 4.8 to 5.9 s) |
+| `graph.json`, gzipped | 250 KB | **249 KB** (99.4%) |
 | `details.json`, gzipped | 1 MB | 303 KB, not part of a plain visit (#1207) |
-| Page + scripts + `graph.json`, gzipped | 450 KB | 442 KB (98.1%) |
+| Page + scripts + `graph.json`, gzipped | 450 KB | **446 KB** (99.2%) |
 | Each `entities/<ID>.json`, gzipped | 40 KB | 18 KB for the largest, 1.7 KB for the median |
 
-The sizes are those of 2,074 entities on 2026-12-24. The first three size lines are enforced by `TestLoadBudget` in
+The first and third size lines are those of 2,101 entities on 2026-12-25, the other two those of 2,074 on 2026-12-24. The first three size lines are enforced by `TestLoadBudget` in
 `tools/test_build_graph.py`; they were set at about twice the sizes of 2026-10. The entity-file line is enforced by
 `TestSplit` in `tools/test_entities.py`, and was set at about twice the largest file of 2026-12-24. The time line is
 not a CI check (timings depend on the machine); re-measure with `tools/measure_load.mjs` at each further 250 entities
-(last done at 1,585 on 2026-12-13, so it is due).
+(last done at 2,101 on 2026-12-25).
 
-**`graph.json` is almost at its budget.** It had 4,079 bytes left at 2,074 entities and 2,491 at 2,092 (2026-12-25). An
-entity adds about 90 to 120 bytes, so the build fails after roughly 20 to 28 more entities. "What to do when the budget
+**`graph.json` is almost at its budget.** It had 4,079 bytes left at 2,074 entities and 1,433 at 2,101 (2026-12-25). An
+entity adds about 90 to 120 bytes, so the build fails after roughly 12 to 15 more entities. "What to do when the budget
 is missed" below lists the options.
 
-**The time budget is met, with little room** (written at 855 entities; the overview of 2026-10-16 below moved the first graph from 4.7 s to about 3.3 s, and 1,032 entities measure 3.5 s). The size budget left room to
-double then, but reading the table above, the time budget is reached at about 1,000
-entities, because time is dominated by CPU, not bytes. That is the first thing
-to fix when it comes, not the file sizes.
+**The time budget is reached too.** The first graph took 4.7 s at 855 entities, about 3.3 s after the overview of
+2026-10-16 (below), 3.5 s at 1,032 and 3.9 s at 1,585. At 2,101 entities on 2026-12-25 the median of 15 runs was 5.0 s,
+and about half the runs were above 5 s. Not downloading `details.json` (#1207) saves 39% of the bytes of a first visit but
+does not change this time (5.1 s before that change, 5.0 s after), because the first graph never waited for that file.
 
 ## The hover card
 
@@ -147,7 +147,7 @@ unthrottled and **3.9 s** on Slow 4G with the 4x CPU slowdown (`details.json` at
 (`#all=1`) **4.7 s** on Slow 4G (`details.json` at 9.1 s). Gzipped: `graph.json` 198 KB (79%), `details.json`
 836 KB (84%), the page and its scripts with `graph.json` about 387 KB (86%).
 
-The time budget still has about 1.1 s of room. **The size budgets are now the limit.** Since 1,350 entities, each
+The time budget had about 1.1 s of room when this was written (1,585 entities). **The size budgets are now the limit.** Since 1,350 entities, each
 entity has added about 0.67 KB gzipped to `details.json`, 0.15 KB to `graph.json` and 0.17 KB to the first-graph
 path. At that rate `details.json` passes 1 MB at about **1,830 entities**, the first-graph path its 450 KB at about
 1,950 and `graph.json` its 250 KB at about 1,935; `TestLoadBudget` then fails the build.

@@ -110,7 +110,7 @@ CHROME_PATH=/path/to/chrome node tools/test_ui.mjs
 ```
 
 CI runs the suite in two halves, `UI_SHARD=desktop` (the long 1440 px walk-through, 121 checks) and
-`UI_SHARD=rest` (every other section, 119 checks), each on a runner of its own (`browser-shard` in
+`UI_SHARD=rest` (every other section, 163 checks), each on a runner of its own (`browser-shard` in
 `validate.yml`; the required `browser` check waits for both). Measured 2026-12-20 on separate runners: `desktop`
 about 2 minutes, `rest` about 9, because its axe section waited the full 30 s default timeout on every view for a
 first-visit card that only shows on a bare address. `closeStart()` now waits at most a second; locally `rest` went

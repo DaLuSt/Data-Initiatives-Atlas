@@ -94,14 +94,14 @@ places, and the last row says "Also searching descriptions…"; matches in descr
 are then added below the results already shown. If the file cannot be loaded, the last
 row says so, and typing again retries.
 
+Selecting a result switches to the Entity Explorer and focuses that entity.
+
 ### The List view
 
 The List shows its rows at once. The three date columns show "…" while the dates load
 and "—" when they could not be loaded; an empty cell means that no date is recorded.
 Choosing **List** again retries. The CSV download waits for the dates, and downloads
 nothing when they cannot be loaded.
-
-Selecting a result switches to the Entity Explorer and focuses that entity.
 
 ### The hover card
 

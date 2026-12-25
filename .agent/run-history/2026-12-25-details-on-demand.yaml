@@ -1,0 +1,5 @@
+date: "2026-12-25"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  The site no longer downloads details.json on every visit (#1207): it is fetched on the first search, List view, date filter or CSV download, and an entity's panel reads its own small file. A first visit downloads 469 KB instead of 771 KB. Designed, built and reviewed by separate agents (architect, backend, frontend, QA). The first graph on Slow 4G now takes 5.0 s, at its budget, and graph.json is at 99.4% of its size budget: both need a decision.
+branch: "claude/details-on-demand"

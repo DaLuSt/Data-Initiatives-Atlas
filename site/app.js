@@ -2602,14 +2602,15 @@
    *  status as in the repository), both names, the country code, and the link
    *  to each entity's file. Without the dates it would be a wrong file, so it
    *  waits for them, and downloads nothing when they cannot be loaded. */
-  var csvWaiting = false, csvTimer = null;
+  var csvWaiting = false, csvFailed = false, csvTimer = null;
+  function csvReset() {
+    clearTimeout(csvTimer); csvFailed = false;
+    $("list-csv").textContent = "Download these rows as CSV"; $("csv-status").textContent = "";
+  }
   function csvSay(msg, ms) {
-    var b = $("list-csv"), status = $("csv-status");
     clearTimeout(csvTimer);
-    b.textContent = msg; status.textContent = msg;
-    if (ms) csvTimer = setTimeout(function () {
-      b.textContent = "Download these rows as CSV"; status.textContent = "";
-    }, ms);
+    $("list-csv").textContent = msg; $("csv-status").textContent = msg;
+    if (ms) csvTimer = setTimeout(csvReset, ms);
   }
 
   function downloadListCsv() {
@@ -2620,7 +2621,10 @@
       loadDetails().then(function () {
         csvWaiting = false;
         if (D) downloadListCsv();
-        else csvSay("The dates could not be loaded, so nothing was downloaded. Try again.", 10000);
+        else {
+          csvFailed = true;
+          csvSay("The dates could not be loaded, so nothing was downloaded. Try again.", 10000);
+        }
       });
       return;
     }
@@ -2649,6 +2653,7 @@
 
   function renderList() {
     var q = $("search").value;
+    if (D && csvFailed) csvReset();   // the dates did load since, so the message no longer holds
     // Screen readers announce which column the list is sorted by, and which way.
     document.querySelectorAll(".sortbtn").forEach(function (b) {
       var th = b.closest("th");
