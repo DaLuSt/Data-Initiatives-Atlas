@@ -42,6 +42,13 @@ class TestQuotes(unittest.TestCase):
         self.assertTrue(rq.looks_blocked(b"<div>Verify you are human</div>", "verify you are human " + long_text))
         self.assertFalse(rq.looks_blocked(b"<p>" + b"x" * 2000 + b"</p>", long_text))
 
+    def test_the_publications_office_is_asked_for_the_text_not_the_record(self):
+        # Without an Accept header a CELEX address answers with RDF about the act.
+        h = rq.accept_headers("https://publications.europa.eu/resource/celex/52020JC0018")
+        self.assertIn("Accept-Language: eng", h)
+        self.assertTrue(any("application/xhtml+xml" in x for x in h))
+        self.assertEqual(rq.accept_headers("https://example.org/resource/"), [])
+
     def test_a_captcha_setting_in_a_script_is_not_a_block(self):
         raw = b'<script>var wgConfirmEditCaptcha = 1;</script><p>' + b"y" * 2000 + b"</p>"
         self.assertFalse(rq.looks_blocked(raw, rq.page_text(raw)))

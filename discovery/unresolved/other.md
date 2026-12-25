@@ -647,6 +647,10 @@ person to read the page and either re-quote it word for word or drop the quote m
 
 **B. Every source read, but the entity quotes nothing** (16 of these were re-dated the same evening through `tools/reverify.py`, which found their names and identifiers on every source: #1185; left are BE-KSZ-WET, NL-BZK, NL-CIO-RIJK, BE-OSLO, IT-DATI-GOV-IT and EU-CYBERSECURITY-STRATEGY, whose official names were not found)
 
+**2026-12-25, group B:** BE-KSZ-WET, NL-CIO-RIJK, IT-DATI-GOV-IT and EU-CYBERSECURITY-STRATEGY were read by hand and re-dated.
+Left: [[NL-BZK]] (digitaleoverheid.nl now shows a bot check) and [[BE-OSLO]] (the Commission's catalogue answered 429, "too many
+requests"; its `maintained-by` link still rests on a search result and needs a source).
+
 **B, as measured (22).** The checker cannot judge these; read by hand. [[BE-AGG]], [[BE-KSZ-WET]], [[BE-OSLO]], [[BE-STATISTIEKWET-1962]], [[BE-WET-DREIGINGSANALYSE-2006]], [[DE-ITZBUND]], [[ES-SGAD]], [[EU-CYBERSECURITY-STRATEGY]], [[EU-DSSC]], [[EU-DSSC-BLUEPRINT]], [[EU-ETSI]], [[EU-EURO-7]], [[EU-NIS]], [[IE-DATA-GOV-IE]], [[IT-DATI-GOV-IT]], [[IT-GARANTE]], [[LU-HCPN]], [[NL-ACICT]], [[NL-BZK]], [[NL-CIO-RIJK]], [[NL-ICTU]], [[NL-RVIG]]
 
 **C. A cited source could not be read (247 entities).** By host, the most common:
