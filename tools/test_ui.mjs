@@ -236,7 +236,7 @@ if (runs('desktop')) {
     const d = document.querySelector('.d-desc');
     return d && !d.classList.contains('hint') && d.textContent.length > 40;
   }, null, { timeout: 8000 });
-  check('detail description loaded from details.json', true);
+  check('detail description loaded from the entity\'s own file', true);
 
   var chips = await page.$$eval('.chips .chip', els => els.map(e => e.textContent));
   check('detail shows type/level/status chips', chips.length >= 3, chips.join(' | '));
@@ -1705,7 +1705,8 @@ if (runs('rest')) {
         /rest the pointer on a dot/.test(await page.textContent('#stage-status')));
   await page.mouse.move(at.x + 400, at.y + 300);
   await page.mouse.move(at.x, at.y);
-  await page.waitForTimeout(700);
+  // The sentence comes with the entity's own file, just after the card opens (roadmap #1207).
+  await page.waitForSelector('#hovercard .hc-desc', { state: 'visible' }).catch(() => {});
   var card = await page.evaluate(() => {
     const el = document.getElementById('hovercard');
     return el && el.getClientRects().length > 0 ? { text: el.textContent, role: el.getAttribute('role') } : null;
@@ -1851,6 +1852,295 @@ if (runs('rest')) for (const scheme of ['light', 'dark']) {
     check(`${scheme}: every level colour meets 3:1 against the page`, r.chips.every(c => c[2] >= 3), r.chips.map(c => c[0] + ' ' + c[2]).join(', '));
     check(`${scheme}: no button or disclosure in view is under 24 px`, r.small.length === 0, JSON.stringify(r.small.slice(0, 3)));
   } catch (e) { crash(`accessibility contrast and size (${scheme})`, e); }
+  await ctx.close();
+}
+
+// ──────────────── details.json only when it is needed (roadmap #1207) ────────────────
+// The descriptions and dates of every entity are more bytes than the graph itself, so a visit
+// that only looks around must never ask for them; a search, the path finder, the List, the date
+// filter and the CSV ask once between them.
+const DETAILS = '**/details.json';
+const jsonAsked = (page) => {
+  const seen = [];
+  page.on('request', r => { const f = new URL(r.url()).pathname.split('/').pop(); if (f.endsWith('.json')) seen.push(f); });
+  return seen;
+};
+const count = seen => seen.filter(f => f === 'details.json').length;
+const ready = page => page.waitForFunction(() => document.getElementById('loading').hidden, null, { timeout: 20000 });
+const text = (page, id) => page.evaluate(i => document.getElementById(i).textContent, id);
+const says = (page, id, words, timeout = 8000) => page.waitForFunction(
+  ([i, w]) => document.getElementById(i).textContent.includes(w), [id, words], { timeout });
+/** Holds details.json back until the returned function is called. */
+async function holdDetails(page) {
+  let release;
+  const gate = new Promise(r => { release = r; });
+  await page.route(DETAILS, async route => { await gate; await route.continue(); });
+  return release;
+}
+
+if (runs('rest')) {
+  var { ctx, page, errors } = await newPage({ width: 1440, height: 900 });
+  try {
+    const seen = jsonAsked(page);
+    await page.goto(BASE + '/index.html', { waitUntil: 'networkidle' });
+    await ready(page);
+    await page.waitForTimeout(1500);
+    check('details on demand: a plain visit asks for graph.json and layout.json, nothing else',
+      [...seen].sort().join() === 'graph.json,layout.json', seen.join());
+
+    // Hover a node, then open it.
+    await closeStart(page);
+    const at = await page.evaluate(() => {
+      const cy = document.getElementById('cy')._cyreg.cy, n = cy.getElementById('EU-GDPR');
+      cy.zoom({ level: 1.2, position: n.position() }); cy.center(n);
+      const p = n.renderedPosition(), c = document.getElementById('cy').getBoundingClientRect();
+      return { x: c.left + p.x, y: c.top + p.y };
+    });
+    await page.mouse.move(at.x + 400, at.y + 300);
+    await page.mouse.move(at.x, at.y);
+    await page.waitForSelector('#hovercard .hc-desc', { state: 'visible' });
+    check('details on demand: the hover card gets its sentence from the entity\'s own file',
+      seen.includes('EU-GDPR.json') && count(seen) === 0, seen.join());
+    // The tap is sent to the node itself: on a hub a line drawn over it may take a real click.
+    await page.evaluate(() => { document.getElementById('cy')._cyreg.cy.getElementById('EU-GDPR').emit('tap'); });
+    await page.waitForSelector('#detail-body .d-desc:not(.hint)');
+    await page.click('#view-compare');
+    await page.waitForSelector('#compare-body tr');
+    await page.click('#view-profiles');
+    await page.selectOption('#profile-add', 'NL');
+    await page.waitForSelector('#profile-body td');
+    check('details on demand: opening an entity, Compare and Countries do not ask for details.json', count(seen) === 0, seen.join());
+
+    // Keyboard focus on a name: the card opens, the file follows once focus has rested.
+    await page.click('#view-compare');
+    await page.keyboard.press('Shift');
+    await page.locator('#compare-body .namebtn').first().focus();
+    await page.waitForSelector('#hovercard .hc-desc', { state: 'visible' });
+    check('details on demand: the keyboard card gets its sentence too', count(seen) === 0);
+
+    // Links that open something, and links that only pre-fill the search box.
+    for (const hash of ['#EU-GDPR', '#NL', '#view=explorer&focus=NL-NORA&to=EU-GDPR', '#focus=NL-NORA&q=nora', '#all=1', '#view=compare&q=data']) {
+      await page.goto('about:blank');
+      await page.goto(BASE + '/index.html' + hash, { waitUntil: 'networkidle' });
+      await ready(page);
+      if (!/^#(all|view=compare)/.test(hash)) await page.waitForSelector('#detail-body .d-desc:not(.hint)');
+      if (hash === '#NL') {
+        const n = await page.$$eval('#detail .timeline time', t => t.length);
+        check('details on demand: the country timeline comes with the country\'s own file', n > 10, `${n} dates`);
+      }
+      await page.waitForTimeout(300);
+      check(`details on demand: ${hash} does not ask for details.json`, count(seen) === 0, String(count(seen)));
+    }
+
+    // The date filter on its own, outside the List, does need the dates.
+    await page.goto('about:blank');
+    await page.goto(BASE + '/index.html#asof=2010-01-01', { waitUntil: 'networkidle' });
+    await ready(page);
+    await says(page, 'asof-note', 'records shown');
+    check('details on demand: a link with a date asks once', count(seen) === 1, String(count(seen)));
+
+    // One request, whatever asks for it and however often.
+    seen.length = 0;
+    await page.goto('about:blank');
+    await page.goto(BASE + '/index.html#view=list&asof=2010-01-01&q=data', { waitUntil: 'networkidle' });
+    await ready(page);
+    await says(page, 'asof-note', 'records shown');
+    await search(page, 'data act');
+    await page.click('#view-atlas');
+    await page.click('#view-list');
+    await page.waitForTimeout(400);
+    check('details on demand: a List link with a date and a search, then typing, asks once', count(seen) === 1, String(count(seen)));
+    check('details on demand: no console errors', errors.length === 0, errors.slice(0, 3).join(' | '));
+  } catch (e) { crash('details on demand', e); }
+  await ctx.close();
+}
+
+// A late details.json: what is shown while it loads, and what survives its arrival.
+if (runs('rest')) {
+  var { ctx, page, errors } = await newPage({ width: 1440, height: 900 });
+  try {
+    const seen = jsonAsked(page);
+    // A word that stands in exactly one description and nowhere in graph.json's nodes, so only
+    // the descriptions can find it.
+    const rare = await (async () => {
+      const get = f => fetch(BASE + '/' + f).then(r => r.json());
+      const [g, d] = await Promise.all([get('graph.json'), get('details.json')]);
+      const light = JSON.stringify(g.nodes).toLowerCase(), found = new Map();
+      for (const [id, n] of Object.entries(d.nodes))
+        for (const w of new Set((n.description || '').toLowerCase().match(/[a-z]{9,}/g) || [])) found.set(w, found.has(w) ? null : id);
+      const all = Object.values(d.nodes).map(n => (n.description || '').toLowerCase()).join('\n');
+      for (const [w, id] of found) if (id && !light.includes(w) && all.split(w).length === 2) return { w, id };
+      throw new Error('no word stands in one description only');
+    })();
+    const ids = ul => page.$$eval(`#${ul} li[data-id]`, els => els.map(e => e.dataset.id));
+    const lastRow = ul => page.$eval(`#${ul} li:last-child`, e => e.textContent);
+    const marked = () => page.evaluate(() => {
+      const li = document.querySelector('#suggestions [aria-selected="true"]');
+      return li && { id: li.dataset.id, active: document.getElementById('search').getAttribute('aria-activedescendant') === li.id };
+    });
+
+    let release = await holdDetails(page);
+    await page.goto(BASE + '/index.html', { waitUntil: 'networkidle' });
+    await ready(page);
+    await page.fill('#search', '  ');
+    await page.waitForTimeout(300);
+    check('late details: a search box with only spaces asks for nothing', count(seen) === 0);
+    await search(page, 'archives');   // in a few names, and in more descriptions
+    const early = await ids('suggestions');
+    check('late details: names are found before the descriptions arrive', early.length > 1, early.join());
+    check('late details: the last row says descriptions are still being searched',
+      /Also searching descriptions/.test(await lastRow('suggestions')), await lastRow('suggestions'));
+    check('late details: the wait is announced', /Loading descriptions/.test(await text(page, 'search-status')));
+    await page.keyboard.press('ArrowDown');
+    await page.keyboard.press('ArrowDown');
+    const before = await marked();
+    release();
+    await says(page, 'search-status', 'Descriptions loaded.');
+    const late = await ids('suggestions'), after = await marked();
+    check('late details: the first results keep their order when more arrive',
+      early.length > 1 && late.length > early.length && early.join() === late.slice(0, early.length).join(), `${early.length} then ${late.length}`);
+    check('late details: the highlighted suggestion stays highlighted',
+      !!before && !!after && before.id === early[1] && after.id === before.id && after.active, JSON.stringify([before, after]));
+    check('late details: the loading row is gone', !/Also searching/.test(await text(page, 'suggestions')));
+    await search(page, rare.w);
+    check('details on demand: a word that is only in a description finds its entity',
+      (await ids('suggestions')).join() === rare.id, `${rare.w}: ${await ids('suggestions')}`);
+    check('details on demand: nothing is announced once the descriptions are there', (await text(page, 'search-status')) === '');
+    check('details on demand: a search asks once', count(seen) === 1, String(count(seen)));
+
+    // Nothing is said to be missing before the descriptions have been searched; a closed list stays closed.
+    await page.goto('about:blank');
+    await page.unroute(DETAILS);
+    release = await holdDetails(page);
+    await page.goto(BASE + '/index.html', { waitUntil: 'networkidle' });
+    await ready(page);
+    await search(page, rare.w);
+    check('late details: "No entity matches" waits for the descriptions', !/No entity matches/.test(await text(page, 'suggestions')));
+    await page.click('.topbar h1');   // not Escape: that also empties a search field
+    let done = page.waitForResponse(DETAILS);
+    release();
+    await (await done).finished();
+    await page.waitForTimeout(500);
+    check('late details: a suggestion list that was closed is not reopened',
+      await page.isHidden('#suggestions') && (await page.inputValue('#search')) === rare.w);
+
+    // The path finder.
+    await page.goto('about:blank');
+    await page.unroute(DETAILS);
+    release = await holdDetails(page);
+    seen.length = 0;
+    await page.goto(BASE + '/index.html#view=explorer&focus=NL-NORA', { waitUntil: 'networkidle' });
+    await ready(page);
+    await page.fill('#path-target', rare.w);
+    await says(page, 'path-suggestions', 'Also searching descriptions');
+    release();
+    await page.waitForSelector(`#path-suggestions li[data-id="${rare.id}"]`);
+    check('late details: the path finder finds a word in a description, with one request', count(seen) === 1, String(count(seen)));
+
+    // The List.
+    await page.goto('about:blank');
+    await page.unroute(DETAILS);
+    release = await holdDetails(page);
+    await page.goto(BASE + '/index.html#view=list', { waitUntil: 'domcontentloaded' });
+    await ready(page);
+    const cell = (id, col) => page.evaluate(([i, c]) =>
+      document.querySelector(`#list-body [data-goto="${i}"]`).closest('tr').children[c].textContent, [id, col]);
+    check('late details: a date that is still loading shows as "…"', (await cell('EU-GDPR', 7)) === '…' && (await cell('EU-GDPR', 8)) === '…');
+    check('late details: the List says it is loading', /Loading dates and descriptions/.test(await text(page, 'list-count')));
+    await page.keyboard.press('Shift');
+    await page.locator('#list-body [data-goto="EU-GDPR"]').focus();
+    await page.waitForTimeout(300);
+    const top = await page.evaluate(() => document.getElementById('listview').scrollTop);
+    release();
+    await page.waitForFunction(() => !/Loading/.test(document.getElementById('list-count').textContent), null, { timeout: 8000 });
+    const kept = await page.evaluate(() => ({ goto: document.activeElement.dataset.goto, inList: !!document.activeElement.closest('#list-body'),
+      top: document.getElementById('listview').scrollTop }));
+    check('late details: the dates appear in a List that was already open',
+      /^2016-/.test(await cell('EU-GDPR', 7)) && /^\d{4}-\d{2}-\d{2}$/.test(await cell('EU-GDPR', 8)), await cell('EU-GDPR', 7));
+    check('late details: keyboard focus stays on the same row', kept.goto === 'EU-GDPR' && kept.inList, JSON.stringify(kept));
+    check('late details: the List stays scrolled where it was', top > 0 && kept.top === top, `${top} then ${kept.top}`);
+
+    // A row that the arriving dates filter away: focus goes to the List, not to the page.
+    await page.goto('about:blank');
+    await page.unroute(DETAILS);
+    release = await holdDetails(page);
+    await page.goto(BASE + '/index.html#view=list&asof=2010-01-01', { waitUntil: 'domcontentloaded' });
+    await ready(page);
+    await page.locator('#list-body [data-goto="EU-GDPR"]').focus();
+    release();
+    await says(page, 'asof-note', 'records shown');
+    check('late details: when the focused row is filtered away, focus goes to the List',
+      (await page.evaluate(() => document.activeElement.id)) === 'listview');
+    check('late details: no console errors', errors.length === 0, errors.slice(0, 3).join(' | '));
+  } catch (e) { crash('late details', e); }
+  await ctx.close();
+}
+
+// A details.json that cannot be loaded: every user of it says so, and the next action retries.
+// (The browser itself logs the failed request, so console errors are not checked here.)
+if (runs('rest')) {
+  var { ctx, page, errors } = await newPage({ width: 1440, height: 900 });
+  try {
+    const seen = jsonAsked(page);
+    let downloads = 0;
+    page.on('download', () => { downloads++; });
+    await page.route(DETAILS, route => route.abort());
+    await page.goto(BASE + '/index.html#view=list&asof=2010-01-01', { waitUntil: 'networkidle' });
+    await ready(page);
+    await says(page, 'list-count', 'Dates and descriptions could not be loaded. Choose List again to retry.');
+    check('failed details: a date in the List shows as "—"',
+      (await page.$eval('#list-body tr td:nth-child(8)', e => e.textContent)) === '—');
+    check('failed details: the date filter says the date is not applied',
+      /The dates could not be loaded, so the date is not applied/.test(await text(page, 'asof-note')), await text(page, 'asof-note'));
+    await page.waitForTimeout(1000);
+    check('failed details: a failure is not retried by itself', count(seen) === 1, String(count(seen)));
+    await page.click('#list-csv');
+    await says(page, 'csv-status', 'The dates could not be loaded, so nothing was downloaded. Try again.');
+    check('failed details: the CSV button tries again and downloads nothing', count(seen) === 2 && downloads === 0, `${count(seen)} requests, ${downloads} files`);
+    await page.click('#view-atlas');
+    await search(page, 'nora');
+    await says(page, 'search-status', 'Descriptions could not be loaded; these results use names, types and places.');
+    const rows = await page.$$eval('#suggestions li', els => els.map(e => e.dataset.id || e.textContent));
+    check('failed details: search still finds names, and its last row says what is missing',
+      rows.includes('NL-NORA') && /Descriptions could not be loaded/.test(rows[rows.length - 1]), rows.slice(-2).join(' | '));
+    await page.keyboard.press('Escape');
+    await page.fill('#search', '');
+    await page.waitForTimeout(200);
+
+    await page.unroute(DETAILS);
+    await page.click('#view-list');
+    await page.waitForFunction(() => !/Loading|could not/.test(document.getElementById('list-count').textContent), null, { timeout: 8000 });
+    check('failed details: choosing List again loads the dates',
+      /records shown/.test(await text(page, 'asof-note')) &&
+      (await page.$$eval('#list-body tr td:nth-child(8)', els => els.some(e => /^\d{4}-/.test(e.textContent)))));
+
+    // The CSV button before the file is there: it waits, then downloads once however often it is pressed.
+    await page.goto('about:blank');
+    const release = await holdDetails(page);
+    await page.goto(BASE + '/index.html#view=list&country=NL', { waitUntil: 'domcontentloaded' });
+    await ready(page);
+    await page.click('#list-csv');
+    await page.click('#list-csv');
+    check('late details: the CSV waits for the dates', downloads === 0);
+    const file = page.waitForEvent('download');
+    release();
+    const csv = readFileSync(await (await file).path(), 'utf8');
+    await page.waitForTimeout(500);
+    check('late details: the CSV is downloaded once, with its dates', downloads === 1 && /,\d{4}-\d{2}-\d{2},/.test(csv), `${downloads} files`);
+
+    // An entity whose own file fails says so; opening it again retries.
+    await page.goto('about:blank');
+    await page.route('**/entities/EU-GDPR.json', route => route.abort());
+    await page.goto(BASE + '/index.html#EU-GDPR', { waitUntil: 'networkidle' });
+    await ready(page);
+    await says(page, 'detail-body', 'The description could not be loaded.');
+    await page.unroute('**/entities/EU-GDPR.json');
+    await search(page, 'EU-GDPR');
+    await page.keyboard.press('ArrowDown');
+    await page.keyboard.press('Enter');
+    await page.waitForSelector('#detail-body .notes', { state: 'attached' });
+    check('failed entity file: opening the entity again loads it', await page.isVisible('#detail-body .d-desc:not(.hint)'));
+  } catch (e) { crash('failed details', e); }
   await ctx.close();
 }
 
