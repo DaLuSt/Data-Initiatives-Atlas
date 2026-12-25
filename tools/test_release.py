@@ -171,6 +171,32 @@ class TestEntry(unittest.TestCase):
         self.assertIn(release.END_MARK, text)
 
 
+class TestLinkedinDue(unittest.TestCase):
+    """A release post with the latest figures at most once every three months (the owner, 2026-12-25)."""
+
+    def due(self, last, today):
+        out = subprocess.run([sys.executable, str(REPO_ROOT / "tools" / "release.py"), "linkedin-due",
+                              "--last", last, "--date", today], capture_output=True, text=True)
+        return out.returncode, out.stdout.split()
+
+    def test_not_before_three_months_and_then_yes(self):
+        self.assertEqual(self.due("2026-12-02", "2027-01-05"), (0, ["due=false", "next=2027-03-02"]))
+        self.assertEqual(self.due("2026-12-02", "2027-03-01"), (0, ["due=false", "next=2027-03-02"]))
+        self.assertEqual(self.due("2026-12-02", "2027-03-02"), (0, ["due=true", "next=2027-03-02"]))
+
+    def test_a_short_month_ends_on_its_last_day(self):
+        self.assertEqual(release.linkedin_next(date(2026, 11, 30)), date(2027, 2, 28))
+        self.assertEqual(release.linkedin_next(date(2026, 10, 31)), date(2027, 1, 31))
+
+    def test_no_earlier_post_means_due(self):
+        self.assertEqual(self.due("", "2027-01-05"), (0, ["due=true"]))
+
+    def test_an_unreadable_date_is_an_error_and_not_a_yes(self):
+        code, out = self.due("yesterday", "2027-01-05")
+        self.assertNotEqual(code, 0)
+        self.assertNotIn("due=true", out)
+
+
 class TestLinkedinDraft(unittest.TestCase):
     ENTRY = (
         "**Schema 1.1.0** (changed from 1.0.0)\n\n"
@@ -436,7 +462,7 @@ class TestWorkflows(unittest.TestCase):
             text = (self.WF / name).read_text(encoding="utf-8")
             yaml.safe_load(text)
             for sub in re.findall(r"tools/release\.py ([\w-]+)", text):
-                self.assertIn(sub, {"plan", "prepare", "notes", "tags", "since", "check-schema", "linkedin-draft"}, f"{name}: {sub}")
+                self.assertIn(sub, {"plan", "prepare", "notes", "tags", "since", "check-schema", "linkedin-draft", "linkedin-due"}, f"{name}: {sub}")
 
     def test_the_release_workflow_never_publishes(self):
         text = (self.WF / "release-pr.yml").read_text(encoding="utf-8")
@@ -480,6 +506,13 @@ class TestWorkflows(unittest.TestCase):
     def test_the_release_pull_request_tells_the_reviewer_about_highlights(self):
         text = (self.WF / "release-pr.yml").read_text(encoding="utf-8")
         self.assertIn("### Highlights", text)
+
+    def test_a_linkedin_draft_is_opened_only_when_three_months_have_passed(self):
+        text = (self.WF / "release-publish.yml").read_text(encoding="utf-8")
+        due, draft = text.index("release.py linkedin-due"), text.index("release.py linkedin-draft")
+        self.assertLess(due, draft)
+        self.assertIn('grep -qx "due=true"', text[due:draft])
+        self.assertIn("exit 0", text[due:draft])
 
     def test_the_linkedin_step_is_idempotent(self):
         text = (self.WF / "release-publish.yml").read_text(encoding="utf-8")

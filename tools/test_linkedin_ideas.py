@@ -621,5 +621,28 @@ class TestWorkflow(unittest.TestCase):
         self.assertTrue(re.search(r"Posted idea post", self.TEXT))
 
 
+# A count of what the Atlas holds, in a sentence that names the Atlas. The owner wants facts and insights
+# about the data world in the scheduled posts, not the Atlas's own figures (2026-12-25).
+ATLAS_COUNT = re.compile(r"\b\d[\d,.]*\s+(?:[\w\"'-]+\s+){0,3}?"
+                         r"(?:entities|connections|relationships|edges|wikilinks|associations|country scopes)\b")
+
+
+def atlas_counts(text):
+    sentences = re.split(r"(?<=[.!?:])\s+|\n+", re.sub(r"https?://\S+", "", text))
+    return [s for s in sentences if re.search(r"\bAtlas\b", s) and ATLAS_COUNT.search(s)]
+
+
+class TestNoRawFiguresInTheRotation(unittest.TestCase):
+    def test_no_post_in_the_rotation_quotes_the_atlas_counts(self):
+        found = {i.number: atlas_counts(i.text) for i in li.parse_bank(li.BANK.read_text(encoding="utf-8")) if not i.hold}
+        self.assertEqual({n: s for n, s in found.items() if s}, {})
+
+    def test_the_check_tells_atlas_counts_from_facts_about_the_world(self):
+        self.assertTrue(atlas_counts("The Data Initiatives Atlas has 17,518 connections."))
+        self.assertTrue(atlas_counts('The Atlas has 22 "amends" relationships.'))
+        self.assertFalse(atlas_counts("Germany went from 4,500 supervised entities to 29,500."))
+        self.assertFalse(atlas_counts("The Atlas links the Convention to the 18 States that ratified it."))
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=1)

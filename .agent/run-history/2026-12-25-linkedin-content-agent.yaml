@@ -1,0 +1,5 @@
+date: "2026-12-25"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  LinkedIn, at the owner's request: only the prepared posts go out regularly; a release post with the latest figures at most once every three months (tools/release.py linkedin-due; the next from 2027-03-02), and no approval is asked for a release without a draft. A content agent (.claude/agents/content.md) manages the posts, and its first pass replaced posts about the Atlas's own counts with facts and insights about the data world.
+branch: "claude/linkedin-content"
