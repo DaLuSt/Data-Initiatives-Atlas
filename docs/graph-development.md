@@ -110,7 +110,7 @@ CHROME_PATH=/path/to/chrome node tools/test_ui.mjs
 ```
 
 CI runs the suite in two halves, `UI_SHARD=desktop` (the long 1440 px walk-through, 121 checks) and
-`UI_SHARD=rest` (every other section, 119 checks), each on a runner of its own (`browser-shard` in
+`UI_SHARD=rest` (every other section, 163 checks), each on a runner of its own (`browser-shard` in
 `validate.yml`; the required `browser` check waits for both). Measured 2026-12-20 on separate runners: `desktop`
 about 2 minutes, `rest` about 9, because its axe section waited the full 30 s default timeout on every view for a
 first-visit card that only shows on a bare address. `closeStart()` now waits at most a second; locally `rest` went
@@ -263,9 +263,17 @@ Two things worth knowing when you get there:
 ### A new node property
 
 Add it in `build_graph.py`'s node construction. Decide whether it belongs on
-the critical path (`graph.json`) or in `NODE_DETAIL_FIELDS`
-(`details.json`): if search or filtering needs it, it must be in the light
-payload.
+the critical path (`graph.json`) or in `NODE_DETAIL_FIELDS`: if filtering or
+the first search results need it, it must be in the light payload, which has
+almost no room left (`docs/performance.md`).
+
+A field in `NODE_DETAIL_FIELDS` goes to two places by itself: `details.json`,
+which the site loads only for search, the path finder, the List view, the date
+filter and the CSV download, and `details` in the entity's own
+`entities/<ID>.json`. In the detail panel and the hover card, read it from the
+entity file, so that opening an entity does not load `details.json`. If the
+panel needs a field of **another** entity, add it to the entity file in
+`tools/build_entities.py`, as `related_dates` does for the timeline.
 
 ### A new view
 

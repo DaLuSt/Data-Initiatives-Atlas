@@ -55,6 +55,13 @@ def real_build():
     return copy.deepcopy(_BUILD_CACHE[0])
 
 
+def app_function(text: str, name: str) -> str | None:
+    """The source of a top-level function of site/app.js; None when there is no such function."""
+    import re
+    m = re.search(r"  function %s\([^)]*\) \{.*?\n  \}\n" % name, text, re.S)
+    return m.group(0) if m else None
+
+
 class TestDataParsing(unittest.TestCase):
     """§28 — YAML parses, Markdown discovered, IDs unique."""
 
@@ -1140,7 +1147,6 @@ class TestAddressAndLinkRobustness(unittest.TestCase):
     APP = Path(__file__).resolve().parent.parent / "site" / "app.js"
 
     def _run(self, names, call):
-        import re
         import shutil
         import subprocess
         node = shutil.which("node")
@@ -1149,9 +1155,9 @@ class TestAddressAndLinkRobustness(unittest.TestCase):
         text = self.APP.read_text(encoding="utf-8")
         parts = []
         for name in names:
-            m = re.search(r"  function %s\([^)]*\) \{.*?\n  \}\n" % name, text, re.S)
-            self.assertIsNotNone(m, name)
-            parts.append(m.group(0))
+            source = app_function(text, name)
+            self.assertIsNotNone(source, name)
+            parts.append(source)
         script = "\n".join(parts) + "\nprocess.stdout.write(JSON.stringify(%s));" % call
         out = subprocess.run([node, "-e", script], capture_output=True, check=True)
         return json.loads(out.stdout.decode("utf-8"))
@@ -1250,7 +1256,7 @@ class TestLoadBudget(unittest.TestCase):
 
     SITE = REPO_ROOT / "site"
     GRAPH_MAX = 250_000      # graph.json, gzipped
-    DETAILS_MAX = 1_000_000  # details.json, gzipped; loaded after the first graph
+    DETAILS_MAX = 1_000_000  # details.json, gzipped; loaded only when search, the List view or the like needs it
     CRITICAL_MAX = 450_000   # everything the first graph waits for, gzipped
 
     @classmethod
@@ -1282,13 +1288,21 @@ class TestLoadBudget(unittest.TestCase):
         self.assertLessEqual(total, self.CRITICAL_MAX,
                              f"page + scripts + graph.json are {total:,} bytes gzipped; budget {self.CRITICAL_MAX:,}")
 
-    def test_details_are_not_on_the_first_graph_path(self):
-        """details.json is fetched after the graph is shown; if the boot code
-        waited for it, the budget above would be the wrong one."""
+    def test_details_are_loaded_only_on_demand(self):
+        """A plain visit must not download details.json (roadmap #1207): the boot code neither
+        fetches it nor calls its loader, and there is one loader. tools/test_ui.mjs checks in a
+        browser which actions load it."""
         text = (self.SITE / "app.js").read_text(encoding="utf-8")
-        boot = text[text.index("function boot"):text.index('fetch("details.json"')]
+        boot = app_function(text, "boot")
+        self.assertIsNotNone(boot, "no function boot in app.js")
         self.assertIn('fetch("graph.json"', boot)
         self.assertNotIn("details.json", boot)
+        self.assertNotIn("loadDetails(", boot)
+        loader = app_function(text, "loadDetails")
+        self.assertIsNotNone(loader, "no function loadDetails in app.js")
+        self.assertIn("function loadDetails()", loader)
+        self.assertEqual(text.count('fetch("details.json"'), 1)
+        self.assertIn('fetch("details.json"', loader)
 
 
 class TestStoredLayout(unittest.TestCase):
@@ -1368,7 +1382,8 @@ class TestStoredLayout(unittest.TestCase):
         # a layout is used only for the graph it was built for
         self.assertIn("lay.fingerprint === data.layout_fingerprint", js)
         # it is fetched beside graph.json, not after the first graph
-        boot = js[js.index("function boot"):js.index('fetch("details.json"')]
+        boot = app_function(js, "boot")
+        self.assertIsNotNone(boot, "no function boot in app.js")
         self.assertIn("fetchLayout()", boot)
         self.assertIn('fetch("layout.json"', js)
 

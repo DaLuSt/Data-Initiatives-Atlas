@@ -1,7 +1,7 @@
 /* Data Initiatives Atlas — interactive knowledge graph.
  *
- * Reads the generated site/graph.json (+ site/details.json, fetched in the
- * background). Nothing here is hand-maintained data: every node, edge, facet
+ * Reads the generated site/graph.json (+ site/details.json, fetched when a
+ * search, the List or the date filter first needs it). Nothing here is hand-maintained data: every node, edge, facet
  * and statistic comes from the repository via tools/build_graph.py.
  */
 (function () {
@@ -9,7 +9,7 @@
 
   // ── state ────────────────────────────────────────────────────────────
   var G = null;            // graph.json
-  var D = null;            // details.json (may still be loading)
+  var D = null;            // details.json, or null: fetched on first use (roadmap #1207)
   var ENT = {};            // entities/<ID>.json, fetched when an entity is opened (roadmap #1100)
   var cy = null;
   var nodeById = Object.create(null);
@@ -226,23 +226,6 @@
         // subject. The page stores nothing between visits, so this is
         // per-load by design.
         if (!location.hash) showStart(true, false);
-        // Detail prose is not on the critical path.
-        fetch("details.json", { cache: "no-cache" })
-          .then(function (r) { return r.ok ? r.json() : null; })
-          .then(function (d) {
-            D = d;
-            // Fold detail fields onto the node records so search and the
-            // list view can use them too.
-            if (D && D.nodes) {
-              Object.keys(D.nodes).forEach(function (id) {
-                if (nodeById[id]) Object.assign(nodeById[id], D.nodes[id]);
-              });
-            }
-            if (focusId && !$("detail").hidden) showDetail(focusId);
-            // The date filter (#1105) needs the dates in details.json.
-            if (asOf) { updateAsOfNote(); refresh(); }
-          })
-          .catch(function () { /* detail panel degrades gracefully */ });
       })
       .catch(function (err) {
         $("loading").hidden = true;
@@ -251,6 +234,74 @@
           err.message + ". If you are opening this file directly from disk, " +
           "serve the folder over HTTP instead (see docs/graph-development.md).";
       });
+  }
+
+  // ── the details, on demand (roadmap #1207) ───────────────────────────
+  // Every description and date in one file: more bytes than the graph itself. Only a
+  // visitor's search, List view, date filter or CSV asks for it; the detail panel and the
+  // hover card read the entity's own file.
+  var detailsPromise = null, detailsFailed = false;
+
+  /** Fetches the details once. Callers share the request; the promise never rejects. After a
+   *  failure the next call tries again, so only call this for something the visitor did: a call
+   *  from a render function would retry for ever. */
+  function loadDetails() {
+    if (detailsPromise) return detailsPromise;
+    var retry = detailsFailed;
+    detailsFailed = false;
+    detailsPromise = fetch("details.json", { cache: "no-cache" })
+      .then(function (r) {
+        if (!r.ok) throw new Error("HTTP " + r.status);
+        return r.json();
+      })
+      .then(function (d) {
+        if (!d || !d.nodes) throw new Error("no nodes");
+        // Fold the fields onto the node records, for search, the List and the date filter.
+        Object.keys(d.nodes).forEach(function (id) {
+          if (nodeById[id]) Object.assign(nodeById[id], d.nodes[id]);
+        });
+        D = d;
+      })
+      .catch(function () { detailsFailed = true; detailsPromise = null; })
+      .then(detailsSettled);
+    if (retry) showDetailsState();   // "could not be loaded" becomes "loading" again
+    return detailsPromise;
+  }
+
+  /** The date note and the List say whether the details are loading, here or failed. */
+  function showDetailsState() {
+    if (asOf) updateAsOfNote();
+    if (view === "list") keepFocus(renderList);
+  }
+
+  function detailsSettled() {
+    showDetailsState();
+    if (D && asOf && view !== "list") keepFocus(refresh);
+    // An open suggestion list gains the matches in descriptions; a closed one stays closed.
+    if (!$("suggestions").hidden) runSearch($("search").value, true);
+    if (!$("path-suggestions").hidden) runPathSearch($("path-target").value, true);
+    if (D && panelId && ENT[panelId] && ENT[panelId].failed) refreshDetailWhenLoaded(panelId)();
+  }
+
+  /** Redraw a view without losing the reader's place: focus stays on the same entity's button
+   *  or link (or goes to the view when that is gone), and the view stays scrolled where it was. */
+  function keepFocus(draw) {
+    var main = document.querySelector("main:not([hidden])"), top = main.scrollTop;
+    var a = document.activeElement, card = cardVisible();
+    function same() {
+      return Array.from(document.querySelectorAll("a, button")).filter(function (e) {
+        return e.className === a.className && e.dataset.goto === a.dataset.goto && e.href === a.href;
+      });
+    }
+    var i = a ? same().indexOf(a) : -1;
+    hideCardNow();   // it describes a button that is about to be replaced
+    draw();
+    main.scrollTop = top;
+    if (!a || a.isConnected) return;
+    var to = same()[i] || main;
+    if (to === main) main.setAttribute("tabindex", "-1");
+    to.focus({ preventScroll: true });
+    if (!card) hideCardNow();   // a card dismissed with Escape stays dismissed
   }
 
   // ── "Start here" card ────────────────────────────────────────────────
@@ -837,6 +888,7 @@
     $("cy").addEventListener("keydown", function (ev) {
       if (ev.key === "Enter" && focusId) {
         if (isOverviewCountry(focusId)) { toggleCountry(focusId); syncUrl(); refresh(); highlight(focusId); }
+        forgetFailed(focusId);
         showDetail(focusId);
         return;
       }
@@ -853,6 +905,10 @@
   // stays until the pointer leaves, focus moves or it is dismissed.
   var CARD_DELAY = 350, CARD_LEAVE = 250;
   var cardEl = null, cardBody = null, cardShowTimer = null, cardHideTimer = null;
+  // Keyboard focus waits this long before it fetches a description, so that holding an arrow
+  // key does not fetch a file per step. (A pointer has already rested for CARD_DELAY.)
+  var CARD_KEY_FETCH = 150;
+  var cardId = null, cardRect = null, cardFetchTimer = null;
 
   /** Graph moves are instant when the system asks for reduced motion (WCAG 2.3.3). */
   function moveMs(ms) {
@@ -872,7 +928,7 @@
   }
 
   function cardHtml(n) {
-    var d = (D && D.nodes && D.nodes[n.id]) || {};
+    var d = detailsOf(n.id) || {};
     var h = ['<div class="hc-title">' + esc(n.label) + "</div>"];
     if (n.name_en && n.official && n.name_en !== n.official) {
       h.push('<div class="hc-sub">' + (n.label === n.name_en
@@ -886,7 +942,7 @@
     if (n.country) chips.push('<span class="chip">' + esc(countryLabel(n.country)) + "</span>");
     else if (n.region) chips.push('<span class="chip">' + esc(n.region) + "</span>");
     h.push('<div class="chips">' + chips.join("") + "</div>");
-    // The description lives in details.json, which arrives after the first graph.
+    // From the entity's own file, which showCardNow() fetches: a card can open without it.
     if (d.description) h.push('<p class="hc-desc">' + esc(firstSentence(d.description)) + "</p>");
     var rels = n.rel_degree || 0;
     h.push('<div class="hc-meta">' + rels.toLocaleString() + " typed " +
@@ -919,13 +975,23 @@
     return cardEl;
   }
 
-  function showCardNow(id, rect) {
-    var n = nodeById[id];
-    if (!n || !rect) return;
-    clearTimeout(cardShowTimer); clearTimeout(cardHideTimer);
-    var el = cardElement();
-    cardBody.innerHTML = cardHtml(n);
-    el.hidden = false;
+  function showCardNow(id, rect, byKeyboard) {
+    if (!nodeById[id] || !rect) return;
+    clearCardTimers();
+    cardElement().hidden = false;
+    cardId = id; cardRect = rect;
+    drawCard();
+    if (detailsOf(id)) return;
+    cardFetchTimer = setTimeout(function () {
+      forgetFailed(id);
+      // Only the text: going through showCardNow() would cancel a pending hide.
+      entityDoc(id, function () { if (cardVisible() && cardId === id) drawCard(); });
+    }, byKeyboard ? CARD_KEY_FETCH : 0);
+  }
+
+  function drawCard() {
+    var el = cardEl, rect = cardRect;
+    cardBody.innerHTML = cardHtml(nodeById[cardId]);
     // Beside the thing it describes, flipped or clamped to stay on screen.
     var w = el.offsetWidth, h = el.offsetHeight, vw = window.innerWidth, vh = window.innerHeight;
     var x = rect.right + 8;
@@ -935,8 +1001,11 @@
     el.style.top = Math.round(y) + "px";
   }
 
+  function clearCardTimers() {
+    clearTimeout(cardShowTimer); clearTimeout(cardHideTimer); clearTimeout(cardFetchTimer);
+  }
   function scheduleCard(id, rectFn) {
-    clearTimeout(cardShowTimer); clearTimeout(cardHideTimer);
+    clearCardTimers();
     cardShowTimer = setTimeout(function () { showCardNow(id, rectFn()); }, CARD_DELAY);
   }
   function scheduleHideCard() {
@@ -944,7 +1013,7 @@
     cardHideTimer = setTimeout(hideCardNow, CARD_LEAVE);
   }
   function hideCardNow() {
-    clearTimeout(cardShowTimer); clearTimeout(cardHideTimer);
+    clearCardTimers();
     if (cardEl) cardEl.hidden = true;
   }
   function cardVisible() { return !!(cardEl && !cardEl.hidden); }
@@ -960,7 +1029,7 @@
     document.addEventListener("mouseout", function (ev) { if (button(ev)) scheduleHideCard(); });
     document.addEventListener("focusin", function (ev) {
       var b = button(ev);
-      if (b && b.matches(":focus-visible")) showCardNow(b.dataset.goto, b.getBoundingClientRect());
+      if (b && b.matches(":focus-visible")) showCardNow(b.dataset.goto, b.getBoundingClientRect(), true);
     });
     document.addEventListener("focusout", function (ev) { if (button(ev)) hideCardNow(); });
     document.addEventListener("click", function (ev) { if (button(ev)) hideCardNow(); });
@@ -1001,7 +1070,7 @@
       cy.animate({ center: { eles: node }, zoom: Math.max(cy.zoom(), 0.9) }, {
         duration: moveMs(150),
         // Keyboard focus gets the card too, once the node has settled in view.
-        complete: function () { if (focusId === id && kbActive) showCardNow(id, nodeRect(node)); }
+        complete: function () { if (focusId === id && kbActive) showCardNow(id, nodeRect(node), true); }
       });
     }
     // Reuses the status line rather than adding a second live region — it is
@@ -1070,6 +1139,7 @@
     if ($("asof-clear")) $("asof-clear").hidden = !v;
     // A date that came from a link must be visible, not folded away.
     if (v && $("asof-group")) $("asof-group").open = true;
+    if (v) loadDetails();
     updateAsOfNote();
   }
 
@@ -1085,7 +1155,12 @@
       return;
     }
     if (count) count.textContent = "(" + asOf + ")";
-    if (!D) { note.textContent = "Loading the dates\u2026"; return; }
+    if (!D) {
+      note.textContent = detailsFailed
+        ? "The dates could not be loaded, so the date is not applied. Set the date again to retry."
+        : "Loading the dates\u2026";
+      return;
+    }
     var kept = 0, undated = 0, hidden = 0;
     G.nodes.forEach(function (n) {
       if (ASOF_ALWAYS[n.type]) return;
@@ -1097,8 +1172,8 @@
   }
 
   /** In force on asOf (#1105). Dates are ISO strings, so they compare as
-   *  text. Before details.json arrives no node has dates: everything passes,
-   *  and the view is redrawn once they load. An end date is the last day in
+   *  text. Until details.json is loaded no node has dates: everything passes,
+   *  and detailsSettled() redraws the view. An end date is the last day in
    *  force, so a record that ended on the chosen day is still shown. */
   function inForceOn(n) {
     if (!asOf || ASOF_ALWAYS[n.type]) return true;
@@ -1762,6 +1837,7 @@
   function selectEntity(id, fromGraph) {
     if (!nodeById[id]) return;
     hideCardNow();
+    forgetFailed(id);
     // Choosing an entity ends the overview, and the entity may not be in it.
     var wasOverview = overviewActive();
     focusId = id;
@@ -1881,7 +1957,7 @@
     return '<p class="hint d-names">In English: <strong>' + esc(n.name_en) + "</strong></p>";
   }
 
-  /** An entity's own file: its sources, the evidence of every typed relationship that touches it,
+  /** An entity's own file: its details, its sources, the evidence of every typed relationship that touches it,
    *  and its research notes. Fetched once, when the entity (or one of its edges) is first opened;
    *  `then` runs when it arrives. Returns the file if it is already here, otherwise null. */
   function entityDoc(id, then) {
@@ -1902,10 +1978,24 @@
   }
   var entityWaiters = {};
 
+  /** Opening or pointing at an entity again retries a file that failed to load. */
+  function forgetFailed(id) {
+    if (ENT[id] && ENT[id].failed) delete ENT[id];
+  }
+
+  /** Description, dates and confidence of one entity: from its own file, or from details.json
+   *  when that is loaded. Undefined or null when neither is here. */
+  function detailsOf(id) {
+    return (ENT[id] && ENT[id].details) || (D && D.nodes[id]);
+  }
+
+  // The entity in the detail panel; null while it shows a link or a retired ID.
+  var panelId = null;
+
   /** Redraw the panel for `id` once its file has arrived, if it is still the one shown. */
   function refreshDetailWhenLoaded(id) {
     return function () {
-      if (focusId !== id || $("detail").hidden) return;
+      if (panelId !== id || $("detail").hidden) return;
       var inner = $("detail").querySelector(".detail-inner") || $("detail");
       var top = inner.scrollTop;
       // The redraw replaces the panel's content; focus inside it must not fall back to the page.
@@ -1923,8 +2013,8 @@
   function showDetail(id) {
     var n = nodeById[id];
     if (!n) return;
-    var d = (D && D.nodes && D.nodes[id]) || {};
     var doc = entityDoc(id, refreshDetailWhenLoaded(id));
+    var d = detailsOf(id) || {};
     var repo = G.repository || {};
     var url = repo.owner && repo.name && n.path
       ? "https://github.com/" + repo.owner + "/" + repo.name + "/blob/" +
@@ -1946,7 +2036,8 @@
     h.push('<div class="chips">' + chips.join("") + "</div>");
 
     if (d.description) h.push('<p class="d-desc">' + esc(d.description) + "</p>");
-    else if (!D) h.push('<p class="d-desc hint">Loading description…</p>');
+    else if (!doc) h.push('<p class="d-desc hint">Loading description…</p>');
+    else if (!doc.details && !D) h.push('<p class="d-desc hint">The description could not be loaded.</p>');
 
     if (d.aliases && d.aliases.length) {
       h.push(sec("Also known as", "<ul><li>" + d.aliases.map(esc).join("</li><li>") + "</li></ul>"));
@@ -1996,7 +2087,7 @@
         return "<li>" + link(x) + "</li>";
       }).join("") + "</ul>"));
     }
-    var tl = timelineHtml(id, n);
+    var tl = timelineHtml(id, n, d, doc);
     if (tl) h.push(tl);
 
     if (d.previous_version || d.successor) {
@@ -2047,6 +2138,7 @@
     // A plain page per entity, for sharing and for search engines (roadmap #1103).
     h.push('<p class="hint"><a href="entity/' + encodeURIComponent(id) + '.html">This entity as a plain page</a></p>');
 
+    panelId = id;
     $("detail-body").innerHTML = h.join("");
     $("detail-body").dataset.edge = "";
     $("detail").hidden = false;
@@ -2094,6 +2186,7 @@
       h.push(sec("What this is", '<p class="hint">' + esc(CLASS_LABEL[d.cls] || "") + "</p>"));
     }
 
+    panelId = null;
     $("detail-body").innerHTML = h.join("");
     $("detail-body").dataset.edge = d.cls === "relationship"
       ? d.source + "|" + d.target + "|" + (d.type || "") : "";
@@ -2115,29 +2208,30 @@
   /** Timeline (#1105): for a country, the dated starts and ends of its own
    *  records; for anything else, its own dates, the acts recorded as amending
    *  it and its successor. Only dates the records carry are used; how many
-   *  records have none is said, not hidden. Needs details.json for the dates. */
-  function timelineHtml(id, n) {
-    if (!D) return "";
+   *  records have none is said, not hidden. `d` holds this entity's own dates; those of the other
+   *  records come with its file (`related_dates`, only the dated ones), or from
+   *  details.json when the file failed. Nothing is drawn while neither is here:
+   *  every record would look undated. */
+  function timelineHtml(id, n, d, doc) {
+    var dates = doc && doc.details ? doc.related_dates || {} : D && D.nodes;
+    if (!dates) return "";
     var ev = [], undated = 0;
     function add(date, what, otherId) { if (date) ev.push({ d: String(date), what: what, id: otherId }); }
     if (n.type === "country") {
       G.nodes.forEach(function (x) {
         if (x.country !== id || x.id === id) return;
-        if (!x.start_date && !x.end_date) { undated++; return; }
-        add(x.start_date, x.type === "organisation" ? "Established or started" : "Came into force or started", x.id);
-        add(x.end_date, "Ended", x.id);
+        var t = dates[x.id] || {};
+        if (!t.start_date && !t.end_date) { undated++; return; }
+        add(t.start_date, x.type === "organisation" ? "Established or started" : "Came into force or started", x.id);
+        add(t.end_date, "Ended", x.id);
       });
     } else {
-      add(n.start_date, "Start", null);
-      add(n.end_date, "End", null);
+      add(d.start_date, "Start", null);
+      add(d.end_date, "End", null);
       relationsOf(id).in.forEach(function (e) {
-        if (e.type === "amends") {
-          var s = nodeById[e.source];
-          if (s && s.start_date) add(s.start_date, "Amended by", s.id);
-        }
+        if (e.type === "amends") add((dates[e.source] || {}).start_date, "Amended by", e.source);
       });
-      var succ = n.successor && nodeById[n.successor];
-      if (succ && succ.start_date) add(succ.start_date, "Successor started", succ.id);
+      if (d.successor) add((dates[d.successor] || {}).start_date, "Successor started", d.successor);
       if (ev.length < 2) return "";
     }
     if (!ev.length) return "";
@@ -2205,7 +2299,11 @@
     var t = null;
     box.addEventListener("input", function () {
       clearTimeout(t);
-      t = setTimeout(function () { runSearch(box.value); syncUrl(); }, 110);
+      t = setTimeout(function () {
+        if (box.value.trim()) loadDetails();
+        runSearch(box.value);
+        syncUrl();
+      }, 110);
       if (view === "list") renderList();
     });
     box.addEventListener("keydown", function (ev) {
@@ -2234,7 +2332,10 @@
     var t = null;
     box.addEventListener("input", function () {
       clearTimeout(t);
-      t = setTimeout(function () { runPathSearch(box.value); }, 110);
+      t = setTimeout(function () {
+        if (box.value.trim()) loadDetails();
+        runPathSearch(box.value);
+      }, 110);
     });
     box.addEventListener("keydown", function (ev) {
       if ($("path-suggestions").hidden) return;
@@ -2253,28 +2354,48 @@
     $("path-clear").addEventListener("click", clearPath);
   }
 
-  function runPathSearch(q) {
-    var res = matches(q);
-    pathSugItems = res.slice(0, 12);
+  /** The rows of a suggestion list. Until the descriptions are here a last row says so; it has
+   *  no data-id, so the arrow keys skip it. Matches in descriptions score lowest, so when they
+   *  arrive they only add rows below the ones already shown. */
+  function suggestionRows(items, q, prefix) {
+    function note(text) { return '<li class="s-empty" role="option" aria-disabled="true">' + esc(text) + "</li>"; }
+    return items.map(function (n, i) {
+      return '<li role="option" id="' + prefix + i + '" data-id="' + esc(n.id) + '" aria-selected="false">' +
+        '<span class="s-name">' + esc(n.label) + "</span>" +
+        '<span class="s-meta">' + esc(n.id) + " · " + esc(titly(n.type)) +
+        (n.country ? " · " + esc(countryLabel(n.country)) : n.region ? " · " + esc(n.region) : "") +
+        "</span></li>";
+    }).join("") +
+      (!items.length && (D || detailsFailed) ? note("No entity matches “" + q + "”") : "") +
+      (D ? "" : note(detailsFailed ? NO_DESCRIPTIONS : "Also searching descriptions…"));
+  }
+  var NO_DESCRIPTIONS = "Descriptions could not be loaded; these results use names, types and places.";
+
+  /** What the two search boxes announce about a late load; silent when nothing was awaited. */
+  function searchStatus(late, n) {
+    $("search-status").textContent = !D && !detailsFailed ? "Loading descriptions; more results may follow."
+      : !late ? "" : D ? "Descriptions loaded. " + n + (n === 1 ? " result." : " results.") : NO_DESCRIPTIONS;
+  }
+
+  function indexOfId(items, id) {
+    return items.findIndex(function (n) { return n.id === id; });
+  }
+
+  /** `late`: the descriptions have just arrived (or failed), so keep the highlighted entity. */
+  function runPathSearch(q, late) {
+    var was = late && (pathSugItems[pathSugIndex] || {}).id;
+    pathSugItems = matches(q).slice(0, 12);
     pathSugIndex = -1;
     var ul = $("path-suggestions");
     if (!String(q || "").trim()) { hidePathSuggestions(); return; }
-    if (!pathSugItems.length) {
-      ul.innerHTML = '<li class="s-empty" role="option" aria-disabled="true">No entity matches “' + esc(q) + "”</li>";
-    } else {
-      ul.innerHTML = pathSugItems.map(function (n, i) {
-        return '<li role="option" id="path-sug-' + i + '" data-id="' + esc(n.id) + '" aria-selected="false">' +
-          '<span class="s-name">' + esc(n.label) + "</span>" +
-          '<span class="s-meta">' + esc(n.id) + " · " + esc(titly(n.type)) +
-          (n.country ? " · " + esc(countryLabel(n.country)) : n.region ? " · " + esc(n.region) : "") +
-          "</span></li>";
-      }).join("");
-      ul.querySelectorAll("li[data-id]").forEach(function (li) {
-        li.addEventListener("click", function () { pickPathTarget(li.dataset.id); });
-      });
-    }
+    ul.innerHTML = suggestionRows(pathSugItems, q, "path-sug-");
+    ul.querySelectorAll("li[data-id]").forEach(function (li) {
+      li.addEventListener("click", function () { pickPathTarget(li.dataset.id); });
+    });
     ul.hidden = false;
     $("path-target").setAttribute("aria-expanded", "true");
+    searchStatus(late, pathSugItems.length);
+    if (was) { pathSugIndex = indexOfId(pathSugItems, was); if (pathSugIndex >= 0) movePathSug(0); }
   }
 
   function movePathSug(delta) {
@@ -2291,6 +2412,7 @@
     $("path-suggestions").hidden = true;
     $("path-target").setAttribute("aria-expanded", "false");
     $("path-target").removeAttribute("aria-activedescendant");
+    $("search-status").textContent = "";
     pathSugIndex = -1;
   }
 
@@ -2316,8 +2438,8 @@
       .replace(/[\u0300-\u036f]/g, "").toLowerCase();
   }
 
-  /** The folded text search reads, built once per node. The description arrives with
-   *  details.json, after the first graph, so it is folded the first time it is there. */
+  /** The folded text search reads, built once per node. The description comes with
+   *  details.json, after the first results, so it is folded the first time it is there. */
   function searchText(n) {
     if (!n._sNames) {
       n._sNames = [n.label, n.official, n.id].concat(n.name_en ? [n.name_en] : [], n.aliases || [])
@@ -2367,28 +2489,20 @@
       .map(function (x) { return x.n; });
   }
 
-  function runSearch(q) {
-    var res = matches(q);
-    sugItems = res.slice(0, 12);
+  function runSearch(q, late) {
+    var was = late && (sugItems[sugIndex] || {}).id;
+    sugItems = matches(q).slice(0, 12);
     sugIndex = -1;
     var ul = $("suggestions");
     if (!String(q || "").trim()) { hideSuggestions(); return; }
-    if (!sugItems.length) {
-      ul.innerHTML = '<li class="s-empty" role="option" aria-disabled="true">No entity matches “' + esc(q) + "”</li>";
-    } else {
-      ul.innerHTML = sugItems.map(function (n, i) {
-        return '<li role="option" id="sug-' + i + '" data-id="' + esc(n.id) + '" aria-selected="false">' +
-          '<span class="s-name">' + esc(n.label) + "</span>" +
-          '<span class="s-meta">' + esc(n.id) + " · " + esc(titly(n.type)) +
-          (n.country ? " · " + esc(countryLabel(n.country)) : n.region ? " · " + esc(n.region) : "") +
-          "</span></li>";
-      }).join("");
-      ul.querySelectorAll("li[data-id]").forEach(function (li) {
-        li.addEventListener("click", function () { pick(li.dataset.id); });
-      });
-    }
+    ul.innerHTML = suggestionRows(sugItems, q, "sug-");
+    ul.querySelectorAll("li[data-id]").forEach(function (li) {
+      li.addEventListener("click", function () { pick(li.dataset.id); });
+    });
     ul.hidden = false;
     $("search").setAttribute("aria-expanded", "true");
+    searchStatus(late, sugItems.length);
+    if (was) { sugIndex = indexOfId(sugItems, was); if (sugIndex >= 0) moveSug(0); }
   }
 
   function moveSug(delta) {
@@ -2405,6 +2519,7 @@
     $("suggestions").hidden = true;
     $("search").setAttribute("aria-expanded", "false");
     $("search").removeAttribute("aria-activedescendant");
+    $("search-status").textContent = "";
     sugIndex = -1;
   }
 
@@ -2451,6 +2566,7 @@
     // no canvas at all.
     $("layout-panel").hidden = v !== "atlas";
     updateExplorerHint();
+    if (v === "list") loadDetails();
     refresh();
     if (!noCanvas && cy) cy.resize();
   }
@@ -2484,8 +2600,34 @@
 
   /** Download the rows now on screen as a CSV: raw values (type, level and
    *  status as in the repository), both names, the country code, and the link
-   *  to each entity's file. */
+   *  to each entity's file. Without the dates it would be a wrong file, so it
+   *  waits for them, and downloads nothing when they cannot be loaded. */
+  var csvWaiting = false, csvFailed = false, csvTimer = null;
+  function csvReset() {
+    clearTimeout(csvTimer); csvFailed = false;
+    $("list-csv").textContent = "Download these rows as CSV"; $("csv-status").textContent = "";
+  }
+  function csvSay(msg, ms) {
+    clearTimeout(csvTimer);
+    $("list-csv").textContent = msg; $("csv-status").textContent = msg;
+    if (ms) csvTimer = setTimeout(csvReset, ms);
+  }
+
   function downloadListCsv() {
+    if (!D) {
+      if (csvWaiting) return;
+      csvWaiting = true;
+      csvSay("Loading the dates…");
+      loadDetails().then(function () {
+        csvWaiting = false;
+        if (D) downloadListCsv();
+        else {
+          csvFailed = true;
+          csvSay("The dates could not be loaded, so nothing was downloaded. Try again.", 10000);
+        }
+      });
+      return;
+    }
     var rows = listRows();
     var csv = AtlasCsv.toCsv(
       ["ID", "Official name", "English name", "Type", "Level", "Country", "Scope",
@@ -2506,16 +2648,12 @@
     a.click();
     document.body.removeChild(a);
     setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
-    var msg = "Downloaded " + rows.length.toLocaleString() + " rows";
-    var b = $("list-csv"), status = $("csv-status");
-    b.textContent = msg; status.textContent = msg;
-    setTimeout(function () {
-      b.textContent = "Download these rows as CSV"; status.textContent = "";
-    }, 2500);
+    csvSay("Downloaded " + rows.length.toLocaleString() + " rows", 2500);
   }
 
   function renderList() {
     var q = $("search").value;
+    if (D && csvFailed) csvReset();   // the dates did load since, so the message no longer holds
     // Screen readers announce which column the list is sorted by, and which way.
     document.querySelectorAll(".sortbtn").forEach(function (b) {
       var th = b.closest("th");
@@ -2525,7 +2663,11 @@
     var rows = listRows();
     $("list-count").textContent = rows.length.toLocaleString() + " of " +
       G.stats.entities.toLocaleString() + " entities" +
-      (q.trim() ? ' matching “' + q.trim() + '”' : "") + ".";
+      (q.trim() ? ' matching “' + q.trim() + '”' : "") + "." +
+      (D ? "" : detailsFailed ? " Dates and descriptions could not be loaded. Choose List again to retry."
+        : " Loading dates and descriptions…");
+    // An empty cell means that no date is recorded, so a missing one must look different.
+    function date(v) { return "<td>" + (D ? esc(v || "") : detailsFailed ? "—" : "…") + "</td>"; }
 
     $("list-body").innerHTML = rows.map(function (n) {
       var url = entityUrl(n);
@@ -2537,10 +2679,7 @@
         "<td>" + esc(n.country ? countryLabel(n.country) : (n.region || n.scope)) + "</td>" +
         "<td>" + esc(titly(n.status)) + "</td>" +
         "<td>" + (n.rel_degree || 0) + "</td>" +
-        // From details.json, so empty for a moment after the first load (roadmap #1101).
-        "<td>" + esc(n.start_date || "") + "</td>" +
-        "<td>" + esc(n.last_verified || "") + "</td>" +
-        "<td>" + esc(n.added || "") + "</td>" +
+        date(n.start_date) + date(n.last_verified) + date(n.added) +
         "<td>" + (url ? '<a href="' + esc(url) + '" rel="noopener">Markdown</a>' : "—") + "</td>" +
         "</tr>";
     }).join("");
@@ -3065,6 +3204,7 @@
       .then(function (doc) {
         if (!doc || !doc.retired) return;
         var succ = doc.successor && nodeById[doc.successor] ? doc.successor : null;
+        panelId = null;
         $("detail-body").innerHTML =
           '<h2 class="d-title" id="detail-title">' + esc(id) + " is no longer an entity</h2>" +
           "<p>It was " + esc(doc.reason || "retired") + " on " + esc(doc.retired || "an unrecorded date") + ". " +
