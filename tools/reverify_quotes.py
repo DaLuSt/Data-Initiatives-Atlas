@@ -106,9 +106,17 @@ def frontmatter(text: str) -> dict:
     return (yaml.safe_load(m.group(1)) if m else None) or {}
 
 
+def accept_headers(url: str) -> list[str]:
+    """The EU Publications Office answers a CELEX address with an RDF record about the act, unless
+    the request asks for the English text."""
+    if url.startswith("https://publications.europa.eu/resource/"):
+        return ["-H", "Accept: application/xhtml+xml;q=0.9,text/html", "-H", "Accept-Language: eng"]
+    return []
+
+
 def fetch(url: str) -> tuple[str, bytes]:
     r = subprocess.run(["curl", "-sL", "--compressed", "--max-time", "40", "-A", "Mozilla/5.0",
-                        "-w", "\n%{http_code}", url], capture_output=True)
+                        *accept_headers(url), "-w", "\n%{http_code}", url], capture_output=True)
     body, _, code = r.stdout.rpartition(b"\n")
     if body[:4] == b"%PDF":
         pdf = subprocess.run(["pdftotext", "-", "-"], input=body, capture_output=True).stdout

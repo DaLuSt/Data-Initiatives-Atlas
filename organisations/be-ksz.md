@@ -15,7 +15,9 @@ description: >
   sector. It upholds the "only once" principle: data already held by an
   authentic source is not collected again from citizens and businesses. The
   data is not centralised — it stays in the decentralised databases of the
-  authentic sources, and the KSZ itself has no access to it.
+  authentic sources, and the KSZ itself has no access to it. By an act of
+  28 June 2026 it is also a competent body and single information point
+  under the EU Data Governance Act.
 
 level: national
 country: BE
@@ -84,6 +86,9 @@ sources:
 # Kruispuntbank van de Sociale Zekerheid (KSZ / BCSS)
 
 > **Re-checked 2026-12-25** (roadmap #1096, `tools/reverify_quotes.py`): all 6 cited sources opened again; every passage this entity quotes in single quotes was found there. Earlier paraphrases that stood in quote marks were replaced by the page's own words.
+
+> **New roles, read 2026-12-25:** Article 2bis, 8° of [[BE-KSZ-WET]], inserted by the act of 28 June 2026, names the KSZ as competent
+> body for technical assistance and as single information point under the [[EU-DGA]].
 
 > **Verified 2026-08-26.** Four of five sources were read directly. The
 > KSZ's own page quotes its founding Article 1; its own GDPR register entry

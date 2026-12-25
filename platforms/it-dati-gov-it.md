@@ -8,7 +8,9 @@ alternative_names:
 description: >
   Italy's national open data portal, the single catalogue of open data
   published by Italian public administrations. Launched as a government
-  project in 2011 and managed by AgID since 2015.
+  project in 2011 and managed by AgID since 2015. It also hosts the
+  national single information point for protected data under the EU Data
+  Governance Act.
 
 level: national
 country: IT
@@ -21,7 +23,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-08-25"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -51,14 +53,17 @@ sources:
   - title: "dati.gov.it - Portale dei dati aperti della Pubblica Amministrazione"
     url: "https://www.dati.gov.it/"
     publisher: "Agenzia per l'Italia Digitale (AgID)"
-    accessed: "2026-08-25"
+    accessed: "2026-12-25"
   - title: "Chi siamo - dati.gov.it"
     url: "https://www.dati.gov.it/chi-siamo"
     publisher: "Agenzia per l'Italia Digitale (AgID)"
-    accessed: "2026-08-25"
+    accessed: "2026-12-25"
 ---
 
 # dati.gov.it
+
+> **Re-read 2026-12-25** (roadmap #1096), page dated 14 July 2026. New since the last reading: the portal also hosts the "Sportello
+> Unico Nazionale dei Dati Protetti", which documents the data that cannot be published as open data, following the [[EU-DGA]].
 
 > **Verified 2026-08-25, and the custodian gap closed.** Both cited
 > pages were read directly. dati.gov.it's own "Chi siamo" page states

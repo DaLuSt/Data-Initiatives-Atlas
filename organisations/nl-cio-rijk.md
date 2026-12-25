@@ -31,7 +31,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-04"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -45,7 +45,7 @@ relationships:
   - type: part-of
     target: NL-BZK
     source: fact
-    evidence: "Confirmed by reading rijksoverheid.nl's own news article directly (2026-09-04): the Besluit CIO-stelsel Rijksdienst 2025, in force from 1 January 2026, was agreed by the ministerraad on the proposal of State Secretary Van Marum of Binnenlandse Zaken en Koninkrijksrelaties (BZK), the ministry responsible for the CIO-stelsel."
+    evidence: "Confirmed by reading rijksoverheid.nl's own news article directly (2026-09-04): the Besluit CIO-stelsel Rijksdienst 2025, in force from 1 January 2026, was agreed by the council of ministers ('De ministerraad heeft daarmee ingestemd op voorstel van staatssecretaris Van Marum van Binnenlandse Zaken en Koninkrijksrelaties'). The page does not say in words that CIO Rijk is part of the ministry."
     confidence: medium
     valid_from: null
     valid_until: null
@@ -61,10 +61,12 @@ sources:
   - title: "Per 1 januari 2026 hernieuwd CIO-Stelsel voor een krachtige digitale overheid"
     url: "https://www.rijksoverheid.nl/actueel/nieuws/2025/12/05/per-1-januari-2026-hernieuwd-cio-stelsel-voor-een-krachtige-digitale-overheid"
     publisher: "Rijksoverheid.nl"
-    accessed: "2026-09-04"
+    accessed: "2026-12-25"
 ---
 
 # CIO Rijk
+
+> **Re-checked 2026-12-25** (roadmap #1096): the cited page was opened again and says everything the description takes from it.
 
 > **Added 2026-09-04, `verification: primary-source` from creation.**
 > `discovery/research-queue.md` had flagged CIO Rijk, named as an OBDO

@@ -1,0 +1,5 @@
+date: "2026-12-25"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  Re-verification (#1096), group B of row 299: four entities read by hand and re-dated. New facts: the Belgian KSZ has two roles under the Data Governance Act since the act of 28 June 2026, and dati.gov.it hosts Italy's single information point for protected data. tools/reverify_quotes.py now asks the EU Publications Office for the text of an act instead of its catalogue record.
+branch: "claude/reverify-group-b"
