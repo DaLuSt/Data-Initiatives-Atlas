@@ -53,7 +53,7 @@ relationships:
   - type: governed-by
     target: ES-LEY-11-2002
     source: fact
-    evidence: "Confirmed by reading Real Decreto 421/2004's own text directly (2026-08-26): CCN personnel are subject to the statutes and personnel provisions established by Ley 11/2002. Real Decreto 311/2022, also read directly for [[ES-ENS]]'s file, confirms CCN's operational role: Article 33 has it 'articula la respuesta a los incidentes de seguridad' through CCN-CERT and exercises 'coordinación nacional de la respuesta técnica de los equipos de respuesta a incidentes de seguridad informática (CSIRT)', with Additional Provision One requiring CCN and the National Institute of Public Administration to jointly develop awareness and training programmes."
+    evidence: "Confirmed by reading Real Decreto 421/2004's own text directly (2026-08-26): CCN personnel are subject to the statutes and personnel provisions established by Ley 11/2002. Real Decreto 311/2022, also read directly for [[ES-ENS]]'s file, confirms CCN's operational role: Article 33 has it 'articulará la respuesta a los incidentes de seguridad' through CCN-CERT and exercises 'coordinación nacional de la respuesta técnica de los equipos de respuesta a incidentes de seguridad informática (CSIRT)', with Additional Provision One requiring CCN and the National Institute of Public Administration to jointly develop awareness and training programmes."
     confidence: medium
     valid_from: 2004-03-12
     valid_until: null

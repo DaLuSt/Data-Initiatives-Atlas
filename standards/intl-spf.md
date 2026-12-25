@@ -24,7 +24,7 @@ verification: primary-source
 
 start_date: 2014-04-01
 end_date: null
-last_verified: "2026-09-25"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -40,7 +40,7 @@ relationships:
   - type: maintained-by
     target: INTL-IETF
     source: fact
-    evidence: "Confirmed by reading datatracker.ietf.org's own RFC 7208 text directly (2026-09-25): 'Sender Policy Framework (SPF) for Authorizing Use of Domains in Email, Version 1', published April 2014, states 'ADministrative Management Domains (ADMDs) can explicitly authorize the hosts that are allowed to use their domain names, and a receiving host can check such authorization' by publishing and querying SPF records in DNS, checked against the MAIL FROM/HELO identities. forumstandaardisatie.nl's own 'verplicht' (mandatory) standards list, read directly, names 'SPF — Bescherming tegen e-mailphishing' (Version 1) and publisher IETF, mandatory under [[NL-PAS-TOE-OF-LEG-UIT]]. Closes part of `discovery/unresolved.md` row #165."
+    evidence: "Confirmed by reading datatracker.ietf.org's own RFC 7208 text directly (2026-09-25): 'Sender Policy Framework (SPF) for Authorizing Use of Domains in Email, Version 1', published April 2014, states 'ADministrative Management Domains (ADMDs) can explicitly authorize the hosts that are allowed to use their domain names, and a receiving host can check such authorization' by publishing and querying SPF records in DNS, checked against the MAIL FROM/HELO identities. forumstandaardisatie.nl's own 'verplicht' (mandatory) standards list, read directly, names SPF for 'Bescherming tegen e-mailphishing' (Version 1) and publisher IETF, mandatory under [[NL-PAS-TOE-OF-LEG-UIT]]. Closes part of `discovery/unresolved.md` row #165."
     confidence: high
     valid_from: 2014-04-01
     valid_until: null
@@ -49,14 +49,16 @@ sources:
   - title: "RFC 7208 — Sender Policy Framework (SPF) for Authorizing Use of Domains in Email, Version 1"
     url: "https://datatracker.ietf.org/doc/html/rfc7208"
     publisher: "IETF Datatracker"
-    accessed: "2026-09-25"
+    accessed: "2026-12-25"
   - title: "SPF — Bescherming tegen e-mailphishing"
     url: "https://www.forumstandaardisatie.nl/open-standaarden/verplicht"
     publisher: "Forum Standaardisatie"
-    accessed: "2026-09-25"
+    accessed: "2026-12-25"
 ---
 
 # SPF (Sender Policy Framework)
+
+> **Re-checked 2026-12-25** (roadmap #1096, `tools/reverify_quotes.py`): all 2 cited sources opened again; every passage this entity quotes in single quotes was found there. Earlier paraphrases that stood in quote marks were replaced by the page's own words.
 
 > **Created 2026-09-25**, further closing `discovery/unresolved.md` row
 > #165 alongside [[INTL-DNSSEC]], [[INTL-HTTPS-HSTS]], [[INTL-DKIM]] and

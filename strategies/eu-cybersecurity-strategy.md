@@ -22,7 +22,7 @@ verification: primary-source
 
 start_date: 2020-12-16
 end_date: null
-last_verified: "2026-08-21"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -37,14 +37,14 @@ relationships:
   - type: influences
     target: EU-CER
     source: fact
-    evidence: "The December 2020 cybersecurity package comprised the Strategy, the NIS2 proposal and the proposal for the directive on the resilience of critical entities (digital-strategy.ec.europa.eu; encavibs.uni.lu). NOT READ — search-only."
+    evidence: "Read 2026-12-25 in the Joint Communication itself (JOIN(2020) 18 final): 'the reformed Directive is proposed together with a review of the legislation on the resilience of critical infrastructure', with a note to the 'proposal for a directive on resilience of critical entities'."
     confidence: medium
     valid_from: 2020-12-16
     valid_until: null
   - type: influences
     target: EU-NIS2
     source: fact
-    evidence: "The December 2020 cybersecurity package consisted of three documents: the Cybersecurity Strategy for the Digital Decade, a proposal for the directive on measures for a high common level of cybersecurity across the Union (NIS2), and a proposal for the directive on the resilience of critical entities (digital-strategy.ec.europa.eu; encavibs.uni.lu). NOT READ — search-only."
+    evidence: "Read 2026-12-25 in the Joint Communication itself (JOIN(2020) 18 final): 'The Commission proposes to reform these rules under a revised NIS Directive', and 'Adoption of revised NIS Directive' is the first of the strategic initiatives it lists."
     confidence: medium
     valid_from: 2020-12-16
     valid_until: null
@@ -53,12 +53,18 @@ sources:
   - title: "The EU's Cybersecurity Strategy for the Digital Decade"
     url: "https://digital-strategy.ec.europa.eu/en/library/eus-cybersecurity-strategy-digital-decade"
     publisher: "European Commission — Shaping Europe's digital future"
-  - title: "EU Cybersecurity Strategy"
-    url: "https://digital-strategy.ec.europa.eu/en/policies/cybersecurity-strategy"
-    publisher: "European Commission — Shaping Europe's digital future"
+    accessed: "2026-12-25"
+  - title: "Joint Communication: The EU's Cybersecurity Strategy for the Digital Decade, JOIN(2020) 18 final"
+    url: "https://publications.europa.eu/resource/celex/52020JC0018"
+    publisher: "Publications Office of the European Union"
+    accessed: "2026-12-25"
 ---
 
 # The EU's Cybersecurity Strategy for the Digital Decade
+
+> **Re-read 2026-12-25** (roadmap #1096): the Joint Communication itself, JOIN(2020) 18 final of 16 December 2020, now cited from the
+> EU Publications Office. Both `influences` links rested on search results that nobody had opened; they now quote the text. The
+> Commission's policy page did not answer (429) and is no longer cited.
 
 > **Verified 2026-08-21.** Every source this entity cites is on a domain the
 > repository owner confirmed read and correct — `europa.eu`. `verification:

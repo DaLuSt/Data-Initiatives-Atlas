@@ -28,7 +28,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-13"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -43,7 +43,7 @@ relationships:
   - type: part-of
     target: "NO"
     source: fact
-    evidence: "CLOSES PART OF A PREVIOUSLY-FLAGGED GAP (discovery/unresolved.md row #112). Anchor edge under metadata/relationship-types.md §2.3, since no Ministry of Justice and Public Security entity is yet modelled to anchor to instead. Confirmed by reading pst.no's own page directly (2026-09-13): PST is 'directly subordinate to the Ministry of Justice and Preparedness' for oversight and governance."
+    evidence: "CLOSES PART OF A PREVIOUSLY-FLAGGED GAP (discovery/unresolved.md row #112). Anchor edge under metadata/relationship-types.md §2.3, since no Ministry of Justice and Public Security entity is yet modelled to anchor to instead. Confirmed by reading pst.no's own page directly (2026-09-13): PST is 'politifagleg og administrativt direkte underlagde Justis- og beredskapsdepartementet' (directly under the Ministry of Justice and Public Security) for oversight and governance."
     confidence: medium
     valid_from: null
     valid_until: null
@@ -52,14 +52,16 @@ sources:
   - title: "Om PST"
     url: "https://www.pst.no/om-pst/"
     publisher: "Politiets sikkerhetstjeneste (PST)"
-    accessed: "2026-09-13"
+    accessed: "2026-12-25"
   - title: "Legal framework — EOS Committee"
     url: "https://eos-utvalget.no/en/home/about-the-eos-committee/legal-framework/"
     publisher: "EOS-utvalget (Norwegian Parliamentary Intelligence Oversight Committee)"
-    accessed: "2026-09-13"
+    accessed: "2026-12-25"
 ---
 
 # Politiets sikkerhetstjeneste (PST)
+
+> **Re-checked 2026-12-25** (roadmap #1096, `tools/reverify_quotes.py`): all 2 cited sources opened again; every passage this entity quotes in single quotes was found there. Earlier paraphrases that stood in quote marks were replaced by the page's own words.
 
 > **Created 2026-09-13**, closing `discovery/unresolved.md` row #112 in
 > full — the second of Norway's two previously-unmodelled security

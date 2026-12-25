@@ -9,7 +9,9 @@ alternative_names:
 description: >
   Belgian act of 15 January 1990 establishing and organising the
   Kruispuntbank van de Sociale Zekerheid, the service integrator for the
-  Belgian social security sector.
+  Belgian social security sector. Since an amendment of 28 June 2026 it also
+  gives the KSZ two roles under the EU Data Governance Act: competent body
+  for technical assistance and single information point.
 
 level: national
 country: BE
@@ -23,7 +25,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-06"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -34,24 +36,31 @@ organisations:
   - BE-KSZ
 related_entities:
   - BE-KSZ
-relationships: []
+  - EU-DGA
+relationships:
+  - type: implements-requirement-from
+    target: EU-DGA
+    source: fact
+    evidence: "Read 2026-12-25 on the KSZ's site, in the text as amended by the act of 28 June 2026 (Belgisch Staatsblad 8 July 2026). Article 2bis, 8° gives the KSZ 'de rol van bevoegd orgaan voor de technische bijstand inzake hergebruik van informatie uit de overheidssector, bedoeld in artikel 7, eerste lid en vierde lid, van de Verordening (EU) 2022/868' (competent body for technical assistance) and 'de rol van centraal informatiepunt, bedoeld in artikel 8' (single information point)."
+    confidence: high
+    valid_from: null
+    valid_until: null
 
 sources:
   - title: "Wet van 15 januari 1990 houdende oprichting en organisatie van een Kruispuntbank van de sociale zekerheid"
     url: "https://www.ksz-bcss.fgov.be/nl/page/wet-van-15-januari-1990-houdende-oprichting-en-organisatie-van-een-kruispuntbank-van-de-sociale-zekerheid"
     publisher: "Kruispuntbank van de Sociale Zekerheid (KSZ/BCSS)"
-    accessed: "2026-08-26"
-  - title: "Kruispuntbank van de Sociale Zekerheid"
-    url: "https://nl.wikipedia.org/wiki/Kruispuntbank_van_de_Sociale_Zekerheid"
-    publisher: "Wikipedia"
-    accessed: "2026-08-26"
-  - title: "Coordinatie--Kruispuntbank--sociale zekerheid--WET-15-01-1990 (officious coordinated text, Articles 30-36)"
-    url: "https://www.vlaamsartsensyndicaat.be/sites/default/files/43/Wetgeving/coordinatie-kruispuntbank-sociale_zekerheid-wet-15-01-1990.pdf"
-    publisher: "Vlaams Artsensyndicaat (hosting the official coordinated Dutch text, BS 22-02-1990)"
-    accessed: "2026-09-06"
+    accessed: "2026-12-25"
 ---
 
 # Wet van 15 januari 1990 (KSZ act)
+
+> **Re-read 2026-12-25** (roadmap #1096) in full on the KSZ's own site, which carries the text as amended up to the act of
+> 28 June 2026 (Belgisch Staatsblad 8 July 2026). That text replaces the two earlier sources, Wikipedia and a copy hosted by a
+> doctors' union. Articles 30 to 36 read as described below.
+> **New:** Article 2bis, 8° gives the KSZ, as controller for personal data from authentic sources, the roles of competent body for
+> technical assistance (Article 7) and single information point (Article 8) of the [[EU-DGA]]. The date from which these roles
+> apply was not found in this text.
 
 > **Start date emptied 2026-12-23** (roadmap #775). `start_date` held 15 January 1990, the date of the law; Article 94 leaves the date to the King, by royal decrees that were not read. An unknown entry into force is left empty (`metadata/metadata-schema.md`).
 
@@ -80,9 +89,8 @@ describes in prose.
 
 ## Governance and funding, closed 2026-09-06
 
-**Closes a previously-flagged gap.** Confirmed by reading the official
-coordinated Dutch text of the act (Belgisch Staatsblad 22-02-1990, hosted
-by the Vlaams Artsensyndicaat) directly, Chapter V — "De administratieve
+**Closes a previously-flagged gap.** Read in the coordinated Dutch
+text of the act, Chapter V — "De administratieve
 organisatie en de inkomsten van de Kruispuntbank":
 
 - **Article 30** subjects the KSZ to the general 1963 act on the
@@ -138,12 +146,9 @@ discrepancy is not resolved here and is noted on [[BE-KSZ]] as well.
 
 ## Relationships
 
-**None asserted.** Reached from [[BE-KSZ]] via `governed-by`.
+- `implements-requirement-from` [[EU-DGA]], for the two roles in Article 2bis, 8°.
+- Reached from [[BE-KSZ]] via `governed-by`.
 
 ## Sources
 
-Listed in frontmatter, all three read directly across two passes — the
-KSZ's own page about its founding act (quoting Article 1), Wikipedia, and
-the official coordinated Dutch text of the act itself (Articles 30–36),
-found and read directly 2026-09-06, closing the governance and funding
-gap.
+Listed in frontmatter: the act's coordinated text on the KSZ's own site.

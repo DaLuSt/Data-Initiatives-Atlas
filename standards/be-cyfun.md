@@ -28,7 +28,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-26"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -43,7 +43,7 @@ relationships:
   - type: maintained-by
     target: BE-CCB
     source: fact
-    evidence: "Closes a gap [[IE-NCS-BILL]]'s and [[IE-NCSC]]'s own files had flagged ('CyFun originates with BE-CCB in Belgium... not independently researched'). CCB's own domain (ccb.belgium.be) and its affiliated atwork.safeonweb.be both return HTTP 403 to this environment's fetch tooling, matching the documented belgium.be-family block. Sourced instead from Ireland's own National Cyber Security Centre page (ncsc.gov.ie/CyFun/, read directly, 2026-09-26): 'Ireland has joined the Cyber Fundamentals Framework (CyFun), originally developed in Belgium, as a scheme co-owner' -- and from a third-party technical explainer (codific.com, read directly), which states CyFun 'is a cybersecurity framework developed by the Centre for Cybersecurity Belgium (CCB) under the Prime Minister of Belgium's authority,' detailing four assurance levels (Small: 10 rules of thumb; Basic: 34 controls, stops 82% of attacks; Important: 117 controls, 94%; Essential: 140 controls, 100% historically) and five CMMI-derived maturity levels (Initial, Repeatable, Defined, Managed, Optimizing). `confidence: medium` rather than `high`: no source read is CCB's own page, so the framework's precise governance structure (e.g. the NCCA's exact role as 'Primary Scheme Owner', found only in unread search-index snippets) is not independently confirmed."
+    evidence: "Closes a gap [[IE-NCS-BILL]]'s and [[IE-NCSC]]'s own files had flagged (CyFun's Belgian origin was not independently researched). CCB's own domain (ccb.belgium.be) and its affiliated atwork.safeonweb.be both return HTTP 403 to this environment's fetch tooling, matching the documented belgium.be-family block. Sourced instead from Ireland's own National Cyber Security Centre page (ncsc.gov.ie/CyFun/, read directly, 2026-09-26): 'Ireland has joined the Cyber Fundamentals Framework (CyFun), originally developed in Belgium, as a scheme co-owner' -- and from a third-party technical explainer (codific.com, read directly), which states CyFun 'is a cybersecurity framework developed by the Centre for Cybersecurity Belgium (CCB) under the Prime Minister of Belgium's authority,' detailing four assurance levels (Small: 10 rules of thumb; Basic: 34 controls, stops 82% of attacks; Important: 117 controls, 94%; Essential: 140 controls, 100% historically) and five CMMI-derived maturity levels (Initial, Repeatable, Defined, Managed, Optimizing). `confidence: medium` rather than `high`: no source read is CCB's own page, so the framework's precise governance structure (e.g. the NCCA's exact role as primary scheme owner, found only in unread search-index snippets) is not independently confirmed."
     confidence: medium
     valid_from: null
     valid_until: null
@@ -52,14 +52,16 @@ sources:
   - title: "CyFun"
     url: "https://www.ncsc.gov.ie/CyFun/"
     publisher: "National Cyber Security Centre (Ireland)"
-    accessed: "2026-09-26"
+    accessed: "2026-12-25"
   - title: "What Is CyFun and How to Implement It?"
     url: "https://codific.com/what-is-cyfun-and-how-to-implement-it/"
     publisher: "Codific"
-    accessed: "2026-09-26"
+    accessed: "2026-12-25"
 ---
 
 # CyberFundamentals Framework (CyFun)
+
+> **Re-checked 2026-12-25** (roadmap #1096, `tools/reverify_quotes.py`): all 2 cited sources opened again; every passage this entity quotes in single quotes was found there. Earlier paraphrases that stood in quote marks were replaced by the page's own words.
 
 > **Created 2026-09-26**, closing a gap [[IE-NCS-BILL]]'s and [[IE-NCSC]]'s
 > own files had flagged (graph completion, not a numbered

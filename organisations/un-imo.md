@@ -23,7 +23,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-05"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -38,7 +38,7 @@ relationships:
   - type: part-of
     target: UN
     source: fact
-    evidence: "Confirmed by reading imo.org's own 'About' page directly (2026-09-05): 'The IMO is the United Nations specialized agency with responsibility for the safety and security of shipping and the prevention of marine and atmospheric pollution by ships,' described as 'the global standard-setting authority for the safety, security and environmental performance of international shipping.'"
+    evidence: "Confirmed by reading imo.org's own 'About' page directly (2026-09-05): IMO 'is the United Nations specialized agency with responsibility for the safety and security of shipping and the prevention of marine and atmospheric pollution by ships', described as 'the global standard-setting authority for the safety, security and environmental performance of international shipping.'"
     confidence: high
     valid_from: null
     valid_until: null
@@ -47,10 +47,12 @@ sources:
   - title: "About IMO"
     url: "https://www.imo.org/en/About/Pages/Default.aspx"
     publisher: "International Maritime Organization"
-    accessed: "2026-09-05"
+    accessed: "2026-12-25"
 ---
 
 # International Maritime Organization (IMO)
+
+> **Re-checked 2026-12-25** (roadmap #1096, `tools/reverify_quotes.py`): the cited source opened again; every passage this entity quotes in single quotes was found there. Earlier paraphrases that stood in quote marks were replaced by the page's own words.
 
 > **Added 2026-09-05, `verification: primary-source` from creation.**
 > `discovery/candidates.md` had explicitly declined to create IMO "to

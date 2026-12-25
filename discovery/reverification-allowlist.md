@@ -3,7 +3,7 @@
 > **Generated file — do not hand-edit.** Regenerate with
 > `python tools/source_hosts.py --markdown -o discovery/reverification-allowlist.md`
 
-Generated: 2026-12-24
+Generated: 2026-12-25
 
 ## Why this exists
 
@@ -11,7 +11,7 @@ Generated: 2026-12-24
 
 Closing that debt — the re-verification pass — needs outbound HTTPS to the hosts those URLs point at. In an environment with a restricted egress policy, this is the allowlist to request. A denial shows up as `403 to CONNECT` from the proxy, which is an environment-level network policy and cannot be changed from inside a session. See `discovery/unresolved.md` for the standing record of the sourcing debt.
 
-The Atlas currently cites **5516 source URLs** across **1296 hosts**, collapsing to **890 registrable domains**.
+The Atlas currently cites **5528 source URLs** across **1296 hosts**, collapsing to **890 registrable domains**.
 
 ## Highest value first
 
@@ -21,11 +21,11 @@ A domain here is an **allowlist pattern**, not a URL. Most of them also happen t
 
 | Domain | URLs | Entities | Example host | Opened | Content confirmed |
 |---|---|---|---|---|---|
-| `europa.eu` | 622 | 312 | `certification.enisa.europa.eu` | ✅ opens | ✅ 2026-08-21 |
+| `europa.eu` | 623 | 312 | `certification.enisa.europa.eu` | ✅ opens | ✅ 2026-08-21 |
 | `un.org` | 339 | 242 | `digitallibrary.un.org` | ✅ opens |  |
-| `wikipedia.org` | 233 | 205 | `ca.wikipedia.org` | ✅ opens |  |
+| `wikipedia.org` | 232 | 204 | `ca.wikipedia.org` | ✅ opens |  |
 | `coe.int` | 127 | 43 | `edoc.coe.int` | ✅ opens | ✅ 2026-08-21 |
-| `legislation.gov.uk` | 101 | 53 | `www.legislation.gov.uk` | ✅ opens |  |
+| `legislation.gov.uk` | 107 | 53 | `www.legislation.gov.uk` | ✅ opens |  |
 | `gov.pl` | 97 | 33 | `api.dane.gov.pl` | ✅ opens |  |
 | `gouv.fr` | 71 | 27 | `aide.monespacenis2.cyber.gouv.fr` | ✅ opens |  |
 | `overheid.nl` | 67 | 49 | `data.overheid.nl` | ✅ opens |  |
@@ -829,6 +829,7 @@ reedsmith.com
 regjeringen.no
 rehm-verlag.de
 retsinformation.dk
+rfc-editor.org
 rhein-zeitung.de
 ria.ee
 riigiteataja.ee
@@ -941,7 +942,6 @@ vde.com
 vdek.com
 viafirma.com
 vinciworks.com
-vlaamsartsensyndicaat.be
 vlaanderen.be
 vlex.be
 vng.nl

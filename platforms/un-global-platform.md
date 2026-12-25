@@ -24,7 +24,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-05"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -38,7 +38,7 @@ relationships:
   - type: maintained-by
     target: UN-UNSD
     source: fact
-    evidence: "Confirmed by reading unstats.un.org's own Big Data page directly (2026-09-05): 'The United Nations Statistics Division, operating under the Department of Economic and Social Affairs, manages these operations,' referring to the Global Platform's regional-hub infrastructure. The same page describes the UN Committee of Experts on Big Data and Data Science for Official Statistics (UN-CEBD) as providing governance and strategic direction, with the Global Platform as the operational infrastructure implementing it — UN-CEBD is not a separate Atlas entity, so this is recorded in prose rather than as a relationship."
+    evidence: "Confirmed by reading unstats.un.org's own Big Data page directly (2026-09-05): the page is the Statistics Division's own (its header reads 'Department of Economic and Social Affairs | Statistics Division') and says of the regional hubs: 'The UN Global Platform has physical satellite campuses all over the world.' The same page describes the UN Committee of Experts on Big Data and Data Science for Official Statistics (UN-CEBD) as providing governance and strategic direction, with the Global Platform as the operational infrastructure implementing it — UN-CEBD is not a separate Atlas entity, so this is recorded in prose rather than as a relationship."
     confidence: medium
     valid_from: null
     valid_until: null
@@ -47,10 +47,12 @@ sources:
   - title: "UN Global Platform"
     url: "https://unstats.un.org/bigdata/"
     publisher: "United Nations Statistics Division"
-    accessed: "2026-09-05"
+    accessed: "2026-12-25"
 ---
 
 # UN Global Platform
+
+> **Re-checked 2026-12-25** (roadmap #1096, `tools/reverify_quotes.py`): the cited source opened again; every passage this entity quotes in single quotes was found there. Earlier paraphrases that stood in quote marks were replaced by the page's own words.
 
 > **Added 2026-09-05, `verification: primary-source` from creation.**
 > `discovery/candidates.md` had flagged this as "a second, independent

@@ -25,7 +25,7 @@ verification: primary-source
 
 start_date: 2024-04-01
 end_date: 2026-06-30
-last_verified: "2026-09-26"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -41,21 +41,21 @@ relationships:
   - type: part-of
     target: DE-MANUFACTURING-X
     source: fact
-    evidence: "Confirmed by reading Fraunhofer ISST's own Aerospace-X page directly (2026-09-20), which states Aerospace-X operates 'as part of the Manufacturing-X initiative, which focuses on the digitalization of supply chains,' transferring lessons from Gaia-X, Catena-X and the Industrie 4.0 Platform to the aviation sector. Fraunhofer IPT's own page, also read directly, independently confirms the project is 'supported by the Federal Ministry of Economics and Energy through the Manufacturing-X program,' funding code 13MX004A."
+    evidence: "Confirmed by reading Fraunhofer ISST's own Aerospace-X page directly (2026-09-20), which states Aerospace-X operates 'as part of the Manufacturing-X initiative, which focuses on the digitalization of supply chains,' transferring lessons from Gaia-X, Catena-X and the Industrie 4.0 Platform to the aviation sector. Fraunhofer IPT's own page, also read directly, independently confirms the project is 'funded by the Federal Ministry of Economics and Energy (BMWE) as part of the Manufacturing-X funding program', funding code 13MX004A."
     confidence: high
     valid_from: "2024-04-01"
     valid_until: null
   - type: based-on
     target: DE-CATENA-X
     source: fact
-    evidence: "Confirmed by reading Fraunhofer ISST's own page directly (2026-09-20): the project 'transfers lessons from related efforts like Gaia-X, Catena-X and Industry 4.0 Platform to the aviation sector.' Recorded as `based-on` [[DE-CATENA-X]] on the same basis [[DE-FACTORY-X]] already carries, since Catena-X is the family's own originating data space in the Atlas."
+    evidence: "Confirmed by reading Fraunhofer ISST's own page directly (2026-09-20): Fraunhofer ISST 'is transferring the results and experience from related projects such as Gaia-X, Catena-X, Plattform Industrie 4.0 and IDTA to the aviation industry'. Recorded as `based-on` [[DE-CATENA-X]] on the same basis [[DE-FACTORY-X]] already carries, since Catena-X is the family's own originating data space in the Atlas."
     confidence: medium
     valid_from: "2024-04-01"
     valid_until: null
   - type: related-to
     target: DE-PLATTFORM-INDUSTRIE-4-0
     source: fact
-    evidence: "CLOSES the Plattform Industrie 4.0 gap this entity's own 'Not modelled' section flagged (the platform did not yet exist as an Atlas entity when this file was created 2026-09-20; [[DE-PLATTFORM-INDUSTRIE-4-0]] was created the same day, order unclear from timestamps alone). No new source read: the `part-of` edge's own evidence above already quotes Fraunhofer ISST's page stating Aerospace-X 'transfers lessons from related efforts like Gaia-X, Catena-X and Industry 4.0 Platform to the aviation sector' -- the same evidence already on file, now given its own edge to the Industrie 4.0 Platform entity specifically, rather than folded into the DE-MANUFACTURING-X edge's evidence alone. `related-to` matches the type [[DE-PLATTFORM-INDUSTRIE-4-0]]'s own file uses for its edge to [[DE-MANUFACTURING-X]]: a concept/lessons basis, not a stated organisational relationship."
+    evidence: "CLOSES the Plattform Industrie 4.0 gap this entity's own 'Not modelled' section flagged (the platform did not yet exist as an Atlas entity when this file was created 2026-09-20; [[DE-PLATTFORM-INDUSTRIE-4-0]] was created the same day, order unclear from timestamps alone). No new source read: the `part-of` edge's own evidence above already quotes Fraunhofer ISST's page saying the institute 'is transferring the results and experience from related projects such as Gaia-X, Catena-X, Plattform Industrie 4.0 and IDTA to the aviation industry' -- the same evidence already on file, now given its own edge to the Industrie 4.0 Platform entity specifically, rather than folded into the DE-MANUFACTURING-X edge's evidence alone. `related-to` matches the type [[DE-PLATTFORM-INDUSTRIE-4-0]]'s own file uses for its edge to [[DE-MANUFACTURING-X]]: a concept/lessons basis, not a stated organisational relationship."
     confidence: medium
     valid_from: null
     valid_until: null
@@ -64,14 +64,16 @@ sources:
   - title: "Aerospace-X: Ecosystem for an efficient and sustainable Aerospace Supply Chain"
     url: "https://www.isst.fraunhofer.de/en/departments/industrial-manufacturing/projects/aerospace-x.html"
     publisher: "Fraunhofer ISST"
-    accessed: "2026-09-20"
+    accessed: "2026-12-25"
   - title: "Aerospace-X"
     url: "https://www.ipt.fraunhofer.de/en/projects/aerospace-x.html"
     publisher: "Fraunhofer IPT"
-    accessed: "2026-09-20"
+    accessed: "2026-12-25"
 ---
 
 # Aerospace-X
+
+> **Re-checked 2026-12-25** (roadmap #1096, `tools/reverify_quotes.py`): all 2 cited sources opened again; every passage this entity quotes in single quotes was found there. Earlier paraphrases that stood in quote marks were replaced by the page's own words.
 
 > **Created 2026-09-20**, further narrowing `discovery/unresolved.md` row
 > #131 ("Factory-X, Aerospace-X, energy data-X, Plattform Industrie 4.0

@@ -26,7 +26,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-06"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -45,7 +45,7 @@ relationships:
   - type: applies-in
     target: NL
     source: fact
-    evidence: "CLOSES A PREVIOUSLY-FLAGGED HIGH-VALUE GAP (discovery/unresolved.md: 'will Health-RI be the Dutch health data access body?'). Confirmed by reading the Minister of Health, Welfare and Sport's own letter to the Tweede Kamer directly (Kamerstuk 27 529, nr. 356, 20 January 2026, dossier PDF read directly): 'Het Ministerie van Volksgezondheid, Welzijn en Sport (VWS) heeft hiervoor het programma HDAB-NL opgezet... Het programma HDAB-NL is in november 2023 van start gegaan voor een periode van vier jaar. Het Ministerie van VWS werkt in het programma samen met RIVM, CBS, ICTU en Health-RI' (the Ministry of VWS set up the HDAB-NL programme for this purpose... the programme started in November 2023 for a four-year period. The Ministry of VWS works in the programme together with RIVM, CBS, ICTU and Health-RI). The same letter states the four technical business functions (dataset catalogue, DAAMS, secure processing environment, NCPSD) and that 'na het aflopen van het programma HDAB-NL, de ontwikkelde technisch bedrijfsfuncties worden overgedragen aan de toekomstige organisatie HDAB' (after the HDAB-NL programme ends, the developed technical business functions will be transferred to the future HDAB organisation). Anchor edge under metadata/relationship-types.md §2.3."
+    evidence: "CLOSES A PREVIOUSLY-FLAGGED HIGH-VALUE GAP (discovery/unresolved.md: whether Health-RI will be the Dutch health data access body). Confirmed by reading the Minister of Health, Welfare and Sport's own letter to the Tweede Kamer directly (Kamerstuk 27 529, nr. 356, 20 January 2026, dossier PDF read directly): 'Het Ministerie van Volksgezondheid, Welzijn en Sport (VWS) heeft hiervoor het programma HDAB-NL opgezet... Het programma HDAB-NL is in november 2023 van start gegaan voor een periode van vier jaar. Het Ministerie van VWS werkt in het programma samen met RIVM, CBS, ICTU en Health-RI' (the Ministry of VWS set up the HDAB-NL programme for this purpose... the programme started in November 2023 for a four-year period. The Ministry of VWS works in the programme together with RIVM, CBS, ICTU and Health-RI). The same letter states the four technical business functions (dataset catalogue, DAAMS, secure processing environment, NCPSD) and that 'na het aflopen van het programma HDAB-NL, de ontwikkelde technisch bedrijfsfuncties worden overgedragen aan de toekomstige organisatie HDAB' (after the HDAB-NL programme ends, the developed technical business functions will be transferred to the future HDAB organisation). Anchor edge under metadata/relationship-types.md §2.3."
     confidence: high
     valid_from: 2023-11-01
     valid_until: null
@@ -61,10 +61,12 @@ sources:
   - title: "Kamerbrief over de implementatie van de EHDS (Kamerstuk 27 529, nr. 356)"
     url: "https://www.tweedekamer.nl/downloads/document?id=2026D02216"
     publisher: "Ministerie van Volksgezondheid, Welzijn en Sport (VWS) / Tweede Kamer der Staten-Generaal"
-    accessed: "2026-09-06"
+    accessed: "2026-12-25"
 ---
 
 # Programma Health Data Access Body Nederland (HDAB-NL)
+
+> **Re-checked 2026-12-25** (roadmap #1096, `tools/reverify_quotes.py`): the cited source opened again; every passage this entity quotes in single quotes was found there. Earlier paraphrases that stood in quote marks were replaced by the page's own words.
 
 > **Added 2026-09-06.** `discovery/unresolved.md` had flagged, since the
 > EHDS's own creation, "will Health-RI be the Dutch health data access

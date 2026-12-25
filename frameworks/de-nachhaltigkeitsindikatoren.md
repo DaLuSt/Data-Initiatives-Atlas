@@ -26,7 +26,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-19"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -47,7 +47,7 @@ relationships:
   - type: maintained-by
     target: DE-DESTATIS
     source: fact
-    evidence: "Confirmed by reading destatis.de's own page directly (2026-09-19): 'Das Statistische Bundesamt ist damit beauftragt, die Messung der nationalen Indikatoren, fachlich unabhängig, mit eigenen Daten aus der amtlichen Statistik zu stützen' — the Federal Statistical Office has been tasked, since 2006, with measuring the national indicators independently using its own official statistical data, and publishes an Indikatorenbericht for the strategy every two years ('im zweijährigen Rhythmus')."
+    evidence: "Confirmed by reading destatis.de's own page directly (2026-09-19): 'Bereits seit dem Jahr 2006 ist das Statistische Bundesamt damit beauftragt, die Messung der nationalen Indikatoren, fachlich unabhängig, mit eigenen Daten aus der amtlichen Statistik zu stützen' — the Federal Statistical Office has been tasked, since 2006, with measuring the national indicators independently using its own official statistical data, and publishes an Indikatorenbericht for the strategy every two years ('im zweijährigen Rhythmus')."
     confidence: high
     valid_from: null
     valid_until: null
@@ -56,10 +56,12 @@ sources:
   - title: "Das Indikatorenset — Entstehung und Weiterentwicklung"
     url: "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Nachhaltigkeitsindikatoren/Deutsche-Nachhaltigkeit/entstehung-entwicklung.html"
     publisher: "Statistisches Bundesamt (Destatis)"
-    accessed: "2026-09-19"
+    accessed: "2026-12-25"
 ---
 
 # Indikatorensatz der Deutschen Nachhaltigkeitsstrategie
+
+> **Re-checked 2026-12-25** (roadmap #1096, `tools/reverify_quotes.py`): the cited source opened again; every passage this entity quotes in single quotes was found there. Earlier paraphrases that stood in quote marks were replaced by the page's own words.
 
 > **Created 2026-09-19**, partially closing `discovery/unresolved.md` row
 > #175 ("no national SDG indicator set is modelled... for any of the five

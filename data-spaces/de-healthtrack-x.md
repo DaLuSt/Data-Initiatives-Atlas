@@ -26,7 +26,7 @@ verification: primary-source
 
 start_date: 2024-05-01
 end_date: 2026-06-30
-last_verified: "2026-09-20"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -47,7 +47,7 @@ relationships:
   - type: based-on
     target: EU-GAIA-X
     source: fact
-    evidence: "Confirmed by reading Fraunhofer ISST's own HealthTrack-X page directly (2026-09-20): the ecosystem 'builds on Gaia-X principles and components,' specifically Cross Federation Services Components (XFSC) and Eclipse Dataspace Components (EDC)."
+    evidence: "Confirmed by reading Fraunhofer ISST's own HealthTrack-X page directly (2026-09-20): 'The technical basis is provided by components from Gaia-X', specifically Cross Federation Services Components (XFSC) and Eclipse Dataspace Components (EDC)."
     confidence: high
     valid_from: "2024-05-01"
     valid_until: null
@@ -56,10 +56,12 @@ sources:
   - title: "HealthTrack-X"
     url: "https://www.isst.fraunhofer.de/en/departments/healthcare/projects/HealthTrack-X.html"
     publisher: "Fraunhofer ISST"
-    accessed: "2026-09-20"
+    accessed: "2026-12-25"
 ---
 
 # HealthTrack-X
+
+> **Re-checked 2026-12-25** (roadmap #1096, `tools/reverify_quotes.py`): the cited source opened again; every passage this entity quotes in single quotes was found there. Earlier paraphrases that stood in quote marks were replaced by the page's own words.
 
 > **Created 2026-09-20**, closing the last named sibling on
 > `discovery/unresolved.md` row #131. Sourced from Fraunhofer ISST's own

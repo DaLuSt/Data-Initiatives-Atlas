@@ -24,7 +24,7 @@ verification: primary-source
 
 start_date: 2011-09-01
 end_date: null
-last_verified: "2026-09-25"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -40,7 +40,7 @@ relationships:
   - type: maintained-by
     target: INTL-IETF
     source: fact
-    evidence: "Confirmed by reading datatracker.ietf.org's own RFC 6376 text directly (2026-09-25): 'DomainKeys Identified Mail (DKIM) Signatures', published September 2011, 'permits a person, role, or organization that owns the signing domain to claim some responsibility for a message by associating the domain with the message,' via cryptographic signature (rsa-sha1/rsa-sha256), with the public key distributed through DNS. forumstandaardisatie.nl's own 'verplicht' (mandatory) standards list, read directly, names 'DKIM — Bescherming tegen e-mailphishing' citing RFC 6376 and publisher IETF, mandatory under [[NL-PAS-TOE-OF-LEG-UIT]]. Closes part of `discovery/unresolved.md` row #165, alongside [[INTL-DNSSEC]] and [[INTL-HTTPS-HSTS]]."
+    evidence: "Confirmed by reading datatracker.ietf.org's own RFC 6376 text directly (2026-09-25): 'DomainKeys Identified Mail (DKIM) Signatures', published September 2011, 'permits a person, role, or organization that owns the signing domain to claim some responsibility for a message by associating the domain with the message,' via cryptographic signature (rsa-sha1/rsa-sha256), with the public key distributed through DNS. forumstandaardisatie.nl's own 'verplicht' (mandatory) standards list, read directly, names DKIM for 'Bescherming tegen e-mailphishing' citing RFC 6376 and publisher IETF, mandatory under [[NL-PAS-TOE-OF-LEG-UIT]]. Closes part of `discovery/unresolved.md` row #165, alongside [[INTL-DNSSEC]] and [[INTL-HTTPS-HSTS]]."
     confidence: high
     valid_from: 2011-09-01
     valid_until: null
@@ -49,14 +49,16 @@ sources:
   - title: "RFC 6376 — DomainKeys Identified Mail (DKIM) Signatures"
     url: "https://datatracker.ietf.org/doc/html/rfc6376"
     publisher: "IETF Datatracker"
-    accessed: "2026-09-25"
+    accessed: "2026-12-25"
   - title: "DKIM — Bescherming tegen e-mailphishing"
     url: "https://www.forumstandaardisatie.nl/open-standaarden/verplicht"
     publisher: "Forum Standaardisatie"
-    accessed: "2026-09-25"
+    accessed: "2026-12-25"
 ---
 
 # DKIM (DomainKeys Identified Mail)
+
+> **Re-checked 2026-12-25** (roadmap #1096, `tools/reverify_quotes.py`): all 2 cited sources opened again; every passage this entity quotes in single quotes was found there. Earlier paraphrases that stood in quote marks were replaced by the page's own words.
 
 > **Created 2026-09-25**, further closing `discovery/unresolved.md` row
 > #165 alongside [[INTL-DNSSEC]] and [[INTL-HTTPS-HSTS]]. Sourced from

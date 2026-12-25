@@ -40,7 +40,7 @@ relationships:
   - type: produces
     target: NL-DSGO
     source: fact
-    evidence: "Confirmed by reading digigo.nu's own page directly (2026-09-04): 'digiGO is the initiator of the Administrative Agreement and, together with parties from the construction sector, has drawn up the policy measures underlying the agreement.' NL-DSGO's own entity, verified 2026-08-28, already states in its own words (also from digigo.nu, read directly) that DSGO 'is een programma van de stichting digiGO' (is a programme of the digiGO foundation)."
+    evidence: "Confirmed by reading digigo.nu's own page directly (2026-09-04): 'digiGO is de aanjager van het Bestuursakkoord en heeft samen met partijen uit de OBT-sector de beleidsmaatregelen die onder het akkoord liggen opgesteld' (digiGO is the driving force of the Administrative Agreement and drew up its policy measures with parties from the design, construction and engineering sector). NL-DSGO's own entity, verified 2026-08-28, already states in its own words (also from digigo.nu, read directly) that DSGO 'is een programma van de stichting digiGO' (is a programme of the digiGO foundation)."
     confidence: high
     valid_from: null
     valid_until: null
@@ -50,6 +50,10 @@ sources:
     url: "https://www.digigo.nu/wat-is-het-bestuursakkoord-27/"
     publisher: "digiGO"
     accessed: "2026-09-04"
+  - title: "Wat is het DSGO? (Digitaal Stelsel Gebouwde Omgeving)"
+    url: "https://www.digigo.nu/afsprakenstelsel/"
+    publisher: "digiGO"
+    accessed: "2026-12-25"
 ---
 
 # digiGO
@@ -68,10 +72,9 @@ sources:
 digiGO is a Dutch foundation ("stichting") for digital collaboration in
 the design, construction and technical (installation) sector, built by
 and for that sector's chain partners. Reading `digigo.nu`'s own page
-directly: **"digiGO is the initiator of the Administrative Agreement
-and, together with parties from the construction sector, has drawn up
-the policy measures underlying the agreement"** — the Bestuursakkoord
-Digitale Gebouwde Omgeving.
+directly, digiGO is the "aanjager" (driving force) of the
+Bestuursakkoord Digitale Gebouwde Omgeving and drew up the policy
+measures underlying it with parties from the sector.
 
 ## Runs DSGO as a programme
 

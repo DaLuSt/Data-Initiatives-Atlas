@@ -934,9 +934,10 @@ class TestEnglishNames(unittest.TestCase):
     def test_batch_two_values_cite_the_source_they_came_from(self):
         # The 2026-10-06 second pass added 23 names from bodies' own English
         # pages and official translations; each one cites its page in `sources`.
+        # A re-verification moves `accessed` forward, so a later date counts too.
         cited = [e.frontmatter["id"] for e in self.entities
                  if e.frontmatter.get("name_en") and any(
-                     str(s.get("accessed")) == "2026-10-06" for s in (e.frontmatter.get("sources") or []))]
+                     str(s.get("accessed") or "") >= "2026-10-06" for s in (e.frontmatter.get("sources") or []))]
         self.assertGreaterEqual(len(cited), 23)
 
     def test_graph_nodes_carry_name_en(self):

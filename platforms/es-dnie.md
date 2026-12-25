@@ -41,7 +41,7 @@ relationships:
   - type: applies-in
     target: ES
     source: fact
-    evidence: "Confirmed by reading dnielectronico.es (the DNIe's own official portal) directly (2026-09-06): the document is 'emitido por la Dirección General de la Policía (Ministerio del Interior)' (issued by the Directorate-General of Police, Ministry of the Interior) and administered by the Cuerpo Nacional de Policía. Anchor edge under metadata/relationship-types.md §2.3."
+    evidence: "Confirmed by reading dnielectronico.es (the DNIe's own official portal) directly (2026-09-06; the page is encoded in Latin-1): the document is 'emitido por la Dirección General de la Policía (Ministerio del Interior)' (issued by the Directorate-General of Police, Ministry of the Interior) and administered by the Cuerpo Nacional de Policía. Anchor edge under metadata/relationship-types.md §2.3."
     confidence: medium
     valid_from: null
     valid_until: null
