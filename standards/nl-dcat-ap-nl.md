@@ -8,7 +8,8 @@ description: >
   Dutch application profile of the DCAT metadata standard. It enables
   metadata about datasets and services (APIs) to be exchanged unambiguously
   between Dutch data catalogues and with European data catalogues.
-  Management is assigned to Geonovum; version 3.0 has been adopted.
+  Management is assigned to Geonovum. Version 3.0 is mandatory for Dutch
+  public bodies from 1 January 2027 ('pas toe of leg uit' list).
 
 level: national
 country: NL
@@ -33,18 +34,20 @@ organisations:
 related_entities:
   - EU-DCAT-AP
   - INTL-DCAT
+  - NL-OBDO
+  - NL-PAS-TOE-OF-LEG-UIT
 relationships:
   - type: based-on
     target: EU-DCAT-AP
     source: fact
-    evidence: "Confirmed by reading geonovum.nl's own metadataprofiel page directly (2026-08-27): DCAT-AP-NL 'is a further specification based on the application profile of DCAT-AP-3.0 of the EU' and 'incorporat[es] requirements for European High Value Datasets' — compliance with the Dutch profile also satisfies European open-data and HVD requirements. standaarden.overheid.nl, also read directly, corroborates the chain but describes an earlier state (DCAT-AP-EU version 1.0, and a Dutch profile referred to there as 'DCAT-NL'/'IPM voor datasets'), which the geonovum.nl page's 3.0-based description supersedes."
+    evidence: "Confirmed by reading geonovum.nl's own metadataprofiel page directly (2026-08-27): DCAT-AP-NL further specifies the EU's application profile DCAT-AP 3.0. Geonovum's news article on version 3.0 (read again 2026-12-25): 'Door te voldoen aan het Nederlandse profiel voldoe je tevens aan de Europese vereisten voor Open data en High-Value Datasets.' (Meeting the Dutch profile also meets the European requirements for open data and high-value datasets.) standaarden.overheid.nl, also read directly, corroborates the chain but describes an earlier state (DCAT-AP-EU version 1.0, and a Dutch profile referred to there as 'DCAT-NL'/'IPM voor datasets'), which the geonovum.nl page's 3.0-based description supersedes."
     confidence: high
     valid_from: null
     valid_until: null
   - type: maintained-by
     target: NL-GEONOVUM
     source: fact
-    evidence: "Confirmed by reading geonovum.nl directly (2026-08-27): Geonovum 'serves as the proposed managing organization,' actively managing the standard with changes tracked through a public GitHub repository. Geonovum's own news article, also read directly, confirms it announced the v3.0 metadata model."
+    evidence: "Geonovum's news article on version 3.0, read 2026-12-25: 'Het beheer van DCAT-AP-NL is bij Geonovum belegd.' (The management of DCAT-AP-NL is assigned to Geonovum.) Its article of 28 October 2026 says the same: 'Geonovum beheert DCAT-AP-NL.'"
     confidence: high
     valid_from: null
     valid_until: null
@@ -58,6 +61,10 @@ sources:
     url: "https://www.geonovum.nl/nieuws/metadatamodel-dcat-ap-nl-v30-vastgesteld"
     publisher: "Geonovum"
     accessed: "2026-08-27"
+  - title: "DCAT-AP-NL verplicht vanaf 2027 (28 October 2026)"
+    url: "https://www.geonovum.nl/nieuws/dcat-ap-nl-verplicht-vanaf-2027"
+    publisher: "Geonovum"
+    accessed: "2026-12-25"
   - title: "DCAT — standaarden.overheid.nl"
     url: "https://standaarden.overheid.nl/dcat"
     publisher: "Overheid.nl"
@@ -65,6 +72,11 @@ sources:
 ---
 
 # DCAT-AP-NL
+
+> **Mandatory from 1 January 2027, read 2026-12-25** (roadmap #1096). Geonovum, 28 October 2026: "DCAT-AP-NL 3.0 komt op de
+> 'Pas toe of leg uit'-lijst en wordt vanaf 1 januari 2027 verplicht voor overheidsorganisaties." The [[NL-OBDO]] agreed. It replaces
+> the general DCAT standard on the list of recommended standards; see [[NL-PAS-TOE-OF-LEG-UIT]]. `last_verified` is unchanged: the
+> cited profile page now returns no readable text, so not every source could be read again.
 
 > **Verified 2026-08-27.** All three cited pages were read directly.
 > `verification` moves from `search-only` to `primary-source`.

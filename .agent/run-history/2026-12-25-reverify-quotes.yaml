@@ -1,0 +1,5 @@
+date: "2026-12-25"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  Re-verification (#1096), group A of row 299: paraphrases that stood in quote marks replaced by the pages' own words and the confirmed entities re-dated. Corrections: DMARC is now RFC 9989 to 9991 (May 2026), DCAT-AP-NL 3.0 is mandatory from 1 January 2027, the AI Act's original Annex I date was 2 August 2027, and Chile's agency starts on 15 October 2027.
+branch: "claude/reverify-group-a"

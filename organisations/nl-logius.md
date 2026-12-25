@@ -20,7 +20,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-08-27"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -33,14 +33,14 @@ relationships:
   - type: owned-by
     target: NL-BZK
     source: fact
-    evidence: "Confirmed by reading logius.nl's own 'Afdeling standaarden' page directly (2026-08-27): Logius operates under the Ministry of the Interior and Kingdom Relations (BZK), which 'serves as its policy client' overseeing Dutch digitalisation efforts. rijksfinancien.nl's BZK 2022 budget memorandum, also read directly, lists Logius as one of eight 'baten-lastenagentschappen' (income-expense agencies) under BZK's authority, alongside RvIG and P-Direkt, though the detailed Logius budget section itself was truncated in what could be retrieved."
+    evidence: "Confirmed by reading logius.nl's own 'Afdeling standaarden' page directly (2026-08-27): Logius operates under the Ministry of the Interior and Kingdom Relations (BZK), which 'is beleidsopdrachtgever van Logius' (is Logius's policy client) and responsible within central government for digitalisation. rijksfinancien.nl's BZK 2022 budget memorandum, also read directly, lists Logius as one of eight income-expense agencies (baten-lastenagentschappen) under BZK's authority, alongside RvIG and P-Direkt, though the detailed Logius budget section itself was truncated in what could be retrieved."
     confidence: high
     valid_from: null
     valid_until: null
   - type: maintained-by
     target: NL-GDI
     source: interpretation
-    evidence: "Recorded from the Logius side: logius.nl's own standards page, read directly, frames standardisation as 'the foundation of digital service delivery' for the GDI, and the facturatie-gdi-diensten news item, also read directly, confirms Logius manages invoicing/funding arrangements for named GDI services (DigiD, DigiD Machtigen, MijnOverheid). Direction is expressed here as Logius→GDI for navigability; the authoritative framing belongs on the GDI entity."
+    evidence: "Recorded from the Logius side: logius.nl's own standards page, read directly, says 'Standaardisatie en open standaarden vormen het fundament van de digitale dienstverlening van de Generieke Digitale Infrastructuur (GDI) van de overheid' (standardisation and open standards are the foundation of the GDI's digital services), and the facturatie-gdi-diensten news item, also read directly, confirms Logius manages invoicing/funding arrangements for named GDI services (DigiD, DigiD Machtigen, MijnOverheid). Direction is expressed here as Logius→GDI for navigability; the authoritative framing belongs on the GDI entity."
     confidence: medium
     valid_from: null
     valid_until: null
@@ -49,18 +49,20 @@ sources:
   - title: "Afdeling standaarden"
     url: "https://www.logius.nl/onze-dienstverlening/standaarden/afdeling-standaarden"
     publisher: "Logius"
-    accessed: "2026-08-27"
+    accessed: "2026-12-25"
   - title: "Facturatie GDI-diensten 2023 is veranderd"
     url: "https://www.logius.nl/actueel/facturatie-gdi-diensten-2023-veranderd"
     publisher: "Logius"
-    accessed: "2026-08-27"
+    accessed: "2026-12-25"
   - title: "5.2 Logius — Memorie van toelichting"
     url: "https://www.rijksfinancien.nl/memorie-van-toelichting/2022/owb/vii/onderdeel/1060049"
     publisher: "Ministerie van Financiën"
-    accessed: "2026-08-27"
+    accessed: "2026-12-25"
 ---
 
 # Logius
+
+> **Re-checked 2026-12-25** (roadmap #1096, `tools/reverify_quotes.py`): all 3 cited sources opened again; every passage this entity quotes in single quotes was found there. Earlier paraphrases that stood in quote marks were replaced by the page's own words.
 
 > **Verified 2026-08-27.** All three cited pages were read directly this
 > pass, closing the previous `search-only` status (this entity had never

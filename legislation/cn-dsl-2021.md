@@ -8,7 +8,7 @@ alternative_names:
 description: >
   China's Data Security Law, adopted by the Standing Committee of the National People's Congress on 10 June 2021 and in effect
   from 1 September 2021 (Order of the President No. 84). It regulates data processing and data security, sets data security systems
-  and protection obligations, and has a chapter on the security and openness of government data, including a catalogue of open
+  and protection obligations, distinguishes important data and core data of the state, and has a chapter on the security and openness of government data, including a catalogue of open
   government data and a government data platform.
 
 level: national
@@ -58,6 +58,7 @@ sources:
 - **Scope (art. 2):** data processing within China, and processing abroad that harms China's national security, public interests or the rights of its individuals and organisations.
 - **Who supervises (art. 6):** every locality and department answers for the data it collects; competent departments for industry, telecommunications, transport, finance, natural resources, health, education, technology and others supervise data security in their sectors; public security and national security organs within their duties; and "the national cyberspace affairs department" is "in charge of the overall planning and coordination of network data security and the related supervision". The translation does not name the body, so none is modelled here.
 - **Structure:** seven chapters: general provisions, data security and development, data security systems, protection obligations, security and openness of government data, legal liability, supplementary provisions.
+- **Important and core data (art. 21, read again 2026-12-25):** the national coordination mechanism for data security has departments "formulate a catalog of important data". Data on national security, the lifelines of the national economy, important aspects of people's lives and major public interests "are core data of the state, for which a stricter management system shall be implemented". Every locality and department prepares its own catalogue of important data.
 - **Government data (arts. 41-42):** state organs disclose government data "in a timely and accurate manner", the state formulates a catalogue of open government data and builds "an open, uniform, standardized, interconnected, safe and controllable government data platform".
 
 ## Relationships

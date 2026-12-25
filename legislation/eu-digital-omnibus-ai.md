@@ -62,6 +62,10 @@ sources:
   - title: "Regulation (EU) 2026/1744 — ELI record"
     url: "https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng"
     publisher: "EUR-Lex (Publications Office of the European Union)"
+  - title: "Regulation (EU) 2026/1744 (CELEX 32026R1744)"
+    url: "https://publications.europa.eu/resource/celex/32026R1744"
+    publisher: "Publications Office of the European Union"
+    accessed: "2026-12-25"
 ---
 
 # Digital Omnibus on AI (Regulation (EU) 2026/1744)
@@ -89,9 +93,9 @@ Machinery Regulation (2023/1230).
 Adopted **8 July 2026**, published in the Official Journal **24 July
 2026**, in force from **27 July 2026** — six days before the AI Act's
 original 2 August 2026 high-risk deadline. It defers that deadline
-(Annex III standalone high-risk AI systems) to **2 December 2027**; the
-Annex I product-embedded AI deadline (2 August 2028) is unchanged, as are
-the Article 50 transparency duties and the general-purpose-AI and
+(Annex III standalone high-risk AI systems) to **2 December 2027**, and the
+deadline for AI in Annex I products from 2 August 2027 to **2 August 2028**
+(corrected 2026-12-25; it was recorded here as unchanged). Unchanged are the Article 50 transparency duties and the general-purpose-AI and
 prohibited-practices regimes already in force.
 
 ## Not the same instrument as EU-DIGITAL-OMNIBUS

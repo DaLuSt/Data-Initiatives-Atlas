@@ -28,7 +28,7 @@ verification: primary-source
 
 start_date: "1893-01-21"
 end_date: null
-last_verified: "2026-09-26"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -42,7 +42,7 @@ relationships:
   - type: participates-in
     target: DE-DKE
     source: fact
-    evidence: "Closes a gap DE-DKE's own file had flagged ('VDE is not an Atlas entity, so only the DIN half of this joint governance is recorded ... VDE's role is described here in prose'). Confirmed by reading VDE's own 'History' page directly (vde.com/en/about-us/history, 2026-09-26): 'The foundation conference of the VDE takes place in Berlin from January 21 to 22[, 1893]' and, on the same timeline, 'In order to combine electrotechnical standardization work, DIN and VDE establish the \"German Electrotechnical Commission in DIN and VDE\"' (i.e. DKE), with the page separately marking DKE's 50th anniversary in 2020 -- consistent with DE-DKE's own recorded 1970 founding. DE-DKE's own file, already citing din.de directly, states VDE holds 'day-to-day operational and legal responsibility' for DKE -- a substantive governance role, not mere membership, but `participates-in` is used since no source states VDE `governs` or `owns` DKE outright, and DIN remains DKE's own `part-of` anchor on DE-DKE's file."
+    evidence: "Closes a gap DE-DKE's own file had flagged ('VDE is not an Atlas entity, so only the DIN half of this joint governance is recorded ... VDE's role is described here in prose'). Confirmed by reading VDE's own 'History' page directly (vde.com/en/about-us/history, 2026-09-26): 'The foundation conference of the VDE takes place in Berlin from January 21 to 22[, 1893]' and, on the same timeline, 'In order to combine electrotechnical standardization work, DIN and VDE establish the \"German Electrotechnical Commission in DIN and VDE\"' (i.e. DKE), with the page separately marking DKE's 50th anniversary in 2020 -- consistent with DE-DKE's own recorded 1970 founding. DE-DKE's own file, already citing din.de directly, states VDE holds the day-to-day operational and legal responsibility for DKE -- a substantive governance role, not mere membership, but `participates-in` is used since no source states VDE `governs` or `owns` DKE outright, and DIN remains DKE's own `part-of` anchor on DE-DKE's file."
     confidence: high
     valid_from: null
     valid_until: null
@@ -51,10 +51,12 @@ sources:
   - title: "History of the VDE"
     url: "https://www.vde.com/en/about-us/history"
     publisher: "VDE"
-    accessed: "2026-09-26"
+    accessed: "2026-12-25"
 ---
 
 # Verband der Elektrotechnik Elektronik Informationstechnik (VDE)
+
+> **Re-checked 2026-12-25** (roadmap #1096, `tools/reverify_quotes.py`): the cited source opened again; every passage this entity quotes in single quotes was found there. Earlier paraphrases that stood in quote marks were replaced by the page's own words.
 
 > **Created 2026-09-26**, closing a gap [[DE-DKE]]'s own file had
 > flagged (graph completion, not a numbered `discovery/unresolved.md`

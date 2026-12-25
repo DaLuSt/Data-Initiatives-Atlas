@@ -41,7 +41,7 @@ relationships:
   - type: based-on
     target: UN-SDG-INDICATORS
     source: fact
-    evidence: "PARTIALLY CLOSES discovery/unresolved.md row #175. Confirmed by reading cbs.nl's own page directly (2026-09-19): 'De voortgang van Nederland ten aanzien van brede welvaart en de SDG's wordt in deze monitor gemeten' met 293 verschillende indicatoren' — the Netherlands' progress on broad prosperity and the SDGs is measured in this monitor using 293 different indicators across the 17 UN goals, described as 'SDGplus-doelstellingen' (SDG-plus objectives), the same kind of national-selection descent [[DE-NACHHALTIGKEITSINDIKATOREN]], [[FR-INDICATEURS-ODD]] and [[BE-INDICATEURS-DEVELOPPEMENT-DURABLE]] each carry from the same UN list, with the Dutch version distinctively merging the SDGs into a pre-existing domestic well-being framework rather than publishing a standalone SDG dashboard."
+    evidence: "PARTIALLY CLOSES discovery/unresolved.md row #175. Confirmed by reading cbs.nl's own page directly (2026-09-19): 'De voortgang van Nederland ten aanzien van brede welvaart en de SDG's wordt in deze monitor gemeten' met 293 verschillende indicatoren' — the Netherlands' progress on broad prosperity and the SDGs is measured in this monitor using 293 different indicators across the 17 UN goals, described as SDG-plus objectives ('SDG plus'), the same kind of national-selection descent [[DE-NACHHALTIGKEITSINDIKATOREN]], [[FR-INDICATEURS-ODD]] and [[BE-INDICATEURS-DEVELOPPEMENT-DURABLE]] each carry from the same UN list, with the Dutch version distinctively merging the SDGs into a pre-existing domestic well-being framework rather than publishing a standalone SDG dashboard."
     confidence: medium
     valid_from: null
     valid_until: null

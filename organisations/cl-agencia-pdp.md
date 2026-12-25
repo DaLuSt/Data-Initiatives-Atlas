@@ -8,8 +8,8 @@ alternative_names:
   - "Personal Data Protection Agency"
 description: >
   Chile's data-protection authority, created by Ley 21.719 of December 2024.
-  It does not operate until the law's main provisions enter into force on 1
-  December 2026.
+  It does not operate until the law's main provisions enter into force on 15
+  October 2027 (postponed from 1 December 2026 by Ley 21.855).
 
 level: national
 country: CL
@@ -66,7 +66,7 @@ sources:
 
 > **Re-checked 2026-11-08.** Its council has not been appointed (PPC Land, 28 October 2026, secondary: a first slate was withdrawn and the Senate rejected a second on 20 May 2026 for want of two-thirds; the 1 June 2026 deadline passed). The postponement bill described on [[CL-LEY-21719]] would move the start to 15 October 2027, raise the council from three to five members and require nominees nine months before entry into force (Emol, secondary). It stays `planned`.
 
-> **Created 2026-10-11** (roadmap #473, Chile). Known from the law's title and the Diario Oficial's recitals; the law's articles on the Agency were not read. **Status `planned`:** the law creates the Agency but its main provisions enter into force on 1 December 2026, and secondary sources say it is not yet constituted.
+> **Created 2026-10-11** (roadmap #473, Chile). Known from the law's title and the Diario Oficial's recitals; the law's articles on the Agency were not read. **Status `planned`:** the law creates the Agency but its main provisions were then due to enter into force on 1 December 2026 (since postponed, see above), and secondary sources say it is not yet constituted.
 
 ## Description
 

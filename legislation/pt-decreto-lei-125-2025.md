@@ -24,7 +24,7 @@ verification: primary-source
 
 start_date: 2026-04-03
 end_date: null
-last_verified: "2026-08-26"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -39,7 +39,7 @@ relationships:
   - type: applies-in
     target: PT
     source: fact
-    evidence: "Confirmed by reading the Diário da República's own gazette index directly (2026-08-26, files.dre.pt, Série I, n.º 234, 4 December 2025): 'Decreto-Lei n.º 125/2025 — Transpõe a Diretiva (UE) 2022/2555, relativa a medidas destinadas a garantir um elevado nível comum de cibersegurança na União' (Transposes Directive (EU) 2022/2555, on measures to ensure a high common level of cybersecurity in the Union). Anchor edge under metadata/relationship-types.md §2.3."
+    evidence: "Confirmed by reading the Diário da República's own gazette index directly (2026-08-26, files.dre.pt, Série I, n.º 234, 4 December 2025): Decreto-Lei n.º 125/2025: 'Transpõe a Diretiva (UE) 2022/2555, relativa a medidas destinadas a garantir um elevado nível comum de cibersegurança na União' (Transposes Directive (EU) 2022/2555, on measures to ensure a high common level of cybersecurity in the Union). Anchor edge under metadata/relationship-types.md §2.3."
     confidence: medium
     valid_from: null
     valid_until: null
@@ -55,14 +55,16 @@ sources:
   - title: "Diário da República, 1.ª série, n.º 234, 4 de dezembro de 2025"
     url: "https://files.dre.pt/gratuitos/1s/2025/12/23400.pdf"
     publisher: "Diário da República / Imprensa Nacional-Casa da Moeda"
-    accessed: "2026-08-26"
+    accessed: "2026-12-25"
   - title: "Regime que reforça Centro Nacional de Cibersegurança publicado em Diário da República"
     url: "https://www.rtp.pt/noticias/economia/regime-que-reforca-centro-nacional-de-ciberseguranca-publicado-em-diario-da-republica_n1702457"
     publisher: "RTP (Rádio e Televisão de Portugal)"
-    accessed: "2026-08-26"
+    accessed: "2026-12-25"
 ---
 
 # Decreto-Lei n.º 125/2025
+
+> **Re-checked 2026-12-25** (roadmap #1096, `tools/reverify_quotes.py`): all 2 cited sources opened again; every passage this entity quotes in single quotes was found there. Earlier paraphrases that stood in quote marks were replaced by the page's own words.
 
 > **Verified 2026-08-26.** The Diário da República's own gazette index
 > and an independent press report (RTP) were both read directly. This is

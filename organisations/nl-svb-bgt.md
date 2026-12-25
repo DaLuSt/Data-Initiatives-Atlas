@@ -27,7 +27,7 @@ verification: primary-source
 
 start_date: 2014-04-15
 end_date: null
-last_verified: "2026-09-13"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -52,7 +52,7 @@ relationships:
   - type: participates-in
     target: NL-BGT
     source: fact
-    evidence: "Confirmed by reading svb-bgt.nl's own homepage directly (2026-09-06): SVB-BGT coordinates the bronhouders who jointly maintain the BGT, 'bundelen de krachten van bronhouders' (combining the bronhouders' strength) to ensure quality, uniformity and completeness. Recorded at the same relationship type as the individual bronhouders' own participation (see [[NL-RIJKSWATERSTAAT]]), since SVB-BGT's role is coordinating that same joint maintenance rather than a distinct legal function."
+    evidence: "Confirmed by reading svb-bgt.nl's own homepage directly (2026-09-06): SVB-BGT coordinates the bronhouders who jointly maintain the BGT, 'bundelen de krachten van de bronhouders' (combining the bronhouders' strength) to ensure quality, uniformity and completeness. Recorded at the same relationship type as the individual bronhouders' own participation (see [[NL-RIJKSWATERSTAAT]]), since SVB-BGT's role is coordinating that same joint maintenance rather than a distinct legal function."
     confidence: medium
     valid_from: null
     valid_until: null
@@ -61,14 +61,16 @@ sources:
   - title: "Homepage"
     url: "https://www.svb-bgt.nl/homepage/"
     publisher: "SVB-BGT"
-    accessed: "2026-09-06"
+    accessed: "2026-12-25"
   - title: "Bestuursleden"
     url: "https://www.svb-bgt.nl/bestuursleden/"
     publisher: "SVB-BGT"
-    accessed: "2026-09-06"
+    accessed: "2026-12-25"
 ---
 
 # Stichting Samenwerkingsverband Bronhouders BGT (SVB-BGT)
+
+> **Re-checked 2026-12-25** (roadmap #1096, `tools/reverify_quotes.py`): all 2 cited sources opened again; every passage this entity quotes in single quotes was found there. Earlier paraphrases that stood in quote marks were replaced by the page's own words.
 
 > **Created 2026-09-06**, closing part of a gap [[NL-BGT]]'s own entity
 > flagged: "SVB-BGT — no entity; named in one source only." SVB-BGT's own

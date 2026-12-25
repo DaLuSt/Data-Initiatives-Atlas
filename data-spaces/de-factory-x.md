@@ -25,7 +25,7 @@ verification: primary-source
 
 start_date: null
 end_date: 2026-06-30
-last_verified: "2026-09-26"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -40,7 +40,7 @@ relationships:
   - type: part-of
     target: DE-MANUFACTURING-X
     source: fact
-    evidence: "PARTIALLY CLOSES discovery/unresolved.md row #131. Confirmed by reading Fraunhofer IOSB's own Factory-X page and factory-x.org's own page directly (2026-09-19): Fraunhofer ISST's own Manufacturing-X page (already cited on [[DE-MANUFACTURING-X]]) names Factory-X among Manufacturing-X's supported lighthouse projects; factory-x.org's own page states Factory-X 'functions as a lighthouse project within the broader Manufacturing-X initiative,' adding that 'collaboration among the Manufacturing-X projects and within the MX community continues' after Factory-X's own conclusion."
+    evidence: "PARTIALLY CLOSES discovery/unresolved.md row #131. Confirmed by reading Fraunhofer IOSB's own Factory-X page and factory-x.org's own page directly (2026-09-19): Fraunhofer ISST's own Manufacturing-X page (already cited on [[DE-MANUFACTURING-X]]) names Factory-X among Manufacturing-X's supported lighthouse projects; factory-x.org's own page speaks of 'our role as a lighthouse project within this initiative' (Manufacturing-X), adding that 'collaboration among the Manufacturing-X projects and within the MX community continues' after Factory-X's own conclusion."
     confidence: high
     valid_from: null
     valid_until: null
@@ -63,14 +63,16 @@ sources:
   - title: "Factory-X — a sovereign data room for mechanical and industrial engineering"
     url: "https://www.iosb.fraunhofer.de/en/projects-and-products/factory-x.html"
     publisher: "Fraunhofer IOSB"
-    accessed: "2026-09-19"
+    accessed: "2026-12-25"
   - title: "Factory-X"
     url: "https://factory-x.org/"
     publisher: "Factory-X"
-    accessed: "2026-09-19"
+    accessed: "2026-12-25"
 ---
 
 # Factory-X
+
+> **Re-checked 2026-12-25** (roadmap #1096, `tools/reverify_quotes.py`): all 2 cited sources opened again; every passage this entity quotes in single quotes was found there. Earlier paraphrases that stood in quote marks were replaced by the page's own words.
 
 > **Created 2026-09-19**, partially closing `discovery/unresolved.md` row
 > #131 ("Factory-X, Aerospace-X, energy data-X, Plattform Industrie 4.0

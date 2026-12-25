@@ -22,7 +22,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-17"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -46,7 +46,7 @@ relationships:
   - type: governed-by
     target: PT-LEI-43-2004
     source: fact
-    evidence: "CLOSES A PREVIOUSLY-FLAGGED GAP (this entity's own 'not itself an Atlas entity' note). Confirmed by reading the Diário da República's own text of Lei n.º 43/2004 directly (2026-09-17, files.dre.pt, Série I-A, N.º 194, 18 August 2004, pp. 5251-5253): Article 1 states the law regulates the CNPD's organisation and functioning and the personal statute of its members; Article 2 defines the CNPD as 'uma entidade administrativa independente, com poderes de autoridade, que funciona junto da Assembleia da República' (an independent administrative entity, with authority powers, functioning alongside the Assembly of the Republic)."
+    evidence: "CLOSES A PREVIOUSLY-FLAGGED GAP (this entity's own note that the law was not yet an entity). Confirmed by reading the Diário da República's own text of Lei n.º 43/2004 directly (2026-09-17, files.dre.pt, Série I-A, N.º 194, 18 August 2004, pp. 5251-5253): Article 1 states the law regulates the CNPD's organisation and functioning and the personal statute of its members; Article 2 defines the CNPD as 'uma entidade administrativa independente, com poderes de autoridade, que funciona junto da Assembleia da República' (an independent administrative entity, with authority powers, functioning alongside the Assembly of the Republic)."
     confidence: high
     valid_from: 2004-08-23
     valid_until: null
@@ -60,7 +60,7 @@ relationships:
   - type: applies-to
     target: PT-LEI-58-2019
     source: fact
-    evidence: "Confirmed by reading cnpd.pt's own 'o que somos e quem somos' page directly (2026-08-26): the CNPD's organisational framework derives from Lei n.º 43/2004, and its powers derive from both the RGPD (Articles 57-58) and Lei n.º 58/2019, which 'empowers the CNPD to defend direitos, liberdades e garantias das pessoas singulares' (rights, freedoms and guarantees of individuals) in personal-data-processing contexts — read together, as [[PT-LEI-58-2019]] itself also states."
+    evidence: "Confirmed by reading cnpd.pt's own 'o que somos e quem somos' page directly (2026-08-26): the CNPD's organisational framework derives from Lei n.º 43/2004, and its powers derive from both the RGPD (Articles 57-58) and Lei n.º 58/2019, under which it acts 'a fim de defender os direitos, liberdades e garantias das pessoas singulares' (to defend the rights, freedoms and guarantees of individuals) in personal-data-processing contexts — read together, as [[PT-LEI-58-2019]] itself also states."
     confidence: medium
     valid_from: null
     valid_until: null
@@ -69,18 +69,20 @@ sources:
   - title: "CNPD — o que somos e quem somos"
     url: "https://www.cnpd.pt/cnpd/o-que-somos-e-quem-somos/"
     publisher: "Comissão Nacional de Proteção de Dados (CNPD)"
-    accessed: "2026-08-26"
+    accessed: "2026-12-25"
   - title: "Lei de Proteção de Dados Pessoais — Lei n.º 58/2019, de 8 de agosto (texto consolidado)"
     url: "https://www.stcpservicos.pt/storage/app/media/Documentos%20Gerais/Lei%20Prote%C3%A7%C3%A3o%20Dados%20-%20Lei%2058-2019.pdf"
     publisher: "LegiX / Priberam Informática (consolidated-text mirror; not the Diário da República itself)"
-    accessed: "2026-08-26"
+    accessed: "2026-12-25"
   - title: "Art. 68 GDPR — European Data Protection Board"
     url: "https://gdpr-info.eu/art-68-gdpr/"
     publisher: "gdpr-info.eu (Intersoft Consulting)"
-    accessed: "2026-08-26"
+    accessed: "2026-12-25"
 ---
 
 # Comissão Nacional de Proteção de Dados
+
+> **Re-checked 2026-12-25** (roadmap #1096, `tools/reverify_quotes.py`): all 3 cited sources opened again; every passage this entity quotes in single quotes was found there. Earlier paraphrases that stood in quote marks were replaced by the page's own words.
 
 > **Verified 2026-08-26.** All three cited pages were read directly.
 > cnpd.pt's own page names the CNPD's organisational statute (Lei n.º

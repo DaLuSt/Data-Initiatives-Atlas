@@ -28,7 +28,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-26"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -43,7 +43,7 @@ relationships:
   - type: based-on
     target: UN-SDG-INDICATORS
     source: fact
-    evidence: "PARTIALLY CLOSES discovery/unresolved.md row #175. Confirmed by reading insee.fr's own page directly (2026-09-19): the 98-indicator dashboard tracks France's progress on the 17 UN SDGs and was selected as 'pertinent by comparison to French strategies,' complementing rather than replacing France's continued participation in the UN's own 231-indicator global reporting system — the same partial-descent shape [[EU-SDG-INDICATORS]] and [[DE-NACHHALTIGKEITSINDIKATOREN]] both carry from the same UN list, each with a different indicator count and selection basis."
+    evidence: "PARTIALLY CLOSES discovery/unresolved.md row #175. Confirmed by reading insee.fr's own page directly (2026-09-19): the 98-indicator dashboard tracks France's progress on the 17 UN SDGs and holds indicators 'jugés pertinents par rapport aux stratégies françaises' (judged relevant to French strategies), complementing rather than replacing France's continued participation in the UN's own 231-indicator global reporting system — the same partial-descent shape [[EU-SDG-INDICATORS]] and [[DE-NACHHALTIGKEITSINDIKATOREN]] both carry from the same UN list, each with a different indicator count and selection basis."
     confidence: medium
     valid_from: null
     valid_until: null
@@ -59,10 +59,12 @@ sources:
   - title: "Indicateurs pour le suivi national des objectifs de développement durable"
     url: "https://www.insee.fr/fr/statistiques/2654964"
     publisher: "Institut national de la statistique et des études économiques (INSEE)"
-    accessed: "2026-09-19"
+    accessed: "2026-12-25"
 ---
 
 # Indicateurs pour le suivi national des objectifs de développement durable
+
+> **Re-checked 2026-12-25** (roadmap #1096, `tools/reverify_quotes.py`): the cited source opened again; every passage this entity quotes in single quotes was found there. Earlier paraphrases that stood in quote marks were replaced by the page's own words.
 
 > **Created 2026-09-19**, partially closing `discovery/unresolved.md` row
 > #175 (no national SDG indicator set was modelled for any of the Atlas's

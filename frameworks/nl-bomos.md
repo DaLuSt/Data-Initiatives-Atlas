@@ -23,7 +23,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-05"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -39,14 +39,14 @@ relationships:
   - type: derived-from
     target: NL-FORUM-STANDAARDISATIE
     source: fact
-    evidence: "Confirmed by reading forumstandaardisatie.nl's own 2022 BOMOS presentation directly (2026-08-27): BOMOS 'began in 2006 when a working group at Bureau Forum Standaardisatie started developing the methodology,' with version 1 published in 2009 and version 2 in 2010, expanding in 2012 as 'BOMOS2i' under Forum Standaardisatie's leadership. ecp.nl, also read directly, corroborates: BOMOS was 'developed based on an earlier Forum Standaardisatie report and refined through workshops' with Kennisnet/EduStandaard, Geonovum and other parties."
+    evidence: "Confirmed by reading forumstandaardisatie.nl's own 2022 BOMOS presentation directly (2026-08-27): 'Al in 2006 heeft een werkgroep van Bureau Forum Standaardisatie aan BOMOS gewerkt' (a working group of the Standardisation Forum's office worked on it as early as 2006), with version 1 published in 2009 and version 2 in 2010, expanding in 2012 as 'BOMOS2i' under Forum Standaardisatie's leadership. ecp.nl, also read directly, corroborates: 'BOMOS, dat door programmabureau NOiV doorontwikkeld is op basis van een eerder rapport van het Forum Standaardisatie', was worked out in workshops with Kennisnet/EduStandaard, Geonovum and other parties."
     confidence: high
     valid_from: null
     valid_until: null
   - type: maintained-by
     target: NL-LOGIUS
     source: fact
-    evidence: "Confirmed by reading logius-standaarden.github.io's own BOMOS 3.0.1 'Fundament' document directly (2026-08-27), dated 2 November 2023: 'Logius serves as the publisher and primary maintainer,' with editors from Logius, HAN University of Applied Sciences and TNO. forumstandaardisatie.nl's own presentation, also read directly, confirms the handover: 'Around 2017, Logius took over further development, adding a standards framework,' with version 3.0.0 released in 2022. This closes the maintainer-uncertainty question the prior text left open for Logius's side of it; Forum Standaardisatie's historical role (2006–2017) is now dated precisely rather than left as a vague origin claim."
+    evidence: "Confirmed by reading logius-standaarden.github.io's own BOMOS 3.0.1 'Fundament' document directly (2026-08-27), dated 2 November 2023: published as a 'Logius Guide', 'Definitive version', with editors from Logius, HAN University of Applied Sciences and TNO. forumstandaardisatie.nl's own presentation, also read directly, confirms the handover: 'Rond 2017 heeft Logius BOMOS verder opgepakt' (around 2017 Logius took BOMOS further) and added a standards framework, with version 3.0.0 released in 2022. This closes the maintainer-uncertainty question the prior text left open for Logius's side of it; Forum Standaardisatie's historical role (2006–2017) is now dated precisely rather than left as a vague origin claim."
     confidence: high
     valid_from: null
     valid_until: null
@@ -55,22 +55,24 @@ sources:
   - title: "Beheer- en OntwikkelModel voor Open Standaarden (BOMOS)"
     url: "https://ecp.nl/beheer-en-ontwikkelmodel-voor-open-standaarden-bomos/"
     publisher: "ECP | Platform voor de InformatieSamenleving"
-    accessed: "2026-08-27"
+    accessed: "2026-12-25"
   - title: "BOMOS: The Foundation 3.0.1"
     url: "https://logius-standaarden.github.io/publicatie/bomos/fundament/en/3.0.1/"
     publisher: "Logius"
-    accessed: "2026-10-06"
+    accessed: "2026-12-25"
   - title: "Het Beheer- en Ontwikkelmodel voor Open Standaarden (BOMOS) — presentatie"
     url: "https://www.forumstandaardisatie.nl/vergaderingen/2022/fs-20220608-5-presentatie-bomos"
     publisher: "Forum Standaardisatie"
-    accessed: "2026-08-27"
+    accessed: "2026-12-25"
   - title: "Beheer- en Ontwikkelmodel voor Open Standaarden Versie 2 — deel 1: de basis"
     url: "https://www.forumstandaardisatie.nl/sites/default/files/BFS/4-basisinformatie/publicaties/BOMOS2-deel-1-(de-basis).pdf"
     publisher: "Forum Standaardisatie"
-    accessed: "2026-09-05"
+    accessed: "2026-12-25"
 ---
 
 # BOMOS
+
+> **Re-checked 2026-12-25** (roadmap #1096, `tools/reverify_quotes.py`): all 4 cited sources opened again; every passage this entity quotes in single quotes was found there. Earlier paraphrases that stood in quote marks were replaced by the page's own words.
 
 > **Verified 2026-08-27, deepened 2026-09-05.** Three of four cited pages
 > were read directly on 2026-08-27, resolving the prior text's central open

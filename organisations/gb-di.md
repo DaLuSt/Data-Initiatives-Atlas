@@ -23,7 +23,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-06"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -39,7 +39,7 @@ relationships:
   - type: governed-by
     target: GB-IPA-2016
     source: fact
-    evidence: "CLOSES A PREVIOUSLY-FLAGGED GAP (GB-MI5's own 'Not modelled' section, which named Defence Intelligence as having 'no equivalent avowal act' and left it unresearched). Confirmed by reading gov.uk's own 'Defence Intelligence' group page directly (2026-09-06): DI's activity 'must comply with' the Regulation of Investigatory Powers Act 2000 and the Investigatory Powers Act 2016 (RIPA 2000 is not itself an Atlas entity — see GB-MI5's 'Not modelled' section)."
+    evidence: "CLOSES A PREVIOUSLY-FLAGGED GAP (GB-MI5's own 'Not modelled' section, which named Defence Intelligence as having no equivalent avowal act and left it unresearched). Confirmed by reading gov.uk's own 'Defence Intelligence' group page directly (2026-09-06): DI's activity 'must comply with' the Regulation of Investigatory Powers Act 2000 and the Investigatory Powers Act 2016 (RIPA 2000 is not itself an Atlas entity — see GB-MI5's 'Not modelled' section)."
     confidence: medium
     valid_from: null
     valid_until: null
@@ -48,18 +48,20 @@ sources:
   - title: "Defence Intelligence"
     url: "https://www.gov.uk/government/groups/defence-intelligence"
     publisher: "GOV.UK (Ministry of Defence)"
-    accessed: "2026-09-06"
+    accessed: "2026-12-25"
   - title: "Defence Intelligence"
     url: "https://en.wikipedia.org/wiki/Defence_Intelligence"
     publisher: "Wikipedia"
-    accessed: "2026-09-06"
+    accessed: "2026-12-25"
   - title: "Justice and Security Act 2013, Section 2"
     url: "https://www.legislation.gov.uk/ukpga/2013/18/section/2"
     publisher: "The National Archives (legislation.gov.uk)"
-    accessed: "2026-09-06"
+    accessed: "2026-12-25"
 ---
 
 # Defence Intelligence (DI)
+
+> **Re-checked 2026-12-25** (roadmap #1096, `tools/reverify_quotes.py`): all 3 cited sources opened again; every passage this entity quotes in single quotes was found there. Earlier paraphrases that stood in quote marks were replaced by the page's own words.
 
 > **Created 2026-09-06**, closing a gap [[GB-MI5]] flagged explicitly:
 > "Defence Intelligence, the UK's military intelligence organisation,

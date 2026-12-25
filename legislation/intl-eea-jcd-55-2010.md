@@ -23,7 +23,7 @@ verification: primary-source
 
 start_date: 2011-07-01
 end_date: null
-last_verified: "2026-09-13"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -39,7 +39,7 @@ relationships:
   - type: amends
     target: INTL-EEA-AGREEMENT
     source: fact
-    evidence: "CLOSES A PREVIOUSLY-FLAGGED GAP (discovery/unresolved.md row #108). Confirmed via europalov.no's own tracking page for the INSPIRE directive, read directly (2026-09-13): 'EEA Joint Committee Decision Nr. 55/2010', dated 30 April 2010, entering into force 1 July 2011, amending EEA Agreement Annex XX (Environment). Independently corroborated by lovdata.no's own text of Norway's implementing act (LOV-2010-09-03-56), read directly, which cites 'EØS-avtalen vedlegg XX nr. 1j' as the incorporation point."
+    evidence: "CLOSES A PREVIOUSLY-FLAGGED GAP (discovery/unresolved.md row #108). Confirmed via europalov.no's own tracking page for the INSPIRE directive, read directly (2026-09-13): EEA decision 'Nr. 55/2010', dated 30 April 2010, entering into force 1 July 2011, amending EEA Agreement Annex XX (Environment). Independently corroborated by lovdata.no's own text of Norway's implementing act (LOV-2010-09-03-56), read directly, which cites 'EØS-avtalen vedlegg XX nr. 1j' as the incorporation point."
     confidence: medium
     valid_from: 2011-07-01
     valid_until: null
@@ -62,14 +62,16 @@ sources:
   - title: "Inspiredirektivet om europeisk infrastruktur for geodata"
     url: "https://europalov.no/rettsakt/inspiredirektivet-om-europeisk-infrastruktur-for-geodata/id-292"
     publisher: "Europalov.no"
-    accessed: "2026-09-13"
+    accessed: "2026-12-25"
   - title: "Lov om infrastruktur for geografisk informasjon (geodataloven) — LOV-2010-09-03-56"
     url: "https://lovdata.no/dokument/NL/lov/2010-09-03-56"
     publisher: "Lovdata"
-    accessed: "2026-09-13"
+    accessed: "2026-12-25"
 ---
 
 # Decision of the EEA Joint Committee No 55/2010
+
+> **Re-checked 2026-12-25** (roadmap #1096, `tools/reverify_quotes.py`): all 2 cited sources opened again; every passage this entity quotes in single quotes was found there. Earlier paraphrases that stood in quote marks were replaced by the page's own words.
 
 > **Created 2026-09-13**, closing `discovery/unresolved.md` row #108:
 > whether INSPIRE was incorporated into the EEA Agreement, and by which

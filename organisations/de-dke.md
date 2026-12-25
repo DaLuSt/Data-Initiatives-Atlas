@@ -30,7 +30,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-26"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -46,7 +46,7 @@ relationships:
   - type: part-of
     target: DE-DIN
     source: fact
-    evidence: "Confirmed by reading din.de's own page directly (2026-09-04), which lists DKE among DIN's own standards committees ('Getting involved > Standards committees > DKE') and states DKE is 'a joint organization of DIN German Institute for Standardization and the VDE Association for Electrical, Electronic & Information Technologies', with VDE handling day-to-day operations. dke.de's own 'About us' page, also read directly, confirms DKE was established in 1970 when DIN and VDE merged all German electrotechnical associations into it, and that DKE's legal standing was further formalised five years later through a Standards Agreement between DIN and the Federal Republic of Germany. VDE is now its own entity, [[DE-VDE]] (created 2026-09-26), which carries the `participates-in` edge to DKE on its own file rather than duplicating it here."
+    evidence: "Confirmed by reading din.de's own page directly (2026-09-04), which lists DKE among DIN's own standards committees (under Getting involved, Standards Committees) and states DKE is 'a joint organization of DIN German Institute for Standardization and the VDE Association for Electrical, Electronic & Information Technologies', with VDE handling day-to-day operations. dke.de's own 'About us' page, also read directly, confirms DKE was established in 1970 when DIN and VDE merged all German electrotechnical associations into it, and that DKE's legal standing was further formalised five years later through a Standards Agreement between DIN and the Federal Republic of Germany. VDE is now its own entity, [[DE-VDE]] (created 2026-09-26), which carries the `participates-in` edge to DKE on its own file rather than duplicating it here."
     confidence: medium
     valid_from: null
     valid_until: null
@@ -62,18 +62,20 @@ sources:
   - title: "DKE"
     url: "https://www.din.de/en/getting-involved/standards-committees/dke"
     publisher: "DIN — Deutsches Institut für Normung"
-    accessed: "2026-09-04"
+    accessed: "2026-12-25"
   - title: "The DKE Organization"
     url: "https://www.dke.de/en/about-us/the-dke-organization"
     publisher: "DKE"
-    accessed: "2026-09-04"
+    accessed: "2026-12-25"
   - title: "German Commission for Electrical, Electronic & Information Technologies (English site of the DKE)"
     url: "https://www.dke.de/en"
     publisher: "DKE"
-    accessed: "2026-10-07"
+    accessed: "2026-12-25"
 ---
 
 # DKE — Deutsche Kommission Elektrotechnik Elektronik Informationstechnik
+
+> **Re-checked 2026-12-25** (roadmap #1096, `tools/reverify_quotes.py`): all 3 cited sources opened again; every passage this entity quotes in single quotes was found there. Earlier paraphrases that stood in quote marks were replaced by the page's own words.
 
 > **Added 2026-09-04, `verification: primary-source` from creation.**
 > `discovery/research-queue.md` had flagged DKE as [[DE-DIN]]'s

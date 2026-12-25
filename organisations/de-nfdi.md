@@ -32,7 +32,7 @@ verification: primary-source
 
 start_date: 2020-10-01
 end_date: null
-last_verified: "2026-08-28"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -62,7 +62,7 @@ relationships:
   - type: participates-in
     target: EU-EOSC
     source: fact
-    evidence: "Confirmed by reading eosc.eu's own members page directly (2026-08-28): 'Nationale Forschungsdateninfrastruktur (NFDI) e.V.' is listed with 'Mandated Organisation' status in the EOSC Association, with named delegate (York Sure-Vetter) and deputy delegate (Wilma Wolf), described as 'a service provider for research' based in Germany."
+    evidence: "Confirmed by reading eosc.eu's own members page directly (2026-08-28): 'Nationale Forschungsdateninfrastruktur (NFDI) e.V.' is listed with 'Mandated Organisation' status in the EOSC Association, with named delegate (York Sure-Vetter) and deputy delegate (Wilma Wolf), listed as 'Service provider for research', based in Germany."
     confidence: high
     valid_from: null
     valid_until: null
@@ -71,22 +71,24 @@ sources:
   - title: "NFDI — Nationale Forschungsdateninfrastruktur e.V."
     url: "https://www.nfdi.de/?lang=en"
     publisher: "Nationale Forschungsdateninfrastruktur e.V."
-    accessed: "2026-08-28"
+    accessed: "2026-12-25"
   - title: "Association | NFDI"
     url: "https://www.nfdi.de/association/?lang=en"
     publisher: "Nationale Forschungsdateninfrastruktur e.V."
-    accessed: "2026-08-28"
+    accessed: "2026-12-25"
   - title: "National Research Data Infrastructure"
     url: "https://www.dfg.de/en/research-funding/funding-initiative/nfdi"
     publisher: "Deutsche Forschungsgemeinschaft (DFG)"
-    accessed: "2026-08-28"
+    accessed: "2026-12-25"
   - title: "Nationale Forschungsdateninfrastruktur (NFDI) e.V. — EOSC Association member"
     url: "https://eosc.eu/members/nationale-forschungsdateninfrastruktur-nfdi-ev"
     publisher: "EOSC Association"
-    accessed: "2026-08-28"
+    accessed: "2026-12-25"
 ---
 
 # NFDI — Nationale Forschungsdateninfrastruktur
+
+> **Re-checked 2026-12-25** (roadmap #1096, `tools/reverify_quotes.py`): all 4 cited sources opened again; every passage this entity quotes in single quotes was found there. Earlier paraphrases that stood in quote marks were replaced by the page's own words.
 
 > **Re-verified 2026-08-28.** All four cited pages read directly.
 > `verification: primary-source`; `confidence` raised to `high`; the
