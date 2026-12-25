@@ -8,8 +8,8 @@ merges.
 
 ## Start here, every session
 
-1. Read `.agent/state.yaml` — the authoritative live snapshot (entity
-   count, last merged work, open-item counts).
+1. Read `.agent/state.yaml` — the status snapshot (counts and release as of its
+   date; `python3 tools/update_counts.py` prints the live counts).
 2. Read `.agent/current-task.yaml` — if it names an in-flight task,
    resume it before starting anything new.
 3. If idle, pick the next item using the priority order below.
@@ -108,13 +108,12 @@ do not push directly to `main`:
    instead of retrying indefinitely.
 9. Sync local `main` (`git fetch && git reset --hard origin/main`),
    delete the local feature branch.
-10. Add your own dated file to `.agent/run-history/` (its `prs:` list is the
-    record of what merged; a PR cannot know its own number, so fill it in at
-    the next housekeeping, or leave the title). Update `.agent/state.yaml`
-    only for what is a *snapshot* (counts, release, open-item counts), and
-    put `.agent/current-task.yaml` back to idle. Do not keep a running list
-    of PRs in `state.yaml`: it was the file most PRs touched, so parallel
-    sessions conflicted on it.
+10. Your own dated file in `.agent/run-history/` belongs in the pull request
+    itself and names its branch; do not edit it afterwards (see the README
+    there). Leave the counts in `.agent/state.yaml` alone (the release pull
+    request writes them), and put `.agent/current-task.yaml` back to idle. Do
+    not keep a running list of PRs in `state.yaml`: it was the file most PRs
+    touched, so parallel sessions conflicted on it.
 
 **Stale shared branches**: if a prior session's branch still
 exists on the remote at an already-merged (now-stale) tip, don't
@@ -124,13 +123,11 @@ continue. `site/graph.json`/`site/details.json` are no longer committed,
 so they cannot conflict; if an older branch still carries them, take
 `origin/main`'s side (they are deleted there) and `git rm --cached` them.
 
-**Generated counts after a merge** (learned twice, on 2026-11-17 and 2026-11-22): `README.md` and
-`.agent/state.yaml` carry counts that `tools/update_counts.py` writes, so merging `origin/main` into
-a branch nearly always conflicts on them. Before `git add`, run `git diff --name-only --diff-filter=U`;
-if those two files are listed, take main's copies (`git checkout origin/main -- README.md
-.agent/state.yaml`), re-apply any hand edit the branch made to them, and run `update_counts.py`
-again. `git add -A` on an unresolved merge commits the conflict markers, and `update_counts.py`
-then fails with "README.md has no text matching". Run `tools/check_all.py --fast` before pushing.
+**The headline counts** in `README.md` and `.agent/state.yaml` change only in the release pull request
+(roadmap #1206). Do not run `tools/update_counts.py --release` on an ordinary branch: until 2026-12-25 every
+data pull request rewrote them, and two open ones conflicted nearly every time. After any merge with
+conflicts, run `git diff --name-only --diff-filter=U` before `git add`: `git add -A` on an unresolved merge
+commits the conflict markers. Run `tools/check_all.py --fast` before pushing.
 
 **Never commit directly to `main`, and never `git add .` blindly.** If
 a session is interrupted (timeout, crash) with uncommitted changes still
@@ -151,7 +148,7 @@ Rebuild the graph, validate locally (`tools/check_all.py`, see quality-policy.md
         ↓
 Commit → push → open PR → wait for CI → merge on green
         ↓
-Update .agent/state.yaml, .agent/current-task.yaml, .agent/run-history/
+Update .agent/current-task.yaml and write one file in .agent/run-history/
 (and progress/backlog.md if a whole planned item closed) so the next
 session doesn't repeat the work
         ↓

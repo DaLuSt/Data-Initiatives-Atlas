@@ -8,10 +8,9 @@
 # keep writing batch retrospectives there — but a session should read and
 # update *this* file for anything about where things currently stand.
 #
-# Update this file, by hand, as part of the same commit/PR as any work
-# that changes these numbers or the summary. Regenerate entity_count etc.
-# from site/graph.json's own `stats` block (run tools/build_graph.py first;
-# the file is gitignored) rather than counting by hand.
+# The numbers under `graph` and `discovery` are those of the `updated` date: only the
+# release pull request rewrites them (roadmap #1206), so ordinary pull requests leave this
+# file alone. For the numbers of the data as it is now: python3 tools/update_counts.py
 
 updated: "2026-12-24"
 updated_by_session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
