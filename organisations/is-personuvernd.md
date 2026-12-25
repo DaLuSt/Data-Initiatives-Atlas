@@ -26,7 +26,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-08-22"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -49,7 +49,7 @@ relationships:
   - type: participates-in
     target: EU-EDPB
     source: fact
-    evidence: "NOT independently re-confirmed 2026-08-22 for Persónuvernd by name: eur-lex.europa.eu's own text of Decision of the EEA Joint Committee No 154/2018, read directly in an earlier pass, provides that the supervisory authorities of the EFTA States shall participate in the activities of the European Data Protection Board. Membership follows from that sourced composition rule rather than from a source naming Persónuvernd specifically, the same basis on which the national standardisation bodies were attached to EU-CEN. `efta.int`'s own copy of the decision was not located this pass."
+    evidence: "Decision of the EEA Joint Committee No 154/2018 (CELEX 22018D1022), read 2026-12-25: 'The supervisory authorities of the EFTA States shall participate in the activities of the European Data Protection Board'. Membership follows from that sourced composition rule rather than from a source naming Persónuvernd specifically, the same basis on which the national standardisation bodies were attached to EU-CEN. `efta.int`'s own copy of the decision was not located this pass."
     confidence: medium
     valid_from: 2018-07-06
     valid_until: null
@@ -58,19 +58,19 @@ sources:
   - title: "Persónuvernd — Icelandic Data Protection Authority"
     url: "https://www.personuvernd.is/"
     publisher: "Persónuvernd"
-    accessed: "2026-08-22"
+    accessed: "2026-12-25"
   - title: "Act No. 90/2018 of June 27, 2018, on Data Protection and the Processing of Personal Data (Iceland)"
     url: "https://www.wipo.int/wipolex/en/legislation/details/18498"
     publisher: "WIPO Lex — World Intellectual Property Organization"
-    accessed: "2026-08-22"
+    accessed: "2026-12-25"
   - title: "Data Protected — Iceland"
     url: "https://www.linklaters.com/en/insights/data-protected/data-protected---iceland"
     publisher: "Linklaters"
-    accessed: "2026-08-22"
+    accessed: "2026-12-25"
   - title: "Decision of the EEA Joint Committee No 154/2018 of 6 July 2018"
-    url: "https://eur-lex.europa.eu/eli/dec/2018/1022/oj"
+    url: "https://publications.europa.eu/resource/celex/22018D1022"
     publisher: "EUR-Lex — Publications Office of the European Union"
-    accessed: "2026-08-22"
+    accessed: "2026-12-25"
 ---
 
 # Persónuvernd

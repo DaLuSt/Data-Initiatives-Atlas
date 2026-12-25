@@ -24,7 +24,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-08-26"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -56,15 +56,15 @@ sources:
   - title: "RIHA and RIHAKE — Information System Authority"
     url: "https://www.ria.ee/en/state-information-system/data-based-governance-and-reuse-data/administration-system-riha-and-rihake"
     publisher: "Information System Authority (RIA)"
-    accessed: "2026-11-22"
+    accessed: "2026-12-25"
   - title: "Administration system for the state information system RIHA"
     url: "https://en.wikipedia.org/wiki/Administration_system_for_the_state_information_system_RIHA"
     publisher: "Wikipedia"
-    accessed: "2026-08-26"
+    accessed: "2026-12-25"
   - title: "Estonian data portal | RIA"
     url: "https://www.ria.ee/en/state-information-system/data-based-governance-and-reuse-data/estonian-data-portal"
     publisher: "Riigi Infosüsteemi Amet (RIA)"
-    accessed: "2026-08-26"
+    accessed: "2026-12-25"
 ---
 
 # RIHA — administration system for the state information system

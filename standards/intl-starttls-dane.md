@@ -28,7 +28,7 @@ verification: primary-source
 
 start_date: 2002-02-01
 end_date: null
-last_verified: "2026-09-25"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -52,15 +52,15 @@ sources:
   - title: "RFC 3207 — SMTP Service Extension for Secure SMTP over Transport Layer Security"
     url: "https://datatracker.ietf.org/doc/html/rfc3207"
     publisher: "IETF Datatracker"
-    accessed: "2026-09-25"
+    accessed: "2026-12-25"
   - title: "RFC 7672 — SMTP Security via Opportunistic DANE TLS"
     url: "https://datatracker.ietf.org/doc/html/rfc7672"
     publisher: "IETF Datatracker"
-    accessed: "2026-09-25"
+    accessed: "2026-12-25"
   - title: "STARTTLS en DANE — Beveiligde verbinding tussen mailservers"
     url: "https://www.forumstandaardisatie.nl/open-standaarden/verplicht"
     publisher: "Forum Standaardisatie"
-    accessed: "2026-09-25"
+    accessed: "2026-12-25"
 ---
 
 # STARTTLS and DANE

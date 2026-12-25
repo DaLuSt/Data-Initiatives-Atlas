@@ -22,7 +22,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-08-28"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -37,15 +37,15 @@ sources:
   - title: "The Updated IETF-ISOC Relationship (RFC 8712 / draft-ietf-iasa2-rfc2031bis)"
     url: "https://datatracker.ietf.org/doc/draft-ietf-iasa2-rfc2031bis/08/"
     publisher: "IETF Datatracker"
-    accessed: "2026-08-28"
+    accessed: "2026-12-25"
   - title: "IETF Administration — overview"
     url: "https://www.ietf.org/administration/overview/"
     publisher: "Internet Engineering Task Force (IETF)"
-    accessed: "2026-08-28"
+    accessed: "2026-12-25"
   - title: "Internet Society extends major financial support commitment to the IETF"
     url: "https://www.ietf.org/blog/isoc-financial-commitment/"
     publisher: "Internet Engineering Task Force (IETF)"
-    accessed: "2026-08-28"
+    accessed: "2026-12-25"
 ---
 
 # Internet Society (ISOC)

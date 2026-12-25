@@ -27,7 +27,7 @@ verification: primary-source
 
 start_date: 2023-02-09
 end_date: null
-last_verified: "2026-09-06"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -41,7 +41,7 @@ relationships:
   - type: implements
     target: EU-OPEN-DATA-DIRECTIVE
     source: fact
-    evidence: "CLOSES A PREVIOUSLY-FLAGGED GAP (discovery/unresolved.md: 'a gap affecting every member state, not one'). Confirmed by reading eur-lex.europa.eu's own text of CELEX:32023R0138 directly (2026-09-06, via the plain-colon URL form, which succeeded where the percent-encoded and PDF forms both returned empty content): Article 1(1) states the Regulation 'establishes the list of high-value datasets belonging to the thematic categories set out in Annex I to Directive (EU) 2019/1024,' adopted under 'Article 14(1)' of that Directive. The Regulation operationalises the Directive's own high-value-dataset provision rather than amending its text, so `implements` fits better than `implements-requirement-from` (which the Atlas reserves for the EU→national legislative chain) or `amends`."
+    evidence: "CLOSES A PREVIOUSLY-FLAGGED GAP (discovery/unresolved.md). Confirmed by reading the Regulation's text (CELEX 32023R0138; 2026-09-06, again 2026-12-25 at the EU Publications Office): Article 1(1) states the Regulation 'establishes the list of high-value datasets belonging to the thematic categories set out in Annex I to Directive (EU) 2019/1024,' adopted under 'Article 14(1)' of that Directive. The Regulation operationalises the Directive's own high-value-dataset provision rather than amending its text, so `implements` fits better than `implements-requirement-from` (which the Atlas reserves for the EU→national legislative chain) or `amends`."
     confidence: high
     valid_from: 2023-02-09
     valid_until: null
@@ -51,17 +51,17 @@ identifiers:
   eli: "http://data.europa.eu/eli/reg_impl/2023/138/oj"
 sources:
   - title: "Commission Implementing Regulation (EU) 2023/138 of 21 December 2022 laying down a list of specific high-value datasets and the arrangements for their publication and re-use"
-    url: "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0138"
+    url: "https://publications.europa.eu/resource/celex/32023R0138"
     publisher: "EUR-Lex (Publications Office of the European Union)"
-    accessed: "2026-09-06"
+    accessed: "2026-12-25"
   - title: "High Value Datasets (HVD)"
     url: "https://www.cso.ie/en/statistics/highvaluedatasetshvd/"
     publisher: "Central Statistics Office, Ireland"
-    accessed: "2026-09-06"
+    accessed: "2026-12-25"
   - title: "High value datasets: what has changed and what will come next"
     url: "https://data.europa.eu/en/news-events/news/high-value-datasets-what-has-changed-and-what-will-come-next"
     publisher: "data.europa.eu (Publications Office of the European Union)"
-    accessed: "2026-09-06"
+    accessed: "2026-12-25"
 ---
 
 # Commission Implementing Regulation (EU) 2023/138 (High-Value Datasets)

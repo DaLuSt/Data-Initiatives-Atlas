@@ -43,7 +43,7 @@ relationships:
   - type: applies-in
     target: FR
     source: fact
-    evidence: "Confirmed by reading france-identite.gouv.fr directly (2026-09-05): the site describes France Identité as the French state's official digital-identity service, built on the electronic national identity card. FR-FRANCECONNECT's own entity, sourced from the same domain, already records France Identité as 'a dematerialised national identity card on a smartphone.' Anchor edge under metadata/relationship-types.md §2.3."
+    evidence: "Confirmed by reading france-identite.gouv.fr directly (2026-09-05): the site describes France Identité as the French state's official digital-identity service, built on the electronic national identity card. In its words, 'France Identité vous permet d’accéder à vos titres d’identité tout en maîtrisant la diffusion de vos informations personnelles' (gives you access to your identity documents while you control how your personal information is shared). Anchor edge under metadata/relationship-types.md §2.3."
     confidence: medium
     valid_from: null
     valid_until: null

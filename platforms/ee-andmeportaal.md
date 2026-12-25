@@ -23,7 +23,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-08-26"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -46,7 +46,7 @@ relationships:
   - type: replaces
     target: EE-RIHA
     source: fact
-    evidence: "Confirmed by reading ria.ee's own Estonian data portal page directly (2026-08-26), which corrects and dates this edge more precisely than the entity previously had it: 'Prior to this, the data collected by the state and the related descriptions were published in two environments'... 'The latter [RIHA] is currently still in use, but it is expected to be decommissioned at the end of 2026 when the legislative amendments come into force. Descriptions of the databases held by RIHA will then be added to the Data Portal.' The replacement is therefore a transition in progress, not yet complete as of this reading, with an official target date (end of 2026) this entity did not previously have."
+    evidence: "Confirmed by reading ria.ee's own Estonian data portal page directly (2026-08-26), which corrects and dates this edge more precisely than the entity previously had it: 'Prior to this, the data collected by the state and the related descriptions were published in two environments'... The latter is RIHA: 'The latter is currently still in use, but it is expected to be decommissioned at the end of 2026 when the legislative amendments come into force. Descriptions of the databases held by RIHA will then be added to the Data Portal.' The replacement is therefore a transition in progress, not yet complete as of this reading, with an official target date (end of 2026) this entity did not previously have."
     confidence: medium
     valid_from: null
     valid_until: null
@@ -55,11 +55,11 @@ sources:
   - title: "Estonian data portal | RIA"
     url: "https://www.ria.ee/en/state-information-system/data-based-governance-and-reuse-data/estonian-data-portal"
     publisher: "Riigi Infosüsteemi Amet (RIA)"
-    accessed: "2026-08-26"
+    accessed: "2026-12-25"
   - title: "Administration system for the state information system RIHA"
     url: "https://en.wikipedia.org/wiki/Administration_system_for_the_state_information_system_RIHA"
     publisher: "Wikipedia"
-    accessed: "2026-08-26"
+    accessed: "2026-12-25"
 ---
 
 # Estonian data portal

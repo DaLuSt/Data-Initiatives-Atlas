@@ -13,7 +13,8 @@ description: >
   persons, companies, addresses, real estate, water and climate, and
   maps and geography is made available. It emerged from a public
   digitalisation strategy and was implemented through the Basic Data
-  Programme. Klimadatastyrelsen is its governing authority.
+  Programme. Its governing authority was Klimadatastyrelsen, since
+  1 December 2026 part of DMI, Kort og Grunddata.
 
 level: national
 country: DK
@@ -54,7 +55,7 @@ relationships:
   - type: maintained-by
     target: DK-KLIMADATASTYRELSEN
     source: fact
-    evidence: "Confirmed verbatim by reading datafordeler.dk directly (2026-08-25): 'Klimadatastyrelsen er myndighed for Datafordeleren' — Klimadatastyrelsen is the governing authority for Datafordeleren. Corroborated by reading klimadatastyrelsen.dk's own 'Organisation' page directly, which names a dedicated internal 'Kontor for Datafordeleren' (Office for the Data Distributor) covering 'Datafordeleren, Grunddata-governance'."
+    evidence: "Confirmed verbatim by reading datafordeler.dk directly (2026-08-25): 'Klimadatastyrelsen er myndighed for Datafordeleren' — Klimadatastyrelsen is the governing authority for Datafordeleren. Corroborated by reading klimadatastyrelsen.dk's own 'Organisation' page directly, which names a dedicated internal 'Kontor for Datafordeleren' (Office for the Data Distributor) covering 'Datafordeleren, Grunddata-governance'. On 1 December 2026 Klimadatastyrelsen merged into DMI, Kort og Grunddata, whose 'Organisation' page (read 2026-12-25) has a unit 'Forvaltning af Datafordeler og Dataforsyning'."
     confidence: medium
     valid_from: null
     valid_until: null
@@ -65,7 +66,7 @@ sources:
     publisher: "Datafordeler / Klimadatastyrelsen"
     accessed: "2026-08-25"
   - title: "Organisation — Klimadatastyrelsen"
-    url: "https://klimadatastyrelsen.dk/om-klimadatastyrelsen/organisation"
+    url: "https://klimadatastyrelsen.dk/om-dmi-kort-og-grunddata/organisation"
     publisher: "Klimadatastyrelsen"
     accessed: "2026-08-25"
   - title: "Datafordeleren"
