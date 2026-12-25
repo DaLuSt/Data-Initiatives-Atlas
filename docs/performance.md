@@ -80,8 +80,9 @@ The sizes are those of 2,074 entities on 2026-12-24. The first three size lines 
 not a CI check (timings depend on the machine); re-measure with `tools/measure_load.mjs` at each further 250 entities
 (last done at 1,585 on 2026-12-13, so it is due).
 
-**`graph.json` has 4,079 bytes left.** An entity adds about 100 to 120 bytes, so the build fails after roughly 35 to 40
-more entities. "What to do when the budget is missed" below lists the options.
+**`graph.json` is almost at its budget.** It had 4,079 bytes left at 2,074 entities and 2,491 at 2,092 (2026-12-25). An
+entity adds about 90 to 120 bytes, so the build fails after roughly 20 to 28 more entities. "What to do when the budget
+is missed" below lists the options.
 
 **The time budget is met, with little room** (written at 855 entities; the overview of 2026-10-16 below moved the first graph from 4.7 s to about 3.3 s, and 1,032 entities measure 3.5 s). The size budget left room to
 double then, but reading the table above, the time budget is reached at about 1,000
