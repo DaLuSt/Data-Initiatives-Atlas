@@ -3,8 +3,8 @@ name: Publish release
 # Runs when a release pull request is merged (it changes metadata/version.yaml
 # on main). Creates the tag data-YYYY.MM.N and a GitHub Release whose notes are
 # the CHANGELOG entry, plus the tag schema-X.Y.Z the first time that schema
-# version is released, and opens an issue holding a plain-text LinkedIn post
-# draft for the owner to read and post by hand. The separate workflow linkedin-post.yml can
+# version is released, and, at most once every three months, opens an issue holding a
+# plain-text LinkedIn post draft for the owner to read and post by hand. The separate workflow linkedin-post.yml can
 # post it after the owner approves a run; it is off until the variable LINKEDIN_POST_ENABLED
 # is set (docs/credentials.md).
 # Idempotent: a tag, release or issue that exists is left alone, so re-running
@@ -83,6 +83,16 @@ jobs:
           title="Post data release $version on LinkedIn"
           if gh issue list --state all --limit 200 --json title --jq '.[].title' | grep -Fxq "$title"; then
             echo "Issue '$title' already exists."
+            exit 0
+          fi
+          # A post with the latest figures goes out at most once every three months: count from the
+          # last draft, posted or not. The prepared posts (linkedin-ideas.yml) are not affected.
+          last=$(gh issue list --state all --label linkedin --limit 200 --json title,createdAt \
+                   --jq '[.[] | select(.title | startswith("Post data release ")) | .createdAt[:10]] | max // ""')
+          python tools/release.py linkedin-due --last "$last" > due.txt
+          cat due.txt
+          if ! grep -qx "due=true" due.txt; then
+            echo "The last release draft is from $last: no LinkedIn draft for this release."
             exit 0
           fi
           python tools/release.py linkedin-draft "$version" > post.txt

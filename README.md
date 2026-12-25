@@ -336,7 +336,7 @@ data-initiatives-atlas/
 │       ├── pages.yml            # deploy, main only
 │       ├── release-pr.yml       # monthly release pull request
 │       ├── release-publish.yml  # tags and Release after merge
-│       ├── linkedin-post.yml    # posts a release after the owner approves
+│       ├── linkedin-post.yml    # posts a release (at most quarterly) after the owner approves
 │       ├── linkedin-page-post.yml  # the same post on the LinkedIn Page, after approval
 │       ├── linkedin-ideas.yml   # idea posts twice a week, off until enabled
 │       ├── project-board.yml    # keeps the roadmap board in step

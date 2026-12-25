@@ -19,6 +19,7 @@ schema-version change. It never talks to GitHub: the workflows
     python tools/release.py tags                 # tags the current version.yaml needs
     python tools/release.py since                # when the next release's changes begin (a timestamp)
     python tools/release.py linkedin-draft 2026.10.1  # a plain-text post draft for a release
+    python tools/release.py linkedin-due --last 2026-12-02  # may a release post be drafted yet?
     python tools/release.py check-schema         # CI: schema changed => schema_version changed
 
 Exit codes: 0 = ok, 1 = a check failed or there is nothing to release.
@@ -27,6 +28,7 @@ Exit codes: 0 = ok, 1 = a check failed or there is nothing to release.
 from __future__ import annotations
 
 import argparse
+import calendar
 import json
 import re
 import subprocess
@@ -80,6 +82,7 @@ LINKEDIN_LIMIT = 3000  # characters LinkedIn accepts in a post
 LINKEDIN_ITEM_LIMIT = 150
 LINKEDIN_ITEMS = 4
 LINKEDIN_HIGHLIGHTS = 6
+LINKEDIN_EVERY_MONTHS = 3  # a post with the latest figures at most this often (the owner, 2026-12-25)
 
 # Highest first: a pull request is filed under the first category it touches.
 CATEGORIES = (
@@ -525,6 +528,26 @@ def cmd_notes(a) -> int:
     return 0
 
 
+def linkedin_next(last: date) -> date:
+    """The first day a new release post may be drafted: LINKEDIN_EVERY_MONTHS after the last one,
+    or the month's last day when that month is shorter (30 November + 3 months = 28 February)."""
+    month = last.month - 1 + LINKEDIN_EVERY_MONTHS
+    year, month = last.year + month // 12, month % 12 + 1
+    return date(year, month, min(last.day, calendar.monthrange(year, month)[1]))
+
+
+def cmd_linkedin_due(a) -> int:
+    """Print due=true or due=false and, when there was an earlier draft, next=<date>, in the form
+    $GITHUB_OUTPUT takes. A date that cannot be read is an error, never a silent "due"."""
+    today = date.fromisoformat(a.date) if a.date else datetime.now(timezone.utc).date()
+    if not a.last:
+        print("due=true")
+        return 0
+    due_from = linkedin_next(date.fromisoformat(a.last[:10]))
+    print(f"due={'true' if today >= due_from else 'false'}\nnext={due_from}")
+    return 0
+
+
 def cmd_linkedin_draft(a) -> int:
     body = entry_for(CHANGELOG_PATH.read_text(encoding="utf-8"), a.version)
     if body is None:
@@ -582,11 +605,14 @@ def main() -> int:
     sub.add_parser("since")
     sp = sub.add_parser("linkedin-draft")
     sp.add_argument("version")
+    sp = sub.add_parser("linkedin-due")
+    sp.add_argument("--last", default="", help="date of the last release draft, YYYY-MM-DD; empty when there was none")
+    sp.add_argument("--date", help="today, YYYY-MM-DD (default: today, UTC)")
     sp = sub.add_parser("check-schema")
     sp.add_argument("--base-ref", help="git ref to compare schema.json against, e.g. origin/main")
     a = ap.parse_args()
     return {"plan": cmd_plan, "prepare": cmd_prepare, "notes": cmd_notes,
-            "linkedin-draft": cmd_linkedin_draft, "tags": cmd_tags, "since": cmd_since, "check-schema": cmd_check_schema}[a.cmd](a)
+            "linkedin-draft": cmd_linkedin_draft, "linkedin-due": cmd_linkedin_due, "tags": cmd_tags, "since": cmd_since, "check-schema": cmd_check_schema}[a.cmd](a)
 
 
 if __name__ == "__main__":
