@@ -87,6 +87,20 @@ Results are ranked: exact ID match first, then prefix matches, then
 substring, then metadata matches, with better-connected entities ahead of
 isolated ones. Arrow keys navigate the list, <kbd>Enter</kbd> opens.
 
+The descriptions are searched too. They are a large file, so the site fetches it only
+when it is first needed: the first search (here or in **Find path to**), the List view,
+the date filter or a CSV download. Until it arrives the results use names, types and
+places, and the last row says "Also searching descriptions…"; matches in descriptions
+are then added below the results already shown. If the file cannot be loaded, the last
+row says so, and typing again retries.
+
+### The List view
+
+The List shows its rows at once. The three date columns show "…" while the dates load
+and "—" when they could not be loaded; an empty cell means that no date is recorded.
+Choosing **List** again retries. The CSV download waits for the dates, and downloads
+nothing when they cannot be loaded.
+
 Selecting a result switches to the Entity Explorer and focuses that entity.
 
 ### The hover card
@@ -98,8 +112,8 @@ focus on a name in the List or Compare views, or arrow-key focus on the graph, s
 dismisses it, you can move the pointer onto it, and it goes when the pointer leaves. Clicking still opens the
 detail panel. On a touch screen there is no hover, so a tap opens the panel as before and no card appears.
 When the graph is too big for labels, the status line under it says that resting the pointer on a dot shows what it
-is (not shown on touch screens). The sentence comes from `details.json`, which arrives just after the first graph, so a card shown in the first
-moments has no sentence yet.
+is (not shown on touch screens). The sentence comes from the entity's own small file, which is fetched when the card opens,
+so on a slow connection the card shows first and the sentence follows.
 
 ### Filters
 
