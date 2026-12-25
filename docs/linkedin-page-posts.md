@@ -1,20 +1,24 @@
 # Posts for the LinkedIn Page
 
-Drafts for the **Data Initiatives Atlas** LinkedIn Page. Sections 1 and 2 were written 2026-10-09,
-with the figures of that day (747 entities, 9,435 connections, 58 countries). Section 3 is a bank of
-45 **idea posts** written 2026-11-13 with the figures of that day (1,286 entities, 13,749 connections,
-169 countries; the live counts are on the site). On 2026-11-22 the posts were checked against the Atlas:
-the figures in posts 6 to 10, 33 and 45 were brought up to date and dated "November 2026", and posts 2,
-17, 18 and 19 were corrected (eleven adequacy decisions, not nine; the Digital Omnibus's full scope; the
-AI omnibus was proposed, not published, on the same day as its sibling; the EUDI wallet deadline is 24
-months after the implementing acts, not a fixed end of 2026). They are plain text, because LinkedIn does not
-render Markdown, and each is under LinkedIn's 3,000-character limit. Read them, change what you
-like, and post them from the Page or the profile.
+Texts for LinkedIn: two for the **Data Initiatives Atlas** Page (sections 1 and 2) and the bank of **idea posts**
+that go to the owner's profile (section 3). Sections 1 and 2 were written on 2026-10-09 and contain the Atlas's
+figures of that day; they are kept as they were. They are plain text, because LinkedIn does not render Markdown, and
+each is under LinkedIn's 3,000-character limit.
+
+**What the posts are about** (the owner, 2026-12-25): facts and insights about the data world, and about what is in the
+Atlas, not how much is in it. A figure is welcome when it says something about the content, such as a fine, a delay or a
+pattern across the laws the Atlas has read. The number of entities or connections, and their growth, stay out. The idea
+posts were gone through with that in mind on 2026-12-25: those about the Atlas's own size or data model were rewritten.
+The content agent (`.claude/agents/content.md`) looks after this file.
 
 ## How they get onto the Page
 
-Posts to the **personal profile** are automated (the release workflow, `docs/credentials.md`
-section 2). Posts to the **Page** can be automated too, with a second, separate pipeline
+Posts to the **personal profile** are automated. The idea posts of section 3 go out twice a week
+(`docs/credentials.md` section 4). A **release post**, with the latest figures, goes out at most once every three months;
+the last one was on 2 December 2026, so the next is possible from 2 March 2027 (`python tools/release.py linkedin-due`).
+Releases in between are not posted.
+
+Release posts to the **Page** can be automated too, with a second, separate pipeline
 (`.github/workflows/linkedin-page-post.yml`, "Post release on LinkedIn Page", built 2026-11-09,
 `docs/credentials.md` section 3). It posts the *same text* as the profile, from the same draft issue,
 after its own approval. It is **switched off** until the owner has done what only the owner can:
@@ -27,6 +31,8 @@ Page by hand: paste the draft from the issue "Post data release X on LinkedIn" i
 is what the issue reminds you of. Nothing is lost either way.
 
 ## 1. Introduction post
+
+The figures in this text are those of 2026-10-09.
 
 ```text
 Introducing the Data Initiatives Atlas: an open map of who governs data, and how it all connects.
@@ -51,8 +57,8 @@ Source and data: https://github.com/DaLuSt/Data-Initiatives-Atlas
 
 ## 2. The latest release (data release 2026.10.2)
 
-This is the text that was posted from the profile on 2026-10-09. For later releases the release
-workflow writes a fresh draft into the issue "Post data release X on LinkedIn"; copy it from there.
+This is the text that was posted from the profile on 2026-10-09, with the figures of that day. For a later release that
+is posted, the release workflow writes a fresh draft into the issue "Post data release X on LinkedIn"; copy it from there.
 
 ```text
 Data Initiatives Atlas: data release 2026.10.2
@@ -73,27 +79,30 @@ Release notes: https://github.com/DaLuSt/Data-Initiatives-Atlas/releases/tag/dat
 
 ## 3. Idea posts: findings from a European data architect's seat
 
-A mix of findings, numbers, questions, confessions and observations, written in the first person of a
-European data architect who works on policy and cares about metadata. They share a shape: a claim that
-stops the scroll, two or three verified facts from the Atlas, one lesson for people who build data
-registers, and a closing question. They are in English, like sections 1 and 2.
+Findings, questions, confessions and observations about the data world, written in the first person of a
+European data architect who works on policy and cares about metadata. Each has one idea: it opens with a fact or a
+surprise, gives two or three verified facts and a lesson, and ends with a question. The Atlas is the source and gets one
+mention at most. They are in English, like sections 1 and 2.
 
-**Where the facts come from.** Every figure and date is taken from an Atlas entity (the IDs are listed
-under each post) or from the Atlas's own statistics, and each entity cites its primary source. Opinions
-are marked as such in the text ("in my reading", "I would plan against"). Where a fact rests on a
-secondary source, or is likely to change, the line "Check before posting" under the post says so.
+**Where the facts come from.** Every figure and date is taken from an Atlas entity (the IDs are listed under each post),
+and each entity cites its primary source. A figure counted across entities says what was counted ("of the laws read")
+and as of when, because it describes the laws in the Atlas and not the whole world. Posts give no figures about the size
+or growth of the Atlas. Opinions are marked as such in the text ("in my reading", "I would plan against"). Where a fact
+rests on a secondary source, or is likely to change, the line "Check before posting" under the post says so.
 
-**Kinds:** Fact (a verified event), Number (a statistic of the graph), Metadata (a modelling lesson),
-Observation (a pattern across entities), Policy (an instrument seen from a European angle), Architecture
-(how data systems are built), Confession (a limit of the Atlas), Process (how it is made), Question.
+**Kinds:** Fact (a verified event), Metadata (a modelling lesson), Observation (a pattern across laws, bodies or
+countries), Policy (an instrument seen from a European angle), Architecture (how data systems are built), Confession (a
+mistake or a limit, and what it teaches), Process (how facts are checked), Question, Seasonal. Posts 6 and 7, both sent
+in December 2026, are the last ones about the Atlas's own statistics.
+
 **Automatic posting.** The workflow "Post an idea on LinkedIn" posts these, in order, to the owner's profile
 every Saturday and on one weekday drawn at random each week, at a random time between 16:00 and 20:00 (later the same evening if GitHub starts the run late), once it is switched on. Nothing is posted on a Dutch public holiday: that day's post moves to the next free day, Sundays included
 (`docs/credentials.md` section 4). A post with a "Check before posting" line under it, or a line starting
 `*Hold`, is never posted automatically. To pull a post from the rotation add such a line under it; to put one
 in, remove the line after checking its facts. To add posts, add them to the end of this section with the next
 number and the same shape. The workflow reads this file as it is on `main`.
-**A suggested rhythm for posting by hand:** one post a week, alternating a Fact with a Metadata or Confession post, and
-leave the Explore link out of every third post (LinkedIn tends to reach fewer people with links).
+
+**Links:** leave the Explore link out of about every third post (LinkedIn tends to reach fewer people with links).
 
 ### Post 1. One regulation, three dates
 
@@ -254,6 +263,8 @@ Explore: https://dalust.github.io/Data-Initiatives-Atlas/
 #metadata #datalineage #datagovernance #provenance #knowledgegraph
 ```
 
+*Hold: posted on 2026-12-19.*
+
 ### Post 7. A link is not a relationship
 
 *Kind: Metadata. Atlas entities: site statistics (edges).*
@@ -278,6 +289,8 @@ Explore: https://dalust.github.io/Data-Initiatives-Atlas/
 
 #knowledgegraph #metadata #datamodelling #linkeddata
 ```
+
+*Hold: posted on 2026-12-21.*
 
 ### Post 8. Core, important, other
 
@@ -308,7 +321,7 @@ Two Nordic countries picked the same opening day for a new digital authority: 1 
 
 Sweden's Digitaliseringsmyndigheten has overall responsibility for the digitalisation of society. The ordinance behind it repeals the instructions of two older bodies, the telecom regulator PTS and the digital government agency DIGG. It also inherits a job from PTS: supervising data intermediaries under the EU Data Governance Act.
 
-Denmark's Digital Sundhed Danmark is about health data, and the state, the regions and the municipalities own it together. It takes over the Danish Health Data Authority, the health portal sundhed.dk and MedCom, plus tasks from three regions, down to the MinSundhed app.
+Denmark's Digital Sundhed Danmark is about digital health, and the state, the regions and the municipalities own it together. It takes over the Danish Health Data Authority, the health portal sundhed.dk and MedCom, plus tasks from three regions, down to the MinSundhed app.
 
 My favourite part is in the small print of the Danish transfer order. By 15 October 2026, every organisation involved had to hand in an inventory of all it would bring along: assets, debts, rights, obligations, staff. They were to get a template for it six weeks earlier. Anyone who has ever merged two systems will recognise the wisdom of that order: agree on the format, make the list, and only then move.
 
@@ -352,15 +365,15 @@ Explore: https://dalust.github.io/Data-Initiatives-Atlas/
 *Kind: Observation. Atlas entities: NL-WBP, NL-WOB, NL-WBNI, NL-UAVG, NL-CBW.*
 
 ```text
-Three Dutch laws that no longer exist, and the day each one ended:
+Three Dutch laws that no longer apply, and the day each one ended:
 
-• Wet bescherming persoonsgegevens: in force from 1 September 2001 until 25 May 2018, when the GDPR took direct effect and the Uitvoeringswet AVG took over.
-• Wet openbaarheid van bestuur (Wob): replaced on 1 May 2022 by the Wet open overheid.
-• Wet beveiliging netwerk- en informatiesystemen: replaced on 15 August 2026 by the Cyberbeveiligingswet, which implements NIS2 and covers roughly 8,000 organisations.
+• Wet bescherming persoonsgegevens, the old privacy act: in force from 1 September 2001 until 25 May 2018, when the GDPR took direct effect and the Uitvoeringswet AVG took over.
+• Wet openbaarheid van bestuur (Wob), on access to government information: from 1 May 1992 until 1 May 2022, when the Wet open overheid replaced it.
+• Wet beveiliging netwerk- en informatiesystemen, on network security: from 9 November 2018 until 15 August 2026, when the Cyberbeveiligingswet replaced it. The new act implements NIS2 and covers more than 8,000 organisations.
 
-In the Data Initiatives Atlas, none of these were deleted. They are kept, with a status of "superseded" and an end date. That sounds like a small thing, but it makes a big difference to anyone who has to ask "what applied to this dataset in 2019?"
+You might think that a repealed law is only of interest to historians. Then somebody asks on what basis a dataset was shared in 2017, or which security duties applied on the day of an incident in 2025, and the repealed law is the only correct answer.
 
-Metadata people know this one: a valid-from date without a valid-to date is half a record.
+That is why I never delete a law from a register. It gets an end date and a pointer to its successor, and it stays findable. A valid-from date without a valid-to date is half a record.
 
 Does your register keep the laws that used to apply, or only the ones that apply today?
 
@@ -383,7 +396,7 @@ a) rename the old record,
 b) end it and create a new one, linked to the first, or
 c) keep both and hope nobody notices?
 
-The Atlas does (b). The ICO is kept with an end date of 30 September 2026, marked "superseded", and the Information Commission starts that day. History stays queryable, and the arrow from one to the other says who took over from whom.
+I went for (b) in the Data Initiatives Atlas. The ICO is kept with an end date of 30 September 2026, and the Information Commission starts that day. History stays queryable, and the arrow from one to the other says who took over from whom.
 
 Which one does your organisation chart use?
 
@@ -438,46 +451,49 @@ How do you represent a process with stages when your data model only has states?
 
 *Check before posting: Dutch law in force 15 August 2026 and the 8 July 2026 referral are both in the Atlas; the referral date is from secondary sources.*
 
-### Post 15. Twenty-nine months late
+### Post 15. On time, and twenty-nine months late
 
-*Kind: Fact. Atlas entities: BE-HERGEBRUIK-WET-2023, EU-OPEN-DATA-DIRECTIVE.*
+*Kind: Fact. Atlas entities: BE-HERGEBRUIK-WET-2023, BE-VL-BESTUURSDECREET-2021, BE-BRU-ORDONNANCE-2021, BE-WAL-DECRET-2022, EU-OPEN-DATA-DIRECTIVE.*
 
 ```text
-The Open Data Directive (2019/1024) had to be transposed by 17 July 2021.
+Belgium was on time with the EU's Open Data Directive. Belgium was also twenty-nine months late with it.
 
-Belgium's federal act amending the 2016 re-use law is dated 25 December 2023, twenty-nine months after the deadline. It reached the Belgian Official Gazette on 23 January 2024, about thirty months after, and eleven months after the Commission had referred Belgium to the Court of Justice for failing to transpose.
+The directive had to be in national law by 17 July 2021, and in Belgium that is a job for several parliaments:
 
-I like that this can be computed. Deadline minus date of the national act gives you a number of months. It is a derived metadata field, and it tells you something that no single date does.
+• Flanders: decree of 2 July 2021, in force on 17 July 2021, the very day of the deadline.
+• Brussels: ordinance of 10 December 2021.
+• Wallonia: decree of 24 November 2022.
+• The federal state: act of 25 December 2023, published on 23 January 2024.
 
-A thought experiment for your own register: if you stored the deadline for every directive and the date of each national instrument, you could rank Member States by delay, flag the late ones as risk for cross-border contracts, and see whether the delay predicts anything else.
+The EU does not hand out partial marks. A Member State answers for its whole territory, so on 15 February 2023 the Commission referred Belgium to the Court of Justice, together with Bulgaria, Latvia and the Netherlands. Three of the four Belgian texts had been adopted by then.
 
-Most registers keep the deadline in a policy document and the date in a legal database. The interesting number lives between them.
+I like how much a simple subtraction tells you here. Take the date of the national act, subtract the deadline, and you have a delay in months that no single date shows. But do it once for "Belgium" and you get 29 and a wrong impression of Flanders. Do it four times and you see where it got stuck.
 
-What derived fields would you add to a register of laws?
+At what level do you measure delays in your own organisation: the whole, or the part that is actually waiting?
 
 Explore: https://dalust.github.io/Data-Initiatives-Atlas/
 
-#opendata #EUlaw #metadata #Belgium #datagovernance
+#opendata #EUlaw #Belgium #metadata #datagovernance
 ```
 
-### Post 16. A new directive does not update the old pointers
+### Post 16. How to retire a law that others keep citing
 
-*Kind: Observation. Atlas entities: EU-PSI-DIRECTIVE, EU-OPEN-DATA-DIRECTIVE, DE-IWG.*
+*Kind: Metadata. Atlas entities: EU-PSI-DIRECTIVE, EU-OPEN-DATA-DIRECTIVE, DE-IWG, BE-HERGEBRUIK-WET, GB-RPSI-REGULATIONS-2015.*
 
 ```text
-The EU's first re-use of public sector information directive dates from 2003. In 2019 it was recast as the Open Data Directive, which repealed it.
+How do you retire something that everybody else keeps referring to?
 
-You would think that is the end of it. It is not. The Data Initiatives Atlas notes that several national instruments still in force were written to transpose the old directive rather than its successor. The statute book keeps pointing at something that no longer exists.
+The EU faced that question with its rules on the re-use of public data. The first directive, 2003/98/EC, dates from 2003. The Open Data Directive of 2019 repealed it with effect from 17 July 2021. By that time, national laws had been written around the old number for years, such as Germany's re-use act of 2006 and Belgium's of 2016.
 
-This is a classic reference-data problem. A foreign key to a record that has been deprecated. The record is still there, the link is not broken, but it is stale.
+The answer is in Article 19. References to the repealed directive "shall be construed as references to this Directive and shall be read in accordance with the correlation table in Annex III". The annex lists, article by article, where each old provision went. Article 17 asks the Member States to put the same rule in their own laws.
 
-In the Atlas this shows up as a "superseded" status on the old directive and edges from national laws that still lead to it. We do not hide them: we mark them. That helps with a real question, which is "which national laws have been brought in line with the new regime, and which still speak the language of the old one?"
+Web people would call this a permanent redirect with a mapping table. The old identifier keeps working, and you can find out what it became.
 
-How do you find the stale references in your catalogue when the thing they point to has been replaced?
+It does stop at the border. The UK's re-use regulations of 2015 implement the old directive as amended in 2013. They are still in force, and the deadline for the new one fell after Brexit. One old number, and it now leads to two different places depending on where you stand.
 
-Explore: https://dalust.github.io/Data-Initiatives-Atlas/
+When you retire a code list or a table, do you leave a redirect behind, or a pile of broken links?
 
-#opendata #metadata #referencedata #EUlaw
+#opendata #referencedata #metadata #EUlaw
 ```
 
 ### Post 17. Folding three data laws into one
@@ -511,19 +527,17 @@ Explore: https://dalust.github.io/Data-Initiatives-Atlas/
 *Kind: Fact. Atlas entities: EU-DIGITAL-OMNIBUS-AI, EU-AI-ACT.*
 
 ```text
-The AI Act's general application date for high-risk systems under Annex III was 2 August 2026.
+Six days before a big deadline in the AI Act, the deadline moved.
 
-It is now 2 December 2027.
+The rules for the high-risk systems listed in Annex III, such as AI in recruitment or credit scoring, were due to apply from 2 August 2026. On 27 July a new regulation came into force that changed this to 2 December 2027, sixteen months later. For high-risk AI built into regulated products (Annex I), the date went from 2 August 2027 to 2 August 2028.
 
-That was done by the "Digital Omnibus on AI", adopted on 8 July 2026, published in the Official Journal on 24 July and in force from 27 July 2026, as Regulation (EU) 2026/1744. It amends the AI Act, the EASA Regulation and the Machinery Regulation. It was proposed on the same day as its sibling, the broader Digital Omnibus, on 19 November 2025, but negotiated and adopted independently.
+The text that did this is Regulation (EU) 2026/1744, the "Digital Omnibus on AI", adopted on 8 July 2026 and published on 24 July. The Commission had proposed it on 19 November 2025, so the change did not come out of the blue. But for eight months, anyone planning for August had one timetable in the law and another in a proposal, and only the first was binding.
 
-Two lessons for people who keep compliance calendars:
-1. A date in a regulation is not a constant. It is a property of the current consolidated version, and it can change under you.
-2. When you copy a date out of a law into a spreadsheet, you also need to copy where you got it, and the date you checked it.
+I took two habits from this:
+1. When I copy a date out of a law, I also write down which version I read, and when.
+2. When a proposal wants to change that date, I put it next to the old one and leave the old one where it is until the change is adopted.
 
-The Atlas stores the amending relationship between the two regulations and ties each date to evidence. That is the closest thing we have to a diff for a calendar.
-
-Who owns the dates in your compliance calendar, and how do you find out when they move?
+Who owns the dates in your compliance calendar, and how do they find out when one moves?
 
 Explore: https://dalust.github.io/Data-Initiatives-Atlas/
 
@@ -565,7 +579,7 @@ Catena-X, the automotive data ecosystem, is an association: the Catena-X Automot
 
 Same label. One is statute, with a legal basis and a supervisor. The other is a club, with a rulebook and members.
 
-The Data Initiatives Atlas holds 26 data spaces, from Germany's Manufacturing-X family to the EU's agricultural, legal, tourism and skills data spaces. Whether each one is a statute, a contract or a community is exactly the kind of fact worth recording, because "what is it, legally?" decides who can enforce what.
+The difference shows on the day something goes wrong. In the first case you look up an article and an authority. In the second you look up what you signed. "What is it, legally?" decides who can enforce what, and the label does not tell you.
 
 The European blueprint from the Data Spaces Support Centre goes at this from the other direction: governance, legal, business and technical building blocks, and a "rulebook" model that lets a club behave like an institution.
 
@@ -573,27 +587,23 @@ When someone says "data space" to you, do you ask whether it is a law, a contrac
 
 Explore: https://dalust.github.io/Data-Initiatives-Atlas/
 
-#dataspaces #EHDS #Gaia-X #datagovernance #interoperability
+#dataspaces #EHDS #GaiaX #datagovernance #interoperability
 ```
-
-*Check before posting: 'We tag each with its legal nature' is a claim about the Atlas: confirm the type/status fields you want to cite.*
 
 ### Post 21. One vocabulary, five dialects
 
 *Kind: Metadata. Atlas entities: INTL-DCAT, EU-DCAT-AP, NL-DCAT-AP-NL, DE-DCAT-AP-DE, PL-DCAT-AP-PL, BE-DCAT-AP-BE, ES-NTI-RISP.*
 
 ```text
-The W3C's DCAT is the world's common language for describing datasets in a catalogue. Europe added DCAT-AP, an application profile for the public sector. Then every country added its own:
+The W3C's DCAT is the world's common language for describing datasets in a catalogue. Europe added DCAT-AP, an application profile for the public sector. Then many countries added their own. Five of them:
 
 • The Netherlands: DCAT-AP-NL, managed by Geonovum, version 3.0 adopted.
 • Germany: DCAT-AP.de, set by an IT-Planungsrat resolution in June 2018. Since early 2019 the German portals accept metadata only in this standard. Its handbook has 41 MUST, SHOULD and CAN conventions.
 • Poland: DCAT-AP-PL, a subprofile of DCAT-AP, published on dane.gov.pl.
 • Belgium: a federal DCAT-AP-BE, with mandatory, recommended and optional fields, and a mapping between INSPIRE and DCAT-AP elements.
-• Spain: DCAT-AP-ES, aligned with DCAT-AP 2.1.1 and the high-value datasets profile 2.2.0, still in administrative processing.
+• Spain: DCAT-AP-ES, aligned with DCAT-AP 2.1.1 and the high-value datasets profile 2.2.0, still in administrative processing when I last looked, in December 2026.
 
 Same ancestor, five dialects. Each is a good-faith adaptation to local law and local portals, and together they define the actual interoperability of European open data.
-
-The Atlas links each profile to its parent, so you can see the family tree.
 
 In your organisation, who owns the application profile, and what happens when the parent profile releases a new version?
 
@@ -613,9 +623,9 @@ The INSPIRE Directive of 14 March 2007 set up an Infrastructure for Spatial Info
 
 Metadata comes first in that list for a reason: if you cannot find a dataset, nothing else about it matters.
 
-In the Data Initiatives Atlas, INSPIRE is among the most connected nodes, with 90 connections. National laws transpose it, portals implement it, and the Belgian federal DCAT-AP profile even contains a mapping between INSPIRE and DCAT-AP elements, so that geospatial and open data catalogues can talk to each other.
+It still shows. National laws transpose INSPIRE, portals implement it, and the Belgian federal DCAT-AP profile even contains a mapping between INSPIRE and DCAT-AP elements, so that geospatial and open data catalogues can talk to each other.
 
-A reminder for anyone who thinks metadata governance is new: it has been a legal obligation for geospatial data in the EU for almost twenty years.
+A reminder for anyone who thinks metadata governance is new: it has been a legal obligation for geospatial data in the EU since 2007.
 
 What did INSPIRE get right that today's data strategies could learn from?
 
@@ -660,8 +670,6 @@ Reference data governance in one paragraph:
 • The law points at it, and therefore at every future version.
 • The people who use it have a legal reason to care when it changes.
 
-The Data Initiatives Atlas records this in a modest way: UN/LOCODE is a standard, maintained under UN/CEFACT, and the EU regulation sits next to it as the instrument that gives it legal weight. UN/EDIFACT, the syntax standard from the same family, is there too.
-
 Every large organisation has a list like this, usually in an Excel sheet someone maintains in a regional office.
 
 Who governs the reference data your regulatory reporting depends on?
@@ -683,8 +691,6 @@ The idea: core data of each kind is collected and managed in one authoritative p
 What I admire as a data architect is the machinery around them. Each registry has an initiating organisation, a supervisor, a provider and one or more holders. One organisation can be provider, holder and user at the same time. And there is a system service called Digimelding for reporting suspected errors in the data.
 
 That last one is the real metadata policy. An authoritative source without an error-reporting route is just a database with confidence issues. A registry with a feedback channel gets better when more people use it.
-
-The Atlas keeps all ten and the framework itself, which, with 111 connections, is one of the most connected nodes in the graph.
 
 Do your authoritative sources have an error-reporting channel, and who is obliged to answer it?
 
@@ -744,15 +750,15 @@ Explore: https://dalust.github.io/Data-Initiatives-Atlas/
 *Kind: Policy. Atlas entities: INTL-ECOWAS-PDP-ACT-2010, INTL-SADC-DP-MODEL-LAW-2012, INTL-CEMAC-USERS-DIRECTIVE-2008, INTL-AU-DPF, INTL-AU-MALABO-CONVENTION.*
 
 ```text
-Africa's data protection architecture has layers that Europeans might recognise from home.
+Africa's data protection rules come in layers that Europeans might recognise from home.
 
 • Continental, binding: the Malabo Convention, in force since 8 June 2023.
 • Continental, non-binding: the AU Data Policy Framework, endorsed in February 2022, a guide and not a treaty.
-• Regional, binding: the ECOWAS Supplementary Act of 16 February 2010 at Abuja, which asks each Member State for a legal framework and its own independent data protection authority. A revised text was validated by experts in Accra on 18 and 19 November 2024 and awaits ministers' approval.
+• Regional, binding: the ECOWAS Supplementary Act of 16 February 2010 at Abuja, which asks each Member State for a legal framework and its own independent data protection authority. The Heads of State and Government adopted a revised text on 19 July 2026.
 • Regional, model: the SADC model law of 2012, prepared with the ITU and the EU, which Member States may use but which does not bind them.
-• Regional, sectoral: the CEMAC Council of Ministers' directive of around 2008 on the rights of users of electronic communications.
+• Regional, sectoral: the CEMAC Council of Ministers' directive of 19 December 2008 on the rights of users of electronic communications.
 
-The Data Initiatives Atlas keeps these apart with different entity types: agreements, legislation and soft law. "Does this bind a State?" is a first-class field, not a footnote.
+Put these five in one list called "African data protection rules" and the most useful question disappears: does this one bind a State? In the Data Initiatives Atlas, treaties, legislation and soft law are therefore different types.
 
 If you map regulations in your organisation, do you separate what binds from what only advises?
 
@@ -792,8 +798,8 @@ Explore: https://dalust.github.io/Data-Initiatives-Atlas/
 ```text
 If you only read data protection laws, you miss a fair share of the rules.
 
-• USMCA, in force since 1 July 2020: among its 34 chapters, Chapter 19 on digital trade covers personal information protection, cross-border information transfers, computing facilities, cybersecurity, source code and open government data. A joint review falls due on every sixth anniversary.
-• The Mercosur e-commerce agreement, signed in Montevideo on 29 April 2021 by Argentina, Brazil, Paraguay and Uruguay: customs duties on electronic transmissions, e-signatures, consumer protection, personal data, cross-border transfers and data location. In force for Argentina from January 2026.
+• USMCA, in force since 1 July 2020: among its 34 chapters, Chapter 19 on digital trade covers personal information protection, cross-border information transfers, computing facilities, cybersecurity, source code and open government data. At the first joint review, on 1 July 2026, the United States did not agree to renew it in its current form. Without renewal it ends in 2036.
+• The Mercosur e-commerce agreement, signed in Montevideo on 29 April 2021 by Argentina, Brazil, Paraguay and Uruguay: customs duties on electronic transmissions, e-signatures, consumer protection, personal data, cross-border transfers and data location. In force for Argentina since January 2026 and for Brazil since 12 June 2026.
 • The 2023 protocol to the Eurasian Economic Union Treaty, which extends a "transboundary space of trust" from government-to-government to business-to-government exchange of electronic documents.
 
 None of these is a data protection law. All of them constrain what you can do with data across borders.
@@ -836,9 +842,9 @@ The UNECE Convention on Access to Information, Public Participation in Decision-
 
 It had 48 Parties on 6 September 2026 according to the UN Treaty Collection, including the European Union and all 27 Member States. The most recent accession: Uzbekistan, on 25 March 2025.
 
-In my reading, Aarhus is the root of a family: the EU environmental information rules, which Member States transposed into national law, and INSPIRE, which gave spatial data a metadata obligation. In the Data Initiatives Atlas you can follow that line from a 1998 treaty to a 2007 directive to national statutes.
+In my reading, Aarhus is the root of a family: the EU environmental information rules, which Member States transposed into national law, and INSPIRE, which gave spatial data a metadata obligation. You can follow the line from a 1998 treaty to a 2007 directive to national statutes.
 
-I find that a useful corrective. We tend to think of open data as a 2010s invention. In law, it started with air, water and land.
+I find that a useful corrective. We tend to think of open data as a 2010s invention. A good part of its legal roots lies in air, water and land.
 
 What other "data" rules in your organisation have older roots than you think?
 
@@ -849,20 +855,20 @@ Explore: https://dalust.github.io/Data-Initiatives-Atlas/
 
 ### Post 33. Most laws are patches
 
-*Kind: Observation. Atlas entities: BE-HERGEBRUIK-WET-2023, DE-NIS2UMSUCG, CH-BGEID, GB-IPA-AMENDMENT-2024, NZ-PRIVACY-AMENDMENT-ACT-2025.*
+*Kind: Observation. Atlas entities: DE-NIS2UMSUCG, BE-HERGEBRUIK-WET-2023, GB-IPA-AMENDMENT-2024, NZ-PRIVACY-AMENDMENT-ACT-2025, CN-CSL-2016.*
 
 ```text
 Read a few new laws and you notice that most of them are not new. They are diffs.
 
 • Germany's NIS2 implementation did not create a new statute: it comprehensively revised the existing BSI Act.
-• Belgium's 2023 open data act amends the federal re-use act of 2016.
-• Switzerland's e-ID Act amends two existing federal acts.
+• Belgium's open data act of 2023 amends the federal re-use act of 2016.
 • The UK's Investigatory Powers Act 2016 was amended in 2024.
-• New Zealand's Privacy Act 2020 was amended in 2025.
+• New Zealand's Privacy Act 2020 got a new notification duty through an amendment act of 2025.
+• China's Cybersecurity Law has applied since 1 June 2017, and in an amended form since 1 January 2026.
 
-The Data Initiatives Atlas has 22 "amends" relationships (November 2026). That is a small number against 360 laws, and it means two things. First, we have probably only recorded the amendments we happened to see. Second, anything that looks at a law as a single document and not as a stack of amendments is going to be wrong somewhere.
+Anyone who treats a law as a single document, and not as a stack of amendments, is going to be wrong somewhere. Programmers will find this familiar. In Git, a change is a diff on top of what came before. In law it is much the same, with worse tooling.
 
-This is why the repository model suits the subject. In Git, a change is a diff on top of what came before. In law, it is much the same, with worse tooling.
+So the name of a law and the year in its title tell you surprisingly little. "The act of 2016" can hold a sentence that was written last spring, and a quotation without a date may come from a version that no longer applies.
 
 If your register holds only the original text of each law, how do you know what actually applies today?
 
@@ -871,28 +877,27 @@ Explore: https://dalust.github.io/Data-Initiatives-Atlas/
 #legaltech #consolidation #metadata #datagovernance #Git
 ```
 
-### Post 34. Eighteen days before a date that may move
+### Post 34. Eight days before the deadline
 
-*Kind: Fact. Atlas entities: CL-LEY-21719, CL-AGENCIA-PDP.*
+*Kind: Fact. Atlas entities: CL-LEY-21719, CL-LEY-21855, CL-AGENCIA-PDP.*
 
 ```text
-Chile rewrote its data protection regime with Law 21.719, published on 13 December 2024. It amends the old Law 19.628, adds a sanctions regime for all data controllers and creates a new Agencia de Protección de Datos Personales.
+For almost two years, companies in Chile had one date in their data protection plans: 1 December 2026.
 
-Its main provisions were due to enter into force on 1 December 2026. On 28 October 2026 the Senate passed, by 33 votes to 6, a bill to postpone that date to 15 October 2027. The bill is now before the Chamber of Deputies. Until a new law is published, 1 December 2026 still applies.
+That was the day the main provisions of Law 21.719 would start. The law, published on 13 December 2024, rewrites the country's rules on personal data, adds sanctions for all controllers and creates a data protection agency.
 
-Two things in the Data Initiatives Atlas make me look at this case twice.
-First, the law is "adopted", not "active": formally made, not fully in force. Second, the agency is "planned": it exists in the statute, and its council had not been appointed when we last looked.
+On 1 September 2026 the government sent the Senate a bill to move the date. The Senate passed it on 28 October and the Chamber of Deputies on 17 November. It was published on 23 November as Law 21.855, eight days before the deadline. The new date is 15 October 2027.
 
-A deadline that is not yet final, a regulator that is not yet staffed, and a law that is already published. Which of the three is the date you plan against?
+Imagine the project meeting in early November. The law in force says 1 December. A bill that has passed one chamber says ten months later. Do you keep going, slow down, or stop?
 
-I would plan against the earliest one, and track the other two.
+I would keep going. The work is the same in October as in December, and until a bill is law, the old date is the one that counts. I would write the possible new date next to it, with its source, so that nobody has to hear it in the corridor.
 
-Explore: https://dalust.github.io/Data-Initiatives-Atlas/
+The same law made another change that got less attention: the council that will lead the new agency grows from three members to five.
+
+What does your planning do with a deadline that will probably move, and hasn't yet?
 
 #Chile #dataprotection #compliance #LATAM #datagovernance
 ```
-
-*Check before posting: Date-sensitive and partly from secondary reporting (Emol/PPC Land): re-check the Chamber's vote and the 1 December date before posting.*
 
 ### Post 35. Law, rules, regulator: India's three layers
 
@@ -940,24 +945,24 @@ Explore: https://dalust.github.io/Data-Initiatives-Atlas/
 
 *Check before posting: Gambia's status could have changed since 9 November; confirm on assembly.gm.*
 
-### Post 37. The date a page was posted is not the date a law was made
+### Post 37. A law that is older than itself
 
-*Kind: Metadata. Atlas entities: BD-PDPA-2026, BD-NDMA-2026, BD-CPA-2026, BD-CPA-AMENDMENT-2026.*
+*Kind: Metadata. Atlas entities: BD-PDPA-2026, BD-NDMA-2026.*
 
 ```text
-Bangladesh passed a cluster of data and cyber laws in 2026. The Data Initiatives Atlas holds four: a Personal Data Protection Act, a National Data Management Act, a Cyber Protection Act and an amendment to it.
+Bangladesh's Personal Data Protection Act is dated 10 April 2026. According to its own first section, it has applied since 6 November 2025.
 
-What the Atlas actually knows about two of them is a listing: the ICT Division's page of laws and rules shows their Bengali titles and a listing date of 15 April 2026. That is the date the Division posted them, not necessarily when they were enacted or came into force. The gazette PDFs linked from it show Acts numbered 63, 80 and 99 of 2026, with the President's assent on 10 April 2026 and 1 July 2026. Which number belongs to which Act, we could not establish.
+Section 1 says the Act "shall be deemed to have taken effect" on that earlier day (the original is in Bengali). The National Data Management Act of the same date does the same. A few sections go the other way and start on a day the Government will set, once eighteen months have passed.
 
-So the entity says exactly that. It carries no start date, and its description says the English title is our rendering of the Bengali and the text was not read.
+Now a trick question. Which law covered a data transfer on 1 January 2026? Ask today, and the answer is Act No. 63 of 2026. Ask on the day itself, and nobody could have given you that answer, because the Act had not been passed.
 
-I find a missing date more honest than a plausible one. In every metadata project I have seen, the worst errors are the invented values, not the empty ones.
+Database people have a name for this. A bitemporal table keeps two timelines: when something was true, and when it was recorded. Most registers of legislation keep only the first and call it "start date". That works until a law reaches back in time, and somebody wants to know why a decision that was right in January looks wrong in May.
 
-How many of the dates in your register are "date we noticed it" rather than "date it happened"?
+Can your data answer both questions: what applied on that day, and what could we have known on that day?
 
 Explore: https://dalust.github.io/Data-Initiatives-Atlas/
 
-#metadata #dataquality #Bangladesh #provenance #datagovernance
+#Bangladesh #dataprotection #metadata #datamodelling
 ```
 
 ### Post 38. A bill can die without a vote
@@ -998,7 +1003,7 @@ Four dates in eleven days. Which one is "the date of the law"? It depends on who
 
 The Data Initiatives Atlas uses the entry-into-force date as the start date and lists the others in the description, each with its source: the page images of the Diario Oficial itself, read page by page.
 
-One more detail I like. The law refers to a body called the ACE, the State Cybersecurity Agency, as the one that issues sanction resolutions. A cybersecurity agency enforcing data protection is an interesting institutional choice. The Atlas marks the agency's own status as "unknown", because we could not confirm it from a page of its own.
+One more detail I like. The law refers to a body called the ACE, the State Cybersecurity Agency, as the one that issues sanction resolutions. A cybersecurity agency enforcing data protection is an interesting institutional choice. I noted the agency's own status as "unknown", because I could not confirm it from a page of its own.
 
 How many "dates of the law" does your register hold, and does anyone know which one the downstream reports use?
 
@@ -1009,64 +1014,64 @@ Explore: https://dalust.github.io/Data-Initiatives-Atlas/
 
 ### Post 40. The law is the headline, the decree is the content
 
-*Kind: Observation. Atlas entities: VN-LAW-91-2025.*
+*Kind: Observation. Atlas entities: VN-LAW-91-2025, VN-DECREE-356-2025.*
 
 ```text
-Viet Nam's Law on Personal Data Protection, Law No. 91/2025/QH15, was adopted by the National Assembly on 26 June 2025 and took effect on 1 January 2026, according to a State Bank of Viet Nam page. The same page cites a Prime Minister's decision on an implementation plan, dated 29 November 2025, and notes that many articles leave the detail to the Government.
+Viet Nam's Law on Personal Data Protection took effect on 1 January 2026. The decree that explains how to comply with it is dated the day before.
 
-It names no state agency in charge and no implementing decree. So the Data Initiatives Atlas models the Law and nothing around it: no authority, no decree. We did not open the text of the Law itself, and the entity says so.
+The National Assembly adopted the Law (No. 91/2025/QH15) on 26 June 2025, which looks like six months to get ready. The detail came in Decree No. 356/2025 of 31 December 2025: consent, sensitive data, transfers abroad, breach notices, and certificates for companies that process data as a service. The decree applied from 1 January as well. The Official Gazette printed it in its issue of 18 January.
 
-That is a common pattern. Framework laws state principles and delegate the specifics to subordinate legislation: decrees, regulations, ministerial orders. The Atlas has a separate entity type for those, with 18 so far, so a reader can tell the statute from the instrument that gives it teeth.
+Viet Nam is no exception here. Framework laws state principles and leave the specifics to decrees, regulations and ministerial orders. The date on the law tells you when the clock starts. It does not tell you when you will be able to read what you have to do.
 
-If your compliance register stops at the statute, you may be tracking the preamble and missing the content.
+A compliance plan for a framework law therefore needs two lines: one for the law, and one for the implementing rules, with "not published yet" as a perfectly good value.
 
-Do you follow the delegated layer too, and who tracks it when it changes?
+Who in your organisation follows the second line?
 
 Explore: https://dalust.github.io/Data-Initiatives-Atlas/
 
-#Vietnam #dataprotection #regulation #subordinatelegislation #datagovernance
+#Vietnam #dataprotection #regulation #compliance #datagovernance
 ```
 
 ### Post 41. Even standards have end dates
 
-*Kind: Fact. Atlas entities: GB-BS-10012, INTL-ISO-IEC-27001.*
+*Kind: Fact. Atlas entities: GB-BS-10012, GB-BSI.*
 
 ```text
-BS 10012 was published by BSI on 31 July 2018. It specified requirements for a personal information management system, revised in line with the GDPR. BSI's own catalogue shows it as withdrawn on 24 April 2026.
+Somewhere there is a policy that says "compliant with BS 10012:2017+A1:2018". Since 24 April 2026 it has been pointing at a withdrawn standard.
 
-In the Data Initiatives Atlas it is one of three entities marked "archived", with an end date.
+BS 10012 set requirements for a personal information management system, revised to fit the GDPR. The British Standards Institution (BSI) published this edition on 31 July 2018, and its own catalogue now shows it as withdrawn. The page names no replacement.
 
-This matters more than it sounds. Policies, procurement documents and certifications cite standards by number and often by year: "compliant with BS 10012:2017+A1:2018". When the standard is withdrawn, those references do not break. They simply become references to something that no longer gets maintained.
+Nothing breaks when that happens. No link goes dead, no system raises an error. The sentence in the policy still reads well, and so does the one in the contract. They just refer to something that nobody maintains any more.
 
-The Atlas holds 38 standards, from ISO/IEC 27001 and 27002 to DMARC, DKIM, SPF and DNSSEC, DCAT-AP and several national e-invoicing formats. Each has an end date field, and for most the field is empty. Empty means "still current", not "never checked".
+That makes a withdrawn standard harder to spot than a repealed law, which at least makes the news in its own small circle. The only remedy I know is dull: a list of the standards your policies cite, with for each one the edition and the date somebody last looked it up in the publisher's catalogue.
 
-Do you have a list of the standards your policies cite, and a date you last confirmed that each is still current?
+Do you have such a list, and how old is the oldest date on it?
 
 Explore: https://dalust.github.io/Data-Initiatives-Atlas/
 
-#standards #ISO27001 #governance #metadata #compliance
+#standards #governance #metadata #compliance #privacy
 ```
 
-### Post 42. Nine of the 21
+### Post 42. The strategy that replaces nothing
 
-*Kind: Observation. Atlas entities: NL-DATA-AGENDA-OVERHEID, NL-DIGIBETER, NL-WERKAGENDA-WAARDENGEDREVEN-DIGITALISEREN, NL-NOIV, NL-EAR, NL-WBP, NL-WOB, NL-WBNI, NL-CCS, DE-DIGITALSTRATEGIE.*
+*Kind: Observation. Atlas entities: DE-DIGITALSTRATEGIE, NL-DIGIBETER, NL-WERKAGENDA-WAARDENGEDREVEN-DIGITALISEREN, NL-NDS.*
 
 ```text
-The Data Initiatives Atlas has 21 entities marked "superseded". Nine of them are Dutch: three digital government agendas, two programmes and architecture bodies, three laws and a statistics commission.
+In August 2022 the German cabinet adopted a digital strategy with 25 fields of action, 135 targets and 20 flagship projects. One aim was a place in the EU's digital top ten by 2025, up from 13th.
 
-The tempting reading is that the Netherlands renews its policy faster than everyone else. The more honest reading is that we have researched the Netherlands in depth, and depth is where you find the history.
+Then the government changed, in May 2025. In March 2026 the Bundestag's news service reported what had become of the plan: neither the strategy nor its project monitoring was being actively pursued any longer, and no formal evaluation was planned. That leaves 135 targets without a final score.
 
-Germany's Digitalstrategie, adopted by cabinet resolution on 31 August 2022 as the first complete digital strategy to be adopted that way, is in the Atlas as "archived". Its horizon was 2025: 25 fields of action, 135 targets, 20 flagship projects, and an aim to be in the top ten of the EU's digital economy index by 2025, up from 13th of 27 in 2022.
+The Netherlands shows a gentler version. NL DIGIbeter started in 2018 as a rolling agenda, updated every year. A work agenda on "values-driven digitalisation" followed in November 2022, and in July 2025 a joint strategy of all layers of government, the NDS. The government's own site says that the NDS does not replace the existing plans but connects them.
 
-Strategies are the shortest-lived objects in this domain. They have a horizon, a name and a minister. When the minister changes, the name often does too.
+Laws get repealed, with an article and a date. Strategies mostly fade. If you keep a register of policy, that is awkward: there is no end date to copy, only a moment when people stop mentioning it.
 
-A map of policy needs to keep the old strategies, because the interesting question is usually what replaced what.
+My suggestion for anyone writing a strategy: add one line on how it ends, and who counts the score.
 
-How do you keep your own past strategies findable once they are replaced?
+What happened to the targets in your organisation's previous data strategy?
 
 Explore: https://dalust.github.io/Data-Initiatives-Atlas/
 
-#digitalgovernment #strategy #policy #datagovernance #Netherlands #Germany
+#digitalgovernment #datastrategy #policy #Germany #Netherlands
 ```
 
 ### Post 43. Measuring digital government by mystery shopping
@@ -1082,8 +1087,6 @@ I like it because the method is part of the result. You cannot interpret "the sc
 
 That is exactly what good metadata is for: the sampling period, the number of sites, the indicator definitions. Without them an index is a rumour with decimals.
 
-The Data Initiatives Atlas lists the Benchmark as a publication, with 37 typed relationships to the countries and bodies it measures.
-
 When you cite an index in a board paper, do you also cite its method and the date it was measured?
 
 Explore: https://dalust.github.io/Data-Initiatives-Atlas/
@@ -1091,57 +1094,53 @@ Explore: https://dalust.github.io/Data-Initiatives-Atlas/
 #egovernment #metadata #indicators #digitalpublicservices #datagovernance
 ```
 
-### Post 44. A country page with nothing but an anchor is a promise
+### Post 44. On a day to be appointed
 
-*Kind: Confession. Atlas entities: README, discovery/candidates.md.*
+*Kind: Observation. Atlas entities: BZ-DPA-2021, BN-PDPO-2025, KN-DPA-2018, TO-PRIVACY-ACT-2025, AG-FOIA-2004, FJ-INFORMATION-ACT-2018, GY-ATIA-2011, MW-ATIA-2016, TZ-ATI-ACT-2016, UG-ATIA-2005, VC-FOI-ACT-2003, ZM-ATIA-2023.*
 
 ```text
-The Data Initiatives Atlas has 169 country scopes. Only 134 of them have national entities beyond the anchor page itself. The other 35 are placeholders.
+"This Act comes into force on a day to be appointed by the Minister by Order published in the Gazette."
 
-An anchor is the minimum: a country, its place in the UN, regional bodies and a link to the next thing. It is a promise that something will follow, not a statement that nothing exists.
+That is section 97 of Belize's Data Protection Act. The Act got its assent on 29 November 2021. I have read the whole sentence several times, and it still does not contain a date.
 
-We keep a plain count of which UN member states have no anchor at all. It was 106 in mid-October 2026 and 25 in early November, as we added small states one by one, from Eswatini and Antigua and Barbuda to Tuvalu and Guinea-Bissau. We do not pretend the long tail is deep. For several countries the only readable source for a law is a scan of a gazette or a copy on a law-firm site, and we say which.
+It is a common way to write a law. Tonga's Privacy Act, assented to on 16 December 2025, starts "on a date proclaimed by Cabinet". Among the privacy and access-to-information laws in the Data Initiatives Atlas, I counted twelve, from Antigua to Zambia, that leave the start to a minister or the cabinet and for which I had not found the order by December 2026.
 
-Coverage honesty is a metadata field too. "Number of entities per country" is not a quality measure, and a map with the same level of detail everywhere would be a lie.
+That does not mean these laws are asleep. Some may have been applied for years. It means that the law is one click away, while the document that switches it on is somewhere else: a one-page notice, with its own number, in an issue of a gazette that may or may not be online.
 
-Where is your data catalogue a promise, and does it say so?
+So the field stays empty, with a note that says why. It is tempting to fill in the date of the assent, because it is right there and it looks like an answer. It is the answer to another question.
+
+What do you put in a date field when you know that something was decided, and not whether it has started?
 
 Explore: https://dalust.github.io/Data-Initiatives-Atlas/
 
-#coverage #opendata #metadata #datagovernance #transparency
+#legislation #dataprotection #accesstoinformation #dataquality #metadata
 ```
 
-*Check before posting: Counts change with every batch; update 134/35/25 from the live site before posting.*
+### Post 45. One deadline, fourteen starting dates
 
-### Post 45. Which law is the hub?
-
-*Kind: Question. Atlas entities: EU-GDPR, EU-NIS2, EU-OPEN-DATA-DIRECTIVE, EU-EIDAS, EU-INSPIRE, EU-EDPB.*
+*Kind: Observation. Atlas entities: EU-NIS2, LV-NACIONALAS-KIBERDROSIBAS-LIKUMS, IT-DLGS-138-2024, BE-NIS2-WET, FI-KYBERTURVALLISUUSLAKI, DK-NIS2-LOVEN, CZ-ZAKON-264-2025, DE-NIS2UMSUCG, EE-KUBERTURVALISUSE-SEADUS, SE-CYBERSAKERHETSLAG, PL-KSC, PT-DECRETO-LEI-125-2025, LU-LOI-NIS2, NL-CBW, AT-NISG-2026.*
 
 ```text
-A small experiment. In the Data Initiatives Atlas, which legislative node has the most connections?
+On paper, Europe's NIS2 rules on cybersecurity started everywhere on the same day: 18 October 2024.
 
-1. The GDPR, with 189.
-2. NIS2, with 156.
-3. The Open Data Directive, with 138.
-4. eIDAS, with 107.
-5. INSPIRE, with 90. The European Data Protection Board, a body and not a law, has overtaken it with 93.
+I put the national laws that carry them out in order of their own starting dates. These are the fourteen for which the Data Initiatives Atlas has one:
 
-(Counts of November 2026.)
+2024: Latvia (1 September), Italy (16 October), Belgium (18 October).
+2025: Finland (8 April), Denmark (1 July), Czechia (1 November), Germany (6 December).
+2026: Estonia (1 January), Sweden (15 January), Poland and Portugal (3 April), Luxembourg (10 May), the Netherlands (15 August), Austria (1 October).
 
-Would you have guessed that order? I would have put the Open Data Directive lower, and I would not have expected NIS2 to be that close to the GDPR in only two years.
+Three were on time. The other eleven are spread over almost eighteen months, and between Latvia and Austria there are more than two years.
 
-Two honest caveats. First, a hub in a graph reflects what the graph's authors read. We read a lot of national NIS2 transpositions in 2026, and the NIS2 count probably rose with them. Second, degree is a blunt instrument: it counts links, not importance.
+If you run IT for a company with offices in all fourteen, "the start of NIS2" is a row of thirteen different dates, because only Poland and Portugal share one. Your incident procedure may be the same everywhere, but the day on which it became a legal duty is not.
 
-Still, I find the exercise useful as a check on your own assumptions. Before you build a data governance programme around a particular law, look at what actually touches it.
+This is why I distrust any overview that gives a directive one date. The deadline belongs to the directive. The start belongs to the country, and you need a table for it.
 
-Which regulation do you think is the real hub of your own compliance landscape?
+Which of your deadlines looks like one date and is really a list?
 
 Explore: https://dalust.github.io/Data-Initiatives-Atlas/
 
-#GDPR #NIS2 #datagovernance #knowledgegraph #networkanalysis
+#NIS2 #cybersecurity #EUlaw #compliance #datagovernance
 ```
-
-*Check before posting: Degrees are as of 2026-11-22 and move whenever entities are added.*
 
 ### Post 46. Hired in September, job description in May
 
@@ -1195,17 +1194,17 @@ Explore: https://dalust.github.io/Data-Initiatives-Atlas/
 *Kind: Confession. Atlas entities: GN-LOI-2015-037, GN-ARPT.*
 
 ```text
-A small detective story, with the Data Initiatives Atlas as the suspect.
+A small detective story about one digit in a law's name.
 
-🔎 The clue: Guinea's telecoms regulator lists a law on cybersecurity and personal data as "LOI L/2015/037/AN". We copied that, and for more than two weeks the Atlas carried it.
-🔎 The second clue: the web address of the same page reads "loi-l2016-037-an". Nobody looked.
-🔎 The witness: the scanned law itself, embedded on that page. Its first page reads "Loi N° L/2016/037/AN".
+🔎 The clue: Guinea's telecoms regulator lists a law on cybersecurity and personal data as "LOI L/2015/037/AN". I copied that into my own register, where it sat for more than two weeks.
+🔎 The second clue: the web address of the same page reads "loi-l2016-037-an". I had not looked.
+🔎 The witness: the scanned law itself, embedded on that page. Its first page reads "Loi N° L/2016/037/AN", and its last page is dated 28 July 2016.
 
-Verdict: the title was a misprint, the document was right, and we had trusted the label on the box instead of what was inside it.
+Verdict: the title was a misprint, the document was right, and I had trusted the label on the box instead of what was inside it.
 
-We corrected the name and kept the old number as an alternative name, so anyone searching for it still finds the record. The identifier stayed the same, because identifiers in the Atlas are permanent and renaming one breaks every link to it.
+The name is corrected now, and the wrong number stays on file as an alternative name. Anyone who starts from the regulator's list will search for 2015, and they should still find the law.
 
-Rule I took from this: a listing page is a signpost. The document is the destination.
+The rule I took from this: a listing page is a signpost. The document is the destination.
 
 When the catalogue and the document disagree in your data, who wins?
 
@@ -1354,15 +1353,15 @@ If your compliance register has one date per law, does everyone who reads it kno
 *Kind: Confession. Atlas entities: NL-ARCHIEFWET-1995, NL-ARCHIEFWET-2026.*
 
 ```text
-A confession about mirrors and windows.
+On 22 November 2026, the Dutch legislation database said that no date had been set for the repeal of the Archives Act 1995: "zonder datum inwerkingtreding", without an entry-into-force date.
 
-On 22 November 2026 I wrote in the Data Initiatives Atlas that no date had yet been set for the repeal of the Dutch Archives Act 1995. The national legislation database said so: the repeal was listed "zonder datum inwerkingtreding", without an entry-into-force date.
+The date had been set. The official gazette had published the royal decree on 9 November, Stb. 2026, 375: "De Archiefwet 2026 … treden in werking met ingang van 1 januari 2027."
 
-The next day I looked through the window instead of at the mirror. The official gazette had published the royal decree on 9 November 2026, Stb. 2026, 375: "De Archiefwet 2026 … treden in werking met ingang van 1 januari 2027." The date had been set two weeks before the database showed it.
+Both sources are official, and both belong to the same government. One of them was two weeks behind.
 
-A consolidated database is a mirror: useful, well lit, and always slightly behind the room it reflects. The gazette is the window.
+A consolidated database is a mirror: useful, well lit, and always slightly behind the room it reflects. The gazette is the window. I had looked in the mirror and written down that there was no date, and I only found out because I happened to look through the window the next day.
 
-I corrected both records, and the Atlas now notes the lag, so the next check goes to the window first.
+I still start with the database, because it is so much easier to read. But when the answer is "nothing yet", I now check the gazette before I believe it. An empty field in a mirror can mean that nothing happened, or that nobody has polished it this week.
 
 Which of your trusted sources is really a mirror?
 
@@ -1489,7 +1488,7 @@ A glimpse of the gardeners at work, from the report of UN/CEFACT's twelfth sessi
 
 Two directory releases. More than 250 change requests. A location code list replanted twice a year.
 
-In the Data Initiatives Atlas this is a single short edge: EDIFACT and LOCODE "maintained-by" UN/CEFACT. The edge takes one line. The gardening never stops.
+In a register of standards, all of this fits in two words: "maintained by". The line takes a second to write. The gardening never stops.
 
 When your organisation adopts a standard or a code list, does the plan include following its releases, or only planting it once?
 
@@ -1511,7 +1510,7 @@ Philosophers ask whether a ship whose planks are all replaced is still the same 
 
 For a register, the founding law is a history, not a value. Keep only the founding law and a reader thinks the body rests on a repealed act. Keep only the current law and the body looks twenty years younger than it is.
 
-The Data Initiatives Atlas keeps the current legal basis as a typed edge and the founding law, with its date, in the text.
+In the Data Initiatives Atlas I keep both: the current law as the legal basis, and the founding law, with its date, as the history.
 
 How does your register show that an organisation's legal planks changed while the ship did not?
 
@@ -1525,14 +1524,14 @@ How does your register show that an organisation's legal planks changed while th
 ```text
 Ask Germany's Federal Statistical Office who its boss is, and the honest answer is "it depends what you are asking about".
 
-In the Data Initiatives Atlas, Destatis is "part-of" the Federal Ministry of the Interior. Its own organisation page is more precise:
+An org chart would put Destatis under the Federal Ministry of the Interior and leave it there. Its own organisation page is more precise:
 
 👔 Boss number one, for the organisation: Destatis "gehört zum Geschäftsbereich des Bundesministeriums des Innern und für Heimat (BMI). Das BMI übt die Dienstaufsicht aus." Staff, budget, structure.
 📊 Boss number two, for the content: "Die Fachaufsicht liegt bei den für die jeweiligen Statistiken zuständigen Bundesministerien." Supervision of each statistic lies with the ministry responsible for its subject.
 
 So, for instance, a statistic in another ministry's field answers on substance to that ministry, while the office as a whole answers to the Interior Ministry.
 
-One "part-of" edge draws the org chart well. It cannot answer "who can tell this agency what to publish?"
+One line in the org chart shows the first boss well. It cannot answer "who can tell this agency what to publish?"
 
 Does your organisation register know the difference between the boss of the building and the boss of the content?
 
@@ -1592,13 +1591,13 @@ Explore: https://dalust.github.io/Data-Initiatives-Atlas/
 ```text
 Programmers know the off-by-one error: the loop that runs once too often, the array that starts at the wrong index. Legal data has them too.
 
-🐞 The bug: for a while the Data Initiatives Atlas said Germany's Health Data Use Act, the GDNG, came into force on 26 March 2024. The value came from an encyclopedia.
+🐞 The bug: I had noted that Germany's Health Data Use Act, the GDNG, came into force on 26 March 2024. The value came from an encyclopedia.
 🔍 The debug: the Federal Law Gazette, BGBl. 2024 I No. 102, was "Ausgegeben zu Bonn am 26. März 2024". Article 6(1) puts the Act in force "am Tag nach der Verkündung", the day after promulgation.
 ✅ The fix: 27 March 2024.
 
 Both dates are real. One is when the law was published, the other when it applied. Mixing them up is the legal version of starting your index at 1 instead of 0.
 
-This was one of many corrections from a project to replace encyclopedia citations in the Atlas with primary sources. Most of the time the encyclopedia was right. When it was wrong, it was usually wrong like this: close, plausible, and about the neighbouring fact.
+Since then I have replaced many encyclopedia citations in the Data Initiatives Atlas with primary sources. Most of the time the encyclopedia was right. When it was wrong, it was usually wrong like this: close, plausible, and about the neighbouring fact.
 
 What is the most convincing off-by-one you have found in your own data?
 
@@ -1637,16 +1636,17 @@ Explore: https://dalust.github.io/Data-Initiatives-Atlas/
 
 ## Before posting
 
-- Sections 1 and 2: the figures in post 1 are as of 2026-10-09; update them to the live counts on the site
-  if you post later. Section 2 is the text posted from the profile for release 2026.10.2.
-- Section 3: posts 46 to 66 were added on 2026-11-24 to fill the queue to the end of May 2027. Their facts were read in primary sources on 2026-11-22/23 and are written to stay true when posted (past tense for events, no live counts), so none carries a "Check before posting" line.
-- Section 3: figures in posts 1 to 45 are as of 2026-11-13. The posts marked "Check before posting" depend on dates that
-  move (Euro 7 applies from 29 November 2026; Chile's 1 December 2026 date and its postponement bill; the
-  Swiss e-ID and the EU KIDS Act; the Irish and French NIS2 bills; India's Data Protection Board; the
-  Convention 108+ ratification count; the Digital Omnibus). Re-check those on the day.
-- Posts 5, 13 and 14 describe the NIS2 infringement procedure. The referral of 8 July 2026 and the 2.8
-  million euro penalty come from secondary sources cited in the entities, not from a Commission page.
+- Sections 1 and 2 contain the Atlas's figures of 2026-10-09. They are kept as they were written; do not post them again
+  without bringing the figures up to date.
+- The idea posts in section 3 are posted automatically, to the owner's profile, two a week and in order of number
+  (`docs/credentials.md` section 4). Nobody has to paste them. What has gone out is in the comments of the issue "LinkedIn
+  idea posts: log".
+- A post with a "Check before posting" line waits until somebody has checked the fact and removed the line. As of
+  2026-12-25 these depend on dates that move, or on a secondary source: the Swiss e-ID and the EU KIDS Act (posts 1 and
+  19), the Irish and French NIS2 bills and the referral of 8 July 2026 (posts 5, 13 and 14), the Digital Omnibus (post
+  17), the Convention 108+ ratification count (post 29), India's Data Protection Board (post 35) and The Gambia's bill
+  (post 36).
+- Posts 46 to 66 were added on 2026-11-24 and posts 8 to 11, 15, 16, 18, 20, 33, 34, 37, 40 to 42, 44, 45, 48 and
+  55 rewritten on 2026-12-25. They are written to stay true whenever they go out: past tense for events, a date with every count.
 - A post on a Page can carry an image. The Atlas logo (a small network of five coloured nodes) was
   made for the LinkedIn app and suits it.
-- To post the same text on the profile and the Page from a release draft, the release workflows do it
-  (`docs/credentials.md` sections 2 and 3). The idea posts are not automated: post them by hand.
