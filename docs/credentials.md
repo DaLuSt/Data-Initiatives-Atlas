@@ -221,6 +221,12 @@ is set. **Not yet seen:** the automatic start after a release is published; the 
 release after 2026-10-13 is its first test (the job's first automatic attempt failed on a missing
 PyYAML and was fixed in #624). The token expires on **2026-12-06**; renewing it is roadmap #578.
 
+**Since 2026-12-25, at most one release post every three months** (the owner's request: LinkedIn is for the prepared
+posts, with facts and insights, not for the latest figures). `release-publish.yml` asks `python tools/release.py
+linkedin-due` and opens a draft issue only when the last draft, posted or not, is at least three months old; the last one
+was 2026-12-02, so the next can come from 2027-03-02. A release without a draft starts no approval: the first job, `check`,
+runs outside the protected environment and stops there. To post sooner, open the draft issue by hand and run the workflow.
+
 ### Switching it on (the steps used)
 
 1. In the environment `linkedin` you should have the secrets `LINKEDIN_ACCESS_TOKEN`
@@ -234,7 +240,7 @@ PyYAML and was fixed in #624). The token expires on **2026-12-06**; renewing it 
 4. **Automatic from then on:** add the **repository** variable
    `LINKEDIN_POST_ENABLED` = `true` (*Settings → Secrets and variables → Actions →
    Variables*). After each release is published, the workflow starts and waits for your
-   approval. Delete the variable to switch it off.
+   approval, when that release has a draft. Delete the variable to switch it off.
 
 ### The 60-day token
 
@@ -372,7 +378,9 @@ week, at a random time between 16:00 and 20:00 (Europe/Amsterdam). Until 2026-11
 08:00 to 22:00; changed at the owner's request. Since 2026-12-20, also at the owner's request, nothing is
 posted on a Dutch public holiday (New Year's Day, Good Friday, Easter Monday, King's Day, 5 May, Ascension Day,
 Whit Monday, Christmas Day and Boxing Day): a posting day that falls on one moves to the next day that is neither a
-holiday nor already a posting day, Sundays included. The list is `holidays()` in `tools/linkedin_ideas.py`. Built 2026-11-13; **switched off** until the steps below are done.
+holiday nor already a posting day, Sundays included. The list is `holidays()` in `tools/linkedin_ideas.py`. Since 2026-12-25 these
+posts are the only regular ones, and they carry facts and insights about the data world, not counts of what the Atlas holds
+(`tools/test_linkedin_ideas.py` checks it); the content agent's brief is `.claude/agents/content.md`. Built 2026-11-13; **switched off** until the steps below are done.
 
 ### How it works
 

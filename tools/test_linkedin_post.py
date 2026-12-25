@@ -626,5 +626,22 @@ class TestPageWorkflow(unittest.TestCase):
         self.assertNotIn("LINKEDIN_PAGE_ACCESS_TOKEN", run[run.index("GITHUB_STEP_SUMMARY") - 600:])
 
 
+class TestNoApprovalWithoutADraft(unittest.TestCase):
+    """Most releases have no LinkedIn draft (one every three months). The posting job sits in a protected
+    environment, so it must not start for them: the owner would be asked to approve nothing."""
+
+    def test_both_release_workflows_look_for_a_draft_outside_the_environment(self):
+        import yaml
+        for name in ("linkedin-post.yml", "linkedin-page-post.yml"):
+            with self.subTest(name):
+                jobs = yaml.safe_load((REPO_ROOT / ".github" / "workflows" / name).read_text(encoding="utf-8"))["jobs"]
+                check, post = jobs["check"], jobs["post"]
+                self.assertNotIn("environment", check)
+                self.assertNotIn("secrets.", json.dumps(check))
+                self.assertEqual(post["needs"], "check")
+                self.assertTrue(post["if"].startswith("needs.check.outputs.go == 'true' &&"))
+                self.assertIn("go=false", check["steps"][-1]["run"])
+
+
 if __name__ == "__main__":
     unittest.main()

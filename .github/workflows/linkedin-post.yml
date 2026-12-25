@@ -44,10 +44,47 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  post:
+  # Runs without the protected environment, so a release that has no draft (a release post goes out at
+  # most once every three months) ends here and never asks the owner for an approval.
+  check:
     if: >-
       github.event_name == 'workflow_dispatch' ||
       (github.event.workflow_run.conclusion == 'success' && vars.LINKEDIN_POST_ENABLED == 'true')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+    outputs:
+      go: ${{ steps.look.outputs.go }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          sparse-checkout: metadata/version.yaml
+          sparse-checkout-cone-mode: false
+
+      - name: Is there a draft to post?
+        id: look
+        env:
+          EVENT: ${{ github.event_name }}
+        run: |
+          # A run by hand names its release; the next job looks it up and says so when it has no draft.
+          if [ "$EVENT" = "workflow_dispatch" ]; then echo "go=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          version=$(sed -n 's/^data_release: *"\{0,1\}\([^"]*\)"\{0,1\} *$/\1/p' metadata/version.yaml | head -1)
+          title="Post data release $version on LinkedIn"
+          found=$(gh issue list --state all --label linkedin --limit 200 --json number,title \
+                    --jq "[.[] | select(.title == \"$title\")] | length")
+          if [ "$found" -gt 0 ]; then echo "go=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "go=false" >> "$GITHUB_OUTPUT"
+            echo "Release $version has no LinkedIn draft: a release post goes out at most once every three months." | tee -a "$GITHUB_STEP_SUMMARY"
+          fi
+
+  post:
+    needs: check
+    if: >-
+      needs.check.outputs.go == 'true' &&
+      (github.event_name == 'workflow_dispatch' ||
+      (github.event.workflow_run.conclusion == 'success' && vars.LINKEDIN_POST_ENABLED == 'true'))
     runs-on: ubuntu-latest
     timeout-minutes: 10
     environment: linkedin
