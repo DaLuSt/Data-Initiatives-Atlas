@@ -690,8 +690,10 @@ memberships they list rest on pages they do not cite.
 - **EUR-Lex:** answers a program with an empty page. The same acts can be read at `publications.europa.eu/resource/celex/<number>`;
   [[IS-PERSONUVERND]], [[EU-HVD-REGULATION]] and [[EU-FINANCIAL-DATA-SPACE]] now cite that and were re-dated.
 - **Dead links (404) are a sign of change.** [[DK-KLIMADATASTYRELSEN]] turned out to have merged with the meteorological institute on
-  1 December 2026. Still to look up: [[EE-ATS]], [[ES-AOC]], [[BE-OCAD]], [[NL-NICTIZ]], [[NL-WATERSCHAPSHUIS]], [[DE-UKR]],
+  1 December 2026. Still to look up: [[EE-ATS]], [[ES-AOC]], [[BE-OCAD]], [[NL-NICTIZ]], [[NL-WATERSCHAPSHUIS]],
   [[ES-MADRID-DIGITAL]], [[EU-PUBLICATIONS-OFFICE]], [[INTL-NIIS]], [[EU-INTEROPERABLE-EUROPE-BOARD]], [[UN-CCL]] and [[NL-DIGIKOPPELING]].
+  Looked up since: [[DE-UKR]] (its page moved because the reform passed); [[NL-WATERSCHAPSHUIS]] now shows a bot check; for [[ES-AOC]] no
+  readable page gives the 2002 resolution any more. `niis.org` and the Interoperable Europe portal limit the number of requests, so read them one page at a time.
 - **No answer (32 sites),** among them `gov.pl`, `gesetze-im-internet.de`, `bmi.bund.de` and `boe.es`: worth one try through the page-reading workflow.
 - **Refused (about 50 sites):** 403, or a bot check, such as `legifrance.gouv.fr`, `noraonline.nl`, `github.com`, `unece.org`, `oecd.org` and `peppol.org`. Not to be retried.
 
@@ -760,7 +762,7 @@ Peru's Autoridad Nacional de Transparencia and its Tribunal have no entry yet: t
 
 **Due soon (check in January 2027):**
 
-- **Germany:** the Gesetz zur Reform des Nachrichtendienstrechts (Bundesrat printed paper 694/26) ends [[DE-BVERFSCHG]], [[DE-BNDG]] and [[DE-G10]] on 31 December 2026 and brings new versions. A web search reports that the Bundesrat approved it on 18 December 2026. The federal law gazette's feed (`www.recht.bund.de/rss/feeds/rss_bgbl-1-2.xml`) had no entry for it up to 23 December 2026. [[DE-PKGRG]] is amended by it, and [[DE-G10-KOMMISSION]] is affected.
+- **Germany:** the Gesetz zur Reform des Nachrichtendienstrechts (Bundesrat printed paper 694/26) ends [[DE-BVERFSCHG]], [[DE-BNDG]] and [[DE-G10]] on 31 December 2026 and brings new versions. The Bundesrat let it through on 18 December 2026 (its record of 694/26, read 2026-12-25). It also moves [[DE-UKR]] to an act of its own and ends the task of [[DE-G10-KOMMISSION]], so those two entries change with it. The federal law gazette's feed (`www.recht.bund.de/rss/feeds/rss_bgbl-1-2.xml`) had no entry for it up to 23 December 2026. [[DE-PKGRG]] is amended by it, and [[DE-G10-KOMMISSION]] is affected.
 - **Netherlands:** [[NL-ARCHIEFWET-1995]] gives way to [[NL-ARCHIEFWET-2026]] on 1 January 2027; both entries already say so, and their status then has to change.
 - **Malaysia:** the Statistics Act 2026 replaces [[MY-STATISTICS-ACT-1965]] once it is brought into operation.
 - **Indonesia:** a new statistics law was passed in December 2026; [[ID-UU-16-1997]] stays until its text is read.
