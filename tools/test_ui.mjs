@@ -1926,7 +1926,15 @@ if (runs('rest')) {
       check(`details on demand: ${hash} does not ask for details.json`, count(seen) === 0, String(count(seen)));
     }
 
+    // The date filter on its own, outside the List, does need the dates.
+    await page.goto('about:blank');
+    await page.goto(BASE + '/index.html#asof=2010-01-01', { waitUntil: 'networkidle' });
+    await ready(page);
+    await says(page, 'asof-note', 'records shown');
+    check('details on demand: a link with a date asks once', count(seen) === 1, String(count(seen)));
+
     // One request, whatever asks for it and however often.
+    seen.length = 0;
     await page.goto('about:blank');
     await page.goto(BASE + '/index.html#view=list&asof=2010-01-01&q=data', { waitUntil: 'networkidle' });
     await ready(page);
@@ -2002,12 +2010,13 @@ if (runs('rest')) {
     await ready(page);
     await search(page, rare.w);
     check('late details: "No entity matches" waits for the descriptions', !/No entity matches/.test(await text(page, 'suggestions')));
-    await page.keyboard.press('Escape');
+    await page.click('.topbar h1');   // not Escape: that also empties a search field
     let done = page.waitForResponse(DETAILS);
     release();
     await (await done).finished();
     await page.waitForTimeout(500);
-    check('late details: a suggestion list closed with Escape is not reopened', await page.isHidden('#suggestions'));
+    check('late details: a suggestion list that was closed is not reopened',
+      await page.isHidden('#suggestions') && (await page.inputValue('#search')) === rare.w);
 
     // The path finder.
     await page.goto('about:blank');
