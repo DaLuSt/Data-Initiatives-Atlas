@@ -27,7 +27,7 @@ verification: primary-source
 
 start_date: 2024-06-19
 end_date: null
-last_verified: "2026-09-20"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -58,23 +58,27 @@ sources:
   - title: "Inwerkingtreding Wet implementatie Open data richtlijn"
     url: "https://www.rijksoverheid.nl/actueel/nieuws/2024/08/02/inwerkingtreding-wet-implementatie-open-data-richtlijn"
     publisher: "Rijksoverheid"
-    accessed: "2026-08-27"
+    accessed: "2026-12-25"
   - title: "Wet implementatie Open data richtlijn (36.382)"
     url: "https://www.eerstekamer.nl/wetsvoorstel/36382_wet_implementatie_open_data"
     publisher: "Eerste Kamer der Staten-Generaal"
-    accessed: "2026-08-27"
+    accessed: "2026-12-25"
   - title: "Handleiding Herziene Who n.a.v. de Wet implementatie open data richtlijn"
     url: "https://minbzk.github.io/publicatie/hl/hwho/"
     publisher: "Ministerie van BZK"
-    accessed: "2026-08-27"
+    accessed: "2026-12-25"
   - title: "Wet hergebruik van overheidsinformatie"
     url: "https://vng.nl/projecten/wet-hergebruik-van-overheidsinformatie"
     publisher: "Vereniging van Nederlandse Gemeenten (VNG)"
-    accessed: "2026-08-27"
+    accessed: "2026-12-25"
   - title: "Open data policy (data.overheid.nl, English)"
     url: "https://data.overheid.nl/en/ondersteuning/open-data/beleid"
     publisher: "Data overheid (Dutch government open data portal)"
-    accessed: "2026-10-06"
+    accessed: "2026-12-25"
+  - title: "European Commission decides to refer Belgium, Bulgaria, Latvia and the Netherlands to the Court of Justice"
+    url: "https://digital-strategy.ec.europa.eu/en/news/european-commission-decides-refer-belgium-bulgaria-latvia-and-netherlands-court-justice-european"
+    publisher: "European Commission — Shaping Europe's digital future"
+    accessed: "2026-12-25"
 ---
 
 # Wet hergebruik van overheidsinformatie (Who)

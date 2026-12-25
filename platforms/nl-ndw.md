@@ -24,7 +24,7 @@ verification: primary-source
 
 start_date: 2009-07-06
 end_date: null
-last_verified: "2026-09-05"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -47,19 +47,19 @@ sources:
   - title: "Samen sterker, samen goedkoper — NDW"
     url: "https://www.ndw.nu/"
     publisher: "Nationaal Dataportaal Wegverkeer (NDW)"
-    accessed: "2026-08-27"
+    accessed: "2026-12-25"
   - title: "Stronger together, cheaper together — National Road Traffic Data Portal"
     url: "https://english.ndw.nu/"
     publisher: "Nationaal Dataportaal Wegverkeer (NDW)"
-    accessed: "2026-08-27"
+    accessed: "2026-12-25"
   - title: "Nationaal Dataportaal Wegverkeer (NDW)"
     url: "https://organisaties.overheid.nl/28355859/Nationaal_Dataportaal_Wegverkeer"
     publisher: "Overheid.nl"
-    accessed: "2026-08-27"
+    accessed: "2026-12-25"
   - title: "Nationaal Dataportaal Wegverkeer"
     url: "https://nl.wikipedia.org/wiki/Nationaal_Dataportaal_Wegverkeer"
     publisher: "Wikipedia"
-    accessed: "2026-08-27"
+    accessed: "2026-12-25"
 ---
 
 # NDW (Nationaal Dataportaal Wegverkeer)

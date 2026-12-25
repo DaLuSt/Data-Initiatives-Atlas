@@ -26,7 +26,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-25"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -58,7 +58,7 @@ sources:
   - title: "The Court of Justice of the European Union"
     url: "https://curia.europa.eu/jcms/jcms/Jo2_7024/en/"
     publisher: "Court of Justice of the European Union"
-    accessed: "2026-09-05"
+    accessed: "2026-12-25"
 ---
 
 # Court of Justice of the European Union (CJEU)

@@ -96,6 +96,14 @@ sources:
     publisher: "United Nations Statistics Division"
     accessed: "2026-12-20"
     note: "Read directly 2026-12-20: 'Mexico', M49 code 484, ISO-alpha2 MX (the table carries ISO 3166-1 codes)."
+  - title: "¿Qué es la Alianza del Pacífico?"
+    url: "https://alianzapacifico.net/que-es-la-alianza/"
+    publisher: "Alianza del Pacífico"
+    accessed: "2026-12-25"
+  - title: "Pacific Alliance — home page"
+    url: "https://alianzapacifico.net/en/"
+    publisher: "Alianza del Pacífico"
+    accessed: "2026-12-25"
 ---
 
 # Mexico

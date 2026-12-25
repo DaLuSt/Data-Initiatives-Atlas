@@ -14,11 +14,11 @@ description: >
   Administrations," led by V-ICT-OR (the Flemish local-government ICT
   association) as a public-private collaboration with 58 people from 28
   organisations; version 1.0 was released 30 May 2013. That original
-  initiative is recorded by the European Commission's own interoperable
-  Europe catalogue as archived from October 2017. A broader successor
-  effort, renamed "Open Standaarden voor Linkende Organisaties" to reflect
-  a scope beyond local government, continues under the Flemish
-  government's own support and is maintained by [[BE-DIGITAAL-VLAANDEREN]].
+  initiative is marked as completed and archived in the European
+  Commission's Interoperable Europe catalogue. A broader successor
+  effort, "Open Standaarden voor Linkende Organisaties", continues under the
+  Flemish government. Its register names a responsible public body for each
+  standard, most often [[BE-DIGITAAL-VLAANDEREN]].
 
 level: subnational
 country: BE
@@ -31,7 +31,7 @@ verification: primary-source
 
 start_date: 2012-10-01
 end_date: null
-last_verified: "2026-09-04"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -44,7 +44,7 @@ relationships:
   - type: maintained-by
     target: BE-DIGITAAL-VLAANDEREN
     source: fact
-    evidence: "Confirmed by reading the European Commission's own interoperable Europe catalogue entry for OSLO directly (2026-09-04), which names V-ICT-OR as the original 2012-2017 initiative's lead and records the solution archived from 2 October 2017. A WebSearch-surfaced summary (not independently fetched this pass) states the standard was later renamed and continued under Flemish Government support because 'this isn't just a story about local governments' — corroborated by OSLO's own GitHub organisation, github.com/Informatievlaanderen, carrying the pre-2021 name of the agency now called [[BE-DIGITAAL-VLAANDEREN]], which this pass did not independently open and read."
+    evidence: "Read 2026-12-25 in the Flemish government's 'OSLO Standaardenregister' (data.vlaanderen.be/standaarden), whose data name a responsible organisation for each standard: 141 of the 266 standards listed name Agentschap Digitaal Vlaanderen. The others name other public bodies, such as Agentschap Wegen en Verkeer (42), so the agency maintains the largest part of OSLO, not all of it."
     confidence: medium
     valid_from: null
     valid_until: null
@@ -53,10 +53,19 @@ sources:
   - title: "OSLO — Open Standards for Local Administrations, Flanders"
     url: "https://interoperable-europe.ec.europa.eu/collection/oslo-open-standards-local-administrations-flanders/solution/oslo-open-standards-local-administrations-flanders"
     publisher: "European Commission — interoperable Europe"
-    accessed: "2026-09-04"
+    accessed: "2026-12-25"
+  - title: "OSLO Standaardenregister"
+    url: "https://data.vlaanderen.be/standaarden/"
+    publisher: "Vlaamse overheid (data.vlaanderen.be)"
+    accessed: "2026-12-25"
 ---
 
 # OSLO
+
+> **Re-read 2026-12-25** (roadmap #1096). The `maintained-by` link rested on a search result nobody had opened; it now rests on the
+> Flemish government's own OSLO register. That register lists 266 standards (187 with the status "erkende standaard", recognised
+> standard) and names a responsible body for each: Digitaal Vlaanderen for 141, and for the rest other public bodies, such as the
+> roads agency (Agentschap Wegen en Verkeer, 42). No page read states when or why the initiative was renamed.
 
 > **Added 2026-09-04, `verification: primary-source` from creation.**
 > `discovery/research-queue.md` had flagged OSLO as "a major European
@@ -96,13 +105,9 @@ vocabularies elsewhere (see [[EU-DCAT-AP]]'s own upstream, [[INTL-DCAT]]).
 
 The European Commission's own catalogue entry records the **original**
 OSLO initiative — the local-government-scoped one V-ICT-OR led — as
-**archived, completed 2 October 2017**. A WebSearch-surfaced summary,
-not independently fetched this pass, describes a broader successor:
-renamed **"Open Standaarden voor Linkende Organisaties"** (dropping the
-local-government-only scope) and continued under the Flemish
-government's own support, now maintained by [[BE-DIGITAAL-VLAANDEREN]]
-— whose GitHub organisation still carries OSLO's repositories under the
-pre-2021 name, `Informatievlaanderen`. This entity's `status: active`
+**archived**. The current OSLO is the Flemish government's register of
+data standards, read 2026-12-25 (see above); the spelled-out name "Open
+Standaarden voor Linkende Organisaties" was not on the pages read. This entity's `status: active`
 and `maintained-by` edge describe that later, continuing phase; the
 `start_date` records the original 2012 origin because no source read
 gives a separate founding date for the renamed continuation.
@@ -116,10 +121,8 @@ gives a separate founding date for the renamed continuation.
 
 ## Relationships
 
-- `maintained-by` [[BE-DIGITAAL-VLAANDEREN]].
+- `maintained-by` [[BE-DIGITAAL-VLAANDEREN]], for the largest part of its standards.
 
 ## Sources
 
-Listed in frontmatter, read directly this pass. The post-2017 renaming
-and current GitHub-hosted status rest on a WebSearch summary that was
-not independently fetched.
+Listed in frontmatter, both read 2026-12-25.
