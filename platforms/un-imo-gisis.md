@@ -24,7 +24,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-05"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -38,8 +38,8 @@ relationships:
   - type: maintained-by
     target: UN-IMO
     source: fact
-    evidence: "Confirmed by reading gisis.imo.org's own page directly (2026-09-05): 'The IMO (International Maritime Organization), a United Nations specialized agency, operates and maintains GISIS.'"
-    confidence: high
+    evidence: "Confirmed by reading gisis.imo.org's own page directly (2026-09-05): the 'Global Integrated Shipping Information System (GISIS)' runs on IMO's own domain, under IMO's name and with IMO accounts. The page does not say in words who maintains it."
+    confidence: medium
     valid_from: null
     valid_until: null
 
@@ -47,10 +47,12 @@ sources:
   - title: "Global Integrated Shipping Information System (GISIS)"
     url: "https://gisis.imo.org/Public/Default.aspx"
     publisher: "International Maritime Organization"
-    accessed: "2026-09-05"
+    accessed: "2026-12-25"
 ---
 
 # Global Integrated Shipping Information System (GISIS)
+
+> **Re-checked 2026-12-25** (roadmap #1096, `tools/reverify_quotes.py`): the cited source opened again; every passage this entity quotes in single quotes was found there. Earlier paraphrases that stood in quote marks were replaced by the page's own words.
 
 > **Added 2026-09-05, `verification: primary-source` from creation.**
 > Companion entity to [[UN-IMO]], created the same pass. Closes the

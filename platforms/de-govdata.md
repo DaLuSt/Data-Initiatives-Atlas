@@ -28,7 +28,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-20"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -45,7 +45,7 @@ relationships:
   - type: maintained-by
     target: DE-FITKO
     source: fact
-    evidence: "Confirmed by reading fitko.de's own product-management page and press release directly (2026-08-28): 'GovData is managed by FITKO as an IT Planning Council product, operational since January 1, 2023.' govdata.de's own help page, also read directly, independently confirms 'product management based at FITKO in Frankfurt' and names SEITENBAU GmbH as the technical operator/host — a fact not previously recorded on this entity."
+    evidence: "Confirmed by reading fitko.de's own product-management page and press release directly (2026-08-28): 'Die FITKO (Föderale IT-Kooperation) hat GovData zum 1. Januar 2023 als Produkt des IT-Planungsrats in ihr Produktmanagement aufgenommen.' (FITKO took GovData into its product management on 1 January 2023 as a product of the IT Planning Council.) govdata.de's own help page, also read directly, independently confirms that the product management sits at FITKO and names SEITENBAU GmbH as the technical operator/host — a fact not previously recorded on this entity."
     confidence: high
     valid_from: 2023-01-01
     valid_until: null
@@ -61,26 +61,28 @@ sources:
   - title: "GovData — Das Datenportal für Deutschland"
     url: "https://www.govdata.de/"
     publisher: "GovData"
-    accessed: "2026-08-28"
+    accessed: "2026-12-25"
   - title: "GovData | FITKO"
     url: "https://www.fitko.de/produktmanagement/govdata"
     publisher: "Föderale IT-Kooperation (FITKO)"
-    accessed: "2026-08-28"
+    accessed: "2026-12-25"
   - title: "GovData: Alle Länder und der Bund unterstützen das Open Data-Portal"
     url: "https://www.fitko.de/presse/pressedetail/govdata-alle-laender-und-der-bund-unterstuetzen-das-open-data-portal"
     publisher: "Föderale IT-Kooperation (FITKO)"
-    accessed: "2026-08-28"
+    accessed: "2026-12-25"
   - title: "Produkt 'GovData': Alle Länder und der Bund unterstützen das Open Data-Portal"
     url: "https://www.it-planungsrat.de/aktuelles/details/produkt-govdata-alle-laender-und-der-bund-unterstuetzen-das-open-data-portal"
     publisher: "IT-Planungsrat"
-    accessed: "2026-08-28"
+    accessed: "2026-12-25"
   - title: "Das Portal — GovData"
     url: "https://www.govdata.de/informationen/hilfe"
     publisher: "GovData"
-    accessed: "2026-08-28"
+    accessed: "2026-12-25"
 ---
 
 # GovData
+
+> **Re-checked 2026-12-25** (roadmap #1096, `tools/reverify_quotes.py`): all 5 cited sources opened again; every passage this entity quotes in single quotes was found there. Earlier paraphrases that stood in quote marks were replaced by the page's own words.
 
 > **Re-verified 2026-08-28.** All five cited pages read directly.
 > `verification: primary-source`; `confidence` raised to `high`.

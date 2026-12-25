@@ -27,7 +27,7 @@ verification: primary-source
 
 start_date: 2025-03-01
 end_date: 2028-02-29
-last_verified: "2026-09-26"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -43,7 +43,7 @@ relationships:
   - type: part-of
     target: DE-MANUFACTURING-X
     source: fact
-    evidence: "Confirmed by reading Fraunhofer ISST's own Construct-X page directly (2026-09-20): the project 'operates within the Manufacturing-X project family,' emphasising connection with related data space initiatives including Catena-X, Factory-X, Aerospace-X and HealthTrack-X, as well as domain-agnostic initiatives such as the Eclipse Dataspace Working Group."
+    evidence: "Confirmed by reading Fraunhofer ISST's own Construct-X page directly (2026-09-20): the page names 'other data space initiatives of the Manufacturing-X project family, such as Catena-X, Factory-X, Aerospace-X, HealthTrack-X', emphasising connection with related data space initiatives including Catena-X, Factory-X, Aerospace-X and HealthTrack-X, as well as domain-agnostic initiatives such as the Eclipse Dataspace Working Group."
     confidence: high
     valid_from: "2025-03-01"
     valid_until: null
@@ -59,14 +59,16 @@ sources:
   - title: "Construct-X: Simplified information processing on construction sites"
     url: "https://www.isst.fraunhofer.de/en/departments/industrial-manufacturing/projects/construct-x.html"
     publisher: "Fraunhofer ISST"
-    accessed: "2026-09-20"
+    accessed: "2026-12-25"
   - title: "Construct-X: Fraunhofer IFF Is Strengthening Digital Collaboration in the Construction Industry"
     url: "https://www.iff.fraunhofer.de/en/press/2025/construct-x-fraunhofer-iff-is-strengthening-digital-collaboration-in-the-construction-industry.html"
     publisher: "Fraunhofer IFF"
-    accessed: "2026-09-20"
+    accessed: "2026-12-25"
 ---
 
 # Construct-X
+
+> **Re-checked 2026-12-25** (roadmap #1096, `tools/reverify_quotes.py`): all 2 cited sources opened again; every passage this entity quotes in single quotes was found there. Earlier paraphrases that stood in quote marks were replaced by the page's own words.
 
 > **Created 2026-09-20**, further narrowing `discovery/unresolved.md` row
 > #131 ("Factory-X, Aerospace-X, energy data-X, Plattform Industrie 4.0

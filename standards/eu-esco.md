@@ -27,7 +27,7 @@ verification: primary-source
 
 start_date: 2017-07-28
 end_date: null
-last_verified: "2026-09-26"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -55,7 +55,7 @@ relationships:
   - type: related-to
     target: EU-SKILLS-DATA-SPACE
     source: interpretation
-    evidence: "EU-SKILLS-DATA-SPACE's own file, checking directly against EU-DS4SKILLS's sources (2026-09-05), found ESCO 'not mentioned' and 'not confirmed connected to this data space by any source read.' Re-checked this pass (2026-09-26): esco.ec.europa.eu's own page does not mention the skills data space either. Recorded as `source: interpretation`, `confidence: low` -- both concern EU skills data, but no source states a governance or structural link, matching the same discipline already applied elsewhere this session."
+    evidence: "EU-SKILLS-DATA-SPACE's own file, checking directly against EU-DS4SKILLS's sources (2026-09-05), found ESCO not mentioned, and not confirmed as connected to this data space by any source read. Re-checked this pass (2026-09-26): esco.ec.europa.eu's own page does not mention the skills data space either. Recorded as `source: interpretation`, `confidence: low` -- both concern EU skills data, but no source states a governance or structural link, matching the same discipline already applied elsewhere this session."
     confidence: low
     valid_from: null
     valid_until: null
@@ -64,10 +64,12 @@ sources:
   - title: "What is ESCO"
     url: "https://esco.ec.europa.eu/en/about-esco/what-esco"
     publisher: "European Commission — DG Employment, Social Affairs and Inclusion"
-    accessed: "2026-09-26"
+    accessed: "2026-12-25"
 ---
 
 # ESCO — European Skills, Competences, Qualifications and Occupations
+
+> **Re-checked 2026-12-25** (roadmap #1096, `tools/reverify_quotes.py`): the cited source opened again; every passage this entity quotes in single quotes was found there. Earlier paraphrases that stood in quote marks were replaced by the page's own words.
 
 > **Created 2026-09-26**, closing a gap [[EU-SKILLS-DATA-SPACE]]'s own
 > file had flagged (graph completion, not a numbered

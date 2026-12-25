@@ -22,7 +22,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-08-30"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -45,7 +45,7 @@ relationships:
   - type: maintained-by
     target: NL-LOGIUS
     source: fact
-    evidence: "Confirmed by reading koopoverheid.nl's own page directly (2026-08-30): KOOP describes itself as 'de drijvende kracht achter de grootste portalen met overheidsinformatie op internet: overheid.nl, wetten.nl en officielebekendmakingen.nl. Via het platform Data.overheid.nl kunnen overheidsorganisaties data delen' (the driving force behind the largest portals with government information on the internet ... via the Data.overheid.nl platform, government organisations can share data) — naming KOOP as the body behind the platform, not merely a data-owning participant. koopoverheid.nl's own site, read directly, also states 'Sinds 1 januari 2023 maakt KOOP onderdeel uit van Logius' (since 1 January 2023, KOOP has been part of Logius), which is why the edge points at Logius: KOOP is the operational team, but it has been organisationally absorbed into Logius, itself part of [[NL-BZK]], for over three years. This closes the previous open question — the entity's prior text found both KOOP and Logius named as dataset owners without either confirmed as the platform's actual operator."
+    evidence: "Confirmed by reading koopoverheid.nl's 'Over KOOP' page (read again 2026-12-25): KOOP calls itself 'de drijvende kracht achter' (the driving force behind) officielebekendmakingen.nl, overheid.nl and wetten.nl, and describes Data.overheid.nl as the one place where government data are published as open data — naming KOOP as the body behind the platform, not merely a data-owning participant. koopoverheid.nl's own site, read directly, also states 'Sinds 1 januari 2023 maakt onze organisatie deel uit van Logius' (since 1 January 2023 our organisation has been part of Logius), which is why the edge points at Logius: KOOP is the operational team, but it has been organisationally absorbed into Logius, itself part of [[NL-BZK]], for over three years. This closes the previous open question — the entity's prior text found both KOOP and Logius named as dataset owners without either confirmed as the platform's actual operator."
     confidence: medium
     valid_from: 2023-01-01
     valid_until: null
@@ -54,22 +54,28 @@ sources:
   - title: "Dataregister van de Nederlandse Overheid"
     url: "https://data.overheid.nl/"
     publisher: "Overheid.nl"
-    accessed: "2026-08-27"
+    accessed: "2026-12-25"
   - title: "Data.overheid.nl"
     url: "https://www.opennederland.nl/platforms/data-overheid/"
     publisher: "Vereniging Open Nederland"
-    accessed: "2026-08-27"
+    accessed: "2026-12-25"
   - title: "DCAT — standaarden.overheid.nl"
     url: "https://standaarden.overheid.nl/dcat"
     publisher: "Overheid.nl"
-    accessed: "2026-08-27"
+    accessed: "2026-12-25"
   - title: "Data.overheid.nl | KOOP Kennis- en exploitatiecentrum officiële overheidspublicaties"
     url: "https://www.koopoverheid.nl/open-data--linked-data/data.overheid.nl"
     publisher: "KOOP (part of Logius since 1 January 2023)"
-    accessed: "2026-08-30"
+    accessed: "2026-12-25"
+  - title: "Over KOOP"
+    url: "https://www.koopoverheid.nl/over-koop"
+    publisher: "KOOP (Logius)"
+    accessed: "2026-12-25"
 ---
 
 # data.overheid.nl
+
+> **Re-checked 2026-12-25** (roadmap #1096, `tools/reverify_quotes.py`): all 5 cited sources opened again; every passage this entity quotes in single quotes was found there. Earlier paraphrases that stood in quote marks were replaced by the page's own words.
 
 > **Custodian confirmed 2026-08-30.** A research-queue item open since
 > Batch 1 — the operator of this portal, the only one of the Atlas's

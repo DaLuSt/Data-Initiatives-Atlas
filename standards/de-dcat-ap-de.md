@@ -25,7 +25,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-18"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -41,14 +41,14 @@ relationships:
   - type: based-on
     target: EU-DCAT-AP
     source: fact
-    evidence: "Confirmed by reading dcat-ap.de's own homepage and Specification 3.0 page directly (2026-08-28): DCAT-AP.de is 'the joint German metadata model for exchanging open administrative data,' described as 'an extension of DCAT-AP,' and the 3.0 specification's own introduction states it 'übernimmt die Regeln des europäischen Metadatenaustauschschemas DCAT-AP mit zusätzlichen Einschränkungen und Erweiterungen' (adopts the rules of the European metadata exchange schema DCAT-AP with additional restrictions and extensions). govdata.de's own metadata-schema page, also read directly, independently confirms DCAT-AP.de is 'eine standardkonforme deutsche Ableitung von DCAT-AP.'"
+    evidence: "Confirmed by reading dcat-ap.de's own homepage and Specification 3.0 page directly (2026-08-28): DCAT-AP.de is 'Das gemeinsame deutsche Metadatenmodell zum Austausch von offenen Verwaltungsdaten' (the joint German metadata model for exchanging open administrative data), and the 3.0 specification's own introduction states it 'übernimmt die Regeln des europäischen Metadatenaustauschschemas DCAT-AP mit zusätzlichen Einschränkungen und Erweiterungen' (adopts the rules of the European metadata exchange schema DCAT-AP with additional restrictions and extensions). govdata.de's own metadata-schema page, also read directly, independently confirms DCAT-AP.de is 'eine standardkonforme deutsche Ableitung von DCAT-AP.'"
     confidence: high
     valid_from: null
     valid_until: null
   - type: applies-to
     target: DE-GOVDATA
     source: fact
-    evidence: "Confirmed by reading the Konventionenhandbuch 2.0 page and govdata.de's metadata-schema page directly (2026-08-28): the handbook, published 1 March 2022 by the GovData coordination office, sets out 41 technical, semantic and organisational conventions (MUST/SHOULD/CAN) governing 'exchange with GovData' specifically, with a nine-month transition period for data providers; govdata.de's own page confirms the specification, URI concept and conventions manual together establish semantic rules 'für GovData und den europäischen Portalverbund' and that DCAT-AP.de was designated the binding metadata exchange standard for German open data portals by IT-Planungsrat resolution in 2018, taking effect in 2019."
+    evidence: "Confirmed by reading the Konventionenhandbuch 2.0 page and govdata.de's metadata-schema page directly (2026-08-28): the handbook, published 1 March 2022 by the GovData coordination office, sets out 41 technical, semantic and organisational conventions (MUST/SHOULD/CAN) governing the exchange with GovData specifically, with a nine-month transition period for data providers; govdata.de's own page confirms the specification, URI concept and conventions manual together together set the rules for exchanging metadata 'im GovData-Portalverbund' and that DCAT-AP.de was designated the binding metadata exchange standard for German open data portals by IT-Planungsrat resolution in 2018, taking effect in 2019."
     confidence: high
     valid_from: null
     valid_until: null
@@ -57,26 +57,28 @@ sources:
   - title: "Beschluss 2018/30 — Standardisierungsbedarf \"Metadatenstruktur für offene Verwaltungsdaten\""
     url: "https://www.it-planungsrat.de/beschluss/beschluss-2018-30"
     publisher: "IT-Planungsrat"
-    accessed: "2026-09-18"
+    accessed: "2026-12-25"
   - title: "DCAT-AP.de — Start"
     url: "https://www.dcat-ap.de/"
     publisher: "DCAT-AP.de"
-    accessed: "2026-08-28"
+    accessed: "2026-12-25"
   - title: "DCAT-AP.de Spezifikation 3.0 — Deutsche Adaption von DCAT-AP 3.0"
     url: "https://www.dcat-ap.de/def/dcatde/3.0/spec/"
     publisher: "DCAT-AP.de"
-    accessed: "2026-08-28"
+    accessed: "2026-12-25"
   - title: "DCAT-AP.de Konventionenhandbuch 2.0"
     url: "https://www.dcat-ap.de/def/dcatde/2.0/implRules/"
     publisher: "DCAT-AP.de"
-    accessed: "2026-08-28"
+    accessed: "2026-12-25"
   - title: "Metadaten-Struktur — GovData"
     url: "https://www.govdata.de/metadatenschema"
     publisher: "GovData"
-    accessed: "2026-08-28"
+    accessed: "2026-12-25"
 ---
 
 # DCAT-AP.de
+
+> **Re-checked 2026-12-25** (roadmap #1096, `tools/reverify_quotes.py`): all 5 cited sources opened again; every passage this entity quotes in single quotes was found there. Earlier paraphrases that stood in quote marks were replaced by the page's own words.
 
 > **Re-verified 2026-08-28.** All four cited pages read directly.
 > `verification: primary-source`; `confidence` raised to `high`. The exact
@@ -90,8 +92,8 @@ sources:
 > entity had rested on secondary restatement for, is now cited directly.
 > The IT-Planungsrat's own decision page, "Beschluss 2018/30," read
 > directly, confirms the 26th session's resolution of **28 June 2018**
-> establishing "the binding use of the interoperability standard
-> 'DCAT-AP in the form DCAT-AP.de,'" assigning the GovData coordination
+> establishing the binding use of the standard ("die verbindliche Nutzung
+> des Interoperabilitätsstandards 'DCAT-AP in der Ausprägung DCAT-AP.de'"), assigning the GovData coordination
 > office to operate it (annual budget up to €70,000), archiving the
 > standard text at the Federal Archives in Koblenz, and setting
 > 31 December 2018 as the GovData-portal implementation deadline. See

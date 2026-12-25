@@ -27,7 +27,7 @@ verification: primary-source
 
 start_date: 2025-12-06
 end_date: null
-last_verified: "2026-09-20"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -51,7 +51,7 @@ relationships:
   - type: amends
     target: DE-BSIG
     source: fact
-    evidence: "ONTOLOGY DECISION 2026-09-20, closing discovery/unresolved.md items #7 and #68. Confirmed by reading Deloitte's own page directly (2026-08-28): 'Dabei wurde kein eigenständiges NIS-2-Gesetz geschaffen, stattdessen erfolgte eine umfassende Revision des bestehenden BSI-Gesetzes' (no standalone NIS2 law was created; instead a comprehensive revision of the existing BSI-Gesetz was carried out), with adjustments to other sector-specific regulations. OpenKRITIS's page, also read directly, uses similar language ('Das bisherige BSI-Gesetz tritt in der alten Fassung dann außer Kraft') describing the same amendment mechanism — the ordinary German Änderungsgesetz/Neufassung pattern, where old wording lapses the instant new wording takes effect while the statute continues under its own name and citation. This was originally recorded `supersedes` at `confidence: low` because no better type existed at the time; `amends` (metadata/relationship-types.md §2.1, added in the third research-queue batch, defined as 'modifies the text of another instrument, which continues to exist under its own name and date') was added later for an analogous shape (three of five Open Data Directive transpositions turning out to be amendments to pre-existing acts) but was never checked against this older, already-flagged case. It fits cleanly: this instrument comprehensively revised the BSIG's text; the BSIG continues to exist under its own name and 2009 enactment date; and this instrument separately carries `implements-requirement-from` → [[EU-NIS2]], matching the type's own description of an amending act 'typically carr[ying] both.'"
+    evidence: "ONTOLOGY DECISION 2026-09-20, closing discovery/unresolved.md items #7 and #68. Confirmed by reading Deloitte's own page directly (2026-08-28): 'Dabei wurde kein eigenständiges NIS-2-Gesetz geschaffen, stattdessen erfolgte eine umfassende Revision des bestehenden BSI-Gesetzes' (no standalone NIS2 law was created; instead a comprehensive revision of the existing BSI-Gesetz was carried out), with adjustments to other sector-specific regulations. OpenKRITIS's page, also read directly, says the same ('Das bisherige BSI-Gesetz trat damit außer Kraft') describing the same amendment mechanism — the ordinary German Änderungsgesetz/Neufassung pattern, where old wording lapses the instant new wording takes effect while the statute continues under its own name and citation. This was originally recorded `supersedes` at `confidence: low` because no better type existed at the time; `amends` (metadata/relationship-types.md §2.1, added in the third research-queue batch, defined as an instrument that modifies the text of another, which goes on under its own name and date) was added later for an analogous shape (three of five Open Data Directive transpositions turning out to be amendments to pre-existing acts) but was never checked against this older, already-flagged case. It fits cleanly: this instrument comprehensively revised the BSIG's text; the BSIG continues to exist under its own name and 2009 enactment date; and this instrument separately carries `implements-requirement-from` → [[EU-NIS2]], matching the type's own description of an amending act which typically carries both."
     confidence: high
     valid_from: 2025-12-06
     valid_until: null
@@ -60,15 +60,15 @@ sources:
   - title: "Cybersicherheitsrecht: NIS-2-Umsetzungsgesetz ab morgen in Kraft"
     url: "https://www.bsi.bund.de/DE/Service-Navi/Presse/Pressemitteilungen/Presse2025/251205_NIS-2-Umsetzungsgesetz_in_Kraft.html"
     publisher: "Bundesamt für Sicherheit in der Informationstechnik (BSI)"
-    accessed: "2026-08-28"
+    accessed: "2026-12-25"
   - title: "Umsetzung der EU-Direktive NIS2 in Deutschland (NIS2-Umsetzungsgesetz)"
     url: "https://www.deloitte.com/de/de/services/consulting-risk/perspectives/umsetzung-eu-direktive-nis2-nis2umsucg.html"
     publisher: "Deloitte Deutschland"
-    accessed: "2026-08-28"
+    accessed: "2026-12-25"
   - title: "NIS2-Umsetzungsgesetz in Deutschland 2025"
     url: "https://www.openkritis.de/it-sicherheitsgesetz/nis2-umsetzung-gesetz-cybersicherheit.html"
     publisher: "OpenKRITIS"
-    accessed: "2026-08-28"
+    accessed: "2026-12-25"
   - title: "Bundestag verabschiedet NIS-2-Umsetzungsgesetz"
     url: "https://www.twobirds.com/de/insights/2025/germany/german-bundestag-passes-german-nis-2-implementation-act"
     publisher: "Bird & Bird"
@@ -78,6 +78,8 @@ sources:
 ---
 
 # NIS-2-Umsetzungsgesetz (NIS2UmsuCG)
+
+> **Re-checked 2026-12-25** (roadmap #1096, `tools/reverify_quotes.py`): all 5 cited sources opened again; every passage this entity quotes in single quotes was found there. Earlier paraphrases that stood in quote marks were replaced by the page's own words.
 
 > **Re-verified 2026-08-28.** Three of five cited pages read directly,
 > including the BSI's own press release. `twobirds.com` returned HTTP 402

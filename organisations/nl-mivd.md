@@ -24,7 +24,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-08-27"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -41,7 +41,7 @@ relationships:
   - type: governed-by
     target: NL-WIV-2017
     source: fact
-    evidence: "Confirmed by reading defensie.nl's own 'Werken volgens de regels' page directly (2026-08-27): the MIVD operates under the Wiv 2017 and the Wet veiligheidsonderzoeken (Wvo), with the Wiv 2017 describing 'what the MIVD and AIVD may and must do to safeguard national security'; the MIVD's tasks are formally defined in article 10 of the Wiv 2017. rijksoverheid.nl's current page on the subject (the URL previously cited had moved — read at its new `/themas/` location) independently confirms both the AIVD and MIVD are covered."
+    evidence: "Confirmed by reading defensie.nl's own page on working by the rules directly (2026-08-27): the MIVD operates under the Wiv 2017 and the Wet veiligheidsonderzoeken (Wvo), with the page saying 'De Wiv 2017 beschrijft wat de MIVD en AIVD mogen en moeten doen om de nationale veiligheid te bewaken' (the Wiv 2017 describes what the MIVD and AIVD may and must do to guard national security); the MIVD's tasks are formally defined in article 10 of the Wiv 2017. rijksoverheid.nl's current page on the subject (the URL previously cited had moved — read at its new `/themas/` location) independently confirms both the AIVD and MIVD are covered."
     confidence: high
     valid_from: 2018-05-01
     valid_until: null
@@ -57,18 +57,20 @@ sources:
   - title: "Regels waar de MIVD zich aan moet houden"
     url: "https://www.defensie.nl/onderwerpen/m/militaire-inlichtingen-en-veiligheid/werken-volgens-de-regels"
     publisher: "Ministerie van Defensie"
-    accessed: "2026-08-27"
+    accessed: "2026-12-25"
   - title: "Toetsing, toezicht en controle"
     url: "https://www.defensie.nl/onderwerpen/m/militaire-inlichtingen-en-veiligheid/toetsing-toezicht-en-controle"
     publisher: "Ministerie van Defensie"
-    accessed: "2026-08-27"
+    accessed: "2026-12-25"
   - title: "Nieuwe Wet op de inlichtingen- en veiligheidsdiensten (Wiv 2017)"
     url: "https://www.rijksoverheid.nl/themas/recht-veiligheid-en-defensie/bevoegdheden-inlichtingendiensten-en-veiligheidsdiensten/wet-op-de-inlichtingen-en-veiligheidsdiensten-wiv"
     publisher: "Rijksoverheid"
-    accessed: "2026-08-27"
+    accessed: "2026-12-25"
 ---
 
 # Militaire Inlichtingen- en Veiligheidsdienst (MIVD)
+
+> **Re-checked 2026-12-25** (roadmap #1096, `tools/reverify_quotes.py`): all 3 cited sources opened again; every passage this entity quotes in single quotes was found there. Earlier paraphrases that stood in quote marks were replaced by the page's own words.
 
 > **Verified 2026-08-27.** All three cited pages were read directly this
 > pass, closing the previous `search-only` status. The `rijksoverheid.nl`

@@ -270,6 +270,10 @@ sources:
 
 > **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 7 cited sources opened again; every passage this entity quotes from them was found again, unchanged. The quotes it does not find there come from sources read later and cited on other entities.
 
+> **Corrected 2026-12-25.** The Annex I date did move. Article 113(c) of the regulation as adopted: "Article 6(1) and the
+> corresponding obligations in this Regulation shall apply from 2 August 2027"; Regulation (EU) 2026/1744 set it to 2 August 2028.
+> This entity had 2 August 2028 as the original date.
+
 > **Re-verified 2026-08-28.** Two of three original sources were read
 > directly, and a significant correction was made: the reported
 > "postponement" of AI Act obligations, previously unconfirmed and
@@ -291,8 +295,7 @@ intelligence. It entered into force on **1 August 2024** — recorded as
 | 2 February 2025 | Prohibitions on unacceptable-risk AI systems |
 | 2 August 2025 | General-purpose AI and governance rules |
 | 2 August 2026 | General application, incl. high-risk systems under Annex III (original date) |
-| 2 August 2027 | Remaining rules generally |
-| 2 August 2028 | AI embedded in Annex I regulated products (original date) |
+| 2 August 2027 | High-risk AI in products under Annex I product-safety law, Article 6(1) (original date) |
 
 `status: active` is correct in the sense that the regulation is in force and
 some obligations bind; it does not mean every provision applies.
@@ -316,7 +319,7 @@ Confirmed revised timetable:
 | Provision | Original date | Revised date |
 |---|---|---|
 | Standalone high-risk AI systems (Annex III) | 2 August 2026 | **2 December 2027** |
-| AI embedded in products already under EU product-safety law (Annex I) | 2 August 2028 | **2 August 2028 (unchanged)** |
+| AI embedded in products already under EU product-safety law (Annex I) | 2 August 2027 | **2 August 2028** |
 
 What did **not** move: Article 50 transparency and AI-content-labelling
 duties, the general-purpose-AI provider obligations in force since August

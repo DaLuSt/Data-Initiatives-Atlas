@@ -38,6 +38,7 @@ related_entities:
   - INTL-DMARC
   - INTL-SPF
   - INTL-STARTTLS-DANE
+  - NL-DCAT-AP-NL
 relationships:
   - type: maintained-by
     target: NL-FORUM-STANDAARDISATIE
@@ -76,6 +77,10 @@ sources:
 # 'Pas toe of leg uit'-beleid
 
 > **Re-checked 2026-12-19** (roadmap #1096, `tools/reverify_quotes.py`): all 4 cited sources opened again; every passage this entity quotes from them was found again, unchanged.
+
+> **Coming changes, read 2026-12-25** (Geonovum, 28 October 2026, cited on [[NL-DCAT-AP-NL]]). From 1 January 2027 the list also
+> holds DCAT-AP-NL 3.0 and MDTO 1.0, OpenAPI Specification moves to version 3.1 and the NL GOV Assurance profile for OAuth 2.0 to
+> version 1.1. The [[NL-OBDO]] agreed.
 
 > **Verified 2026-08-20.** Every cited source was read and confirmed to
 > support what this entity says. `verification: primary-source`.

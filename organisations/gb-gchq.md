@@ -22,7 +22,7 @@ coverage: medium
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-08-22"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -43,14 +43,14 @@ relationships:
   - type: governed-by
     target: GB-DPA-2018
     source: fact
-    evidence: "Confirmed by reading the DPA 2018 statute text at legislation.gov.uk (2026-08-22), Part 4, § 82(2): 'In this Part, \"intelligence service\" means— (a) the Security Service; (b) the Secret Intelligence Service; (c) the Government Communications Headquarters.'"
+    evidence: "Confirmed by reading the DPA 2018 statute text at legislation.gov.uk (2026-08-22), Part 4, § 82(2): in Part 4, intelligence service 'means— (a) the Security Service; (b) the Secret Intelligence Service; (c) the Government Communications Headquarters.'"
     confidence: medium
     valid_from: null
     valid_until: null
   - type: governed-by
     target: GB-ISA-1994
     source: fact
-    evidence: "Confirmed by reading the ISA 1994 statute text at legislation.gov.uk (2026-08-22), § 3(1): 'There shall continue to be a Government Communications Headquarters ... and ... its functions shall be— (a) to monitor, make use of or interfere with electromagnetic, acoustic and other emissions and any equipment producing such emissions and to obtain and provide information derived from or related to such emissions.'"
+    evidence: "Confirmed by reading the ISA 1994 statute text at legislation.gov.uk (2026-08-22), § 3(1): 'There shall continue to be a Government Communications Headquarters under the authority of the Secretary of State; and, subject to subsection (2) below, its functions shall be— (a) to monitor, make use of or interfere with electromagnetic, acoustic and other emissions and any equipment producing such emissions and to obtain and provide information derived from or related to such emissions.'"
     confidence: medium
     valid_from: null
     valid_until: null
@@ -66,18 +66,28 @@ sources:
   - title: "Legal Framework"
     url: "https://www.gchq.gov.uk/section/governance/legal-framework"
     publisher: "Government Communications Headquarters (GCHQ)"
-    accessed: "2026-08-22"
+    accessed: "2026-12-25"
   - title: "Britain enters a new era of online opportunity with opening of the National Cyber Security Centre"
     url: "https://www.gchq.gov.uk/news/britain-enters-new-era-online-opportunity-opening-ncsc"
     publisher: "Government Communications Headquarters (GCHQ)"
-    accessed: "2026-08-22"
+    accessed: "2026-12-25"
   - title: "Intelligence Services Act 1994"
     url: "https://www.legislation.gov.uk/ukpga/1994/13"
     publisher: "The National Archives (legislation.gov.uk)"
-    accessed: "2026-08-22"
+    accessed: "2026-12-25"
+  - title: "Data Protection Act 2018, section 82 (processing to which Part 4 applies)"
+    url: "https://www.legislation.gov.uk/ukpga/2018/12/section/82"
+    publisher: "The National Archives (legislation.gov.uk)"
+    accessed: "2026-12-25"
+  - title: "Investigatory Powers Act 2016, long title"
+    url: "https://www.legislation.gov.uk/ukpga/2016/25/introduction"
+    publisher: "The National Archives (legislation.gov.uk)"
+    accessed: "2026-12-25"
 ---
 
 # Government Communications Headquarters (GCHQ)
+
+> **Re-checked 2026-12-25** (roadmap #1096, `tools/reverify_quotes.py`): all 5 cited sources opened again; every passage this entity quotes in single quotes was found there. Earlier paraphrases that stood in quote marks were replaced by the page's own words.
 
 > **Verified 2026-08-22.** gchq.gov.uk's own "Legal Framework" page and the
 > ISA 1994 and DPA 2018 statute texts at legislation.gov.uk were read

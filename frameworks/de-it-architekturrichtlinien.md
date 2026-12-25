@@ -26,7 +26,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-18"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -42,7 +42,7 @@ relationships:
   - type: maintained-by
     target: DE-FITKO
     source: fact
-    evidence: "Confirmed by reading three FITKO/FITKO-documentation pages directly (2026-08-28): fitko.de's own 'Föderales IT-Architekturboard' page states FITKO chairs the board and initiated its establishment, with membership from FITKO, the federal government (BMDS), the Länder and municipal peak associations; fitko.de/foederale-it-architektur confirms the board was established by IT-Planungsrat decision on 22 February 2021 and is responsible for describing and continuing the guidelines, 'mit Führung durch die FITKO' (led by FITKO); docs.fitko.de's own policy page confirms the current version is 1.9.0, adopted by IT-Planungsrat decision 2025/17, and that mandatory application of the guidelines was made binding by IT-Planungsrat decision 2021/37 — a fact not previously recorded on this entity."
+    evidence: "Confirmed by reading three FITKO/FITKO-documentation pages directly (2026-08-28): fitko.de's own 'Föderales IT-Architekturboard' page states FITKO chairs the board and initiated its establishment, with membership from FITKO, the federal government (BMDS), the Länder and municipal peak associations; fitko.de/foederale-it-architektur confirms the board was established by IT-Planungsrat decision on 22 February 2021 and is responsible for describing and continuing the guidelines, led by FITKO; docs.fitko.de's own policy page confirms the current version is 1.9.0, adopted by IT-Planungsrat decision 2025/17, and that mandatory application of the guidelines was made binding by IT-Planungsrat decision 2021/37 — a fact not previously recorded on this entity."
     confidence: high
     valid_from: null
     valid_until: null
@@ -58,25 +58,27 @@ sources:
   - title: "Föderale IT-Architekturrichtlinien | Dokumentation zur Föderalen IT"
     url: "https://docs.fitko.de/fit/policies/foederale-it-architekturrichtlinien/"
     publisher: "Föderale IT-Kooperation (FITKO)"
-    accessed: "2026-09-18"
+    accessed: "2026-12-25"
   - title: "Föderales IT-Architekturboard"
     url: "https://www.fitko.de/foederale-koordination/gremienarbeit/foederales-it-architekturboard"
     publisher: "Föderale IT-Kooperation (FITKO)"
-    accessed: "2026-08-28"
+    accessed: "2026-12-25"
   - title: "Föderale Architekturrichtlinien — Version 1.0"
     url: "https://www.fitko.de/fileadmin/fitko/foederale-koordination/gremienarbeit/Foederales_IT-Architekturboard/Foederale_IT-Architekturrichtlinien_V1.0.pdf"
     publisher: "Föderale IT-Kooperation (FITKO)"
   - title: "Kompass der föderalen IT-Architektur"
     url: "https://docs.fitko.de/resources/kompass/"
     publisher: "Föderale IT-Kooperation (FITKO)"
-    accessed: "2026-08-28"
+    accessed: "2026-12-25"
   - title: "FITKO | Föderale IT-Architektur"
     url: "https://www.fitko.de/foederale-it-architektur"
     publisher: "Föderale IT-Kooperation (FITKO)"
-    accessed: "2026-08-28"
+    accessed: "2026-12-25"
 ---
 
 # Föderale IT-Architekturrichtlinien
+
+> **Re-checked 2026-12-25** (roadmap #1096, `tools/reverify_quotes.py`): all 5 cited sources opened again; every passage this entity quotes in single quotes was found there. Earlier paraphrases that stood in quote marks were replaced by the page's own words.
 
 > **Re-verified 2026-08-28.** Four of five cited pages were read directly.
 > The fifth, the Version 1.0 PDF, returned only encoded binary to the

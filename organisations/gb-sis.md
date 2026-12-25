@@ -22,7 +22,7 @@ coverage: medium
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-08-22"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -41,7 +41,7 @@ relationships:
   - type: governed-by
     target: GB-DPA-2018
     source: fact
-    evidence: "Confirmed by reading the DPA 2018 statute text at legislation.gov.uk (2026-08-22), Part 4, § 82(2): 'In this Part, \"intelligence service\" means— (a) the Security Service; (b) the Secret Intelligence Service; (c) the Government Communications Headquarters.'"
+    evidence: "Confirmed by reading the DPA 2018 statute text at legislation.gov.uk (2026-08-22), Part 4, § 82(2): in Part 4, intelligence service 'means— (a) the Security Service; (b) the Secret Intelligence Service; (c) the Government Communications Headquarters.'"
     confidence: medium
     valid_from: null
     valid_until: null
@@ -64,18 +64,28 @@ sources:
   - title: "Intelligence Services Act 1994"
     url: "https://www.legislation.gov.uk/ukpga/1994/13"
     publisher: "The National Archives (legislation.gov.uk)"
-    accessed: "2026-08-22"
+    accessed: "2026-12-25"
   - title: "Intelligence Services Act 1994"
     url: "https://en.wikipedia.org/wiki/Intelligence_Services_Act_1994"
     publisher: "Wikipedia"
-    accessed: "2026-08-22"
+    accessed: "2026-12-25"
   - title: "Roles and Responsibilities of the Security Service and Secret Intelligence Service"
     url: "https://tile.loc.gov/storage-services/service/ll/llglrd/2024555215/2024555215.pdf"
     publisher: "Law Library of Congress"
-    accessed: "2026-08-22"
+    accessed: "2026-12-25"
+  - title: "Data Protection Act 2018, section 82 (processing to which Part 4 applies)"
+    url: "https://www.legislation.gov.uk/ukpga/2018/12/section/82"
+    publisher: "The National Archives (legislation.gov.uk)"
+    accessed: "2026-12-25"
+  - title: "Investigatory Powers Act 2016, long title"
+    url: "https://www.legislation.gov.uk/ukpga/2016/25/introduction"
+    publisher: "The National Archives (legislation.gov.uk)"
+    accessed: "2026-12-25"
 ---
 
 # Secret Intelligence Service (SIS / MI6)
+
+> **Re-checked 2026-12-25** (roadmap #1096, `tools/reverify_quotes.py`): all 5 cited sources opened again; every passage this entity quotes in single quotes was found there. Earlier paraphrases that stood in quote marks were replaced by the page's own words.
 
 > **Verified 2026-08-22.** The ISA 1994, IPA 2016 and DPA 2018 statute
 > texts at legislation.gov.uk were read directly and confirmed the claims

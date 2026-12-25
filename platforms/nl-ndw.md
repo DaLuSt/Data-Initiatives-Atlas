@@ -38,7 +38,7 @@ relationships:
   - type: related-to
     target: NL-NTM
     source: fact
-    evidence: "Confirmed by reading ndw.nu's own page directly (2026-08-27): NDW 'operates through three portfolios — NDW itself, NTM (a centralized mobility register), and NWB (a current and reliable network of public roads).' This makes explicit, from a page read directly this pass, what the prior text only asserted in prose without a corresponding relationship entry."
+    evidence: "Confirmed by reading ndw.nu's own page directly (2026-08-27): NDW works with NTM (the mobility register) and NWB (the national road network); its English page, read 2026-12-25: 'NDW, NTM, and NWB are the joint implementing organisations in the field of mobility data.' This makes explicit, from a page read directly this pass, what the prior text only asserted in prose without a corresponding relationship entry."
     confidence: high
     valid_from: null
     valid_until: null

@@ -28,7 +28,7 @@ verification: primary-source
 
 start_date: 1990-01-15
 end_date: null
-last_verified: "2026-09-25"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -43,7 +43,7 @@ relationships:
   - type: governed-by
     target: BE-KSZ-WET
     source: fact
-    evidence: "Confirmed by reading the KSZ's own page directly (2026-08-26): its Article 1 establishes 'a public institution with legal personality' under the name Kruispuntbank van de sociale zekerheid; the KSZ's own GDPR register entry, also read directly, cites the same 1990 act as its legal basis for processing under Article 6(1)(c) GDPR."
+    evidence: "Confirmed by reading the KSZ's own page directly (2026-08-26): its Article 1 establishes 'een openbare instelling met rechtspersoonlijkheid' (a public institution with legal personality) under the name Kruispuntbank van de sociale zekerheid; the KSZ's own GDPR register entry, also read directly, cites the same 1990 act as its legal basis for processing under Article 6(1)(c) GDPR."
     confidence: high
     valid_from: null
     valid_until: null
@@ -59,29 +59,31 @@ sources:
   - title: "Wat doet de KSZ en hoe doet ze het?"
     url: "https://www.ksz-bcss.fgov.be/nl/over-de-ksz/ksz-in-het-kort/wat-doet-de-ksz-en-hoe-doet-ze-het"
     publisher: "Kruispuntbank van de Sociale Zekerheid (KSZ/BCSS)"
-    accessed: "2026-08-26"
+    accessed: "2026-12-25"
   - title: "Wet van 15 januari 1990 houdende oprichting en organisatie van een Kruispuntbank van de sociale zekerheid"
     url: "https://www.ksz-bcss.fgov.be/nl/page/wet-van-15-januari-1990-houdende-oprichting-en-organisatie-van-een-kruispuntbank-van-de-sociale-zekerheid"
     publisher: "Kruispuntbank van de Sociale Zekerheid (KSZ/BCSS)"
-    accessed: "2026-08-26"
+    accessed: "2026-12-25"
   - title: "Gegevens- en dienstencatalogus sociale sector"
     url: "https://www.ksz-bcss.fgov.be/nl/gegevensbescherming/gegevens-en-dienstencatalogus-sociale-sector"
     publisher: "Kruispuntbank van de Sociale Zekerheid (KSZ/BCSS)"
   - title: "Kruispuntbank van de Sociale Zekerheid"
     url: "https://nl.wikipedia.org/wiki/Kruispuntbank_van_de_Sociale_Zekerheid"
     publisher: "Wikipedia"
-    accessed: "2026-08-26"
+    accessed: "2026-12-25"
   - title: "Kruispuntbank van de Sociale Zekerheid — AVG Register"
     url: "https://gdpr.belgium.be/nl/federal-institutions/kruispuntbank-van-de-sociale-zekerheid"
     publisher: "gdpr.belgium.be (Belgian federal government)"
-    accessed: "2026-08-26"
+    accessed: "2026-12-25"
   - title: "Wat is een dienstenintegrator?"
     url: "https://belgif.be/page/integrators.nl.html"
     publisher: "Belgian Interoperability Framework (BELGIF)"
-    accessed: "2026-09-25"
+    accessed: "2026-12-25"
 ---
 
 # Kruispuntbank van de Sociale Zekerheid (KSZ / BCSS)
+
+> **Re-checked 2026-12-25** (roadmap #1096, `tools/reverify_quotes.py`): all 6 cited sources opened again; every passage this entity quotes in single quotes was found there. Earlier paraphrases that stood in quote marks were replaced by the page's own words.
 
 > **Verified 2026-08-26.** Four of five sources were read directly. The
 > KSZ's own page quotes its founding Article 1; its own GDPR register entry

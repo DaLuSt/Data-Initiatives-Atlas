@@ -38,8 +38,8 @@ relationships:
   - type: maintained-by
     target: UN-WHO
     source: fact
-    evidence: "Confirmed by reading who.int's own Global Health Observatory page directly (2026-09-05): 'The World Health Organization directly runs and maintains the Global Health Observatory as part of its Data at WHO initiative,' with featured portals developed collaboratively with partner agencies such as UNICEF and UNFPA."
-    confidence: high
+    evidence: "Confirmed by reading who.int's own Global Health Observatory page directly (2026-09-05): the Global Health Observatory is part of WHO's own site (who.int/data/gho, under 'Data at WHO'), with featured portals developed collaboratively with partner agencies such as UNICEF and UNFPA."
+    confidence: medium
     valid_from: null
     valid_until: null
 

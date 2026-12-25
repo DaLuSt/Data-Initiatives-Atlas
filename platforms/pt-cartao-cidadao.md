@@ -25,7 +25,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-06"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -41,7 +41,7 @@ relationships:
   - type: implements-requirement-from
     target: EU-EIDAS
     source: fact
-    evidence: "CLOSES PART OF A PREVIOUSLY-FLAGGED GAP ([[PT-AMA]]'s 'Not modelled' section). Confirmed by reading the European Commission's own eID User Community page directly (2026-09-06), 'Overview of pre-notified and notified eID schemes under eIDAS': its table lists Portugal's 'Cartão de Cidadão' with eID means 'Portuguese national identity card (eID card)', assurance level 'High', status 'NOTIFIED', notification date '28 Feb 2019', Official Journal reference '2019/C 75/04'. A formal notification under eIDAS's Article 9 mutual-recognition mechanism, not an inference from subject matter."
+    evidence: "CLOSES PART OF A PREVIOUSLY-FLAGGED GAP ([[PT-AMA]]'s 'Not modelled' section). Confirmed by reading the European Commission's own eID User Community page directly (2026-09-06), 'Overview of pre-notified and notified eID schemes under eIDAS': its table lists Portugal's 'Cartão de Cidadão' with eID means 'Portuguese national identity card (eID card)', assurance level 'High', status 'NOTIFIED', notified on 28 Feb 2019, Official Journal reference 2019/C 75/04. A formal notification under eIDAS's Article 9 mutual-recognition mechanism, not an inference from subject matter."
     confidence: high
     valid_from: 2019-02-28
     valid_until: null
@@ -57,14 +57,16 @@ sources:
   - title: "Autenticação com Cartão de Cidadão"
     url: "https://www.autenticacao.gov.pt/cartao-cidadao/autenticacao"
     publisher: "Autenticação.gov / ARTE"
-    accessed: "2026-09-06"
+    accessed: "2026-12-25"
   - title: "Overview of pre-notified and notified eID schemes under eIDAS"
     url: "https://ec.europa.eu/digital-building-blocks/sites/display/EIDCOMMUNITY/Overview+of+pre-notified+and+notified+eID+schemes+under+eIDAS"
     publisher: "European Commission — eID User Community"
-    accessed: "2026-09-06"
+    accessed: "2026-12-25"
 ---
 
 # Cartão de Cidadão (CC)
+
+> **Re-checked 2026-12-25** (roadmap #1096, `tools/reverify_quotes.py`): all 2 cited sources opened again; every passage this entity quotes in single quotes was found there. Earlier paraphrases that stood in quote marks were replaced by the page's own words.
 
 > **Created 2026-09-06**, closing part of a gap [[PT-AMA]]'s own entity
 > flagged: "the... Cartão de Cidadão, Portugal's digital identity means,

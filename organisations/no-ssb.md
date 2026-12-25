@@ -24,7 +24,7 @@ verification: primary-source
 organisation_role: executive
 start_date: null
 end_date: null
-last_verified: "2026-09-13"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -53,7 +53,7 @@ relationships:
   - type: participates-in
     target: EU-ESS
     source: fact
-    evidence: "CLOSES A PREVIOUSLY-FLAGGED GAP (discovery/unresolved.md row #106). Confirmed by reading ec.europa.eu/eurostat's own 'Statistical cooperation in and around Europe' news page directly (2026-09-13): 'Iceland, Liechtenstein, and Norway participate in the European Statistical System (ESS) through the European Economic Area (EEA) agreement.' Independently corroborated on [[EU-ESS]]'s own file (re-verified 2026-08-28, reading the same Eurostat ESS overview page directly): 'The partnership also includes the EFTA countries.' Recorded as `participates-in` rather than `part-of` — the type the five member-state NSIs carry — preserving the distinction this entity's own text already draws: Norway participates under the EEA Agreement's own statistical provisions (Annex XXI / Protocol 30, per efta.int, itself bot-walled and unread), not as a member state."
+    evidence: "CLOSES A PREVIOUSLY-FLAGGED GAP (discovery/unresolved.md row #106). Confirmed by reading ec.europa.eu/eurostat's own 'Statistical cooperation in and around Europe' news page directly (2026-09-13): 'Iceland, Liechtenstein and Norway are ESS members through the European Economic Area (EEA) agreement'. Independently corroborated on [[EU-ESS]]'s own file (re-verified 2026-08-28, reading the same Eurostat ESS overview page directly): 'This partnership also includes the European Free Trade Association (EFTA) countries.' Recorded as `participates-in` rather than `part-of` — the type the five member-state NSIs carry — preserving the distinction this entity's own text already draws: Norway participates under the EEA Agreement's own statistical provisions (Annex XXI / Protocol 30, per efta.int, itself bot-walled and unread), not as a member state."
     confidence: medium
     valid_from: null
     valid_until: null
@@ -62,22 +62,28 @@ sources:
   - title: "Statistisk sentralbyrå"
     url: "https://www.ssb.no/"
     publisher: "Statistisk sentralbyrå (SSB)"
-    accessed: "2026-08-21"
+    accessed: "2026-12-25"
   - title: "European Statistical System (ESS)"
     url: "https://ec.europa.eu/eurostat/web/european-statistical-system"
     publisher: "Eurostat / European Commission"
-    accessed: "2026-08-21"
+    accessed: "2026-12-25"
   - title: "Statistics Norway — English"
     url: "https://www.ssb.no/en"
     publisher: "Statistisk sentralbyrå (SSB)"
-    accessed: "2026-08-21"
+    accessed: "2026-12-25"
   - title: "Statistical cooperation in and around Europe"
     url: "https://ec.europa.eu/eurostat/web/products-eurostat-news/-/wdn-20220913-1"
     publisher: "Eurostat — European Commission"
-    accessed: "2026-09-13"
+    accessed: "2026-12-25"
+  - title: "Lov om offisiell statistikk og Statistisk sentralbyrå (statistikkloven), LOV-2019-06-21-32"
+    url: "https://lovdata.no/dokument/NL/lov/2019-06-21-32"
+    publisher: "Lovdata"
+    accessed: "2026-12-25"
 ---
 
 # Statistisk sentralbyrå (SSB)
+
+> **Re-checked 2026-12-25** (roadmap #1096, `tools/reverify_quotes.py`): all 5 cited sources opened again; every passage this entity quotes in single quotes was found there. Earlier paraphrases that stood in quote marks were replaced by the page's own words.
 
 > **Verified 2026-08-21.** Every cited source was read and confirmed to
 > support what this entity says. `verification: primary-source`. ⚠

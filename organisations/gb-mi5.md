@@ -45,7 +45,7 @@ relationships:
   - type: governed-by
     target: GB-DPA-2018
     source: fact
-    evidence: "Confirmed by reading the DPA 2018 statute text at legislation.gov.uk (2026-08-22), Part 4, § 82(2): 'In this Part, \"intelligence service\" means— (a) the Security Service; (b) the Secret Intelligence Service; (c) the Government Communications Headquarters.'"
+    evidence: "Confirmed by reading the DPA 2018 statute text at legislation.gov.uk (2026-08-22), Part 4, § 82(2): in Part 4, intelligence service 'means— (a) the Security Service; (b) the Secret Intelligence Service; (c) the Government Communications Headquarters.'"
     confidence: medium
     valid_from: null
     valid_until: null
@@ -81,6 +81,14 @@ sources:
     url: "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/61808/nim-november2010.pdf"
     publisher: "Cabinet Office"
     accessed: "2026-08-22"
+  - title: "Data Protection Act 2018, section 82 (processing to which Part 4 applies)"
+    url: "https://www.legislation.gov.uk/ukpga/2018/12/section/82"
+    publisher: "The National Archives (legislation.gov.uk)"
+    accessed: "2026-12-25"
+  - title: "Investigatory Powers Act 2016, long title"
+    url: "https://www.legislation.gov.uk/ukpga/2016/25/introduction"
+    publisher: "The National Archives (legislation.gov.uk)"
+    accessed: "2026-12-25"
 ---
 
 # Security Service (MI5)
