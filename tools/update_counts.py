@@ -1,16 +1,17 @@
 #!/usr/bin/env python3
-"""Keep the headline numbers in README.md and .agent/state.yaml equal to what the data builds to.
+"""The headline numbers (entities, connections, relationships, countries, open questions).
 
-Every data change moves these numbers (entities, connections, relationships, countries, open
-questions), and writing them by hand is error-prone: a text replace of "771" can hit the wrong
-number. This tool reads the numbers from the graph generator and rewrites them in place.
+    python tools/update_counts.py             # print the numbers of the data as it is now; change nothing
+    python tools/update_counts.py --release   # write them into README.md and .agent/state.yaml
+    python tools/update_counts.py --check     # change nothing; exit 1 if --release could not write them
 
-    python tools/update_counts.py           # rewrite README.md and .agent/state.yaml
-    python tools/update_counts.py --check   # change nothing; exit 1 and say what drifted
+README.md and .agent/state.yaml hold the numbers of the date they name. Only the release pull request
+rewrites them (release-pr.yml, roadmap #1206): until 2026-12-25 every data pull request did, which put two
+changed files in every diff and made parallel pull requests conflict. The site always shows live counts.
 
-CI runs the second form, so a pull request that changes the data without the numbers fails.
-The "Figures as of" date and the `updated` date in state.yaml are set by the writing form only
-(they are dates, not counts, and the check ignores them).
+Writing them by hand is error-prone (a text replace of "771" can hit the wrong number), so the tool reads
+them from the graph generator. CI runs --check, so a rewording that would break the next release fails in
+the pull request that makes it, and so does an entity the README says does not exist (`unverified`, `search-only`).
 """
 
 from __future__ import annotations
@@ -185,27 +186,26 @@ def verification_counts(paths) -> dict:
 
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--check", action="store_true", help="change nothing; exit 1 if a number has drifted")
+    mode = ap.add_mutually_exclusive_group()
+    mode.add_argument("--release", action="store_true", help="write the numbers and today's date into both files")
+    mode.add_argument("--check", action="store_true", help="change nothing; exit 1 if --release would fail")
     args = ap.parse_args(argv)
     n = current_numbers()
+    if not args.release and not args.check:
+        for key, value in n.items():
+            print(f"{key}: {value}")
+        return 0
     today = date.today().isoformat()
-    drift = []
-    for path, patch in ((README, patch_readme), (STATE, patch_state)):
-        old = path.read_text(encoding="utf-8")
-        new = patch(old, n, None if args.check else today)
-        if args.check:
-            # dates are not counts: compare with the dates held fixed
-            if patch(old, n, None) != old:
-                drift.append(path.relative_to(REPO_ROOT).as_posix())
-        elif new != old:
-            path.write_text(new, encoding="utf-8")
-            print(f"update_counts: rewrote {path.relative_to(REPO_ROOT)}")
+    # Both texts are made before either file is written, so a failure leaves both as they were.
+    new = [(path, patch(path.read_text(encoding="utf-8"), n, today))
+           for path, patch in ((README, patch_readme), (STATE, patch_state))]
     if args.check:
-        if drift:
-            print("update_counts: these files hold numbers that no longer match the data: " + ", ".join(drift)
-                  + "\n  run: python tools/update_counts.py", file=sys.stderr)
-            return 1
-        print("update_counts: README.md and .agent/state.yaml match the data.")
+        print("update_counts: README.md and .agent/state.yaml can take the next release's numbers.")
+        return 0
+    for path, text in new:
+        if text != path.read_text(encoding="utf-8"):
+            path.write_text(text, encoding="utf-8")
+            print(f"update_counts: rewrote {path.relative_to(REPO_ROOT)}")
     return 0
 
 

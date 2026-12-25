@@ -18,3 +18,4 @@ Anchor entity: [[CV]]
 - [[CV-LEI-48-IX-2019]]
 - [[CV-LEI-133-V-2001]] — Law No. 133/V/2001 on the General Legal Regime for the Protection of Personal Data of Individuals, Cabo Verde
 - [[CV-LEI-42-VIII-2013]] — Law No. 42/VIII/2013 on the National Data Protection Commission, Cabo Verde
+- [[CV-DL-36-2026]] — Decree-Law No. 36/2026 on digital public services and access to state data

@@ -7,7 +7,7 @@ as an open, connected knowledge graph.**
 
 ### [**→ Open the Interactive Atlas**](https://dalust.github.io/Data-Initiatives-Atlas/)
 
-*Search, filter and explore 2,092 entities and 19,195 connections across two hundred and four
+*Search, filter and explore 2,101 entities and 19,222 connections across two hundred and four
 countries — no install, no account.*
 
 [![Validation](https://github.com/DaLuSt/Data-Initiatives-Atlas/actions/workflows/validate.yml/badge.svg)](https://github.com/DaLuSt/Data-Initiatives-Atlas/actions/workflows/validate.yml)
@@ -33,15 +33,15 @@ hand-maintained.
 
 | | |
 |---|---|
-| **Entities** | 2,092 |
-| **Connections** | 19,195 — of which **4,589** are typed relationships, each with its provenance |
+| **Entities** | 2,101 |
+| **Connections** | 19,222 — of which **4,607** are typed relationships, each with its provenance |
 | **Country scopes** | **204** — 199 with national entities beyond the anchor itself, the rest base anchors |
 | **Layers** | UN · Council of Europe · EU · national · subnational (sector is carried by `domains`) |
 | **Source of truth** | Git + Markdown/YAML — no database |
 | **Licence** | CC0 1.0 |
-| **✅ Sourcing** | **All 2,092 entities are `verification: primary-source`** — every cited source has been opened, read and confirmed |
+| **✅ Sourcing** | **All 2,101 entities are `verification: primary-source`** — every cited source has been opened, read and confirmed |
 
-*Figures as of 2026-12-24. The live counts are always on the site itself.*
+*Figures as of 2026-12-24. They change with each data release; the live counts are always on the site itself.*
 
 ### Read this before you cite anything
 
@@ -51,7 +51,7 @@ exactly what it says:
 - **`verification: search-only`** — the URLs in `sources:` were confirmed by
   a search index to exist, but nobody has actually opened and read them yet.
   The claims may well be accurate; they simply haven't been checked against
-  the primary source. **None of the 2,092 entities is still at this stage**, after
+  the primary source. **None of the 2,101 entities is still at this stage**, after
   a sustained multi-batch re-verification effort, though a newly-added entity
   can still start out there before it is verified.
 - **`verification: unverified`** — the entity rests on a secondary source and
@@ -387,7 +387,7 @@ data-initiatives-atlas/
 │   ├── build_og_image.mjs   # the picture a shared link shows (site/og-image.png)
 │   ├── check_all.py         # every network-free check, as CI runs them
 │   ├── release.py           # versions, changelog, release PR
-│   ├── update_counts.py     # keeps the README and state.yaml numbers in step
+│   ├── update_counts.py     # prints the live numbers; writes them at a release
 │   ├── project_board.py     # roadmap board sync (run by a workflow)
 │   ├── board_health.py      # the board token's expiry watch
 │   ├── linkedin_auth.py     # one-time LinkedIn authorisation

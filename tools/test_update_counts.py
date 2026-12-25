@@ -6,9 +6,13 @@
 
 from __future__ import annotations
 
+import io
 import sys
+import tempfile
 import unittest
+from contextlib import redirect_stdout
 from pathlib import Path
+from unittest import mock
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO_ROOT / "tools"))
@@ -136,10 +140,69 @@ class TestPatchState(unittest.TestCase):
             uc.patch_state(STATE.replace("regions: 1\n", ""), N, None)
 
 
-class TestTheRepositoryIsInStep(unittest.TestCase):
-    def test_readme_and_state_match_the_data(self):
-        self.assertEqual(uc.main(["--check"]), 0,
-                         "run: python tools/update_counts.py")
+class TestTheRepositoryIsReadyForARelease(unittest.TestCase):
+    """The numbers change only in the release pull request (roadmap #1206)."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.live = uc.current_numbers()  # builds the graph, so once for all of these
+
+    def setUp(self):
+        patcher = mock.patch.object(uc, "current_numbers", return_value=dict(self.live))
+        patcher.start()
+        self.addCleanup(patcher.stop)
+        self.files = {p: p.read_text(encoding="utf-8") for p in (uc.README, uc.STATE)}
+
+    def assert_unchanged(self):
+        for path, text in self.files.items():
+            self.assertEqual(path.read_text(encoding="utf-8"), text, path.name)
+
+    def run_quietly(self, argv):
+        out = io.StringIO()
+        with redirect_stdout(out):
+            code = uc.main(argv)
+        return code, out.getvalue()
+
+    def test_the_next_release_can_write_its_numbers(self):
+        self.assertEqual(self.run_quietly(["--check"])[0], 0)
+        self.assert_unchanged()
+
+    def test_without_an_option_it_prints_the_live_numbers_and_writes_nothing(self):
+        code, out = self.run_quietly([])
+        self.assertEqual(code, 0)
+        self.assertRegex(out, r"(?m)^entities: \d+$")
+        self.assert_unchanged()
+
+    def test_a_data_change_alone_does_not_fail_the_check(self):
+        grown = dict(self.live)
+        grown["entities"] += 5
+        grown["primary_source"] += 5
+        with mock.patch.object(uc, "current_numbers", return_value=grown):
+            self.assertEqual(self.run_quietly(["--check"])[0], 0)
+
+    def test_a_rewording_that_breaks_the_next_release_fails_the_check(self):
+        readme = Path(self.enterContext(tempfile.TemporaryDirectory())) / "README.md"
+        readme.write_text("no numbers here", encoding="utf-8")
+        with mock.patch.object(uc, "README", readme):
+            with self.assertRaises(SystemExit):
+                self.run_quietly(["--check"])
+
+    def test_release_writes_both_files(self):
+        folder = Path(self.enterContext(tempfile.TemporaryDirectory()))
+        readme, state = folder / "README.md", folder / "state.yaml"
+        readme.write_text(README, encoding="utf-8")
+        state.write_text(STATE, encoding="utf-8")
+        with mock.patch.multiple(uc, README=readme, STATE=state, REPO_ROOT=folder,
+                                 current_numbers=lambda: N):
+            self.assertEqual(self.run_quietly(["--release"])[0], 0)
+        self.assertIn("801", readme.read_text(encoding="utf-8"))
+        self.assertIn("entity_count: 801", state.read_text(encoding="utf-8"))
+
+    def test_the_release_workflow_writes_and_commits_them(self):
+        text = (REPO_ROOT / ".github" / "workflows" / "release-pr.yml").read_text(encoding="utf-8")
+        self.assertIn("python tools/update_counts.py --release", text)
+        self.assertRegex(text, r"git add [^\n]*README\.md")
+        self.assertLess(text.index("update_counts.py --release"), text.index("Validate the prepared release"))
 
     def test_the_check_is_in_the_shared_checks(self):
         checks = (REPO_ROOT / "tools" / "check_all.py").read_text(encoding="utf-8")

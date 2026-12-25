@@ -17,3 +17,4 @@ Anchor entity: [[ZA]]
 - [[ZA-PAIA]] — Promotion of Access to Information Act 2 of 2000 _(added 2026-12-10)_
 - [[ZA-STATISTICS-ACT]] — Statistics Act 6 of 1999 _(added 2026-12-10)_
 - [[ZA-POPIA]]
+- [[ZA-DATA-CLOUD-POLICY-2024]] — National Policy on Data and Cloud 2024

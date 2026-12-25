@@ -74,12 +74,12 @@ CHECKS: list[tuple[str, list[str], str]] = [
     ("Test the quote check", ["python", "tools/test_reverify_quotes.py"], "."),
     # How the browser suite is wired into CI. No browser here.
     ("Test the browser suite's CI wiring", ["python", "tools/test_browser_ci.py"], "."),
-    # The headline numbers in README.md and .agent/state.yaml: the rewriting rules, and that they match the data.
+    # The headline numbers in README.md and .agent/state.yaml: the rewriting rules, and that a release can write them.
     ("Test the count updater", ["python", "tools/test_update_counts.py"], "."),
     # The generator of discovery/reverification-allowlist.md: domains, counts and the report's parts.
     ("Test the source-host report", ["python", "tools/test_source_hosts.py"], "."),
     ("Test the M49 region table", ["python", "tools/test_m49_regions.py"], "."),
-    # Fails when a change to the data left the README or state.yaml numbers behind. Fix: python tools/update_counts.py
+    # Fails when a rewording of the README or state.yaml would stop the next release from updating their numbers.
     ("Check the headline numbers", ["python", "tools/update_counts.py", "--check"], "."),
     # Proves the graph can still be generated from this data (the generated files are not committed).
     ("Check the graph builds", ["python", "tools/build_graph.py", "--check"], "."),

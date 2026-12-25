@@ -14,8 +14,8 @@ not just in your final chat message.
 
 ## Start here, every session
 
-1. Read **`.agent/state.yaml`** — the authoritative live snapshot (entity
-   count, last merged work, open-item counts).
+1. Read **`.agent/state.yaml`** — the status snapshot (counts and release as of
+   its date; `python3 tools/update_counts.py` prints the live counts).
 2. Read **`.agent/current-task.yaml`** — if it names an in-flight task,
    resume it before starting anything new.
 3. If idle, pick the next item per `.agent/operating-model.md`'s

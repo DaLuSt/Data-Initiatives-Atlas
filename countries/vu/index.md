@@ -16,3 +16,4 @@ Anchor entity: [[VU]]
 
 - [[VU-DPPA-2024]]
 - [[VU-RTI-ACT-2016]] — Right to Information Act No. 13 of 2016 (Vanuatu)
+- [[VU-DIGITAL-TRANSFORMATION-ACT-2025]] — Digital Transformation Act No. 42 of 2025

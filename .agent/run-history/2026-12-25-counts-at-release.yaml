@@ -1,0 +1,5 @@
+date: "2026-12-25"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  The headline counts in README.md and .agent/state.yaml change only in the release pull request (#1206); update_counts.py prints the live numbers, and --check makes sure the next release can write them. Run-history entries are written once and name their branch.
+branch: "claude/counts-at-release"
