@@ -41,7 +41,7 @@ hand-maintained.
 | **Licence** | CC0 1.0 |
 | **✅ Sourcing** | **All 2,101 entities are `verification: primary-source`** — every cited source has been opened, read and confirmed |
 
-*Figures as of 2026-12-24. The live counts are always on the site itself.*
+*Figures as of 2026-12-24. They change with each data release; the live counts are always on the site itself.*
 
 ### Read this before you cite anything
 
@@ -387,7 +387,7 @@ data-initiatives-atlas/
 │   ├── build_og_image.mjs   # the picture a shared link shows (site/og-image.png)
 │   ├── check_all.py         # every network-free check, as CI runs them
 │   ├── release.py           # versions, changelog, release PR
-│   ├── update_counts.py     # keeps the README and state.yaml numbers in step
+│   ├── update_counts.py     # prints the live numbers; writes them at a release
 │   ├── project_board.py     # roadmap board sync (run by a workflow)
 │   ├── board_health.py      # the board token's expiry watch
 │   ├── linkedin_auth.py     # one-time LinkedIn authorisation

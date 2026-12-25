@@ -13,15 +13,15 @@ date: "YYYY-MM-DD"
 session: "<session identifier, if known>"
 summary: >
   What this run did, in a sentence or two.
-prs:
-  - number: <PR number>
-    title: "<PR title>"
-outcome: merged | isolated-on-branch | no-op
-entity_count_after: <n>
+branch: "<branch name>"
 ```
 
-Add an entry as part of the same commit that updates `.agent/state.yaml`
-at the end of a run. This file, not `state.yaml`, is where PRs are listed:
+Write the entry once, in the pull request it describes, and leave it alone afterwards: the branch leads
+to the pull request, and the pull request says whether it merged. Until 2026-12-25 an entry had `prs` and
+`outcome`, which the next pull request had to fill in, so each one changed two of these files (roadmap #1206).
+Use `outcome: isolated-on-branch` or `outcome: no-op` only for a run that ends without a pull request.
+
+This file, not `state.yaml`, is where PRs are listed:
 it is one file per session, so parallel sessions do not collide. PRs up to #563
 are in `pr-log-to-2026-10-08.yaml` (see `.agent/operating-model.md`'s git workflow, step
 10). This is a log, not a task queue — `.agent/current-task.yaml` is

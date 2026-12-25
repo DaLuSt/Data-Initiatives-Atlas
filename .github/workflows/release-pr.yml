@@ -2,7 +2,8 @@ name: Release pull request
 
 # Opens a pull request that prepares the next data release: the version in
 # metadata/version.yaml, a new CHANGELOG.md entry built from the pull requests
-# merged since the last release, and the release block in .agent/state.yaml.
+# merged since the last release, the release block in .agent/state.yaml, and the headline
+# numbers in README.md and .agent/state.yaml.
 # Nothing is tagged or published here. A person merges the pull request, and
 # release-publish.yml then creates the tags and the GitHub Release.
 # Policy: metadata/versioning.md.
@@ -87,6 +88,8 @@ jobs:
             version=$(python -c "import yaml; print(yaml.safe_load(open('metadata/version.yaml'))['data_release'])")
             echo "version=$version" >> "$GITHUB_OUTPUT"
             python tools/release.py notes "$version" > release-notes.md
+            # The headline numbers in README.md and state.yaml change here and nowhere else (roadmap #1206).
+            python tools/update_counts.py --release
           else
             echo "Nothing to release."
           fi
@@ -105,7 +108,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -b "$branch"
-          git add metadata/version.yaml CHANGELOG.md .agent/state.yaml
+          git add metadata/version.yaml CHANGELOG.md .agent/state.yaml README.md
           git commit -m "Release data $version"
           git push origin "$branch"
           gh label create release --color 0e8a16 --description "Prepares a data release" 2>/dev/null || true
