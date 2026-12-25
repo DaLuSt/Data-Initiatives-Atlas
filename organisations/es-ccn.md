@@ -29,7 +29,7 @@ verification: primary-source
 
 start_date: 2004-03-12
 end_date: null
-last_verified: "2026-08-26"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -62,19 +62,19 @@ sources:
   - title: "Actualizadas las preguntas frecuentes del nuevo ENS"
     url: "https://www.ccn.cni.es/index.php/es/actualidad-ccn/931-actualizadas-las-preguntas-frecuentes-del-nuevo-ens"
     publisher: "Centro Criptológico Nacional (CCN) — CNI"
-    accessed: "2026-08-26"
+    accessed: "2026-12-25"
   - title: "BOE-A-2022-7191 Real Decreto 311/2022, de 3 de mayo, por el que se regula el Esquema Nacional de Seguridad"
     url: "https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191"
     publisher: "Boletín Oficial del Estado (BOE)"
-    accessed: "2026-08-26"
+    accessed: "2026-12-25"
   - title: "Esquema Nacional de Seguridad"
     url: "https://portal.mineco.gob.es/es-es/ministerio/estrategias/Paginas/Esquema_Nacional_de_Seguridad.aspx"
     publisher: "Ministerio de Economía, Comercio y Empresa"
-    accessed: "2026-08-26"
+    accessed: "2026-12-25"
   - title: "BOE-A-2004-5051 Real Decreto 421/2004, de 12 de marzo, por el que se regula el Centro Criptológico Nacional"
     url: "https://www.boe.es/buscar/doc.php?id=BOE-A-2004-5051"
     publisher: "Agencia Estatal Boletín Oficial del Estado (BOE)"
-    accessed: "2026-08-26"
+    accessed: "2026-12-25"
 ---
 
 # CCN — Centro Criptológico Nacional

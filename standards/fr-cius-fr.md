@@ -28,7 +28,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-19"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -58,7 +58,7 @@ sources:
   - title: "eInvoicing in France"
     url: "https://ec.europa.eu/digital-building-blocks/sites/spaces/DIGITAL/pages/467108885/eInvoicing+in+France"
     publisher: "European Commission — Digital Building Blocks"
-    accessed: "2026-09-19"
+    accessed: "2026-12-25"
 ---
 
 # CIUS-FR

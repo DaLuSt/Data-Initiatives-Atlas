@@ -26,7 +26,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-06"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -57,15 +57,15 @@ sources:
   - title: "Portal del DNI electrónico"
     url: "https://www.dnielectronico.es/PortalDNIe/"
     publisher: "Cuerpo Nacional de Policía — Ministerio del Interior"
-    accessed: "2026-09-06"
+    accessed: "2026-12-25"
   - title: "¿Qué es el DNIe? — Portal del DNI electrónico"
     url: "https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_100"
     publisher: "Cuerpo Nacional de Policía — Ministerio del Interior"
-    accessed: "2026-09-06"
+    accessed: "2026-12-25"
   - title: "Overview of pre-notified and notified eID schemes under eIDAS"
     url: "https://ec.europa.eu/digital-building-blocks/sites/display/EIDCOMMUNITY/Overview+of+pre-notified+and+notified+eID+schemes+under+eIDAS"
     publisher: "European Commission — eID User Community, Digital Building Blocks"
-    accessed: "2026-09-06"
+    accessed: "2026-12-25"
 ---
 
 # Documento Nacional de Identidad electrónico (DNIe)

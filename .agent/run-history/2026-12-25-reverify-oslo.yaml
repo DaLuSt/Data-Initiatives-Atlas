@@ -1,5 +1,5 @@
 date: "2026-12-25"
 session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
 summary: >
-  Re-verification (#1096): BE-OSLO's maintained-by link rested on an unopened search result. It now rests on the Flemish government's own OSLO register, which names Digitaal Vlaanderen for 141 of its 266 standards.
+  Re-verification (#1096), third pass: 14 entities re-dated. BE-OSLO's maintained-by link now rests on the Flemish OSLO register; NL-DIGIGO's link to NL-DSGO lowered to medium. tools/reverify_quotes.py now reads older page encodings and ignores a space before a comma. Row 299 lists what is left.
 branch: "claude/reverify-group-c"

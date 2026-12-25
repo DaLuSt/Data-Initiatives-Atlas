@@ -86,6 +86,10 @@ sources:
     publisher: "United Nations Statistics Division"
     accessed: "2026-12-20"
     note: "Read directly 2026-12-20: 'Cabo Verde', M49 code 132, ISO-alpha2 CV (the table carries ISO 3166-1 codes)."
+  - title: "Member States — country profiles"
+    url: "https://au.int/en/member_states/countryprofiles2"
+    publisher: "African Union"
+    accessed: "2026-12-25"
 ---
 
 # Cabo Verde

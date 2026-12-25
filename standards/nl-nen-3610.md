@@ -23,7 +23,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-18"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -46,18 +46,18 @@ sources:
   - title: "NEN 3610 basismodel voor informatiemodellen"
     url: "https://www.geonovum.nl/geo-standaarden/nen-3610-basismodel-voor-informatiemodellen"
     publisher: "Geonovum"
-    accessed: "2026-08-27"
+    accessed: "2026-12-25"
   - title: "NEN 3610 Linked Data Profiel (confirmed dead, HTTP 404)"
     url: "https://docs.geostandaarden.nl/nen3610/cv-st-nldp-20190715/"
     publisher: "Geonovum"
   - title: "Verplichte en aanbevolen standaarden"
     url: "https://www.geonovum.nl/themas/standaardisatie/verplicht-aanbevolen"
     publisher: "Geonovum"
-    accessed: "2026-08-27"
+    accessed: "2026-12-25"
   - title: "NEN publiceert nieuwe versie basismodel geo-informatie"
     url: "https://www.nen.nl/nieuws/geotechniek/nen-publiceert-nieuwe-versie-basismodel-geo-informatie/"
     publisher: "NEN"
-    accessed: "2026-09-18"
+    accessed: "2026-12-25"
 ---
 
 # NEN 3610

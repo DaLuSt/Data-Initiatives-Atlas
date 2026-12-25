@@ -89,6 +89,10 @@ sources:
     publisher: "United Nations Statistics Division"
     accessed: "2026-12-20"
     note: "Read directly 2026-12-20: 'Mauritius', M49 code 480, ISO-alpha2 MU (the table carries ISO 3166-1 codes)."
+  - title: "Member States — country profiles"
+    url: "https://au.int/en/member_states/countryprofiles2"
+    publisher: "African Union"
+    accessed: "2026-12-25"
 ---
 
 # Mauritius

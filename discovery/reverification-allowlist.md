@@ -11,7 +11,7 @@ Generated: 2026-12-25
 
 Closing that debt — the re-verification pass — needs outbound HTTPS to the hosts those URLs point at. In an environment with a restricted egress policy, this is the allowlist to request. A denial shows up as `403 to CONNECT` from the proxy, which is an environment-level network policy and cannot be changed from inside a session. See `discovery/unresolved.md` for the standing record of the sourcing debt.
 
-The Atlas currently cites **5529 source URLs** across **1297 hosts**, collapsing to **890 registrable domains**.
+The Atlas currently cites **5537 source URLs** across **1297 hosts**, collapsing to **890 registrable domains**.
 
 ## Highest value first
 
@@ -21,7 +21,7 @@ A domain here is an **allowlist pattern**, not a URL. Most of them also happen t
 
 | Domain | URLs | Entities | Example host | Opened | Content confirmed |
 |---|---|---|---|---|---|
-| `europa.eu` | 623 | 312 | `certification.enisa.europa.eu` | ✅ opens | ✅ 2026-08-21 |
+| `europa.eu` | 624 | 313 | `certification.enisa.europa.eu` | ✅ opens | ✅ 2026-08-21 |
 | `un.org` | 339 | 242 | `digitallibrary.un.org` | ✅ opens |  |
 | `wikipedia.org` | 232 | 204 | `ca.wikipedia.org` | ✅ opens |  |
 | `coe.int` | 127 | 43 | `edoc.coe.int` | ✅ opens | ✅ 2026-08-21 |
@@ -40,7 +40,7 @@ A domain here is an **allowlist pattern**, not a URL. Most of them also happen t
 | `gv.at` | 39 | 14 | `data.bka.gv.at` |  |  |
 | `cencenelec.eu` | 39 | 14 | `standards.cencenelec.eu` | ✅ opens |  |
 | `public.lu` | 36 | 17 | `cnpd.public.lu` | ✅ opens |  |
-| `re.kr` | 33 | 20 | `elaw.klri.re.kr` |  |  |
+| `irishstatutebook.ie` | 35 | 17 | `www.irishstatutebook.ie` |  |  |
 
 **`Opened` and `Content confirmed` are different claims.** The first says the citation points somewhere real. The second says the pages were read and the information on them confirmed correct, which is the only thing that licenses `verification: primary-source`. See `docs/re-verification.md` §"A link check is not a content check".
 

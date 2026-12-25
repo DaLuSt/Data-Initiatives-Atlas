@@ -27,7 +27,7 @@ verification: primary-source
 
 start_date: 1998-12-23
 end_date: null
-last_verified: "2026-09-12"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -60,15 +60,15 @@ sources:
   - title: "About us"
     url: "https://www.cssf.lu/en/"
     publisher: "Commission de Surveillance du Secteur Financier (CSSF)"
-    accessed: "2026-09-12"
+    accessed: "2026-12-25"
   - title: "Law of 23 December 1998 (consolidated version)"
     url: "https://www.cssf.lu/en/Document/law-of-23-december-1998-2/"
     publisher: "Commission de Surveillance du Secteur Financier (CSSF)"
-    accessed: "2026-09-12"
+    accessed: "2026-12-25"
   - title: "Frequently asked questions about NIS2 (FAQ)"
     url: "https://www.ilr.lu/en/sectors/niss/nis-2/frequently-asked-questions-about-nis2-faq/"
     publisher: "Institut Luxembourgeois de Régulation (ILR)"
-    accessed: "2026-09-05"
+    accessed: "2026-12-25"
 ---
 
 # Commission de Surveillance du Secteur Financier (CSSF)

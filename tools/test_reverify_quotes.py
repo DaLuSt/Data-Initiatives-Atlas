@@ -36,6 +36,18 @@ class TestQuotes(unittest.TestCase):
         page = rq.letters("the first long part of a sentence here and much later the second long part appears")
         self.assertTrue(rq.quote_found("the first long part of a sentence ... the second long part appears", page))
 
+    def test_a_space_before_a_comma_does_not_break_a_match(self):
+        page = rq.letters(rq.page_text(b"<p>uses CII with <a>Factur-X</a> , the Franco-German standard</p>"))
+        self.assertTrue(rq.quote_found("Factur-X, the Franco-German standard", page))
+
+    def test_older_encodings_are_read(self):
+        text = "Direcci\u00f3n General de la Polic\u00eda"
+        for enc, meta in (("latin-1", ""), ("latin-1", '<meta charset="iso-8859-1">'), ("utf-8", "")):
+            self.assertIn(text.lower(), rq.page_text((meta + text).encode(enc)))
+        russian = "\u0411\u0435\u043b\u0430\u0440\u0443\u0441\u044c"
+        self.assertIn(russian.lower(), rq.page_text(('<meta charset="windows-1251">' + russian).encode("cp1251")))
+        self.assertIn("ab", rq.page_text(b'<meta charset="no-such-encoding">ab\xe9'))
+
     def test_short_or_bot_check_pages_do_not_count_as_read(self):
         self.assertTrue(rq.looks_blocked(b"<title>Request Rejected</title>", "request rejected"))
         long_text = "x" * 2000

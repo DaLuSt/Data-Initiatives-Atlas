@@ -25,7 +25,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-12"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -40,7 +40,7 @@ relationships:
   - type: part-of
     target: LU-HCPN
     source: fact
-    evidence: "CLOSES PART OF A PREVIOUSLY-FLAGGED GAP (discovery/unresolved.md row #181; LU-CTIE, LU-LOI-NIS2). Confirmed by reading infocrise.public.lu — the Luxembourg government's own crisis-information portal — directly (2026-09-12): 'GOVCERT.LU operates under the authority of the Haut-Commissariat à la Protection nationale,' serving as the national contact point for handling security incidents. GOVCERT.LU's own 'À propos de nous' page, read directly, confirms its incident-response role and states only 'conformément à la loi nationale' without naming HCPN, so the organisational link rests on the government's own crisis-portal page rather than GOVCERT.LU's own site."
+    evidence: "CLOSES PART OF A PREVIOUSLY-FLAGGED GAP (discovery/unresolved.md row #181; LU-CTIE, LU-LOI-NIS2). Confirmed by reading infocrise.public.lu — the Luxembourg government's own crisis-information portal — directly (2026-09-12): 'Le CERT Gouvernemental est soumis à l’autorité du Haut-Commissariat à la Protection nationale' (the governmental CERT is under the authority of the High Commission for National Protection), serving as the national contact point for handling security incidents. GOVCERT.LU's own 'À propos de nous' page, read directly, confirms its incident-response role and states only 'conformément à la loi nationale' without naming HCPN, so the organisational link rests on the government's own crisis-portal page rather than GOVCERT.LU's own site."
     confidence: medium
     valid_from: null
     valid_until: null
@@ -49,15 +49,15 @@ sources:
   - title: "À propos de nous — GOVCERT.LU"
     url: "https://govcert.lu/fr/a-propos/"
     publisher: "GOVCERT.LU"
-    accessed: "2026-09-12"
+    accessed: "2026-12-25"
   - title: "Structures gouvernementales en matière de cybersécurité"
     url: "https://infocrise.public.lu/fr/cyber/informations-generales/structures-gouvernementales.html"
     publisher: "Infocrise, Le gouvernement du Grand-Duché de Luxembourg"
-    accessed: "2026-09-12"
+    accessed: "2026-12-25"
   - title: "NIS 2 au Luxembourg : loi du 5 mai 2026, ILR, GOVCERT.LU et CIRCL"
     url: "https://nisd2.eu/fr/wiki/timelines-and-status/nis2-status-luxembourg"
     publisher: "nisd2.eu"
-    accessed: "2026-09-12"
+    accessed: "2026-12-25"
 ---
 
 # GOVCERT.LU
@@ -81,7 +81,7 @@ law) without naming a specific instrument or parent body.
 
 Reading `infocrise.public.lu` — the Luxembourg government's own
 crisis-information portal, a primary source distinct from GOVCERT.LU's
-own site — directly: "GOVCERT.LU operates under the authority of the
+own site — directly: "Le CERT Gouvernemental est soumis à l’autorité du
 Haut-Commissariat à la Protection nationale" ([[LU-HCPN]]). [[LU-HCPN]]'s
 own pages trace this further: GOVCERT.LU's function originates in the
 **Agence nationale de la sécurité des systèmes d'information (ANSSI)**,

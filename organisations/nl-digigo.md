@@ -25,7 +25,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-04"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -40,8 +40,8 @@ relationships:
   - type: produces
     target: NL-DSGO
     source: fact
-    evidence: "Confirmed by reading digigo.nu's own page directly (2026-09-04): 'digiGO is de aanjager van het Bestuursakkoord en heeft samen met partijen uit de OBT-sector de beleidsmaatregelen die onder het akkoord liggen opgesteld' (digiGO is the driving force of the Administrative Agreement and drew up its policy measures with parties from the design, construction and engineering sector). NL-DSGO's own entity, verified 2026-08-28, already states in its own words (also from digigo.nu, read directly) that DSGO 'is een programma van de stichting digiGO' (is a programme of the digiGO foundation)."
-    confidence: high
+    evidence: "Confirmed by reading digigo.nu's own page directly (2026-09-04): 'digiGO is de aanjager van het Bestuursakkoord en heeft samen met partijen uit de OBT-sector de beleidsmaatregelen die onder het akkoord liggen opgesteld' (digiGO is the driving force of the Administrative Agreement and drew up its policy measures with parties from the design, construction and engineering sector). digiGO's own site, read 2026-12-25, presents the DSGO as 'een afsprakenstelsel dat randvoorwaarden schept waardoor je datadiensten gemakkelijk kun vinden, aanbieden en gebruiken' and takes in its participants; it does not call it a programme of the foundation in words."
+    confidence: medium
     valid_from: null
     valid_until: null
 
@@ -49,7 +49,7 @@ sources:
   - title: "Wat is het Bestuursakkoord Digitale Gebouwde Omgeving '27?"
     url: "https://www.digigo.nu/wat-is-het-bestuursakkoord-27/"
     publisher: "digiGO"
-    accessed: "2026-09-04"
+    accessed: "2026-12-25"
   - title: "Wat is het DSGO? (Digitaal Stelsel Gebouwde Omgeving)"
     url: "https://www.digigo.nu/afsprakenstelsel/"
     publisher: "digiGO"
@@ -59,8 +59,8 @@ sources:
 # digiGO
 
 > **Added 2026-09-04, `verification: primary-source` from creation.**
-> [[NL-DSGO]]'s own file had already found and quoted that DSGO "is een
-> programma van de stichting digiGO" but could not assert a
+> [[NL-DSGO]]'s own file had already recorded that DSGO is a programme of the digiGO
+> foundation but could not assert a
 > `maintained-by`-style edge because digiGO itself was not yet an Atlas
 > entity. `digigo.nu`'s own page was read directly this pass. A 2019
 > founding date reported by secondary construction-sector press
