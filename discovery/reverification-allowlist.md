@@ -11,7 +11,7 @@ Generated: 2026-12-25
 
 Closing that debt — the re-verification pass — needs outbound HTTPS to the hosts those URLs point at. In an environment with a restricted egress policy, this is the allowlist to request. A denial shows up as `403 to CONNECT` from the proxy, which is an environment-level network policy and cannot be changed from inside a session. See `discovery/unresolved.md` for the standing record of the sourcing debt.
 
-The Atlas currently cites **5538 source URLs** across **1297 hosts**, collapsing to **890 registrable domains**.
+The Atlas currently cites **5545 source URLs** across **1298 hosts**, collapsing to **891 registrable domains**.
 
 ## Highest value first
 
@@ -21,7 +21,7 @@ A domain here is an **allowlist pattern**, not a URL. Most of them also happen t
 
 | Domain | URLs | Entities | Example host | Opened | Content confirmed |
 |---|---|---|---|---|---|
-| `europa.eu` | 624 | 313 | `certification.enisa.europa.eu` | ✅ opens | ✅ 2026-08-21 |
+| `europa.eu` | 625 | 313 | `certification.enisa.europa.eu` | ✅ opens | ✅ 2026-08-21 |
 | `un.org` | 339 | 242 | `digitallibrary.un.org` | ✅ opens |  |
 | `wikipedia.org` | 232 | 204 | `ca.wikipedia.org` | ✅ opens |  |
 | `coe.int` | 127 | 43 | `edoc.coe.int` | ✅ opens | ✅ 2026-08-21 |
@@ -357,6 +357,7 @@ bundesaerztekammer.de
 bundesdruckerei.de
 bundesfinanzministerium.de
 bundesnetzagentur.de
+bundesrat.de
 bundesrechnungshof.de
 bundesregierung.de
 bundestag.de

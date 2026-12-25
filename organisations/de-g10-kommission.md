@@ -49,7 +49,7 @@ relationships:
   - type: applies-to
     target: DE-BND
     source: fact
-    evidence: "The G10-Kommission's Section 15(5) mandate — control over 'the entire collection, processing and use of personal data obtained under this act by federal intelligence services' — covers all three federal services, per bundestag.github.io's mirror of the statute text, read directly. DE-BND is one of the three named in that same section's context via DE-G10's own scope."
+    evidence: "The G10-Kommission's Section 15(5) mandate — control over all collection, processing and use of personal data that the federal intelligence services obtain under the act — covers all three federal services, per bundestag.github.io's mirror of the statute text, read directly. DE-BND is one of the three named in that same section's context via DE-G10's own scope."
     confidence: medium
     valid_from: 2001-06-26
     valid_until: null
@@ -72,11 +72,11 @@ sources:
   - title: "Bodies exercising scrutiny — German Bundestag"
     url: "https://www.bundestag.de/en/committees/bodies/scrutiny"
     publisher: "German Bundestag"
-    accessed: "2026-12-09"
+    accessed: "2026-12-25"
   - title: "G 10 — Gesetz zur Beschränkung des Brief-, Post- und Fernmeldegeheimnisses (§ 15)"
     url: "https://bundestag.github.io/gesetze/g/g10_2001/"
     publisher: "Deutscher Bundestag (community-maintained statute mirror)"
-    accessed: "2026-09-05"
+    accessed: "2026-12-25"
   - title: "G 10 — Gesetz zur Beschränkung des Brief-, Post- und Fernmeldegeheimnisses"
     url: "https://www.gesetze-im-internet.de/g10_2001/BJNR125410001.html"
     publisher: "Bundesministerium der Justiz / juris (Gesetze im Internet)"
@@ -85,9 +85,24 @@ sources:
     url: "https://de.wikipedia.org/wiki/Artikel_10-Gesetz"
     publisher: "Wikipedia"
     accessed: "2026-09-05"
+  - title: "Gesetzesbeschluss des Deutschen Bundestages: Gesetz zur Reform des Nachrichtendienstrechts, Bundesrat printed paper 694/26, PDF"
+    url: "https://dserver.bundestag.de/brd/2026/0694-26.pdf"
+    publisher: "Bundesrat"
+    accessed: "2026-12-25"
+  - title: "Entwurf eines Gesetzes zur Reform des Nachrichtendienstrechts, Bundestag printed paper 21/7868, PDF"
+    url: "https://dserver.bundestag.de/btd/21/078/2107868.pdf"
+    publisher: "Deutscher Bundestag"
+    accessed: "2026-12-25"
 ---
 
 # G10-Kommission
+
+> **Its task is due to end on 31 December 2026; checked 2026-12-25** (roadmap #1096). The reform of intelligence law passed on 13 November
+> 2026 repeals the act the Commission rests on ([[DE-G10]]) from that day, and strikes it from the list of bodies in another act ("In Absatz
+> 3 wird die Angabe „, die G 10-Kommission“ gestrichen"). The government's bill counts on "den Wegfall der Zuständigkeiten" of the
+> Commission; its reviews move to [[DE-UKR]]. The reform was not in the federal gazette's feed yet (entries up to 23 December), so the
+> status is unchanged. Check in January 2027 (`discovery/unresolved.md`, row #304).
+
 
 > **Created 2026-09-05**, closing a gap [[DE-G10]] and [[DE-PKGR]] both
 > flagged: "Germany appears here with two oversight bodies where it has

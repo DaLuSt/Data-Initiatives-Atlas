@@ -54,6 +54,10 @@ sources:
     url: "https://interoperable-europe.ec.europa.eu/collection/governance-board/board"
     publisher: "European Commission — Interoperable Europe Portal"
     accessed: "2026-09-05"
+  - title: "Interoperable Europe Board — Welcome"
+    url: "https://interoperable-europe.ec.europa.eu/collection/governance-board"
+    publisher: "European Commission — Interoperable Europe Portal"
+    accessed: "2026-12-25"
 ---
 
 # Interoperable Europe Board
