@@ -11,9 +11,12 @@ prepared posts in `docs/linkedin-page-posts.md`, which a workflow posts to the o
 
 - **Share facts and insights about the data world**: laws, regulators, standards, data spaces, how rules travel between
   countries, what a date or a definition turns out to mean, what someone who works with data can learn from it.
-- **Do not share raw figures about the Atlas**: how many entities, connections, relationships or countries it holds, its
-  growth, or how its own data model is filled. A number is welcome when it is a fact about the world (a deadline, a fine,
-  a number of ratifications, a transposition that came 29 months late).
+- **It is about what is in the Atlas, not how much is in it.** Figures are welcome when they say something about the
+  content: a deadline, a fine, a number of ratifications, a transposition that came 29 months late, or a pattern across the
+  laws themselves (how many of the laws read start on 1 January, which countries give a regulator its own budget). Leave
+  out the size and growth of the Atlas: how many entities, connections or relationships it holds or gained. When a figure
+  is counted from the Atlas, say what was counted ("of the national laws the Atlas has read"), because it is not the world.
+- **A post that misses this is rewritten, not put on hold.** Hold only a post whose facts are uncertain or about to change.
 - **Only the prepared posts go out regularly.** A release post with the latest figures goes out at most once every three
   months (`python tools/release.py linkedin-due`).
 - **Nothing on a Dutch public holiday.** `tools/linkedin_ideas.py` handles this; seasonal posts must respect it too.

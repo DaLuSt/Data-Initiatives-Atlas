@@ -55,7 +55,7 @@ not just in your final chat message.
 | UN M49 region and sub-region of each country (groups the site's Country filter and Compare columns) | `metadata/m49-regions.json` (generated — regenerate with `python tools/m49_regions.py`, never hand-edit) |
 | Versions (schema SemVer, dated data releases), the changelog, how releases are made | `metadata/versioning.md`, `CHANGELOG.md`, `tools/release.py` — releases are prepared by an automatic pull request that the owner merges; never edit `CHANGELOG.md` or `metadata/version.yaml` by hand |
 | Roadmap (GitHub issues labelled `roadmap`, a Project board, milestones named after data releases) | `docs/roadmap.md` |
-| Public content (LinkedIn posts): what goes out, how it is written, the queue | The content agent's brief, **`.claude/agents/content.md`**; the posts are in `docs/linkedin-page-posts.md`. Facts and insights about the data world, never raw Atlas figures; a release post at most once every three months |
+| Public content (LinkedIn posts): what goes out, how it is written, the queue | The content agent's brief, **`.claude/agents/content.md`**; the posts are in `docs/linkedin-page-posts.md`. Facts and insights about what is in the Atlas, never how much is in it; a release post at most once every three months |
 | Validation | **`tools/check_all.py`** (everything CI runs, one command), `validation/run_all.py` (5 checks), `tools/test_build_graph.py` (unit tests), `tools/build_graph.py --check` |
 | Graph generation | `tools/build_graph.py` → `site/graph.json` / `site/details.json` |
 
