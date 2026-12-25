@@ -23,7 +23,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-09-25"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -39,16 +39,16 @@ relationships:
   - type: part-of
     target: EU-COMMON-DATA-SPACES
     source: fact
-    evidence: "Finance is one of the fourteen common European data spaces identified in the Commission's January 2024 staff working document (SWD(2024) 21 final of 24.1.2024; digital-strategy.ec.europa.eu 'Common European data spaces'). NOT READ — search-only."
+    evidence: "Read 2026-12-25 on the Commission's 'Common European Data Spaces' page: the strategy of February 2020 'set out the path to the creation of Common European Data Spaces in a number of strategic fields: health, agriculture, manufacturing, energy, mobility, finance, public administration, skills', and the page lists projects under Finance. The staff working document SWD(2024) 21 final itself was not read."
     confidence: medium
     valid_from: null
     valid_until: null
 
 sources:
   - title: "Strategy on supervisory data in EU financial services (2020 Digital Finance Strategy, COM(2020) 591)"
-    url: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A52020DC0591"
+    url: "https://publications.europa.eu/resource/celex/52020DC0591"
     publisher: "EUR-Lex (Publications Office of the European Union)"
-    accessed: "2026-09-18"
+    accessed: "2026-12-25"
   - title: "SWD(2024) 21 final — Staff working document on common European data spaces"
     url: "https://digital-strategy.ec.europa.eu/en/library/staff-working-document-data-spaces"
     publisher: "European Commission"

@@ -683,6 +683,18 @@ answer with a readable page that day, most often `eur-lex.europa.eu` (12), `legi
 anchors [[TN]], [[MU]], [[CV]] and [[MX]] now cite the membership pages their evidence quotes; they were not re-dated, because other
 memberships they list rest on pages they do not cite.
 
+**2026-12-25, fourth pass:** the 181 entities with an unread source cite 157 sites. One page per site was tried again:
+
+- **Wrongly counted as blocked (7 sites):** the checker took Cloudflare's ordinary background script for a block page. Fixed; [[INTL-STARTTLS-DANE]],
+  [[INTL-DNSSEC]], [[INTL-HTTPS-HSTS]], [[INTL-IETF]], [[INTL-ISOC]], [[EE-RIHA]], [[EE-ANDMEPORTAAL]], [[EU-EOSC]] and [[CZ-ZAKON-60-2026]] were re-dated.
+- **EUR-Lex:** answers a program with an empty page. The same acts can be read at `publications.europa.eu/resource/celex/<number>`;
+  [[IS-PERSONUVERND]], [[EU-HVD-REGULATION]] and [[EU-FINANCIAL-DATA-SPACE]] now cite that and were re-dated.
+- **Dead links (404) are a sign of change.** [[DK-KLIMADATASTYRELSEN]] turned out to have merged with the meteorological institute on
+  1 December 2026. Still to look up: [[EE-ATS]], [[ES-AOC]], [[BE-OCAD]], [[NL-NICTIZ]], [[NL-WATERSCHAPSHUIS]], [[DE-UKR]],
+  [[ES-MADRID-DIGITAL]], [[EU-PUBLICATIONS-OFFICE]], [[INTL-NIIS]], [[EU-INTEROPERABLE-EUROPE-BOARD]], [[UN-CCL]] and [[NL-DIGIKOPPELING]].
+- **No answer (32 sites),** among them `gov.pl`, `gesetze-im-internet.de`, `bmi.bund.de` and `boe.es`: worth one try through the page-reading workflow.
+- **Refused (about 50 sites):** 403, or a bot check, such as `legifrance.gouv.fr`, `noraonline.nl`, `github.com`, `unece.org`, `oecd.org` and `peppol.org`. Not to be retried.
+
 <a id="row-301"></a>
 ## Row 301 — data protection laws (world)
 
@@ -754,6 +766,7 @@ Peru's Autoridad Nacional de Transparencia and its Tribunal have no entry yet: t
 - **Indonesia:** a new statistics law was passed in December 2026; [[ID-UU-16-1997]] stays until its text is read.
 - **Slovakia:** the text of [[SK-ACT-18-2018]] changes on 1 January 2027.
 - **Sweden:** [[SE-DIGG]] and [[SE-PTS]] lose their instructions on 1 January 2027, when [[SE-DIGITALISERINGSMYNDIGHETEN]] starts. All three entries say so; their status then has to change.
+- **Estonia:** [[EE-RIHA]] is expected to be switched off "at the end of 2026", with its descriptions moving to [[EE-ANDMEPORTAAL]] (read 2026-12-25); its status then has to change.
 - **Fiji:** the Statistics Act 2026 ([[FJ-STATISTICS-ACT-2026]]) waits for a commencement notice.
 
 **How the national laws were checked (2026-12-24):** 667 national laws were listed as in force or adopted. Status was read from official databases for about 125 of them: Australia (`api.prod.legislation.gov.au/v1/titles`), Austria (RIS), Denmark (`/xml` of each act, field `Status`), Japan (`laws.e-gov.go.jp/api/2/laws`), Latvia, Luxembourg and Switzerland (SPARQL), the Netherlands (BWB search service, `zoekservice.overheid.nl`), Norway, Poland (`api.sejm.gov.pl`), Spain (BOE), Sweden (`data.riksdagen.se`) and the United Kingdom. Web searches on selected countries covered part of the rest. Replaced laws found: Spain's order of 2005 on the Defence Staff ([[ES-ORDEN-DEF-1076-2005]]) and Oman's telecommunications law of 2002 ([[OM-TELECOM-LAW-2002]]).

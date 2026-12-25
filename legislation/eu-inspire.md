@@ -147,7 +147,7 @@ sources:
     publisher: "Geodateninfrastruktur Deutschland (GDI-DE)"
     accessed: "2026-08-28"
   - title: "Lovstof — Klimadatastyrelsen"
-    url: "https://klimadatastyrelsen.dk/om-klimadatastyrelsen/lovstof"
+    url: "https://klimadatastyrelsen.dk/om-dmi-kort-og-grunddata/lovstof"
     publisher: "Klimadatastyrelsen"
     accessed: "2026-08-28"
   - title: "Standaarden — INSPIRE"

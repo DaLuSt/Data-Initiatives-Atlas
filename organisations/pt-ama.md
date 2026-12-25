@@ -43,7 +43,7 @@ relationships:
   - type: part-of
     target: PT
     source: fact
-    evidence: "The Agência para a Modernização Administrativa, I.P. was a public institute integrated into the indirect administration of the State, with a mission to develop, coordinate and evaluate measures, programmes and projects in administrative and regulatory modernisation and simplification, electronic administration and the distribution of public services (eportugal.gov.pt 'Agência para a Modernização Administrativa', historical). Anchor edge under metadata/relationship-types.md §2.3."
+    evidence: "The Agência para a Modernização Administrativa, I.P. was a public institute integrated into the indirect administration of the State, with a mission to develop, coordinate and evaluate measures, programmes and projects in administrative and regulatory modernisation and simplification, electronic administration and the distribution of public services (eportugal.gov.pt, read 2026-08-26; the page is gone since). Its successor says it 'foi criada em 2025, no âmbito da reestruturação da Agência para a Modernização Administrativa (AMA)' (arte.gov.pt, read 2026-12-25). Anchor edge under metadata/relationship-types.md §2.3."
     confidence: medium
     valid_from: null
     valid_until: null
@@ -61,6 +61,10 @@ sources:
     url: "https://www.gov.pt/entidades/agencia-para-a-reforma-tecnologica-do-estado-ip"
     publisher: "Governo de Portugal"
     accessed: "2026-08-26"
+  - title: "Quem somos"
+    url: "https://www.arte.gov.pt/quem-somos/"
+    publisher: "Agência para a Reforma Tecnológica do Estado (ARTE)"
+    accessed: "2026-12-25"
 ---
 
 # Agência para a Modernização Administrativa (AMA)

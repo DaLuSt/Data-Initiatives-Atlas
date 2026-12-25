@@ -1,21 +1,22 @@
 ---
 id: DK-KLIMADATASTYRELSEN
 type: organisation
-name: Klimadatastyrelsen
-name_en: "Danish Agency for Climate Data"
+name: DMI, Kort og Grunddata
+name_en: "DMI, Maps and Basic Data"
 alternative_names:
+  - DMI, Maps and Basic Data
+  - DMIKG
+  - Klimadatastyrelsen
+  - KDS
   - Agency for Climate Data
   - Danish Agency for Climate Data
 description: >
-  Danish agency delivering the data and digital solutions that underpin
-  Denmark's green transition, climate protection and security, acting on
-  behalf of the Minister for Climate, Energy and Utilities. It operates
-  Datafordeleren, the single national channel through which Danish basic
-  data is distributed, and holds full or partial responsibility for four
-  acts: the Act on Geographically Referenced Information, the Danish Act
-  transposing the INSPIRE Directive, the Utility Owner Register Act and
-  the Address Act. Headed by Director Rikke Hougaard Zeberg since 1 June
-  2023.
+  Danish agency for weather, climate, maps and basic data, formed on 1 December
+  2026 by merging Klimadatastyrelsen (the Agency for Climate Data) with the
+  Danish Meteorological Institute. It takes over Klimadatastyrelsen's work:
+  Datafordeleren, the national channel for Danish basic data, and full or partial
+  responsibility for four acts, on location-based information, the INSPIRE
+  Directive, the register of utility owners, and addresses.
 
 level: national
 country: DK
@@ -27,7 +28,7 @@ coverage: medium
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-09-19"
+last_verified: "2026-12-25"
 previous_version: null
 successor: null
 
@@ -44,7 +45,7 @@ relationships:
   - type: part-of
     target: DK
     source: fact
-    evidence: "Confirmed by reading klimadatastyrelsen.dk's own 'Lovstof' page directly (2026-08-25): 'Bekendtgørelsen fastsætter hvilke beføjelser i ovennævnte love, Klimadatastyrelsen udøver på vegne af klima-, energi- og forsyningsministeren' (the executive order sets out which powers under the above acts Klimadatastyrelsen exercises on behalf of the Minister for Climate, Energy and Utilities) — a Danish state agency acting on ministerial authority. Anchor edge under metadata/relationship-types.md §2.3."
+    evidence: "Confirmed by reading klimadatastyrelsen.dk's own 'Lovstof' page directly (2026-08-25, again 2026-12-25; it still uses the old name): 'Bekendtgørelsen fastsætter hvilke beføjelser i ovennævnte love, Klimadatastyrelsen udøver på vegne af klima-, energi- og forsyningsministeren' (the executive order sets out which powers under the above acts Klimadatastyrelsen exercises on behalf of the Minister for Climate, Energy and Utilities) — a Danish state agency acting on ministerial authority. Anchor edge under metadata/relationship-types.md §2.3."
     confidence: medium
     valid_from: null
     valid_until: null
@@ -59,57 +60,44 @@ relationships:
 sources:
   - title: "About DMI, Maps and Basic Data"
     url: "https://eng.klimadatastyrelsen.dk/about-us"
-    publisher: "Klimadatastyrelsen"
-    accessed: "2026-12-09"
-  - title: "Om Klimadatastyrelsen"
-    url: "https://klimadatastyrelsen.dk/om-klimadatastyrelsen/om-os"
-    publisher: "Klimadatastyrelsen"
-    accessed: "2026-08-25"
+    publisher: "DMI, Kort og Grunddata"
+    accessed: "2026-12-25"
+  - title: "Om DMI, Kort og Grunddata"
+    url: "https://klimadatastyrelsen.dk/om-dmi-kort-og-grunddata/om-os"
+    publisher: "DMI, Kort og Grunddata"
+    accessed: "2026-12-25"
   - title: "Organisation"
-    url: "https://klimadatastyrelsen.dk/om-klimadatastyrelsen/organisation"
-    publisher: "Klimadatastyrelsen"
-    accessed: "2026-08-25"
+    url: "https://klimadatastyrelsen.dk/om-dmi-kort-og-grunddata/organisation"
+    publisher: "DMI, Kort og Grunddata"
+    accessed: "2026-12-25"
   - title: "Lovstof"
-    url: "https://klimadatastyrelsen.dk/om-klimadatastyrelsen/lovstof"
-    publisher: "Klimadatastyrelsen"
-    accessed: "2026-08-25"
+    url: "https://klimadatastyrelsen.dk/om-dmi-kort-og-grunddata/lovstof"
+    publisher: "DMI, Kort og Grunddata"
+    accessed: "2026-12-25"
   - title: "Agency for Climate Data — member profile"
     url: "https://eurogeographics.org/member/agency-for-data-supply-and-infrastructure/"
     publisher: "EuroGeographics"
-    accessed: "2026-09-19"
+    accessed: "2026-12-25"
 ---
 
-# Klimadatastyrelsen
+# DMI, Kort og Grunddata
 
-> **Closes a gap named on [[DK-DATAFORDELER]] since it was created.**
-> "Klimadatastyrelsen, which operates it, is not modelled." All three
-> cited pages were read directly this pass.
->
-> **Partially closes discovery/unresolved.md row #50, 2026-09-19**:
-> EuroGeographics' own member profile confirms this agency's full
-> membership. See "A EuroGeographics member, found" below.
+> **Merged on 1 December 2026** (found 2026-12-25, roadmap #1096: the pages this entry cited had moved). The agency's own page:
+> "Danmarks Meteorologiske Institut (DMI) og Klimadatastyrelsen (KDS) blev den 1. december 2026 fusioneret til én samlet styrelse
+> under navnet DMI, Kort og Grunddata." The entry keeps its ID, DK-KLIMADATASTYRELSEN, because the merged agency carries on
+> everything it describes. The site was still being rebuilt that day, and its page on legislation still names Klimadatastyrelsen.
 
 ## Description
 
-Confirmed by reading klimadatastyrelsen.dk's own "Om os" page directly
-(2026-08-25): "Klimadatastyrelsen leverer de data og digitale løsninger,
-der danner fundamentet for Danmarks grønne omstilling, klimasikring og
-sikkerhed" — Klimadatastyrelsen delivers the data and digital solutions
-that form the foundation of Denmark's green transition, climate
-protection and security. Confirmed by reading the "Organisation" page
-directly: it is headed by Director **Rikke Hougaard Zeberg**, in post
-since **1 June 2023**, previously director of Digitaliseringsstyrelsen
-([[DK-DIGST]]) from 2017 to 2021.
+The agency describes itself as the authority for mapping and basic data ("kortlægnings- og grunddatamyndighed") that collects,
+produces and maintains maps, geodata, basic data and selected registers, besides its weather and climate work ("Om os", read
+2026-12-25).
 
-## It operates the office that runs Datafordeleren
+## It runs Datafordeleren
 
-Confirmed by reading klimadatastyrelsen.dk's own "Organisation" page
-directly (2026-08-25): the agency's internal structure includes a
-dedicated "**Kontor for Datafordeleren**" (Office for the Data
-Distributor), covering "Datafordeleren, Grunddata-governance" and headed
-by Kontorchef Nanna Barndorff. This is a direct organisational
-confirmation, from the agency's own published structure, of the
-`maintained-by` edge [[DK-DATAFORDELER]] now carries.
+The "Organisation" page, read 2026-12-25, shows a centre for basic data ("Center for Grunddata") with a unit for managing the
+Data Distributor and the data supply ("Forvaltning af Datafordeler og Dataforsyning"). Before the merger the same page showed an
+office for Datafordeleren (read 2026-08-25). This supports the `maintained-by` edge that [[DK-DATAFORDELER]] carries.
 
 ## Four acts, one with an incidental find for [[EU-INSPIRE]]
 
@@ -144,11 +132,8 @@ citation.
   JavaScript to run this app"), so none of the underlying legal texts
   were read directly; every citation here is as Klimadatastyrelsen's own
   page quotes it.
-- The agency's **predecessor names** — Danish government geodata bodies
-  have been renamed and reorganised repeatedly (as, separately,
-  [[DK-DIGST]]'s own director came from), and no founding date or
-  organisational history was established this pass, hence `start_date:
-  null`.
+- The **start date** is left empty: the merger is dated (above), but no source read says when Klimadatastyrelsen began.
+- The Danish Meteorological Institute as an entity of its own.
 
 ## A EuroGeographics member, found — 2026-09-19
 
@@ -173,7 +158,5 @@ reading supports.
 
 ## Sources
 
-Listed in frontmatter. The first three pages were read directly in the
-2026-08-25 pass; `retsinformation.dk` was tried and found genuinely
-unreadable (a JavaScript single-page application). The EuroGeographics
-member profile was added and read directly 2026-09-19.
+Listed in frontmatter, all read 2026-12-25. `retsinformation.dk` was tried
+on 2026-08-25 and could not be read (it needs scripts).

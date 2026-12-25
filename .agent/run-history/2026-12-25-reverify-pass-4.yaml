@@ -1,0 +1,5 @@
+date: "2026-12-25"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  Re-verification (#1096), fourth pass: 13 entities re-dated. Denmark's Klimadatastyrelsen merged with the meteorological institute on 1 December 2026 and is updated in place. The checker no longer takes Cloudflare's background script for a block page. EUR-Lex sources are being replaced by the EU Publications Office's copies. Row 299 sorts what is left by cause.
+branch: "claude/reverify-pass-4"
