@@ -3,15 +3,15 @@
 > **Generated file — do not hand-edit.** Regenerate with
 > `python tools/source_hosts.py --markdown -o discovery/reverification-allowlist.md`
 
-Generated: 2026-12-25
+Generated: 2026-12-26
 
 ## Why this exists
 
-**0 of the Atlas's 2101 entities have never had a cited source read.** Their `sources:` URLs were confirmed to exist by a search index and nothing more, which is what `verification: search-only` records.
+**0 of the Atlas's 2116 entities have never had a cited source read.** Their `sources:` URLs were confirmed to exist by a search index and nothing more, which is what `verification: search-only` records.
 
 Closing that debt — the re-verification pass — needs outbound HTTPS to the hosts those URLs point at. In an environment with a restricted egress policy, this is the allowlist to request. A denial shows up as `403 to CONNECT` from the proxy, which is an environment-level network policy and cannot be changed from inside a session. See `discovery/unresolved.md` for the standing record of the sourcing debt.
 
-The Atlas currently cites **5545 source URLs** across **1298 hosts**, collapsing to **891 registrable domains**.
+The Atlas currently cites **5571 source URLs** across **1311 hosts**, collapsing to **898 registrable domains**.
 
 ## Highest value first
 
@@ -32,7 +32,7 @@ A domain here is an **allowlist pattern**, not a URL. Most of them also happen t
 | `afristat.org` | 65 | 39 | `www.afristat.org` |  |  |
 | `bund.de` | 61 | 30 | `bmds.bund.de` | ✅ opens | ✅ 2026-08-21 |
 | `boe.es` | 60 | 45 | `www.boe.es` | ✅ opens |  |
-| `fao.org` | 51 | 51 | `faolex.fao.org` |  |  |
+| `fao.org` | 55 | 55 | `faolex.fao.org` |  |  |
 | `admin.ch` | 51 | 16 | `fedlex.data.admin.ch` |  |  |
 | `digitaleoverheid.nl` | 48 | 33 | `www.digitaleoverheid.nl` | ✅ opens |  |
 | `gob.es` | 42 | 22 | `administracion.gob.es` | ⚠ namespace only — no site at the apex |  |
@@ -124,6 +124,7 @@ gov.bs
 gov.bt
 gov.by
 gov.bz
+gov.ck
 gov.cn
 gov.co
 gov.cy
@@ -159,6 +160,7 @@ gov.ls
 gov.lv
 gov.ma
 gov.md
+gov.me
 gov.mg
 gov.mm
 gov.mn
@@ -314,6 +316,7 @@ art.cm
 artci.ci
 asean.org
 asin.bj
+aspi.mk
 assemblee-nationale.fr
 assembly.gm
 atlassian.net
@@ -408,6 +411,8 @@ comunidad.madrid
 comunidadandina.org
 congreso.es
 consejotransparencia.cl
+consellgeneral.ad
+consigliograndeegenerale.sm
 contentstack.io
 cpd.by
 cran.na
@@ -801,9 +806,11 @@ plattform-i40.de
 politykabezpieczenstwa.pl
 poverenik.rs
 pravno-informacioni-sistem.rs
+pravo.by
 pravosudje.ba
 prc.cm
 prebes.be
+pretsedatel.mk
 pristupinfo.hr
 privacy-web.nl
 privacyworld.blog

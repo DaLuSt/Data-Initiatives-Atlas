@@ -62,6 +62,7 @@ FOI_NAME = _rx(
     r"openness of the activities", r"transparency of public information", r"\binformationsgesetz",
     r"transparencia en la gestion publica", r"official information act", r"drejten e informimit", r"^information act",
     r"access to public sector information",
+    r"official information disclosure", r"public information disclosure", r"access to administrative documents",
 )
 # Not general access-to-information laws: open-data and data-sharing laws, environmental-only access.
 NOT_FOI = _rx(r"open government data", r"environment", r"availability and transparency")
@@ -145,6 +146,8 @@ def build(graph: dict) -> dict:
                     # title says: Benin's Code du numérique, for example.
                     for law in targets(nid, {"governed-by"}):
                         ln = nodes.get(law)
+                        if ln and FOI_NAME.search(names(ln)) and not DP_NAME.search(names(ln)):
+                            continue  # one body for both: its access-to-information law is not a data protection law
                         if ln and ln["type"] in LEGAL and ln.get("country") == cc and ln.get("level") in NATIONAL:
                             cats["dp_law"].append(law)
                 if STATS_NAME.search(nm):

@@ -7,7 +7,7 @@ to belong on the country's front page (`CONTRIBUTING.md`).
 
 Anchor entity: [[CK]]
 
-> Created 2026-12-03 so that its Pacific Islands Forum and Pacific Community memberships can be recorded. No national entity is modelled.
+> Created 2026-12-03 so that its Pacific Islands Forum and Pacific Community memberships can be recorded. The first national law was added on 2026-12-26.
 
 ## Organisations
 
@@ -15,7 +15,7 @@ _None yet._
 
 ## Legislation
 
-_None yet._
+- [[CK-OIA-2008]] — Official Information Act 2008 _(added 2026-12-26)_
 
 ## Frameworks and standards
 

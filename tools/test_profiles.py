@@ -34,6 +34,8 @@ GRAPH = {
         node("XX-SPY", "organisation", country="XX", label="Directorate-General for Internal Security"),
         node("XX-COMM", "organisation", country="XX", label="Communications Commission"),
         node("XX-FOI", "act", country="XX", label="Ley de acceso a la información pública"),
+        node("ZZ-FOI", "act", country="ZZ", label="Law on Free Access to Information"),
+        node("ZZ-DOCS", "act", country="ZZ", label="Law on Administrative Procedure and Access to Administrative Documents"),
         node("YY-LU", "act", country="YY", label="Loi relative à une administration transparente et ouverte"),
         node("YY-IT", "subordinate-legislation", country="YY", label="Diritto di accesso civico e obblighi di trasparenza"),
         node("XX-OGD", "act", country="XX", label="OPEN Government Data Act"),
@@ -62,6 +64,7 @@ GRAPH = {
         edge("XX-COMM", "XX-DPA-LAW", "governed-by"),
         edge("REG-TREATY", "XX", "applies-in"),
         edge("ZZ-APDP", "ZZ-CODE", "governed-by"),
+        edge("ZZ-APDP", "ZZ-FOI", "governed-by"),
         edge("ZZ-TELCO", "ZZ-TELCO-LAW", "governed-by"),
         edge("YY-PDP", "YY-MIN", "governed-by"),
         edge("YY-SUPER", "YY-PDP", "governed-by"),
@@ -107,6 +110,12 @@ class ProfilesTest(unittest.TestCase):
         self.assertIn("ZZ-CODE", zz["dp_law"])
         self.assertIn("ZZ-APDP", zz["dp_authority"])
         self.assertNotIn("ZZ-TELCO-LAW", zz["dp_law"])  # a regulator not named for data protection adds nothing
+
+    def test_a_dpa_that_also_oversees_access_to_information(self):
+        """Montenegro: one agency for both, and its access-to-information law is not a data protection law."""
+        zz = self.p["countries"]["ZZ"]
+        self.assertNotIn("ZZ-FOI", zz["dp_law"])
+        self.assertEqual(sorted(zz["foi_law"]), ["ZZ-DOCS", "ZZ-FOI"])
 
     def test_foi_excludes_open_data_and_environment_only(self):
         self.assertEqual(self.xx["foi_law"], ["XX-FOI"])

@@ -16,6 +16,7 @@ Anchor entity: [[BY]]
 ## Legislation
 
 - [[BY-LAW-99-Z-2021]]
+- [[BY-LAW-455-Z-2008]] — Law No. 455-Z of 10 November 2008 on Information, Informatisation and Protection of Information _(added 2026-12-26)_
 
 ## Frameworks and standards
 
