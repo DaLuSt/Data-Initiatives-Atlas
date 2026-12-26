@@ -201,20 +201,36 @@
       .catch(function () { return null; });
   }
 
-  function boot() {
+  function fetchGraph(file) {
+    return fetch(file, { cache: "no-cache" }).then(function (r) {
+      if (!r.ok) throw new Error(file + " — HTTP " + r.status);
+      return r.json();
+    });
+  }
+
+  /** graph.json with the layout that was stored for it. */
+  function fetchWhole() {
     var stored = fetchLayout();
-    fetch("graph.json", { cache: "no-cache" })
-      .then(function (r) {
-        if (!r.ok) throw new Error("graph.json — HTTP " + r.status);
-        return r.json();
-      })
+    return fetchGraph("graph.json").then(function (data) {
+      return stored.then(function (lay) { adoptLayout(data, lay); return data; });
+    });
+  }
+
+  function adoptGraph(data) {
+    G = data;
+    whole = data.part !== "opening";
+    Object.keys(nodeById).forEach(function (id) { delete nodeById[id]; });
+    G.nodes.forEach(function (n) { nodeById[n.id] = n; });
+    applyNames();
+    if (whole) wholeArrived();
+  }
+
+  function boot() {
+    // A bare address shows the overview, which opening.json holds; any other address may need
+    // any entity. Without a usable opening file the page starts from graph.json.
+    (location.hash ? fetchWhole() : fetchGraph("opening.json").catch(fetchWhole))
       .then(function (data) {
-        return stored.then(function (lay) { adoptLayout(data, lay); return data; });
-      })
-      .then(function (data) {
-        G = data;
-        G.nodes.forEach(function (n) { nodeById[n.id] = n; });
-        applyNames();
+        adoptGraph(data);
         buildChrome();
         buildReleaseInfo();
         buildStart();
@@ -226,6 +242,7 @@
         // subject. The page stores nothing between visits, so this is
         // per-load by design.
         if (!location.hash) showStart(true, false);
+        if (!whole) loadRest();
       })
       .catch(function (err) {
         $("loading").hidden = true;
@@ -234,6 +251,77 @@
           err.message + ". If you are opening this file directly from disk, " +
           "serve the folder over HTTP instead (see docs/graph-development.md).";
       });
+  }
+
+  // ── the rest of the graph, behind the opening view ───────────────────
+  // opening.json is graph.json with only the overview's entities and the typed links between
+  // them (`opening_graph()` in tools/build_graph.py), so the first screen does not wait for every
+  // entity. The rest follows at once. Until it is here, a choice that needs it is remembered,
+  // and drawn when it arrives; nothing is ever computed from part of the graph.
+  var whole = false;            // G holds every entity and link
+  var wholeArrived;
+  var wholeReady = new Promise(function (resolve) { wholeArrived = resolve; });
+  var restLoading = false, restFailed = false;
+  var restWanted = false;       // something on screen waits for the rest
+  var routeWaiting = false;     // an address was opened that needs the rest
+
+  /** Does the opening file hold everything the current state shows? */
+  function openingIsEnough() {
+    return overviewActive() && !openCountries.size && layoutMode === "grouped";
+  }
+
+  function loadRest() {
+    if (whole || restLoading) return;
+    var before = G.layout_fingerprint;
+    restLoading = true;
+    restFailed = false;
+    showRestState();
+    fetchWhole().then(adoptGraph)
+      .catch(function () { restFailed = true; })
+      .then(function () { restLoading = false; restSettled(before); });
+  }
+
+  function restSettled(before) {
+    if (whole && routeWaiting) {
+      applyRoute();
+    } else if (whole) {
+      if (focusId) autoDepth();
+      // The overview is the same in both files, so an untouched view is left as it is, unless
+      // a new version was published between the two downloads.
+      if (restWanted || G.layout_fingerprint !== before) keepFocus(refresh);
+      else updateDepthLabels();
+    }
+    if (panelId) refreshDetailWhenLoaded(panelId)();
+    if (!$("suggestions").hidden) runSearch($("search").value, true);
+    if (!$("path-suggestions").hidden) runPathSearch($("path-target").value, true);
+    if (whole) restWanted = false;
+    showRestState();
+  }
+
+  function wantRest() {
+    restWanted = true;
+    showRestState();
+  }
+
+  /** One line over whichever view is open: silent unless the visitor waits or the load failed. */
+  function showRestState() {
+    var el = $("rest-note");
+    var state = whole ? "" : restFailed ? "failed" : restWanted ? "loading" : "";
+    if (el.dataset.state === state) return;
+    var hadFocus = el.contains(document.activeElement);
+    el.dataset.state = state;
+    el.innerHTML = state === "failed"
+      ? "Only the overview could be loaded. Search, filters and the other views need the rest. " +
+        '<button class="linklike" id="rest-retry">Try again</button>'
+      : state ? "Loading the rest of the Atlas…" : "";
+    if (state === "failed") {
+      $("rest-retry").addEventListener("click", function () { restWanted = true; loadRest(); });
+    }
+    if (!hadFocus) return;
+    // The button that had focus is gone: stay on the line, then go to the view.
+    var to = state ? el : document.querySelector("main:not([hidden])");
+    to.setAttribute("tabindex", "-1");
+    to.focus({ preventScroll: true });
   }
 
   // ── the details, on demand (roadmap #1207) ───────────────────────────
@@ -256,6 +344,9 @@
       })
       .then(function (d) {
         if (!d || !d.nodes) throw new Error("no nodes");
+        return wholeReady.then(function () { return d; });
+      })
+      .then(function (d) {
         // Fold the fields onto the node records, for search, the List and the date filter.
         Object.keys(d.nodes).forEach(function (id) {
           if (nodeById[id]) Object.assign(nodeById[id], d.nodes[id]);
@@ -1298,6 +1389,7 @@
    *  therefore not a dial a reader can predict, which is why the control
    *  states the answer instead of making them guess and re-render. */
   function depthCounts() {
+    if (!whole) return null;
     var okNodes = Object.create(null);
     G.nodes.forEach(function (n) { if (passesNodeFilters(n)) okNodes[n.id] = n; });
     if (!focusId || !okNodes[focusId]) return null;
@@ -1690,6 +1782,15 @@
     // Before the early returns: the counts describe the current focus and
     // filters, and must not go stale behind a view the control is hidden in.
     updateDepthLabels();
+    if (!whole) {
+      if (!openingIsEnough()) {
+        wantRest();
+        if (focusId) highlight(focusId);
+        return;
+      }
+      restWanted = false;
+      showRestState();
+    }
     if (view === "list") { renderList(); return; }
     if (view === "compare") { renderCompare(); return; }
     if (view === "profiles") { renderProfiles(); return; }
@@ -2097,11 +2198,14 @@
       h.push(sec("Version lineage", "<ul>" + t.join("") + "</ul>"));
     }
 
-    var rels = relationsOf(id);
+    var rels = whole ? relationsOf(id) : { out: [], in: [] };
     var evid = (doc && doc.evidence) || {};
     if (rels.out.length) h.push(sec("Relationships from this entity", relList(rels.out, "→", evid)));
     if (rels.in.length) h.push(sec("Relationships to this entity", relList(rels.in, "←", evid)));
-    if (!rels.out.length && !rels.in.length) {
+    if (!whole) {
+      h.push(sec("Relationships", '<p class="hint">' + (restFailed
+        ? "The relationships could not be loaded." : "Loading the relationships…") + "</p>"));
+    } else if (!rels.out.length && !rels.in.length) {
       h.push(sec("Relationships",
         '<p class="hint">No typed relationship in either direction. Enable ' +
         '“Shared context” or “Mentions” in the sidebar to see softer links.</p>'));
@@ -2214,7 +2318,7 @@
    *  every record would look undated. */
   function timelineHtml(id, n, d, doc) {
     var dates = doc && doc.details ? doc.related_dates || {} : D && D.nodes;
-    if (!dates) return "";
+    if (!dates || !whole) return "";
     var ev = [], undated = 0;
     function add(date, what, otherId) { if (date) ev.push({ d: String(date), what: what, id: otherId }); }
     if (n.type === "country") {
@@ -2254,6 +2358,7 @@
   }
   function link(id) {
     var n = nodeById[id];
+    if (!n && !whole) return esc(id);   // drawn again, as a link, when the rest is here
     return '<button class="rel-target" data-goto="' + esc(id) + '">' +
       esc(n ? n.label : id) + "</button>";
   }
@@ -2359,6 +2464,7 @@
    *  arrive they only add rows below the ones already shown. */
   function suggestionRows(items, q, prefix) {
     function note(text) { return '<li class="s-empty" role="option" aria-disabled="true">' + esc(text) + "</li>"; }
+    if (!whole) return note(restFailed ? NO_ENTITIES : LOADING_ENTITIES);
     return items.map(function (n, i) {
       return '<li role="option" id="' + prefix + i + '" data-id="' + esc(n.id) + '" aria-selected="false">' +
         '<span class="s-name">' + esc(n.label) + "</span>" +
@@ -2369,10 +2475,13 @@
       (!items.length && (D || detailsFailed) ? note("No entity matches “" + q + "”") : "") +
       (D ? "" : note(detailsFailed ? NO_DESCRIPTIONS : "Also searching descriptions…"));
   }
+  var LOADING_ENTITIES = "Loading the entities…";
+  var NO_ENTITIES = "The entities could not be loaded, so there is nothing to search yet.";
   var NO_DESCRIPTIONS = "Descriptions could not be loaded; these results use names, types and places.";
 
   /** What the two search boxes announce about a late load; silent when nothing was awaited. */
   function searchStatus(late, n) {
+    if (!whole) { $("search-status").textContent = restFailed ? NO_ENTITIES : LOADING_ENTITIES; return; }
     $("search-status").textContent = !D && !detailsFailed ? "Loading descriptions; more results may follow."
       : !late ? "" : D ? "Descriptions loaded. " + n + (n === 1 ? " result." : " results.") : NO_DESCRIPTIONS;
   }
@@ -2479,7 +2588,7 @@
 
   function matches(q) {
     q = fold(String(q || "").trim()).replace(/\s+/g, " ");
-    if (!q) return [];
+    if (!q || !whole) return [];
     return G.nodes.map(function (n) { return { n: n, s: scoreNode(n, q) }; })
       .filter(function (x) { return x.s > 0; })
       .sort(function (a, b) {
@@ -2652,6 +2761,7 @@
   }
 
   function renderList() {
+    if (!whole) { wantRest(); return; }
     var q = $("search").value;
     if (D && csvFailed) csvReset();   // the dates did load since, so the message no longer holds
     // Screen readers announce which column the list is sorted by, and which way.
@@ -2745,6 +2855,7 @@
   }
 
   function renderCompare() {
+    if (!whole) { wantRest(); return; }
     var m = compareModel();
 
     // Columns follow the country filter alone. The other filters describe
@@ -2935,6 +3046,7 @@
   // categories is done at build time (tools/build_profiles.py); this only
   // draws it. An empty cell says "Not in the Atlas yet", never "none".
   function renderProfiles() {
+    if (!whole) { wantRest(); return; }
     if (!profilesData) {
       if (profilesFailed) {
         $("profile-count").textContent = "The country profiles could not be loaded.";
@@ -3221,6 +3333,8 @@
 
   function applyRoute() {
     var raw = safeDecode(location.hash.slice(1));
+    routeWaiting = !!raw && !whole;
+    if (routeWaiting) { wantRest(); return; }
     if (!raw) { refresh(); return; }
     if (raw.indexOf("=") < 0) {
       // The original plain form.

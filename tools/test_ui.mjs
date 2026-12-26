@@ -1885,8 +1885,8 @@ if (runs('rest')) {
     await page.goto(BASE + '/index.html', { waitUntil: 'networkidle' });
     await ready(page);
     await page.waitForTimeout(1500);
-    check('details on demand: a plain visit asks for graph.json and layout.json, nothing else',
-      [...seen].sort().join() === 'graph.json,layout.json', seen.join());
+    check('details on demand: a plain visit asks for opening.json, then graph.json and layout.json, nothing else',
+      seen[0] === 'opening.json' && [...seen].sort().join() === 'graph.json,layout.json,opening.json', seen.join());
 
     // Hover a node, then open it.
     await closeStart(page);
@@ -2168,6 +2168,131 @@ if (runs('rest')) {
     await page.waitForSelector('#detail-body .notes', { state: 'attached' });
     check('failed entity file: opening the entity again loads it', await page.isVisible('#detail-body .d-desc:not(.hint)'));
   } catch (e) { crash('failed details', e); }
+  await ctx.close();
+}
+
+// ──────────────── the opening file (roadmap #1207 follow-up) ────────────────
+// A bare address draws from opening.json; graph.json follows. The first view must be the same from
+// either file, must not move when the rest arrives, and nothing may be answered from part of the graph.
+const GRAPH = '**/graph.json';
+/** Holds graph.json back until the returned function is called. */
+async function holdGraph(page) {
+  let release;
+  const gate = new Promise(r => { release = r; });
+  await page.route(GRAPH, async route => { await gate; await route.continue(); });
+  return release;
+}
+/** What the canvas shows; `mark` also tags every element, to see later whether it was replaced. */
+const drawn = (page, mark) => page.evaluate(m => {
+  const cy = document.getElementById('cy')._cyreg.cy;
+  if (m) cy.elements().forEach(e => { e.scratch('_seen', 1); });
+  return {
+    nodes: cy.nodes().map(n => [n.id(), n.data('label'), n.data('rel_degree'), Math.round(n.position('x')), Math.round(n.position('y'))].join('|')).sort(),
+    edges: cy.edges().map(e => [e.data('source'), e.data('target'), e.data('type'), e.data('provenance'), e.data('confidence')].join('|')).sort(),
+    kept: cy.elements().filter(e => e.scratch('_seen') === 1).length, all: cy.elements().length,
+    view: [cy.zoom(), cy.pan().x, cy.pan().y].map(x => x.toFixed(2)).join()
+  };
+}, mark);
+
+if (runs('rest')) {
+  var { ctx, page, errors } = await newPage({ width: 1440, height: 900 });
+  try {
+    // Without the opening file the page starts from graph.json, as it did before.
+    await page.route('**/opening.json', route => route.fulfill({ status: 404, body: '' }));
+    await page.goto(BASE + '/index.html', { waitUntil: 'networkidle' });
+    await ready(page);
+    const fromWhole = await drawn(page);
+    await page.unroute('**/opening.json');
+    check('opening file: without it the page starts from graph.json', fromWhole.nodes.length > 200, String(fromWhole.nodes.length));
+    errors.length = 0;   // the 404 above
+
+    await page.goto('about:blank');
+    let release = await holdGraph(page);
+    await page.goto(BASE + '/index.html');
+    await ready(page);
+    const first = await drawn(page, true);
+    check('opening file: the first view is drawn before graph.json is here, and is the same as from graph.json',
+      first.nodes.join() === fromWhole.nodes.join() && first.edges.join() === fromWhole.edges.join(),
+      `${first.nodes.length}/${fromWhole.nodes.length} entities, ${first.edges.length}/${fromWhole.edges.length} links`);
+    check('opening file: the status line counts the whole Atlas', (await text(page, 'stage-status')).includes(TOTAL.toLocaleString('en-US')));
+    check('opening file: nothing is said while nobody waits', (await text(page, 'rest-note')) === '');
+    release();
+    await page.waitForLoadState('networkidle');
+    await page.waitForTimeout(400);
+    const then = await drawn(page);
+    check('opening file: the picture is left alone when the rest arrives',
+      then.kept === then.all && then.all === first.all && then.view === first.view, `${then.kept} of ${then.all} kept`);
+    await search(page, 'EU-GDPR');
+    check('opening file: afterwards the search covers every entity', (await page.$$('#suggestions li[data-id]')).length > 0);
+    await page.unroute(GRAPH);
+
+    // What a visitor can do in the meantime: it is remembered, says so, and is drawn on arrival.
+    const early = async (name, act, done) => {
+      await page.goto('about:blank');
+      const go = await holdGraph(page);
+      await page.goto(BASE + '/index.html');
+      await ready(page);
+      await act();
+      await says(page, 'rest-note', 'Loading the rest of the Atlas');
+      go();
+      let ok = true;
+      await page.waitForFunction(done, TOTAL, { timeout: 10000 }).catch(() => { ok = false; });
+      const note = await text(page, 'rest-note');
+      check(`opening file, before the rest is here: ${name}`, ok && note === '', note);
+      await page.unroute(GRAPH);
+    };
+    await early('a filter', () => page.evaluate(() => { document.getElementById('chk-country-DE').click(); }), () => {
+      const n = document.getElementById('cy')._cyreg.cy.nodes();
+      return n.length > 10 && n.filter(x => x.data('country') !== 'DE' && x.id() !== 'DE').length === 0;
+    });
+    await early('"Show all"', async () => { await closeStart(page); await page.click('#overview-all'); },
+      total => document.getElementById('cy')._cyreg.cy.nodes().length === total);
+    await early('the List', () => page.click('#view-list'), () => document.querySelectorAll('#listview tbody tr').length > 100);
+    await early('Compare', () => page.click('#view-compare'), () => document.querySelectorAll('#compare-body tr').length > 5);
+    await early('Countries', () => page.click('#view-profiles'), () => document.querySelectorAll('#profile-add option').length > 100);
+    await early('an example from the introduction', () => page.click('#start-list a[href*="INTL-CONVENTION-108-PLUS"]'),
+      () => /hop/.test(document.getElementById('path-result').textContent) && !!document.getElementById('detail-title'));
+    await early('opening a country', async () => {
+      await closeStart(page);
+      await page.evaluate(() => { document.getElementById('cy')._cyreg.cy.getElementById('NL').emit('tap'); });
+      await says(page, 'detail-body', 'Loading the relationships');
+    }, () => document.getElementById('cy')._cyreg.cy.nodes().filter(n => n.data('country') === 'NL').length > 50 &&
+      /Relationships (from|to) this entity/.test(document.getElementById('detail-body').textContent) &&
+      document.querySelectorAll('#detail .timeline time').length > 10);
+
+    // The search says it is waiting, instead of answering from part of the graph.
+    await page.goto('about:blank');
+    release = await holdGraph(page);
+    await page.goto(BASE + '/index.html');
+    await ready(page);
+    await search(page, 'data act');
+    check('opening file: a search before the rest is here gives no half answer',
+      (await page.$$('#suggestions li[data-id]')).length === 0 && /Loading the entities/.test(await text(page, 'suggestions')), await text(page, 'suggestions'));
+    release();
+    await page.waitForSelector('#suggestions li[data-id]');
+    await says(page, 'search-status', 'Descriptions loaded.');
+    check('opening file: and is answered when the rest arrives', (await page.$$('#suggestions li[data-id]')).length > 3);
+    await page.unroute(GRAPH);
+    check('opening file: no console errors', errors.length === 0, errors.slice(0, 3).join(' | '));
+
+    // graph.json fails: the overview stays, the page says what is missing, and a retry finishes the choice.
+    await page.goto('about:blank');
+    await page.route(GRAPH, route => route.abort());
+    await page.goto(BASE + '/index.html');
+    await ready(page);
+    await page.waitForSelector('#rest-retry');
+    check('opening file: a failed graph.json leaves the overview and offers a retry',
+      (await drawn(page)).nodes.length === fromWhole.nodes.length && !(await page.isVisible('#load-error')));
+    await page.click('#view-list');
+    check('opening file: the message stays in sight in the List', await page.isVisible('#rest-retry'));
+    await page.unroute(GRAPH);
+    await page.focus('#rest-retry');
+    await page.keyboard.press('Enter');
+    await page.waitForFunction(() => document.querySelectorAll('#listview tbody tr').length > 100);
+    check('opening file: the retry loads the rest and focus goes to the view',
+      (await text(page, 'rest-note')) === '' && await page.evaluate(() => document.activeElement.id === 'listview'),
+      await page.evaluate(() => document.activeElement.id || document.activeElement.tagName));
+  } catch (e) { crash('opening file', e); }
   await ctx.close();
 }
 

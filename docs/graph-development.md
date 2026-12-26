@@ -58,7 +58,7 @@ python tools/build_graph.py [-o OUT] [--indent N] [--check] [--lenient-wikilinks
 | `--check` | Build and report, write nothing. Used by CI on pull requests. |
 | `--indent 2` | Pretty-print the JSON. Useful when diffing by eye; the committed files are compact. |
 | `--lenient-wikilinks` | Downgrade unresolved body `[[links]]` from error to warning. Escape hatch for work in progress — do not use in CI. |
-| `-o PATH` | Write somewhere other than `site/graph.json`. `details.json` is written alongside it. |
+| `-o PATH` | Write somewhere other than `site/graph.json`. `opening.json` and `details.json` are written alongside it. |
 
 Environment:
 
@@ -69,10 +69,12 @@ Environment:
 Output on success:
 
 ```
-build_graph: 1032 entities, 11844 edges (2167 relationship, 4473 association, 5204 wikilink)
-             114 countries, 1 region(s), 21 entity types in use
-build_graph: wrote site/graph.json (1391 KB)
-build_graph: wrote site/details.json (2283 KB)
+build_graph: 2101 entities, 19233 edges (4608 relationship, 7726 association, 6899 wikilink)
+             204 countries, 1 region(s), 21 entity types in use
+build_graph: wrote site/graph.json (2544 KB)
+build_graph: wrote site/opening.json (455 KB)
+build_graph: wrote site/details.json (1220 KB)
+...
 ```
 
 ---
@@ -264,8 +266,9 @@ Two things worth knowing when you get there:
 
 Add it in `build_graph.py`'s node construction. Decide whether it belongs on
 the critical path (`graph.json`) or in `NODE_DETAIL_FIELDS`: if filtering or
-the first search results need it, it must be in the light payload, which has
-almost no room left (`docs/performance.md`).
+the first search results need it, it must be in the light payload. Such a field
+also goes into `opening.json`, which the first graph waits for, so keep it
+short (`docs/performance.md` has the budgets).
 
 A field in `NODE_DETAIL_FIELDS` goes to two places by itself: `details.json`,
 which the site loads only for search, the path finder, the List view, the date

@@ -332,6 +332,17 @@ a:hover { text-decoration: none; }
 }
 .overview-note .linklike { min-height: 24px; padding: 0 .15rem; }
 
+/* Just above the footer and clear of the status line, over whichever view is open. */
+.rest-line { position: relative; flex: 0 0 auto; height: 0; }
+.rest-note {
+  position: absolute; z-index: 40; left: 50%; bottom: 4rem; transform: translateX(-50%); margin: 0;
+  width: max-content; max-width: calc(100vw - 1.2rem);
+  font-size: .85rem; background: var(--surface); color: var(--text);
+  padding: .5rem .8rem; border-radius: 6px; border: 1px solid var(--border-strong);
+}
+.rest-note:empty { display: none; }
+.rest-note .linklike { min-height: 24px; }
+
 .empty-note {
   position: absolute; z-index: 16; inset: auto 0 50% 0; text-align: center;
   color: var(--text-dim); font-size: .9rem;
