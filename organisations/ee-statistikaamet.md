@@ -54,6 +54,14 @@ relationships:
     confidence: medium
     valid_from: null
     valid_until: null
+  - type: governed-by
+    target: EE-RSTS
+    source: fact
+    evidence: "Read 2026-12-26. Official Statistics Act, section 9(1): 'Statistics Estonia is a governmental authority operating in the area of government of the Ministry of Finance which produces official statistics'."
+    confidence: high
+    valid_from: null
+    valid_until: null
+
 
 sources:
   - title: "Official statistics and European statistics"
@@ -76,6 +84,10 @@ sources:
     url: "https://www.stat.ee/en"
     publisher: "Statistikaamet"
     accessed: "2026-10-07"
+  - title: "Official Statistics Act (English translation, version in force from 1 April 2019; PDF)"
+    url: "https://faolex.fao.org/docs/pdf/est191566ENG.pdf"
+    publisher: "FAOLEX (Food and Agriculture Organization of the United Nations)"
+    accessed: "2026-12-26"
 ---
 
 # Statistikaamet — Statistics Estonia

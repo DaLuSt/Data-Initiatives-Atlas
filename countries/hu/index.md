@@ -14,11 +14,13 @@ Anchor entity: [[HU]]
 
 - [[HU-NAIH]]
 - [[HU-NAVU]] — National Data Assets Agency (Hungary)
+- [[HU-KSH]] — Hungarian Central Statistical Office _(added 2026-12-26)_
 
 ## Legislation
 
 - [[HU-INFOTV]]
 - [[HU-NEMZETI-ADATVAGYON-2023]] — Act CI of 2023 on the use of national data assets (Hungary)
+- [[HU-STATISZTIKA-2016]] — Act CLV of 2016 on Official Statistics _(added 2026-12-26)_
 
 ## Frameworks and standards
 

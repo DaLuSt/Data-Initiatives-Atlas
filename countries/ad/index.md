@@ -13,11 +13,13 @@ Anchor entity: [[AD]]
 
 - [[AD-APDA]]
 - [[AD-CNAAD]] — National Commission for Access to and Appraisal of Documentation _(added 2026-12-26)_
+- [[AD-DEPARTAMENT-ESTADISTICA]] — Department of Statistics _(added 2026-12-26)_
 
 ## Legislation
 
 - [[AD-LLEI-29-2021]]
 - [[AD-LLEI-33-2021]] — Law 33/2021 of 2 December on Transparency, Access to Public Information and Open Government _(added 2026-12-26)_
+- [[AD-LLEI-2-2013]] — Law 2/2013 of 18 April on the Function of Public Statistics _(added 2026-12-26)_
 
 ## Frameworks and standards
 

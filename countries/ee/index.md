@@ -37,6 +37,7 @@ Anchor entity: [[EE]]
 - [[EE-KUBERTURVALISUSE-SEADUS]] — Küberturvalisuse seadus, the Cybersecurity
   Act _(originally 2018; amended to transpose [[EU-NIS2]], in force
   **1 January 2026**; added 2026-08-30)_
+- [[EE-RSTS]] — Official Statistics Act _(added 2026-12-26)_
 
 ## Platforms and infrastructure
 
