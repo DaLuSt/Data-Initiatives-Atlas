@@ -752,14 +752,23 @@ Peru's Autoridad Nacional de Transparencia and its Tribunal have no entry yet: t
 
 **Looked for on 2026-12-23 and not read:**
 
-- **The site refused the request (403, 404 on a link that should work, or "Request Rejected"):** the UN Statistics Division's index of statistics laws, Hungary (`ksh.hu`), Saudi Arabia (GASTAT), Bulgaria (the law's PDF on `nsi.bg`), Singapore, Samoa (the PDF on `palemene.ws`), and the Philippines (a bot check).
-- **The site did not answer:** Romania (`insse.ro`), Belarus (`belstat.gov.by`), Algeria, Ethiopia, Kenya, Rwanda, Mozambique, Ecuador's government site, and Paraguay (Law 6670/2020 on `bacn.gov.py`).
+- **The site refused the request (403, 404 on a link that should work, or "Request Rejected"):** the UN Statistics Division's index of statistics laws, Saudi Arabia (GASTAT), Bulgaria (the law's PDF on `nsi.bg`), Singapore, Samoa (the PDF on `palemene.ws`), and the Philippines (a bot check).
+- **The site did not answer:** Romania (`insse.ro`), Algeria, Ethiopia, Kenya, Rwanda, Mozambique, Ecuador's government site, and Paraguay (Law 6670/2020 on `bacn.gov.py`).
 - **Text found, but not usable:** Nepal (only the old act read; the Statistics Act of 2079 (2022) is in Nepali on the Law Commission's site, not read), Namibia (Act 9 of 2011: only copies on sites that are not official), Morocco (royal decree-law 370.67 of 1968: named on [[MA-HCP]]'s page, text not read).
 - **No official text found in searches:** Zimbabwe, Sierra Leone, Liberia, The Gambia, Jamaica, Guatemala, Honduras, Oman, Jordan and Palestine.
 - **Leads:** China (the law as amended on 13 September 2024, in Chinese on `stats.gov.cn`), Mongolia (law on statistics, English translation on `legalinfo.mn`), DR Congo (an ordinance-law of September 2026, seen only in the news).
 
+**Looked for on 2026-12-26 and not read:**
+
+- **Viet Nam:** the amending Law No. 138/2025/QH15 (in force 1 January 2026) was read in the Official Gazette, but the law it amends, No. 89/2015/QH13, was found only on the statistics office's site, which is not read.
+- **Laos:** the gazette's English copy is the law of 2010, which a law of 2017 replaced; the statistics bureau's copy of that one gives a 404.
+- **Honduras:** the transparency portal shows a check for visitors ("Just a moment"). **Ecuador** (`gob.ec`), **Venezuela** (`ine.gob.ve`) and **Russia** (Rosstat) did not answer.
+- **Paraguay:** `bacn.gov.py` gave an error again (522). **Antigua and Barbuda:** the 2024 act is on CARICOM's statistics site, whose certificate is not valid; the act of 2013 was not found on `laws.gov.ag`.
+- **Offices whose own site was not read:** Belarus (`belstat.gov.by` did not answer, and the law does not name the office), Hungary (`ksh.hu`, "Request Rejected"), Timor-Leste (a check for visitors), Liechtenstein (`statistikportal.li`, 403), Andorra (a page that needs a script).
+
 **In the Atlas with an open point:**
 
+- **Later amendments not checked or not read:** Andorra ([[AD-LLEI-2-2013]]), Cyprus ([[CY-LAW-25-I-2021]]), Estonia ([[EE-RSTS]], read in the version of April 2019), Israel ([[IL-STATISTICS-ORDINANCE-1972]], read as published in 1972) and San Marino ([[SM-LEGGE-71-1995]]).
 - **Start date read from a date printed under the long title:** Guyana ([[GY-STATISTICS-ACT-1965]], [[GY-BOS-ACT-1991]]); the text does not label it as the commencement.
 - **Law that does not name the office:** Kazakhstan ([[KZ-BNS]]), and several African members of AFRISTAT, whose offices carry `related-to` instead of `governed-by`.
 - **Poor scans:** Nigeria ([[NG-STATISTICS-ACT-2007]]) and the Central African Republic ([[CF-LOI-01-008]]).

@@ -23,6 +23,7 @@ Anchor entity: [[LI]]
 - [[LI-DATENSCHUTZSTELLE]] — data protection authority _(Commissioner
   appointed by the **Landtag** for a five-year renewable term; participates
   in the [[EU-EDPB]] under [[INTL-EEA-JCD-154-2018]])_
+- [[LI-AMT-FUER-STATISTIK]] — Office of Statistics _(added 2026-12-26)_
 
 ## Legislation
 
@@ -34,6 +35,7 @@ Applicable through the EEA route rather than scoped to Liechtenstein:
 [[INTL-EEA-AGREEMENT]], [[INTL-EEA-JCD-154-2018]], [[EU-GDPR]].
 - [[LI-INFORMATIONSGESETZ]] — Information Act, Liechtenstein
 - [[LI-IWG-2008]] — Act on the Re-use of Public Sector Information (Liechtenstein)
+- [[LI-STATG-2008]] — Statistics Act of 17 September 2008 _(added 2026-12-26)_
 
 ## Frameworks and standards
 

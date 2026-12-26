@@ -12,11 +12,13 @@ Anchor entity: [[SM]]
 ## Organisations
 
 - [[SM-GARANTE]]
+- [[SM-UFFICIO-STATISTICA]] — National Office of Statistics _(added 2026-12-26)_
 
 ## Legislation
 
 - [[SM-LEGGE-171-2018]]
 - [[SM-LEGGE-160-2011]] — Law No. 160 of 5 October 2011 on Administrative Procedure and Access to Administrative Documents _(added 2026-12-26)_
+- [[SM-LEGGE-71-1995]] — Law No. 71 of 23 May 1995 on the Collection of Statistical Data and Competences in the Field of Public Data Processing _(added 2026-12-26)_
 
 ## Frameworks and standards
 

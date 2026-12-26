@@ -39,6 +39,14 @@ relationships:
     confidence: medium
     valid_from: null
     valid_until: null
+  - type: governed-by
+    target: CZ-ZAKON-89-1995
+    source: fact
+    evidence: "Read 2026-12-26. Act No. 89/1995 Coll., section 3: 'Státní statistickou službu vykonává Český statistický úřad, který je ústředním správním úřadem.'"
+    confidence: high
+    valid_from: null
+    valid_until: null
+
 
 sources:
   - title: "Český statistický úřad"
@@ -53,6 +61,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Czech_Statistical_Office"
     publisher: "Wikipedia"
     accessed: "2026-12-19"
+  - title: "Zákon č. 89/1995 Sb., o státní statistické službě, ve znění pozdějších předpisů"
+    url: "https://csu.gov.cz/zakon_o_statni_statisticke_sluzbe"
+    publisher: "Český statistický úřad"
+    accessed: "2026-12-26"
 ---
 
 # Český statistický úřad

@@ -44,6 +44,7 @@ Anchor entity: [[CZ]]
   1 November 2025, repealing the 2014 Cybersecurity Act
 - [[CZ-ZAKON-12-2020]] — Zákon o právu na digitální služby a o změně některých zákonů (Act on the Right to Digital Services)
 - [[CZ-ZAKON-106-1999]] — Act No. 106/1999 Coll. on Free Access to Information, Czechia
+- [[CZ-ZAKON-89-1995]] — Act No. 89/1995 Coll. on the State Statistical Service _(added 2026-12-26)_
 
 ## Platforms
 
