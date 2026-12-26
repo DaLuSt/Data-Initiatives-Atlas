@@ -46,7 +46,7 @@ relationships:
   - type: governed-by
     target: BY-LAW-99-Z-2021
     source: fact
-    evidence: "The Center's 'О центре' page (cpd.by, read directly 2026-11-30): 'Национальный центр защиты персональных данных Республики Беларусь является уполномоченным органом по защите прав субъектов персональных данных ... является юридическим лицом, создан и действует в форме государственного учреждения. Учредителем ... является Оперативно-аналитический центр при Президенте Республики Беларусь ... действует независимо на основе ... Закона Республики Беларусь от 7 мая 2021 г. № 99-З «О защите персональных данных»'. Medium: the Center's own statement; the law's text was not reachable."
+    evidence: "The Center's 'О центре' page (cpd.by, read directly 2026-11-30): 'Национальный центр защиты персональных данных Республики Беларусь является уполномоченным органом по защите прав субъектов персональных данных ... является юридическим лицом, создан и действует в форме государственного учреждения. Учредителем ... является Оперативно-аналитический центр при Президенте Республики Беларусь ... действует независимо на основе ... Закона Республики Беларусь от 7 мая 2021 г. № 99-З «О защите персональных данных»'. Medium: the Center's own statement; the law, read on 2026-12-26, describes the authorised body (Article 18) without naming it."
     confidence: medium
     valid_from: null
     valid_until: null
@@ -66,7 +66,8 @@ sources:
 # Национальный центр защиты персональных данных Республики Беларусь
 
 > **Created 2026-11-30** (coverage: country anchors with no national entity). From the authority's own home page,
-> read directly; the English name is this session's rendering. Its legal basis, [[BY-LAW-99-Z-2021]], is known from its own pages (the law's text was not reachable).
+> read directly; the English name is this session's rendering. Its legal basis, [[BY-LAW-99-Z-2021]], is known from its own pages (the law, read on 2026-12-26, does not
+> name the Center).
 
 ## Relationships
 
