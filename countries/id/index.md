@@ -19,3 +19,4 @@ Anchor entity: [[ID]]
 - [[ID-UU-PDP-2022]] — Law No. 27 of 2022 on Personal Data Protection _(added 2026-12-13)_
 - [[ID-PERMEN-KOMINFO-20-2016]]
 - [[ID-UU-28-2026]] — Law No. 28 of 2026 on One Data Indonesia
+- [[ID-UU-14-2008]] — Law No. 14 of 2008 on Public Information Disclosure _(added 2026-12-26)_

@@ -18,3 +18,4 @@ Anchor entity: [[LR]]
 - [[LR-LTA-CYBERSECURITY-REGS-2026]]
 - [[LR-PDPP-ACT-2024]] — Personal Data Protection and Privacy Act of 2024, Liberia
 - [[LR-CYBERCRIME-ACT-2025]] — Cybercrime Act of 2025, Liberia
+- [[LR-FOIA-2010]] — Freedom of Information Act of 2010 _(added 2026-12-26)_

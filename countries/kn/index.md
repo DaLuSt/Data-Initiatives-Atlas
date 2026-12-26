@@ -14,3 +14,4 @@ Anchor entity: [[KN]]
 ## Legislation
 
 - [[KN-DPA-2018]]
+- [[KN-FOIA-2018]] — Freedom of Information Act, 2018 _(added 2026-12-26)_

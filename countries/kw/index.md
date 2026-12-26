@@ -14,3 +14,4 @@ Anchor entity: [[KW]]
 ## Legislation
 
 - [[KW-CITRA-RES-42-2021]]
+- [[KW-LAW-12-2020]] — Law No. 12 of 2020 on the Right to Access Information _(added 2026-12-26)_

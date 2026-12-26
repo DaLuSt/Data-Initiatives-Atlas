@@ -33,6 +33,7 @@ organisations: []
 related_entities:
   - ME
   - ME-ZZPL-2026
+  - ME-ZSPI-2025
 relationships:
   - type: part-of
     target: ME
@@ -48,6 +49,14 @@ relationships:
     evidence: "Law on Personal Data Protection (Official Gazette 133/26), read directly 2026-11-30 on azlp.me, Article 52: 'Agencija za zaštitu ličnih podataka i slobodan pristup informacijama ... je nezavisni nadzorni organ odgovoran za praćenje primjene ovog zakona ... Agencija ima status pravnog lica. Sjedište Agencije je u Podgorici.' The law applies from 19 March 2027 (Article 106); until then the 2008 law, not modelled, governs it."
     confidence: high
     valid_from: 2026-09-19
+    valid_until: null
+
+  - type: governed-by
+    target: ME-ZSPI-2025
+    source: fact
+    evidence: "Read 2026-12-26. Law on Free Access to Information (Official Gazette 160/25): request forms are set by 'nezavisni nadzorni organ nadležan za zaštitu podataka o ličnosti i pristup informacijama (u daljem tekstu: Agencija)'."
+    confidence: high
+    valid_from: null
     valid_until: null
 sources:
   - title: "Agencija za zaštitu ličnih podataka i slobodan pristup informacijama"
@@ -65,6 +74,10 @@ sources:
     publisher: "Agencija za zaštitu ličnih podataka i slobodan pristup informacijama"
     accessed: "2026-11-30"
     note: "Read directly: Articles 52 and 106."
+  - title: "Zakon o slobodnom pristupu informacijama (Službeni list Crne Gore 160/25; PDF)"
+    url: "https://wapi.gov.me/download/8b1330a9-a996-4eda-8efc-5d84097d077d?version=1.0"
+    publisher: "Government of Montenegro"
+    accessed: "2026-12-26"
 ---
 
 # Agencija za zaštitu ličnih podataka i slobodan pristup informacijama

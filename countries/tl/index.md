@@ -14,4 +14,4 @@ Anchor entity: [[TL]]
 
 ## Legislation
 
-_None yet._
+- [[TL-DL-43-2016]] — Decree-Law No. 43/2016 on Access to Official Documents _(added 2026-12-26)_

@@ -723,16 +723,25 @@ memberships they list rest on pages they do not cite.
 
 *Area: Access-to-information laws (world).*
 
-**No official text read on 2026-12-23, though such a law is known or likely:** Montenegro (a new law of December 2025; the parliament's link answers 404 and the central bank's site rejects the request), Rwanda (law 04/2013; no copy found on a `gov.rw` site), Kosovo (law 06/L-081 of 2019; the gazette's page was read but shows only the record, not the text), Korea (Official Information Disclosure Act; the page fetched held only the title and the list of amendments), Iceland and France (`cada.fr`) (403), Indonesia (`peraturan.go.id` doesn't answer), Philippines (403), Liberia (act of 2010; the one FAOLEX address tried answers 404), Viet Nam (the gazette page has no text), and Belgium (law of 11 April 1994; the Walloon law site doesn't answer). Also Jordan (law 47 of 2007; the ministry's copy doesn't answer), Lebanon (law 28 of 2017), Niger (ordinance 2011-22), Burkina Faso (law 051-2015), Mozambique (law 34/2014) and Namibia (act 8 of 2022, said not to have started), each found only on sites that are not official. Lithuania's law VIII-1524 is on `e-seimas.lrs.lt`, which refuses automated access; Mali's law 98-012 was found only on a university's site; Greece's rules are in article 5 of its administrative procedure code (law 2690/1999), which was not added. North Macedonia's readable copy is the law of 2006, probably replaced since, so it was not used.
+**No official text read, though such a law is known or likely** (tried on 2026-12-23 and, for those marked *, again on 2026-12-26):
+
+- **The site refuses automated access:** Iceland and France (`cada.fr`) (403), Lithuania (law VIII-1524 on `e-seimas.lrs.lt`), Monaco* (request rejected), Isle of Man* and The Bahamas* (403).
+- **No text at the official address:** Kosovo (law 06/L-081 of 2019; the gazette shows only the record), Belgium (law of 11 April 1994; the Walloon law site doesn't answer), Jordan (law 47 of 2007; the ministry's copy doesn't answer), the Faroe Islands* (the law site's search did not show the act), Palau* (the FAOLEX address found holds another act).
+- **Found only on sites that are not official:** Lebanon* (law 28 of 2017), Niger* (ordinance 2011-22), Burkina Faso* (law 051-2015), Mozambique* (law 34/2014), Rwanda* (law 04/2013), Benin*, Angola*, Mali (law 98-012, on a university's site) and Namibia* (act 8 of 2022, said not to have started).
+- **Bills only, going by news reports of 2026:** Philippines* and Malaysia*.
+- **Belarus:** its general information law ([[BY-LAW-455-Z-2008]]) gives a right to public information, but is not a separate access law, so BY stays on the list.
+- **Greece:** its rules are in article 5 of the administrative procedure code (law 2690/1999), which was not added.
 
 **In the Atlas with an open point:**
 
 - **Text not read:** Tunisia ([[TN-LOI-2016-22]], known from the authority's own page).
 - **Poor scans or partial reading:** Honduras ([[HN-LTAIP-2006]]), The Gambia ([[GM-ATI-ACT-2021]]), Seychelles ([[SC-ATIA-2018]]), Côte d'Ivoire ([[CI-LOI-2013-867]]), Guinea ([[GN-LOI-2020-0027]]); Uzbekistan ([[UZ-ZRU-369-2014]]) mainly from its list of articles.
 - **Old edition:** Chile ([[CL-LEY-20285]], version of March 2020), Czechia ([[CZ-ZAKON-106-1999]], amendments up to 2017), Russia ([[RU-FZ-8-2009]], amendments up to July 2022) and Nicaragua ([[NI-LEY-621-2007]], as first published, a poor scan). **Read as first published:** Cyprus ([[CY-NOMOS-184-2017]]), Jamaica ([[JM-ATI-ACT-2002]]), Moldova ([[MD-LEGE-148-2023]]), Panama ([[PA-LEY-6-2002]]) and Vanuatu ([[VU-RTI-ACT-2016]], amended in 2019 and 2025).
-- **`adopted`, because the start was left to a minister or a notice that was not read:** Fiji, Guyana, Malawi, Saint Vincent and the Grenadines, Tanzania, Uganda, Zambia.
-- **Start date empty, act treated as in force:** Bosnia and Herzegovina, Costa Rica, Côte d'Ivoire, Dominican Republic, El Salvador, The Gambia, Jamaica, Kazakhstan, Maldives, Nepal, Nigeria, Paraguay, Peru, Seychelles, Thailand, Togo, Tunisia, Zimbabwe and Albania. Each entry says what its source gives instead.
+- **`adopted`, because the start was left to a minister or a notice that was not read:** Fiji, Guyana, Malawi, Saint Vincent and the Grenadines, Saint Kitts and Nevis, Tanzania, Uganda, Zambia.
+- **Start date empty, act treated as in force:** Bosnia and Herzegovina, Costa Rica, Côte d'Ivoire, Dominican Republic, El Salvador, The Gambia, Jamaica, Kazakhstan, Maldives, Nepal, Nigeria, Paraguay, Peru, Seychelles, Thailand, Togo, Tunisia, Zimbabwe, Albania, Kuwait, Liberia, North Macedonia, San Marino and Timor-Leste. Each entry says what its source gives instead.
 - **Status `unknown`:** bodies known only from the law that names them. Eight were found to be working on 2026-12-23 from their own sites (Azerbaijan, Belize, Chile, Côte d'Ivoire, Kyrgyzstan, Moldova, Nepal, Pakistan). Still open: Bangladesh and Ethiopia (sites don't answer), El Salvador (403), Thailand (the page is empty without scripts), Zimbabwe (only a title), Vanuatu (its RTI Unit works, but the Commissioner's post was not confirmed), Fiji, Guyana, South Sudan and Togo (not looked up).
+
+Indonesia's Komisi Informasi has no entry yet: its site did not answer on 2026-12-26. Whether Andorra's commission ([[AD-CNAAD]]) meets was not checked. The Korean text ([[KR-OIDA]]) is current to December 2020 only.
 
 Peru's Autoridad Nacional de Transparencia and its Tribunal have no entry yet: their own pages were not read.
 
