@@ -115,8 +115,8 @@ does not have to rediscover it:
   state between visits.
 * **No analytics, no telemetry, no beacons, no third-party scripts or fonts.**
 * **No external network requests.** The only `fetch()` calls are same-origin
-  requests, for `graph.json`, `details.json`, `layout.json`, `profiles.json`
-  and the per-entity files in `entities/`. The "Copy link" and CSV
+  requests, for `opening.json`, `graph.json`, `details.json`, `layout.json`,
+  `profiles.json` and the per-entity files in `entities/`. The "Copy link" and CSV
   buttons run in the browser: the CSV is built in memory and handed to the
   browser as a download, and nothing is uploaded.
 * **No inline event handlers** in `index.html`.

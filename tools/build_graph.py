@@ -621,6 +621,19 @@ def build(strict_wikilinks: bool = True) -> tuple[dict, list[str], list[str]]:
              "entities": entity_docs}, errors, warnings)
 
 
+def opening_graph(graph: dict) -> dict:
+    """What the page needs to draw its first view, for `site/opening.json`: the graph without the
+    entities that view leaves out. The rule is `inOverview()` in site/app.js with no country opened,
+    and the default edge filter (typed relationships only); tools/test_ui.mjs checks that the page
+    draws the same first view from either file. Counts, filters and vocabularies stay complete."""
+    nodes = [n for n in graph["nodes"]
+             if n.get("level") in ("international", "regional") or n["type"] in ("country", "region")]
+    shown = {n["id"] for n in nodes}
+    edges = [e for e in graph["edges"]
+             if e["class"] == "relationship" and e["source"] in shown and e["target"] in shown]
+    return {**graph, "part": "opening", "nodes": nodes, "edges": edges}
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description="Generate site/graph.json from the Atlas.")
     ap.add_argument("-o", "--out", type=Path, default=DEFAULT_OUT,
@@ -670,7 +683,8 @@ def main() -> int:
     args.out.parent.mkdir(parents=True, exist_ok=True)
     details_out = args.out.with_name("details.json")
 
-    for path, data in ((args.out, graph), (details_out, detail_payload)):
+    for path, data in ((args.out, graph), (args.out.with_name("opening.json"), opening_graph(graph)),
+                       (details_out, detail_payload)):
         with open(path, "w", encoding="utf-8") as f:
             json.dump(data, f, ensure_ascii=False, indent=args.indent,
                       separators=(",", ":") if args.indent is None else None)

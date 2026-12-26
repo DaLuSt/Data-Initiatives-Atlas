@@ -6,13 +6,16 @@ older phone wait for the first graph, and what happens as the Atlas grows?
 ## How the page loads
 
 1. `index.html`, `app.css`, `app.js`, `csv.js`, `force-options.js` and `vendor/cytoscape.min.js`.
-2. `graph.json` (nodes and edges), and `layout.json` (the stored force layout, about 22 KB gzipped) fetched beside it. The first graph is drawn when both have arrived; a missing `layout.json` is not an error.
+2. `opening.json`: the part of `graph.json` the overview shows, and the counts and filter lists. The first graph is drawn when it has arrived.
+3. `graph.json` (every node and edge), and `layout.json` (the stored force layout, about 23 KB gzipped) beside it, as soon as the first
+   graph is drawn. The picture does not change when they arrive; a choice that needs them is drawn then. A missing `layout.json` is not an error.
 
-That is all a plain visit downloads. The rest is fetched when it is needed (roadmap #1207):
+An address with a `#` part skips step 2 and waits for step 3, because it may point at any entity. That is all a plain visit
+downloads. The rest is fetched when it is needed (roadmap #1207):
 
-3. `entities/<ID>.json`, one small file per entity, when that entity is opened or its hover card is
+4. `entities/<ID>.json`, one small file per entity, when that entity is opened or its hover card is
    shown: its description, dates, sources, evidence, research notes and the dates its timeline needs.
-4. `details.json` (every entity's description, dates and confidence), once, on the first search, use of the path
+5. `details.json` (every entity's description, dates and confidence), once, on the first search, use of the path
    finder, List view, date filter or CSV download. A link that opens the List view or sets a date loads it at the start.
    `TestLoadBudget` checks that the boot code does not fetch it, and `tools/test_ui.mjs` checks the same in a browser.
 
@@ -68,26 +71,26 @@ each country add more over time.
 
 | Measure | Budget | Now |
 |---|---|---|
-| First graph, Slow 4G + 4x CPU | 5 s | **5.0 s** (overview, 2,101 entities, 2026-12-25; median of 15 runs, 4.8 to 5.9 s) |
-| `graph.json`, gzipped | 250 KB | **249 KB** (99.4%) |
+| First graph, Slow 4G + 4x CPU | 5 s | **3.6 s** (overview, 2,101 entities, 2026-12-26; 15 runs) |
+| `opening.json`, gzipped | 100 KB | 48 KB |
+| Page + scripts + `opening.json`, gzipped | 350 KB | 248 KB (71%) |
+| `graph.json`, gzipped | 400 KB | 249 KB (62%); does not hold up the first graph of a plain visit |
 | `details.json`, gzipped | 1 MB | 303 KB, not part of a plain visit (#1207) |
-| Page + scripts + `graph.json`, gzipped | 450 KB | **446 KB** (99.2%) |
 | Each `entities/<ID>.json`, gzipped | 40 KB | 18 KB for the largest, 1.7 KB for the median |
 
-The first and third size lines are those of 2,101 entities on 2026-12-25, the other two those of 2,074 on 2026-12-24. The first three size lines are enforced by `TestLoadBudget` in
-`tools/test_build_graph.py`; they were set at about twice the sizes of 2026-10. The entity-file line is enforced by
-`TestSplit` in `tools/test_entities.py`, and was set at about twice the largest file of 2026-12-24. The time line is
-not a CI check (timings depend on the machine); re-measure with `tools/measure_load.mjs` at each further 250 entities
-(last done at 2,101 on 2026-12-25).
+The `details.json` and entity-file lines are those of 2,074 entities on 2026-12-24, the others those of 2,101 on 2026-12-26.
+The first five lines except the time are enforced by `TestLoadBudget` in `tools/test_build_graph.py`, the entity-file line by
+`TestSplit` in `tools/test_entities.py`. The time line is not a CI check (timings depend on the machine); re-measure with
+`tools/measure_load.mjs` at each further 250 entities (last done at 2,101 on 2026-12-26).
 
-**`graph.json` is almost at its budget.** It had 4,079 bytes left at 2,074 entities and 1,433 at 2,101 (2026-12-25). An
-entity adds about 90 to 120 bytes, so the build fails after roughly 12 to 15 more entities. "What to do when the budget
-is missed" below lists the options.
+**The limits were changed on 2026-12-26** (owner's decision). `graph.json` had 1.4 KB left of its 250 KB, so about a dozen
+more entities would have failed the build. The first graph no longer waits for that file, so its limit is now 400 KB, and the
+tight limits are on what the first graph does wait for. At 90 to 120 bytes per entity, 400 KB is room for roughly 1,250 to
+1,650 more entities. `opening.json` grows with the international and regional bodies, the countries and the links between
+them, not with each country's own entities.
 
-**The time budget is reached too.** The first graph took 4.7 s at 855 entities, about 3.3 s after the overview of
-2026-10-16 (below), 3.5 s at 1,032 and 3.9 s at 1,585. At 2,101 entities on 2026-12-25 the median of 15 runs was 5.0 s,
-and about half the runs were above 5 s. Not downloading `details.json` (#1207) saves 39% of the bytes of a first visit but
-does not change this time (5.1 s before that change, 5.0 s after), because the first graph never waited for that file.
+**What the 400 KB does not protect:** an address with a `#` part still waits for all of `graph.json` (see the
+measurements of 2026-12-26 below), and gets slower as the Atlas grows. Measure one of those addresses too.
 
 ## The hover card
 
@@ -184,6 +187,22 @@ the first graph is not expected to change much, because `details.json` was alrea
 the first search on a slow line: matches on names, types and places appear at once, and matches on descriptions follow
 when `details.json` has arrived.
 
+### The opening file (2026-12-26)
+
+`tools/build_graph.py` writes `opening.json` beside `graph.json`: the same format with only the overview's 599 entities and
+the 1,979 typed links between them, and complete counts, filter lists and vocabularies. `graph.json` did not change.
+
+Measured with `tools/measure_load.mjs` at 2,101 entities on Slow 4G with the 4x CPU slowdown, cloud container, before and
+after in turn on the same machine:
+
+| Address | First graph before | After | Downloaded in the whole visit, before | After |
+|---|---|---|---|---|
+| The bare address (15 runs each, in five rounds of three; the median of the rounds' medians) | 4.7 s (4.6 to 4.8) | **3.6 s** (3.4 to 3.7) | 470 KB | 519 KB |
+| `#EU-GDPR` (3 runs each) | 6.4 s | 6.3 s | 488 KB | 489 KB |
+
+The gain is about a second. The price is the opening file itself: 49 KB more in a whole visit. Until `graph.json` has
+arrived, searching, filtering, opening a country and the other views wait for it and say so.
+
 ## What to do when the budget is missed
 
 In order of expected effect:
@@ -192,7 +211,7 @@ In order of expected effect:
    layout). Next in this line: collapse each country into one node and
    expand it on a click, so the overview stays the size of the number of
    countries however much each one holds.
-2. Split `graph.json` by level so the first draw reads a smaller file.
+2. ~~Split `graph.json` by level so the first draw reads a smaller file~~ (done 2026-12-26: `opening.json`).
 3. Drop fields the first draw does not use from `graph.json` and move them to
    `details.json`.
 

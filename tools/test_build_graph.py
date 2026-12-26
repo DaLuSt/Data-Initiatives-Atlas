@@ -861,7 +861,7 @@ class TestSmallFixes(unittest.TestCase):
         for name in ("graph.json", "details.json"):
             self.assertIn('<a href="%s" download>' % name, self.HTML)
         # the links must point at what the app itself loads
-        self.assertIn('fetch("graph.json"', self.JS)
+        self.assertIn('fetchGraph("graph.json")', self.JS)
 
 
 class TestReleaseInfo(unittest.TestCase):
@@ -953,8 +953,9 @@ class TestEnglishNames(unittest.TestCase):
         html = (self.SITE / "index.html").read_text(encoding="utf-8")
         self.assertIn('id="names-mode"', html)
         self.assertIn("function applyNames", js)
-        boot = js[js.index("function boot()"):][:700]
-        self.assertIn("applyNames()", boot)
+        # each graph file gets its names as it is adopted, before anything is drawn from it
+        self.assertIn("applyNames()", app_function(js, "adoptGraph"))
+        self.assertIn("adoptGraph(data)", app_function(js, "boot"))
         self.assertIn('params.get("names")', js)
         self.assertIn('p.set("names", nameMode)', js)
         # both names stay searchable whichever is shown
@@ -1250,14 +1251,15 @@ class TestLinkPreview(unittest.TestCase):
 
 class TestLoadBudget(unittest.TestCase):
     """The size budget in docs/performance.md (roadmap #507). GitHub Pages sends
-    text files gzipped, so the budget is in gzipped bytes. The thresholds are
-    about 2x today's sizes: the test fails when growth is about to make the
-    first graph slow on a phone, not on every added entity."""
+    text files gzipped, so the budget is in gzipped bytes. The first graph of a
+    plain visit waits for opening.json, not for graph.json, so the first is held
+    tight and the second has room to grow with the Atlas (2026-12-26)."""
 
     SITE = REPO_ROOT / "site"
-    GRAPH_MAX = 250_000      # graph.json, gzipped
+    OPENING_MAX = 100_000    # opening.json, gzipped: what the first graph is drawn from
+    GRAPH_MAX = 400_000      # graph.json, gzipped; follows the first graph, but a deep link waits for it
     DETAILS_MAX = 1_000_000  # details.json, gzipped; loaded only when search, the List view or the like needs it
-    CRITICAL_MAX = 450_000   # everything the first graph waits for, gzipped
+    CRITICAL_MAX = 350_000   # everything the first graph waits for, gzipped
 
     @classmethod
     def setUpClass(cls):
@@ -1267,12 +1269,18 @@ class TestLoadBudget(unittest.TestCase):
         def packed(doc):
             raw = json.dumps(doc, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
             return len(gzip.compress(raw, 6))
+        cls.opening = packed(build_graph.opening_graph(payload["graph"]))
         cls.graph = packed(payload["graph"])
         cls.details = packed(payload["details"])
         cls.static = sum(
             len(gzip.compress((cls.SITE / f).read_bytes(), 6))
             for f in ("index.html", "app.css", "app.js", "csv.js", "force-options.js",
                       "vendor/cytoscape.min.js"))
+
+    def test_opening_json_within_budget(self):
+        self.assertLessEqual(self.opening, self.OPENING_MAX,
+                             f"opening.json is {self.opening:,} bytes gzipped; budget {self.OPENING_MAX:,} "
+                             "(docs/performance.md says what to do when it grows)")
 
     def test_graph_json_within_budget(self):
         self.assertLessEqual(self.graph, self.GRAPH_MAX,
@@ -1284,9 +1292,9 @@ class TestLoadBudget(unittest.TestCase):
                              f"details.json is {self.details:,} bytes gzipped; budget {self.DETAILS_MAX:,}")
 
     def test_first_graph_path_within_budget(self):
-        total = self.static + self.graph
+        total = self.static + self.opening
         self.assertLessEqual(total, self.CRITICAL_MAX,
-                             f"page + scripts + graph.json are {total:,} bytes gzipped; budget {self.CRITICAL_MAX:,}")
+                             f"page + scripts + opening.json are {total:,} bytes gzipped; budget {self.CRITICAL_MAX:,}")
 
     def test_details_are_loaded_only_on_demand(self):
         """A plain visit must not download details.json (roadmap #1207): the boot code neither
@@ -1295,7 +1303,7 @@ class TestLoadBudget(unittest.TestCase):
         text = (self.SITE / "app.js").read_text(encoding="utf-8")
         boot = app_function(text, "boot")
         self.assertIsNotNone(boot, "no function boot in app.js")
-        self.assertIn('fetch("graph.json"', boot)
+        self.assertIn('fetchGraph("opening.json")', boot)
         self.assertNotIn("details.json", boot)
         self.assertNotIn("loadDetails(", boot)
         loader = app_function(text, "loadDetails")
@@ -1303,6 +1311,36 @@ class TestLoadBudget(unittest.TestCase):
         self.assertIn("function loadDetails()", loader)
         self.assertEqual(text.count('fetch("details.json"'), 1)
         self.assertIn('fetch("details.json"', loader)
+
+
+class TestOpeningFile(unittest.TestCase):
+    """site/opening.json is graph.json cut down to the first view (tools/test_ui.mjs checks in a
+    browser that the page draws the same first view from either file)."""
+
+    @classmethod
+    def setUpClass(cls):
+        payload, errors, _ = real_build()
+        assert not errors
+        cls.graph = payload["graph"]
+        cls.opening = build_graph.opening_graph(cls.graph)
+
+    def test_only_the_overview_and_its_typed_links(self):
+        ids = {n["id"] for n in self.opening["nodes"]}
+        for n in self.graph["nodes"]:
+            self.assertEqual(n["id"] in ids, n["level"] in ("international", "regional")
+                             or n["type"] in ("country", "region"), n["id"])
+        want = [e for e in self.graph["edges"]
+                if e["class"] == "relationship" and {e["source"], e["target"]} <= ids]
+        self.assertEqual(self.opening["edges"], want)
+        self.assertTrue(want)
+
+    def test_everything_else_is_complete_and_graph_json_is_unchanged(self):
+        self.assertEqual(self.opening["part"], "opening")
+        self.assertNotIn("part", self.graph)
+        for key, value in self.graph.items():
+            if key not in ("nodes", "edges"):
+                self.assertEqual(self.opening[key], value, key)
+        self.assertEqual(self.graph["stats"]["entities"], len(self.graph["nodes"]))
 
 
 class TestStoredLayout(unittest.TestCase):
@@ -1381,10 +1419,10 @@ class TestStoredLayout(unittest.TestCase):
         self.assertNotIn("nodeRepulsion", js)
         # a layout is used only for the graph it was built for
         self.assertIn("lay.fingerprint === data.layout_fingerprint", js)
-        # it is fetched beside graph.json, not after the first graph
-        boot = app_function(js, "boot")
-        self.assertIsNotNone(boot, "no function boot in app.js")
-        self.assertIn("fetchLayout()", boot)
+        # it is fetched beside graph.json, not after it
+        whole = app_function(js, "fetchWhole")
+        self.assertIsNotNone(whole, "no function fetchWhole in app.js")
+        self.assertLess(whole.index("fetchLayout()"), whole.index('fetchGraph("graph.json")'))
         self.assertIn('fetch("layout.json"', js)
 
 

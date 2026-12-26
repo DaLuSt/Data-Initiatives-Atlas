@@ -174,18 +174,27 @@ and asserts the build refuses.
 
 ## 5. The payload split
 
-`graph.json` carries what rendering, filtering and the first search results
-need. `entities/<ID>.json` carries everything about one entity.
+`opening.json` carries what the first view draws. `graph.json` carries what
+rendering, filtering and the first search results need. `entities/<ID>.json` carries everything about one entity.
 `details.json` carries the descriptions, dates and confidence of all of them.
 
-|  | `graph.json` | `entities/<ID>.json` | `details.json` |
-|---|---|---|---|
-| Size (2,074 entities) | 2.6 MB (246 KB gzipped) | median 1.7 KB gzipped, largest 18 KB | 1.3 MB (303 KB gzipped) |
-| When fetched | immediately, blocking first render | when the entity is opened or its hover card is shown | once, on the first search, path finder, List view, date filter or CSV download |
-| Contains | ids, labels, types, levels, countries, regions, statuses, aliases, domains, degrees, paths, all edges | sources, evidence, research notes, the entity's own record from `details.json`, the dates its timeline needs | descriptions, dates, verification, confidence, coverage, organisations, lineage, validity dates of relationships |
+|  | `opening.json` | `graph.json` | `entities/<ID>.json` | `details.json` |
+|---|---|---|---|---|
+| Size (2,101 entities) | 0.5 MB (48 KB gzipped) | 2.6 MB (249 KB gzipped) | median 1.7 KB gzipped, largest 18 KB | 1.3 MB (303 KB gzipped) |
+| When fetched | immediately on the bare address, blocking first render | right behind it; immediately on any other address | when the entity is opened or its hover card is shown | once, on the first search, path finder, List view, date filter or CSV download |
+| Contains | `graph.json` with only the overview's entities and the typed links between them | ids, labels, types, levels, countries, regions, statuses, aliases, domains, degrees, paths, all edges | sources, evidence, research notes, the entity's own record from `details.json`, the dates its timeline needs | descriptions, dates, verification, confidence, coverage, organisations, lineage, validity dates of relationships |
 
-A plain visit downloads only the first (roadmap #1207; the sizes are in
+A plain visit downloads only the first two (roadmap #1207; the sizes are in
 `docs/performance.md`).
+
+`opening.json` is a loading aid for the page, not a dataset: use `graph.json`,
+which holds everything and whose format did not change. Until `graph.json` has
+arrived, `whole` in `app.js` is false. A choice that needs it (a filter, a
+search, an opened country, another view) is remembered, one line says that the
+rest is loading, and it is drawn on arrival; nothing is computed from part of
+the graph. When `graph.json` fails the overview stays and that line offers a
+retry; when `opening.json` fails the page starts from `graph.json`. New code
+that reads `G.nodes` or `G.edges` outside `refresh()` must check `whole`.
 
 An entity file (`tools/build_entities.py`) looks like this:
 

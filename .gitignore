@@ -9,6 +9,7 @@ node_modules/
 # Never committed: they are single-line ~1 MB JSON files that conflict in
 # every pull request once any other pull request has merged.
 site/graph.json
+site/opening.json
 site/details.json
 site/layout.json
 site/atlas.jsonld
