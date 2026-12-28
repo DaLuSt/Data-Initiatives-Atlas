@@ -25,8 +25,8 @@ coverage: medium
 verification: primary-source
 
 start_date: 2003-12-31
-end_date: null
-last_verified: "2026-11-17"
+end_date: 2021-07-16
+last_verified: "2026-12-28"
 previous_version: null
 successor: EU-OPEN-DATA-DIRECTIVE
 
@@ -110,6 +110,9 @@ why a national act exists in the form it does, and the Atlas needs it to
 avoid attributing a 2016 Belgian act to a 2019 directive.
 
 ## `status: superseded`, with the successor named
+
+The Publications Office's record of the directive gives 16 July 2021 as the end of its validity (read 2026-12-28); that is
+`end_date`.
 
 `successor: EU-OPEN-DATA-DIRECTIVE`, following the convention in
 `CONTRIBUTING.md`: superseded entities are not deleted, and the successor is

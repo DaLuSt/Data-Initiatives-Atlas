@@ -136,7 +136,7 @@ both are about **time**, not structure.
 | Belgium | [[BE-NIS2-WET]] | in force 18 Oct 2024 |
 | Germany | [[DE-NIS2UMSUCG]] | in force 6 Dec 2025 — amends [[DE-BSIG]] |
 | Netherlands | [[NL-CBW]] | in force 15 Aug 2026 |
-| France | [[FR-NIS2-LOI]] | **`unknown`** — sources contradict each other |
+| France | [[FR-NIS2-LOI]] | in force 25 Dec 2026 (Loi n° 2026-1234), some parts by later decree |
 | Spain | [[ES-LCGC]] | **`proposed`** — still a draft |
 | **Poland** | **[[PL-KSC]]** | **in force 3 Apr 2026, after a Commission letter of formal notice for the delay** |
 

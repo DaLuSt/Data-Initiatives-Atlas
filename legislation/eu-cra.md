@@ -16,7 +16,7 @@ level: regional
 country: null
 region: EU
 
-status: adopted
+status: active
 rank: ordinary
 confidence: high
 coverage: medium
@@ -24,7 +24,7 @@ verification: primary-source
 
 start_date: 2024-12-10
 end_date: null
-last_verified: "2026-11-14"
+last_verified: "2026-12-28"
 previous_version: null
 successor: null
 
@@ -81,8 +81,9 @@ sources:
   (EU) No 2019/1020 and Directive (EU) 2020/1828 (Cyber Resilience Act)", OJ L, 2024/2847, 20.11.2024.
 - **Three dates of application** (Article 71): generally from **11 December 2027**; Article 14 (reporting by
   manufacturers) from **11 September 2026**; Chapter IV (Articles 35 to 51) from **11 June 2026**. It entered into force
-  on the twentieth day after publication, which is 10 December 2024; that computed date is the `start_date`, and the
-  status is `adopted` because the Regulation does not yet apply in general.
+  on the twentieth day after publication, which is 10 December 2024; that computed date is the `start_date`. The
+  status is `active`: it is in force, although it applies in general only from December 2027 (corrected 2026-12-28;
+  it read `adopted`, which the Atlas uses for acts not yet in force).
 - **Content** (Article 1): rules for making products with digital elements available on the market, essential
   cybersecurity requirements for their design, development and production, requirements for manufacturers'
   vulnerability handling, and rules on market surveillance and enforcement.

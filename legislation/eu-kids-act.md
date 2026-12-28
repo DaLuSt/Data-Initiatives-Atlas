@@ -26,7 +26,7 @@ confidence: high
 coverage: medium
 verification: primary-source
 
-start_date: 2026-09-17
+start_date: null
 end_date: null
 last_verified: "2026-12-10"
 previous_version: null

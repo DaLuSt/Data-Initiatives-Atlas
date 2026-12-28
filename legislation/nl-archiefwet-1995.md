@@ -73,7 +73,7 @@ sources:
 > explicitly rather than counted as read. The repeal is now confirmed more
 > precisely via [[NL-ARCHIEFWET-2026]]'s own re-verification this pass:
 > the successor act was signed 13 May 2026 and published as Stb. 2026, 149
-> on 19 June 2026, with entry into force still set by royal decree.
+> on 19 June 2026; the date was set later, see below.
 
 > **Dated 2026-11-22** (roadmap #775). wetten.overheid.nl's information page for the Archiefwet 1995 (BWBR0007376), read directly, records it as a new regulation ('Nieuwe-regeling') in force 01-01-1996, published as Stb. 1995, 276, in force by Stb. 1995, 671. The same page reads 'Intrekking regeling zonder datum inwerkingtreding aanwezig': the repeal by the Archiefwet 2026 is on record, which was read as 'no in-force date set'. **Corrected 2026-11-23:** the date had in fact been set; wetten.overheid.nl had not yet recorded it. Stb. 2026, 375 (Besluit van 29 oktober 2026, uitgegeven 9 november 2026), read directly 2026-11-23 on zoek.officielebekendmakingen.nl: 'De Archiefwet 2026, het Archiefbesluit 2026 en het Besluit diploma’s archivarissen treden in werking met ingang van 1 januari 2027.' The Archiefwet 2026 repeals this Act, so `end_date` 1 January 2027 is now the decreed date.
 
@@ -97,11 +97,9 @@ a scheduled bill. Confirmed by reading the successor act's own Staatsblad
 text directly this pass (as part of re-verifying that entity): the
 replacement act was signed 13 May 2026 and published as Stb. 2026, 149 on
 19 June 2026, titled "Wet van 13 mei 2026 tot intrekking van de Archiefwet
-1995 en vervanging door een nieuwe Archiefwet." Its own text defers the
-exact entry-into-force date to a royal decree still to be issued;
-nationaalarchief.nl's and rijksoverheid.nl's own pages, both read directly
-this pass, both state the intended date as 1 January 2027, at which point
-the transfer period shortens from twenty years to ten.
+1995 en vervanging door een nieuwe Archiefwet." Its own text leaves the
+date to a royal decree. That decree, of 29 October 2026 (Stb. 2026, 375), sets
+**1 January 2027**. From then the transfer period shortens from twenty years to ten.
 
 ## Relationships
 

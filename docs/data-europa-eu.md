@@ -21,7 +21,7 @@ the portal's decision; the request should say plainly what the Atlas is.
 
 | # | The portal asks | Answer |
 |---|---|---|
-| 1 | Which country does your portal cover? | None in particular: international. The Atlas covers the United Nations, the European Union and 203 countries and territories. |
+| 1 | Which country does your portal cover? | None in particular: international. The Atlas covers the United Nations, the European Union and 204 countries and territories. |
 | 2 | Is your portal already being harvested by another portal? | No. |
 | 3 | URL of the interface / endpoint | <https://dalust.github.io/Data-Initiatives-Atlas/dcat-ap.ttl> (the same description as JSON-LD: `dcat-ap.jsonld`) |
 | 4 | Default language of the metadata | English |

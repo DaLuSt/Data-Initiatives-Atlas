@@ -48,9 +48,9 @@ Anchor entity: [[FR]]
   entity)_
 - [[FR-LRN]] — Loi pour une République numérique, 2016 _(open data by
   default; **not** the Open Data Directive transposition)_
-- [[FR-NIS2-LOI]] — Loi Résilience _(`status: planned` — still a bill,
-  unpromulgated as of 6 August 2026; the earlier sourcing conflict is
-  resolved, see the entity)_
+- [[FR-NIS2-LOI]] — Loi Résilience, Loi n° 2026-1234 of 23 December 2026
+  _(transposes [[EU-NIS2]], [[EU-CER]] and the directive accompanying
+  [[EU-DORA]])_
 - [[FR-ORDONNANCE-2005-1516]] — legal basis for both [[FR-RGI]] and
   [[FR-RGS]] _(added 2026-09-04)_
 - [[FR-ORDONNANCE-2010-1232]] — France's [[EU-INSPIRE]] transposition
@@ -95,7 +95,7 @@ and [[BE]]:
 | EU instrument | France | Belgium | Germany | Netherlands |
 |---|---|---|---|---|
 | [[EU-GDPR]] | [[FR-LIL]] | [[BE-GDPR-WET]] | [[DE-BDSG]] | [[NL-UAVG]] |
-| [[EU-NIS2]] | [[FR-NIS2-LOI]] _(still a bill)_ | [[BE-NIS2-WET]] | [[DE-NIS2UMSUCG]] | [[NL-CBW]] |
+| [[EU-NIS2]] | [[FR-NIS2-LOI]]  | [[BE-NIS2-WET]] | [[DE-NIS2UMSUCG]] | [[NL-CBW]] |
 | [[EU-DCAT-AP]] | _(none found)_ | [[BE-DCAT-AP-BE]] | [[DE-DCAT-AP-DE]] | [[NL-DCAT-AP-NL]] |
 | [[EU-EIF]] | _(refused)_ | **[[BE-BELGIF]]** | _(refused)_ | _(refused)_ |
 | [[EU-OPEN-DATA-DIRECTIVE]] | _(deliberate negative — see [[FR-LOI-VALTER]])_ | [[BE-HERGEBRUIK-WET-2023]] | [[DE-DNG]] | [[NL-WHO]] |

@@ -25,8 +25,8 @@ confidence: medium
 coverage: medium
 verification: primary-source
 start_date: 2001-06-29
-end_date: null
-last_verified: "2026-12-24"
+end_date: 2026-12-31
+last_verified: "2026-12-28"
 previous_version: null
 successor: null
 
@@ -44,6 +44,10 @@ related_entities:
 relationships: []
 
 sources:
+  - title: "Gesetz zur Reform des Nachrichtendienstrechts vom 22. Dezember 2026 (BGBl. 2026 I Nr. 429)"
+    url: "https://www.recht.bund.de/bgbl/1/2026/429/regelungstext.pdf?__blob=publicationFile&v=1"
+    publisher: "Bundesministerium der Justiz und für Verbraucherschutz (Bundesgesetzblatt)"
+    accessed: "2026-12-28"
   - title: "Gesetzesbeschluss des Deutschen Bundestages: Gesetz zur Reform des Nachrichtendienstrechts, Bundesrat printed paper 694/26, PDF"
     url: "https://dserver.bundestag.de/brd/2026/0694-26.pdf"
     publisher: "Bundesrat"
@@ -81,10 +85,10 @@ sources:
 
 # Artikel 10-Gesetz (G10)
 
-> **Due to end on 31 December 2026; checked 2026-12-24** (roadmap #1092). On 13 November 2026 the Bundestag passed the Gesetz zur Reform des
-> Nachrichtendienstrechts. Its Article 23 says "Am 31. Dezember 2026 treten außer Kraft" and lists this act; new acts take over the subject. The federal law
-> gazette's feed did not contain the reform on 24 December 2026, with entries up to 23 December, so the act is still in force and `end_date` is empty.
-> Check the gazette again in January 2027 (`discovery/unresolved.md`, row #304).
+> **Ends on 31 December 2026** (gazette read 2026-12-28, roadmap #1092). The Gesetz zur Reform des Nachrichtendienstrechts of 22 December
+> 2026 was published on 28 December 2026 (BGBl. 2026 I Nr. 429). Its Article 23 says "Am 31. Dezember 2026 treten außer Kraft" and lists this
+> act; Article 24 brings the reform into force the same day, so `end_date` is 31 December 2026. `status` stays `active` until then and has to
+> change after it (`discovery/unresolved.md`, row #304).
 
 > **Verified 2026-08-22.** The Bundestag's "Die Arbeit
 > der Nachrichtendienste" page and the BfDI's "Kontrolllandschaft

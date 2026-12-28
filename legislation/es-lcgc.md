@@ -170,21 +170,17 @@ picture, and it only becomes visible at five countries:
 | Netherlands | [[NL-CBW]] | `active` — in force |
 | Germany | [[DE-NIS2UMSUCG]] | `active` — amending act, in force |
 | Belgium | [[BE-NIS2-WET]] | `active` — in force |
-| France | [[FR-NIS2-LOI]] | `planned` — bill in active process, not in force |
+| France | [[FR-NIS2-LOI]] | `active` — law since 23 December 2026, in force 25 Dec 2026 (Loi n° 2026-1234), some parts by later decree |
 | **Spain** | **LCGC** | **`proposed`** — sources agree it is not in force |
 
-Five member states, one directive, one deadline — and five different
-paths to it. **Stale as of 2026-09-13, now fixed**: this table previously
-called France's status `unknown`, on the grounds that its sources
-conflicted about whether the instrument existed in force — but that
-contradiction was itself resolved on [[FR-NIS2-LOI]]'s own file back on
-2026-08-26, moving its status to `planned`. This table simply was never
-updated to match.
+Five member states, one directive, one deadline, and five different
+paths to it. France's bill became law on 23 December 2026, which leaves
+Spain as the only one of the five without an act (table updated
+2026-12-28).
 
-The France/Spain pair is still informative, on different grounds now: both
-are unimplemented drafts, and both have escalated the same way. On **8 July
-2026** the European Commission referred both — alongside Ireland and the
-Netherlands — to the **Court of Justice of the EU** over failure to notify
+On **8 July
+2026** the European Commission referred Spain and France, with Ireland and
+the Netherlands, to the **Court of Justice of the EU** over failure to notify
 complete NIS2 transposition, seeking lump-sum and daily financial penalties.
 See "Referred to the CJEU" above and [[FR-NIS2-LOI]]'s own file for the
 same escalation.

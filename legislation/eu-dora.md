@@ -96,11 +96,11 @@ sources:
 - **Oversight** (Article 31): the European Supervisory Authorities, through their Joint Committee, designate the ICT
   third-party service providers that are critical for financial entities and appoint a Lead Overseer for each.
 
-## A note on the French bill
+## A note on the French law
 
-[[FR-NIS2-LOI]]'s description says the French bill transposes NIS2 "together with the Critical Entities Resilience
-Directive and DORA". This Regulation is directly applicable and is not itself transposed; what exactly the French bill
-does in relation to it was not read for this entity, so no edge is drawn between them.
+[[FR-NIS2-LOI]], in force since 24 December 2026, transposes Directive (EU) 2022/2556, which accompanies this
+Regulation (its title III). The Regulation itself is directly applicable and is not transposed, so no edge is drawn
+between them.
 
 ## Not modelled
 

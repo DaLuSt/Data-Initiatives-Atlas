@@ -16,7 +16,7 @@ level: regional
 country: null
 region: null
 
-status: adopted
+status: active
 confidence: high
 coverage: medium
 verification: primary-source
@@ -73,7 +73,7 @@ sources:
 
 # CEMAC directive on the rights of users of electronic communications (2008)
 
-> **Created 2026-10-23** (roadmap #551). The text of eight pages on the site of Cameroon's telecommunications regulator, read directly in full (French). **The copy is undated and unnumbered**: the reference reads "DIRECTIVE N° ___/08-UEAC-133-CM-18", the session date and the signature date are blank ("BANGUI, le"), and it is signed in print by the Council's President, Emmanuel Bizot. **Settled 2026-12-02:** CEMAC's own "Règlements et Directives" page carries the signed and sealed copy, read as page images: **Directive N°07/08-UEAC-133-CM-18**, adopted at the Council's session of 19 December 2008 and signed in Bangui the same day; Article 23 puts it in force on signature, so `start_date` is 2008-12-19. Filed as `decision`, the nearest type for a binding act of a regional body (the Atlas has no CEMAC-directive type; see #457).
+> **Created 2026-10-23** (roadmap #551). The text of eight pages on the site of Cameroon's telecommunications regulator, read directly in full (French). **The copy is undated and unnumbered**: the reference reads "DIRECTIVE N° ___/08-UEAC-133-CM-18", the session date and the signature date are blank ("BANGUI, le"), and it is signed in print by the Council's President, Emmanuel Bizot. **Settled 2026-12-02:** CEMAC's own "Règlements et Directives" page carries the signed and sealed copy, read as page images: **Directive N°07/08-UEAC-133-CM-18**, adopted at the Council's session of 19 December 2008 and signed in Bangui the same day; Article 23 puts it in force on signature, so `start_date` is 2008-12-19. **Status corrected 2026-12-28** from `adopted` to `active`, since it is in force. Filed as `decision`, the nearest type for a binding act of a regional body (the Atlas has no CEMAC-directive type; see #457).
 
 ## What it says
 

@@ -18,7 +18,7 @@ status: adopted
 confidence: medium
 coverage: low
 verification: primary-source
-start_date: 2023-05-25
+start_date: null
 end_date: null
 last_verified: "2026-10-14"
 previous_version: null
@@ -66,7 +66,7 @@ For digital trade: "The definition of the term 'transboundary space of trust' ha
 
 ## Status
 
-`adopted`: signed, with no source read on the Member States' ratification or entry into force.
+`adopted`: signed, with no source read on the Member States' ratification or entry into force. `start_date` is empty for that reason (emptied 2026-12-28; it held the date of signature).
 
 ## Relationships
 

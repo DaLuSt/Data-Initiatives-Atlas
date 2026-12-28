@@ -84,7 +84,7 @@ Kingdom. See [[GB]].
   force)_
 - [[GB-BSA-2022]] — Building Safety Act 2022 _(the built-environment domain's second country;
   added 2026-10-09)_
-- [[GB-CSRB]] — Cyber Security and Resilience Bill _(`proposed`; the UK's
+- [[GB-CSRB]] — Cyber Security and Resilience Bill _(`proposed`, awaiting Royal Assent; the UK's
   answer to the problem [[EU-NIS2]] addresses, and not a transposition of
   it)_
 - [[GB-IPA-AMENDMENT-2024]] — Investigatory Powers (Amendment) Act 2024
