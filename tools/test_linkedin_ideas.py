@@ -501,32 +501,13 @@ class TestWorkflow(unittest.TestCase):
     def step(self, job, name):
         return next(s for s in job["steps"] if s.get("name") == name)
 
-    def test_it_runs_every_15_minutes_every_day(self):
-        # Every day, Sundays included: a post moved off a public holiday can land on a Sunday.
-        sched = self.on["schedule"][0]
-        minute, hour, dom, month, dow = sched["cron"].split()
-        self.assertEqual((minute, dom, month, dow), (f"*/{li.WAKE_EVERY}", "*", "*", "*"))
-        self.assertEqual(hour, "14-18")
-
-    def test_the_cron_hours_cover_16_to_20_in_amsterdam(self):
-        lo, hi = (int(x) for x in self.on["schedule"][0]["cron"].split()[1].split("-"))
-        self.assertLessEqual(lo, 16 - 2)  # 16:00 in summer time is 14:00 UTC
-        self.assertGreaterEqual(hi, 18)   # 19:44 in winter time is 18:44 UTC, summer 17:44
-
-    def test_the_evening_catch_up_wake_ups_stay_on_the_same_local_day(self):
-        self.assertEqual(len(self.on["schedule"]), 2)
-        minute, hours, dom, month, dow = self.on["schedule"][1]["cron"].split()
-        self.assertEqual((dom, month, dow), ("*", "*", "*"))
-        lo, hi = (int(x) for x in hours.split("-"))
-        for month_ in (1, 7):  # winter and summer time
-            for hour in (lo, hi):
-                utc = dt.datetime(2026, month_, 15, hour, int(minute), tzinfo=dt.timezone.utc)
-                local = utc.astimezone(li.ZoneInfo(li.DEFAULT_TZ))
-                self.assertEqual(local.date(), utc.date(), (month_, hour))
-                self.assertGreaterEqual(local.hour * 60 + local.minute, li.WINDOW_END, (month_, hour))
+    def test_nothing_is_posted_on_a_schedule(self):
+        # Off since 2026-12-29: the owner's posts come from the DaLuSt/DaLuSt repository now, and two
+        # schedules on one profile would post twice.
+        self.assertNotIn("schedule", self.on)
 
     def test_it_cannot_be_started_by_a_pull_request_or_a_push(self):
-        self.assertEqual(set(self.on), {"schedule", "workflow_dispatch"})
+        self.assertEqual(set(self.on), {"workflow_dispatch"})
 
     def test_a_manual_run_is_a_dry_run_by_default(self):
         self.assertIs(self.on["workflow_dispatch"]["inputs"]["dry_run"]["default"], True)

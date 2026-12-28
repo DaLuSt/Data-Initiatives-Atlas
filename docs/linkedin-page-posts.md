@@ -13,8 +13,8 @@ The content agent (`.claude/agents/content.md`) looks after this file.
 
 ## How they get onto the Page
 
-Posts to the **personal profile** are automated. The idea posts of section 3 go out twice a week
-(`docs/credentials.md` section 4). A **release post**, with the latest figures, goes out at most once every three months;
+Since 2026-12-29 the idea posts of section 3 no longer go out by themselves: the owner's regular posts come from the queue
+in the DaLuSt/DaLuSt repository, which takes some of these posts over (`docs/credentials.md` section 4). A **release post**, with the latest figures, goes out at most once every three months;
 the last one was on 2 December 2026, so the next is possible from 2 March 2027 (`python tools/release.py linkedin-due`).
 Releases in between are not posted.
 
@@ -95,7 +95,7 @@ countries), Policy (an instrument seen from a European angle), Architecture (how
 mistake or a limit, and what it teaches), Process (how facts are checked), Question, Seasonal. Posts 6 and 7, both sent
 in December 2026, are the last ones about the Atlas's own statistics.
 
-**Automatic posting.** The workflow "Post an idea on LinkedIn" posts these, in order, to the owner's profile
+**Automatic posting (switched off on 2026-12-29).** While it was on, the workflow "Post an idea on LinkedIn" posts these, in order, to the owner's profile
 every Saturday and on one weekday drawn at random each week, at a random time between 16:00 and 20:00 (later the same evening if GitHub starts the run late), once it is switched on. Nothing is posted on a Dutch public holiday: that day's post moves to the next free day, Sundays included
 (`docs/credentials.md` section 4). A post with a "Check before posting" line under it, or a line starting
 `*Hold`, is never posted automatically. To pull a post from the rotation add such a line under it; to put one

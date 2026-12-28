@@ -1,0 +1,6 @@
+date: "2026-12-29"
+summary: >
+  Switched off the scheduled LinkedIn idea posts at the owner's request ("turn off the atlas posting"): the schedule is
+  removed from linkedin-ideas.yml and its tests now check that it stays away. The owner's regular posts will come from
+  the queue in DaLuSt/DaLuSt. The bank of posts, the log and the manual run are unchanged.
+branch: "claude/linkedin-ideas-off"

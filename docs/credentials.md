@@ -372,6 +372,11 @@ LinkedIn's Posts API documentation lists `w_organization_social` for it (section
 
 ## 4. The scheduled idea posts (Saturday and one random weekday)
 
+> **Switched off on 2026-12-29, at the owner's request.** The schedule is removed from the workflow, so the variable
+> `LINKEDIN_IDEAS_ENABLED` no longer starts anything. The owner's regular posts come from the queue in
+> [DaLuSt/DaLuSt](https://github.com/DaLuSt/DaLuSt), about all the owner's work, with some Atlas posts among them. A
+> manual run still works. The text below describes how it worked while it was on.
+
 Twice a week the owner's LinkedIn profile gets one of the **idea posts** in section 3 of
 `docs/linkedin-page-posts.md`: every Saturday, and on one weekday (Monday to Friday) drawn at random for each
 week, at a random time between 16:00 and 20:00 (Europe/Amsterdam). Until 2026-11-22 it was Tuesday and Thursday,
