@@ -1,0 +1,5 @@
+date: "2026-12-28"
+summary: >
+  Corrected a quote in UN-WHO at the owner's request: WHO's page says "dedicated to advancing health for all",
+  not "global health". The 2026-12-25 pass had replaced it in the evidence but not in the text.
+branch: "claude/fix-who-quote"
