@@ -118,7 +118,7 @@ relationships:
   - type: applies-in
     target: FR
     source: fact
-    evidence: "Directive (EU) 2022/2555 of 14 December 2022, read directly 2026-11-17 from the Official Journal text (Publications Office, CELEX 32022L2555): Article 41(1), 'By 17 October 2024, Member States shall adopt and publish the measures necessary to comply with this Directive', and its final article reads 'This Directive is addressed to the Member States.' France is on the EU's own list of its 27 member countries, 'EU Member State since 1958' (european-union.europa.eu, 'EU countries', read directly 2026-11-14). Not read, from the earlier search-only record: France transposes the directive through the 'loi Resilience' on the resilience of critical infrastructures and the strengthening of cybersecurity, which designates ANSSI as competent national authority (aventris.fr; nis-2-directive.com France; eversheds-sutherland). WARNING: the instrument's status is contested across sources and France missed the 17 October 2024 transposition deadline; see FR-NIS2-LOI."
+    evidence: "Directive (EU) 2022/2555 of 14 December 2022, read directly 2026-11-17 from the Official Journal text (Publications Office, CELEX 32022L2555): Article 41(1), 'By 17 October 2024, Member States shall adopt and publish the measures necessary to comply with this Directive', and its final article reads 'This Directive is addressed to the Member States.' France is on the EU's own list of its 27 member countries, 'EU Member State since 1958' (european-union.europa.eu, 'EU countries', read directly 2026-11-14). France transposes it in title II of Loi n° 2026-1234 of 23 December 2026; see FR-NIS2-LOI."
     confidence: high
     valid_from: null
     valid_until: null
@@ -205,24 +205,17 @@ requirements, report incidents and register with a supervisory authority.
 | Belgium | [[BE-NIS2-WET]] | **18 Oct 2024** | new act replacing [[BE-NIS1-WET]] |
 | Germany | [[DE-NIS2UMSUCG]] | 6 Dec 2025 | **revises** the existing [[DE-BSIG]] |
 | Netherlands | [[NL-CBW]] | 15 Aug 2026 | new act superseding [[NL-WBNI]] |
-| France | [[FR-NIS2-LOI]] | **unknown** | one vehicle for NIS2 + CER + DORA |
+| France | [[FR-NIS2-LOI]] | 25 Dec 2026 | one law for NIS2, CER and the DORA directive; some parts wait for decrees |
 | Spain | [[ES-LCGC]] | **not in force** | draft; would create a national cybersecurity centre |
 | Poland | [[PL-KSC]] | 3 Apr 2026 | **amends** the 2018 KSC act — reached a reasoned opinion but was **not** referred to the CJEU (corrected 2026-09-20) |
 
 Belgium transposed nearly two years before the Netherlands, and Germany
 amended a standing act where the other two enacted new ones. **France
-missed the 17 October 2024 deadline and its transposing instrument's status
-could not be established at all** — sources contradict each other on
-whether it has been promulgated, so [[FR-NIS2-LOI]] is recorded
-`status: unknown` rather than given a guessed date. **Spain also missed the
+missed the 17 October 2024 deadline by more than two years; its law was
+promulgated on 23 December 2026** ([[FR-NIS2-LOI]]). **Spain also missed the
 deadline, drew a reasoned opinion from the Commission in May 2025, and its
-transposition is still a draft** — recorded `status: proposed`.
-
-The France/Spain pair is what makes the table worth having. Both are
-unimplemented; only one is *uncertain*. `unknown` means the Atlas does not
-know; `proposed` means the Atlas knows it has not happened. One directive
-entity carries all five, and the Atlas can show the spread at a glance —
-something it could not do with a single country.
+transposition is still a draft**, recorded `status: proposed`. Ireland's bill
+([[IE-NCS-BILL]]) was introduced on 11 December 2026. (Updated 2026-12-28.)
 
 The German case is the awkward one to model: an amending act recorded as
 `supersedes` at `confidence: low`, with [[DE-BSIG]] deliberately left

@@ -137,7 +137,7 @@ Atlas entity now carrying `applies-in` → [[ES]] alongside [[NL]], [[DE]],
 | EU instrument | Spain | France | Belgium | Germany | Netherlands |
 |---|---|---|---|---|---|
 | [[EU-GDPR]] | [[ES-LOPDGDD]] | [[FR-LIL]] | [[BE-GDPR-WET]] | [[DE-BDSG]] | [[NL-UAVG]] |
-| [[EU-NIS2]] | [[ES-LCGC]] ⚠ draft | [[FR-NIS2-LOI]] ⚠ unknown | [[BE-NIS2-WET]] | [[DE-NIS2UMSUCG]] | [[NL-CBW]] |
+| [[EU-NIS2]] | [[ES-LCGC]] ⚠ draft | [[FR-NIS2-LOI]] ⚠ late, CJEU referral | [[BE-NIS2-WET]] | [[DE-NIS2UMSUCG]] | [[NL-CBW]] |
 | [[EU-OPEN-DATA-DIRECTIVE]] | **[[ES-RDL-24-2021]]** | _(none — see [[FR-LOI-VALTER]])_ | **[[BE-HERGEBRUIK-WET-2023]]** | [[DE-DNG]] | [[NL-WHO]] |
 | [[EU-DCAT-AP]] | **[[ES-NTI-RISP]]** | _(none — searched and not found)_ | [[BE-DCAT-AP-BE]] | [[DE-DCAT-AP-DE]] | [[NL-DCAT-AP-NL]] |
 | [[EU-AI-ACT]] | **[[ES-AESIA]]** | _(none)_ | _(none)_ | _(none)_ | _(none)_ |

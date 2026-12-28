@@ -28,6 +28,8 @@ Alternate subdomains/sources exist and closed most entities to a majority (see K
 
 **Re-checked 2026-12-04 in the Oireachtas's own open data** (`api.oireachtas.ie`, every Government bill since 2024, 135 bills): no National Cyber Security Bill has been introduced. The same list shows the Regulation of Artificial Intelligence Act 2026 enacted, now modelled as [[IE-AI-ACT-2026]] with [[IE-OIFIG-IS]] (both in operation since 31 July 2026); the Critical Infrastructure Act 2026 (No. 16, about designating infrastructure projects) was not modelled.
 
+**Introduced 2026-12-11; read 2026-12-28.** The Oireachtas's open data lists the National Cyber Security Bill 2026 (Bill 120 of 2026), first stage in the Dáil on 11 December 2026. The Bill as initiated was read in parts and [[IE-NCS-BILL]] updated.
+
 <a id="row-153"></a>
 ## Row 153 — [[PL-KSC]]
 
@@ -780,7 +782,7 @@ Peru's Autoridad Nacional de Transparencia and its Tribunal have no entry yet: t
 
 **Due soon (check in January 2027):**
 
-- **Germany:** the Gesetz zur Reform des Nachrichtendienstrechts (Bundesrat printed paper 694/26) ends [[DE-BVERFSCHG]], [[DE-BNDG]] and [[DE-G10]] on 31 December 2026 and brings new versions. The Bundesrat let it through on 18 December 2026 (its record of 694/26, read 2026-12-25). It also moves [[DE-UKR]] to an act of its own and ends the task of [[DE-G10-KOMMISSION]], so those two entries change with it. The federal law gazette's feed (`www.recht.bund.de/rss/feeds/rss_bgbl-1-2.xml`) had no entry for it up to 23 December 2026. [[DE-PKGRG]] is amended by it, and [[DE-G10-KOMMISSION]] is affected.
+- **Germany:** the Gesetz zur Reform des Nachrichtendienstrechts was published on 28 December 2026 (BGBl. 2026 I Nr. 429, read the same day). On 31 December 2026 it ends [[DE-BVERFSCHG]], [[DE-BNDG]] and [[DE-G10]] (`end_date` is filled in) and brings new versions of the first two, plus an act for [[DE-UKR]]. After that date: change the three statuses, add the new acts, and settle [[DE-G10-KOMMISSION]] and [[DE-PKGRG]].
 - **Netherlands:** [[NL-ARCHIEFWET-1995]] gives way to [[NL-ARCHIEFWET-2026]] on 1 January 2027; both entries already say so, and their status then has to change.
 - **Malaysia:** the Statistics Act 2026 replaces [[MY-STATISTICS-ACT-1965]] once it is brought into operation.
 - **Indonesia:** a new statistics law was passed in December 2026; [[ID-UU-16-1997]] stays until its text is read.
@@ -788,6 +790,12 @@ Peru's Autoridad Nacional de Transparencia and its Tribunal have no entry yet: t
 - **Sweden:** [[SE-DIGG]] and [[SE-PTS]] lose their instructions on 1 January 2027, when [[SE-DIGITALISERINGSMYNDIGHETEN]] starts. All three entries say so; their status then has to change.
 - **Estonia:** [[EE-RIHA]] is expected to be switched off "at the end of 2026", with its descriptions moving to [[EE-ANDMEPORTAAL]] (read 2026-12-25); its status then has to change.
 - **Fiji:** the Statistics Act 2026 ([[FJ-STATISTICS-ACT-2026]]) waits for a commencement notice.
+- **Denmark:** [[DK-DIGITAL-SUNDHED-DANMARK]] starts on 1 January 2027 and takes over from [[DK-SUNDHEDSDATASTYRELSEN]].
+- **Finland:** [[FI-OPINTO-JA-TUTKINTOREKISTERILAKI]] changes on 1 January and [[FI-TULOTIETOJARJESTELMALAKI]] on 4 January 2027.
+- **Netherlands, standards:** version 3.0 of [[NL-DCAT-AP-NL]] and the entry on [[NL-PAS-TOE-OF-LEG-UIT]] change on 1 January 2027.
+- **Spain:** [[ES-ESPANA-DIGITAL-2026]] runs until 31 December 2026.
+- **United Kingdom:** [[GB-CSRB]] has passed both Houses; Parliament's record shows the stage Royal Assent without a date (read 2026-12-28). Once it is an Act: its number, and which sections have started.
+- **France:** [[FR-NIS2-LOI]] is law since 23 December 2026. Title I waits for a decree, at most a year after promulgation; title II needs decrees too.
 
 **How the national laws were checked (2026-12-24):** 667 national laws were listed as in force or adopted. Status was read from official databases for about 125 of them: Australia (`api.prod.legislation.gov.au/v1/titles`), Austria (RIS), Denmark (`/xml` of each act, field `Status`), Japan (`laws.e-gov.go.jp/api/2/laws`), Latvia, Luxembourg and Switzerland (SPARQL), the Netherlands (BWB search service, `zoekservice.overheid.nl`), Norway, Poland (`api.sejm.gov.pl`), Spain (BOE), Sweden (`data.riksdagen.se`) and the United Kingdom. Web searches on selected countries covered part of the rest. Replaced laws found: Spain's order of 2005 on the Defence Staff ([[ES-ORDEN-DEF-1076-2005]]) and Oman's telecommunications law of 2002 ([[OM-TELECOM-LAW-2002]]).
 

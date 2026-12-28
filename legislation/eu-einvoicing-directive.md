@@ -25,7 +25,7 @@ verification: primary-source
 
 start_date: 2014-05-26
 end_date: null
-last_verified: "2026-11-22"
+last_verified: "2026-12-28"
 previous_version: null
 successor: null
 
@@ -48,6 +48,10 @@ identifiers:
   celex: "32014L0055"
   eli: "http://data.europa.eu/eli/dir/2014/55/oj"
 sources:
+  - title: "Commission Implementing Decision (EU) 2026/2692 of 8 December 2026 (reference of EN 16931-1:2026)"
+    url: "https://publications.europa.eu/resource/celex/32026D2692"
+    publisher: "Publications Office of the European Union"
+    accessed: "2026-12-28"
   - title: "Directive 2014/55/EU on electronic invoicing in public procurement"
     url: "https://eur-lex.europa.eu/eli/dir/2014/55/oj"
     publisher: "EUR-Lex / Publications Office of the European Union"
@@ -105,6 +109,9 @@ EU-EINVOICING-DIRECTIVE  →  EU-EN-16931  →  DE-XRECHNUNG
 `discovery/research-queue.md` has carried this since the Germany batch as
 the **highest-value German item**, for exactly this reason: it gives the
 Atlas a standards-body EU→national chain, which nothing else did.
+
+**The standard was revised in 2026.** Implementing Decision (EU) 2026/2692 publishes the reference of EN 16931-1:2026; public
+buyers accept either edition from 1 October 2027 to 30 September 2028. See [[EU-EN-16931]].
 
 ## Not modelled
 

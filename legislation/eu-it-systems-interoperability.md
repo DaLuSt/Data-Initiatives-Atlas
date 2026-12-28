@@ -19,7 +19,7 @@ verification: primary-source
 
 start_date: 2019-06-11
 end_date: null
-last_verified: "2026-12-10"
+last_verified: "2026-12-28"
 previous_version: null
 successor: null
 
@@ -123,6 +123,10 @@ identifiers:
   celex: "32019R0817"
   eli: "http://data.europa.eu/eli/reg/2019/817/oj"
 sources:
+  - title: "Commission Implementing Decision (EU) 2026/2680 of 8 December 2026 (start of the central repository for reporting and statistics)"
+    url: "https://publications.europa.eu/resource/celex/32026D2680"
+    publisher: "Publications Office of the European Union"
+    accessed: "2026-12-28"
   - title: "Regulation (EU) 2019/817 on interoperability between EU information systems (borders and visa)"
     url: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32019R0817"
     publisher: "Official Journal of the European Union (read through the Publications Office's CELEX resource, 32019R0817)"
@@ -140,15 +144,18 @@ sources:
 Read in full in the Official Journal text served by the Publications Office's CELEX resource on 2026-12-10.
 
 - **Dates:** adopted 20 May 2019; OJ L 135 of 22 May 2019; in force on the twentieth day after publication, **11 June
-  2019** (`start_date`). The components start operations on dates the Commission sets; those were not read.
+  2019** (`start_date`). The components start operations on dates the Commission sets.
+- **First date read (2026-12-28):** "The operations of the central repository for reporting and statistics shall start on 14 December 2026."
+  (Implementing Decision (EU) 2026/2680, Article 1). The repository holds anonymised data from the systems for
+  cross-system statistics. The start dates of the four components were not read.
 - **Article 1:** together with Regulation (EU) 2019/818, a framework for interoperability between the **Entry/Exit
   System, the Visa Information System, ETIAS, Eurodac, the Schengen Information System and ECRIS-TCN**, with four
   components: a **European search portal**, a **shared biometric matching service**, a **common identity repository**
   and a **multiple-identity detector**; it also lays down data quality requirements and a universal message format, and
   the responsibilities of **eu-LISA** (the EU agency for large-scale IT systems) for designing, developing and running
   the components.
-- **Amends** Regulations (EC) No 767/2008, (EU) 2016/399, 2017/2226, 2018/1240, 2018/1726 and 2018/1861, none of them in
-  the Atlas; the sister Regulation (EU) 2019/818 is not in the Atlas either; eu-LISA is [[EU-LISA]].
+- **Amends** Regulations (EC) No 767/2008, (EU) 2016/399, 2017/2226, 2018/1240, 2018/1726 and 2018/1861; four of them are in
+  the Atlas ([[EU-VIS-REGULATION]], [[EU-EES-REGULATION]], [[EU-ETIAS-REGULATION]], [[EU-SIS-REGULATION]]). The sister Regulation (EU) 2019/818 is not in the Atlas either; eu-LISA is [[EU-LISA]].
 
 ## Not researched
 

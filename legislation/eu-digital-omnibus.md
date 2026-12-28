@@ -29,7 +29,7 @@ confidence: medium
 coverage: medium
 verification: primary-source
 
-start_date: 2025-11-19
+start_date: null
 end_date: null
 last_verified: "2026-11-23"
 previous_version: null
@@ -116,6 +116,8 @@ sources:
 ---
 
 # Digital Omnibus (proposal)
+
+> **Start date emptied 2026-12-28.** It held 19 November 2025, the date of the proposal; a proposal has no entry into force.
 
 > **Re-checked 2026-11-09.** A Cuatrecasas article of 27 October 2026 (secondary, read through a summarising fetch tool) says the Member States' ambassadors approved the Council's negotiating mandate on the data part on **21 October 2026** (published on 22 October as document 14756/26): the Council rejects the change to the definition of personal data and handles pseudonymisation in a new Article 25a GDPR, keeps the cookie rules in the ePrivacy Directive, keeps the 96-hour breach-reporting timeline with a larger role for the EDPB, and keeps the Platform-to-Business Regulation. The European Parliament had not set its position, so trilogues had not started. The Council's own document was not read. `status` stays `proposed`.
 

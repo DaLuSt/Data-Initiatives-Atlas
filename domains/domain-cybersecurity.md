@@ -72,7 +72,7 @@ already holds, not a new assertion.
 | 🇳🇱 Netherlands | [[NL-NCSC]] | [[NL-WBNI]] (superseded) · [[NL-CBW]] · [[NL-TWCO]] | [[NL-BIO]] |
 | 🇩🇪 Germany | [[DE-BSI]] | [[DE-BSIG]] · [[DE-NIS2UMSUCG]] | [[DE-IT-GRUNDSCHUTZ]] |
 | 🇧🇪 Belgium | [[BE-CCB]] | [[BE-NIS1-WET]] (superseded) · [[BE-NIS2-WET]] | — |
-| 🇫🇷 France | [[FR-ANSSI]] | [[FR-NIS2-LOI]] (bill) | — |
+| 🇫🇷 France | [[FR-ANSSI]] | [[FR-NIS2-LOI]] | — |
 | 🇪🇸 Spain | [[ES-CCN]] · [[ES-INCIBE]] | [[ES-LCGC]] (draft) | [[ES-ENS]] |
 | 🇵🇱 Poland | [[PL-NASK]] | [[PL-KSC]] | — |
 | 🇪🇪 Estonia | [[EE-CERT-EE]] | [[EE-KUBERTURVALISUSE-SEADUS]] | — |
@@ -116,10 +116,10 @@ two are alike:
 | Portugal | [[PT-DECRETO-LEI-125-2025]] | in force **3 Apr 2026** |
 | Poland | [[PL-KSC]] | in force **3 Apr 2026** — after a **Commission letter of formal notice** for the delay |
 | Netherlands | [[NL-CBW]] | in force **15 Aug 2026** |
-| France | [[FR-NIS2-LOI]] | `status: planned` — still a bill as of August 2026 |
+| France | [[FR-NIS2-LOI]] | in force **25 Dec 2026** (Loi n° 2026-1234), some parts by later decree |
 | Spain | [[ES-LCGC]] | `status: proposed` — still a draft, approved by Cabinet Jan 2025 |
-| Ireland | [[IE-NCS-BILL]] | `status: proposed` — and Ireland (with three other member states) was **referred to the Court of Justice of the EU** in July 2026 for failing to transpose |
-| United Kingdom | [[GB-CSRB]] | `status: proposed` — not bound by NIS2 post-Brexit; updates the UK's own 2018 NIS Regulations to match its reforms |
+| Ireland | [[IE-NCS-BILL]] | `status: proposed` — before the Oireachtas since 11 Dec 2026; Ireland (with three other member states) was **referred to the Court of Justice of the EU** in July 2026 for failing to transpose |
+| United Kingdom | [[GB-CSRB]] | `status: proposed` — passed by both Houses, awaiting Royal Assent on 28 Dec 2026; not bound by NIS2 post-Brexit; updates the UK's own 2018 NIS Regulations to match its reforms |
 
 **Corrected this pass**: an earlier version of this table put Poland "before
 the CJEU" for its delay. No source read supports that — [[PL-KSC]]'s own
@@ -127,9 +127,8 @@ entity found the European Commission's page names Poland among 23 states
 sent a **letter of formal notice**, the infringement procedure's first
 stage, not a referral. **Ireland is the member state actually referred to
 the Court of Justice** in this batch, a materially different and later
-stage of the same procedure. France's earlier `status: unknown` — recorded
-because two sources contradicted each other — has since resolved to
-`planned`, sourced to the bill's current parliamentary state.
+stage of the same procedure. (France, Spain and the Netherlands were referred
+with it.) France's bill became law on 23 December 2026.
 
 The United Kingdom is a different case entirely: it is not an EU member and
 NIS2 does not apply to it. [[GB-NIS-REGULATIONS]] (2018) already exists as

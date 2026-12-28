@@ -97,7 +97,27 @@ board, add a view with the *Roadmap* layout and set its start and end to
 **Start date** and **Target date**. Views are not available through the
 workflow's token.
 
-## The plan at a glance (snapshot, 2026-10-24)
+## The plan at a glance (28 December 2026)
+
+The live version is the milestones and the board; this table ages. Each month is one data release.
+
+| Release | Open items |
+|---|---|
+| **2027.01** | #1118 data.europa.eu's answer to the harvesting request |
+| **2027.02** | #1197 MCP server, step 1: where it runs and which data it reads (owner's decision) |
+| **2027.03** | #1263 national data governance and data-sharing laws; #1110 persistent identifiers (the redirect domain is the owner's step); #1198 and #1199 MCP server, steps 2 and 3 |
+| **2027.04** | #1093 access-to-information laws: 111 of 204 countries and territories have one in the Atlas; #1200 to #1202 MCP server, steps 4 to 6 |
+| **2027.05** | #1094 statistics: 112 of 204 have an office and 104 a law |
+| **2027.06** | #1095 data protection laws: 164 of 204 have one |
+| **2027.08** | #1096 the re-verification wave of August and September 2027 |
+| no release | #1196 the MCP server plan; #1264 the board token, which expires on 7 January 2027 (owner); #809 the log of LinkedIn posts |
+
+The counts are those of `tools/build_profiles.py` on 28 December 2026.
+
+## The plan as it stood on 2026-10-24 (history)
+
+Everything named in this section is closed, except the items that are also in the table above.
+
 
 This is a reading of the milestones on one day, to show roughly what is aimed at
 which release. The live version is the milestones and the board; this table ages.

@@ -131,9 +131,9 @@ Six batches built a NIS2 table. The seventh country **is not on it**:
 | Belgium | [[BE-NIS2-WET]] | in force 18 Oct 2024 |
 | Germany | [[DE-NIS2UMSUCG]] | in force 6 Dec 2025 |
 | Netherlands | [[NL-CBW]] | in force 15 Aug 2026 |
-| France | [[FR-NIS2-LOI]] | `unknown` |
+| France | [[FR-NIS2-LOI]] | in force 25 Dec 2026 (Loi n° 2026-1234), some parts by later decree |
 | Spain | [[ES-LCGC]] | `proposed` |
-| Poland | [[PL-KSC]] | in force 3 Apr 2026, before the CJEU |
+| Poland | [[PL-KSC]] | in force 3 Apr 2026 |
 | **United Kingdom** | **none, and none is due** | **[[GB-CSRB]] instead** |
 
 [[EU-NIS2]] repealed [[EU-NIS]] for the member states. It did not repeal

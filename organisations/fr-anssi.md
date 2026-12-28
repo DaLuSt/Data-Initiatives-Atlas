@@ -24,7 +24,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-08-26"
+last_verified: "2026-12-28"
 previous_version: null
 successor: null
 
@@ -38,9 +38,9 @@ relationships:
   - type: applies-to
     target: FR-NIS2-LOI
     source: fact
-    evidence: "Confirmed by reading ANSSI's own MonEspaceNIS2 page directly (2026-08-26): the bill transposing NIS2 designates ANSSI as the competent national authority. As established on FR-NIS2-LOI this pass, the bill itself was still not promulgated as of 6 August 2026, so this designation describes a role ANSSI is set to hold once the bill is enacted, not one already in force by statute — though ANSSI already runs MonEspaceNIS2 as a preparatory service in practice. Kept at `confidence: low` for that reason, unchanged from before this pass."
-    confidence: low
-    valid_from: null
+    evidence: "Loi n° 2026-1234 of 23 December 2026, Article 5 (adopted text, Sénat T.A. n° 45, read directly 2026-12-28): L’autorité nationale de sécurité des systèmes d’information mentionnée à l’article L. 2321-1 du code de la défense est chargée de la mise en œuvre de la politique du Gouvernement en matière de sécurité des systèmes d’information régie par le présent titre et de son contrôle. The law does not name ANSSI; ANSSI's own MonEspaceNIS2 page (read 2026-08-26) says it is the competent national authority for NIS2."
+    confidence: high
+    valid_from: 2026-12-25
     valid_until: null
 
 sources:
@@ -60,6 +60,10 @@ sources:
     url: "https://cyber.gouv.fr/"
     publisher: "Agence nationale de la sécurité des systèmes d'information (ANSSI)"
     accessed: "2026-08-26"
+  - title: "Loi n° 2026-1234, texte adopté définitivement (T.A. n° 45, 15 December 2026)"
+    url: "https://www.senat.fr/leg/tas26-045.html"
+    publisher: "Sénat"
+    accessed: "2026-12-28"
 ---
 
 # ANSSI — Agence nationale de la sécurité des systèmes d'information
@@ -67,8 +71,8 @@ sources:
 > **Verified 2026-08-26.** All four cited pages were read directly.
 > ANSSI's own missions page confirms the five missions verbatim; its
 > designation as NIS2's competent authority is confirmed on ANSSI's
-> own MonEspaceNIS2 page, but the transposing bill is now known (see
-> [[FR-NIS2-LOI]]) to still not be in force.
+> own MonEspaceNIS2 page. **Updated 2026-12-28:** the transposing law,
+> [[FR-NIS2-LOI]], was promulgated on 23 December 2026.
 
 ## Description
 
@@ -86,8 +90,8 @@ partager, accompagner, réguler" (its action translates into five major
 missions: defend, know, share, support, regulate) — matching this
 entity's description exactly.
 
-It is designated the competent national authority under France's NIS2
-transposition — currently still a bill, per [[FR-NIS2-LOI]] — and
+It is the competent national authority under France's NIS2
+transposition, [[FR-NIS2-LOI]] (law since 23 December 2026), and
 since **17 March 2026** has made available the *Cyber France* reference
 framework. It also runs **MonEspaceNIS2**, the registration and
 guidance service for entities in scope.
@@ -99,7 +103,7 @@ between its remit and the CNIL's are not recorded.
 
 | Country | Authority | Under |
 |---|---|---|
-| France | **ANSSI** | [[FR-NIS2-LOI]] *(status contested)* |
+| France | **ANSSI** | [[FR-NIS2-LOI]] *(law since 23 December 2026)* |
 | Belgium | [[BE-CCB]] | [[BE-NIS2-WET]] |
 | Germany | [[DE-BSI]] | [[DE-BSIG]] as revised by [[DE-NIS2UMSUCG]] |
 | Netherlands | *not modelled* | [[NL-CBW]] |
@@ -115,10 +119,8 @@ The other is [[EU-INSPIRE]] → [[NL]]. Both are logged.
 
 ## Relationships
 
-- `applies-to` [[FR-NIS2-LOI]] — at **`confidence: low`**, because the
-  designation is sourced but the instrument doing the designating has a
-  contested status. If the transposing law turns out not to be in force,
-  this relationship describes a designation that has not yet taken effect.
+- `applies-to` [[FR-NIS2-LOI]]: Article 5 puts the national authority for
+  the security of information systems in charge of title II.
 
 ## Sources
 

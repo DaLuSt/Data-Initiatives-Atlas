@@ -23,7 +23,7 @@ verification: primary-source
 
 start_date: null
 end_date: null
-last_verified: "2026-08-27"
+last_verified: "2026-12-28"
 previous_version: null
 successor: null
 
@@ -89,8 +89,8 @@ Batch 3 added both the current [[NL-ARCHIEFWET-1995]] and its successor
 to ten. Its status is more concrete than a "planned" bill this pass: reading
 the Staatsblad directly (for [[NL-ARCHIEFWET-2026]] this pass) confirms the
 Act was signed 13 May 2026 and published as Stb. 2026, 149 on 19 June
-2026 — enacted, with entry into force still set by royal decree, expected
-1 January 2027 per nationaalarchief.nl's own knowledge base.
+2026. A royal decree of 29 October 2026 (Stb. 2026, 375) brings it into
+force on 1 January 2027; see [[NL-ARCHIEFWET-2026]].
 
 ## Relationships
 

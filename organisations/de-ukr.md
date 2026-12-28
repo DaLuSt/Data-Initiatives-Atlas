@@ -10,8 +10,8 @@ description: >
   Independent German body exercising judicial-style legality control over
   the Bundesnachrichtendienst's intelligence measures. It adopts its own
   rules of procedure after consulting the Federal Chancellery, with those
-  rules requiring the approval of the Parlamentarisches Kontrollgremium. A reform passed in November 2026, due to take
-  effect on 31 December 2026, gives it an act of its own and extends its remit
+  rules requiring the approval of the Parlamentarisches Kontrollgremium. A reform published on 28 December 2026 and in
+  force from 31 December 2026 gives it an act of its own and extends its remit
   to the Bundesamt für Verfassungsschutz.
 
 level: national
@@ -24,7 +24,7 @@ coverage: medium
 verification: primary-source
 start_date: "2021-04-22"
 end_date: null
-last_verified: "2026-12-25"
+last_verified: "2026-12-28"
 previous_version: null
 successor: null
 
@@ -52,6 +52,10 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "Gesetz zur Reform des Nachrichtendienstrechts vom 22. Dezember 2026 (BGBl. 2026 I Nr. 429)"
+    url: "https://www.recht.bund.de/bgbl/1/2026/429/regelungstext.pdf?__blob=publicationFile&v=1"
+    publisher: "Bundesministerium der Justiz und für Verbraucherschutz (Bundesgesetzblatt)"
+    accessed: "2026-12-28"
   - title: "Unabhängiger Kontrollrat — Auftrag"
     url: "https://ukrat.de/der-kontrollrat/auftrag"
     publisher: "Unabhängiger Kontrollrat"
@@ -110,8 +114,8 @@ sources:
 > pending BfV-extension bill, were not re-read this pass.
 >
 > **Reform passed; checked 2026-12-25** (roadmap #1096). The Bundestag passed the reform of intelligence law on 13 November 2026 and the
-> Bundesrat let it through on 18 December. It takes effect on 31 December 2026, once published in the federal gazette; the gazette's
-> feed did not contain it yet, with entries up to 23 December. See "An act of its own" below, and row #304 of `discovery/unresolved.md`.
+> Bundesrat let it through on 18 December. It takes effect on 31 December 2026, and was
+> published on 28 December 2026 (BGBl. 2026 I Nr. 429, read the same day). See "An act of its own" below, and row #304 of `discovery/unresolved.md`.
 
 ## Description
 

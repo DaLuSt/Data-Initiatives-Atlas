@@ -25,7 +25,7 @@ verification: primary-source
 
 start_date: 2001-06-26
 end_date: null
-last_verified: "2026-09-05"
+last_verified: "2026-12-28"
 previous_version: null
 successor: null
 
@@ -69,6 +69,10 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "Gesetz zur Reform des Nachrichtendienstrechts vom 22. Dezember 2026 (BGBl. 2026 I Nr. 429)"
+    url: "https://www.recht.bund.de/bgbl/1/2026/429/regelungstext.pdf?__blob=publicationFile&v=1"
+    publisher: "Bundesministerium der Justiz und für Verbraucherschutz (Bundesgesetzblatt)"
+    accessed: "2026-12-28"
   - title: "Bodies exercising scrutiny — German Bundestag"
     url: "https://www.bundestag.de/en/committees/bodies/scrutiny"
     publisher: "German Bundestag"
@@ -100,8 +104,8 @@ sources:
 > **Its task is due to end on 31 December 2026; checked 2026-12-25** (roadmap #1096). The reform of intelligence law passed on 13 November
 > 2026 repeals the act the Commission rests on ([[DE-G10]]) from that day, and strikes it from the list of bodies in another act ("In Absatz
 > 3 wird die Angabe „, die G 10-Kommission“ gestrichen"). The government's bill counts on "den Wegfall der Zuständigkeiten" of the
-> Commission; its reviews move to [[DE-UKR]]. The reform was not in the federal gazette's feed yet (entries up to 23 December), so the
-> status is unchanged. Check in January 2027 (`discovery/unresolved.md`, row #304).
+> Commission; its reviews move to [[DE-UKR]]. **Published 2026-12-28** as BGBl. 2026 I Nr. 429, read the same day, in force on 31 December 2026; the
+> status has to change after that (`discovery/unresolved.md`, row #304).
 
 
 > **Created 2026-09-05**, closing a gap [[DE-G10]] and [[DE-PKGR]] both

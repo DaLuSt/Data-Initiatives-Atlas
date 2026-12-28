@@ -14,7 +14,8 @@ description: >
   centres, strengthening reporting and enforcement, addressing supply
   chains, and placing the National Cyber Security Centre's Cyber Assessment
   Framework on a firmer statutory footing as the baseline standard for
-  organisations in scope. It was expected to receive Royal Assent in 2026.
+  organisations in scope. Both Houses have passed it; on 28 December 2026 it was
+  awaiting Royal Assent.
 
 level: national
 country: GB
@@ -26,7 +27,7 @@ coverage: medium
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-11-29"
+last_verified: "2026-12-28"
 previous_version: null
 successor: null
 
@@ -60,7 +61,7 @@ sources:
   - title: "Cyber Security and Resilience (Network and Information Systems) Bill — stages (UK Parliament Bills API, bill 4035)"
     url: "https://bills-api.parliament.uk/api/v1/Bills/4035/Stages?Take=50"
     publisher: "UK Parliament"
-    accessed: "2026-11-23"
+    accessed: "2026-12-28"
   - title: "Lords divisions on the bill, 26 October 2026 (UK Parliament Lords Votes API)"
     url: "https://lordsvotes-api.parliament.uk/data/Divisions/search?SearchTerm=Cyber%20Security&StartDate=2026-10-26&EndDate=2026-10-26"
     publisher: "UK Parliament"
@@ -92,6 +93,12 @@ sources:
 
 # Cyber Security and Resilience Bill
 
+> **Re-read 2026-12-28 from the Bills API** (bill 4035, read directly): the Lords considered the Commons' amendments and
+> reasons on **7 December 2026** and the Commons considered the Lords' message on **14 December 2026**. The current stage
+> is "Royal Assent", without a date, and the record still says `isAct: false` (last updated 18 December).
+> legislation.gov.uk's list of new Acts does not show it. So Parliament is done, but it isn't law yet; `status` stays
+> `proposed`.
+
 > **Re-checked 2026-11-08** (re-verification of pending instruments). Two law-firm and training-provider articles read through a summarising fetch tool: the Lords completed Report stage on **26 October 2026**, the Government was defeated twice (amendments 163 and 164, by 202 to 155 and 194 to 155), and Third Reading in the Lords was scheduled for **2 November 2026**, after which the bill returns to the Commons; a search result says the Lords finished its scrutiny on 2 November. No source read says it has received Royal Assent. bills.parliament.uk answers 403 here, so this is not from the Parliament record. `status` stays `proposed`.
 
 > **Re-read 2026-11-29 from the Bills API** (bills-api.parliament.uk, bill 4035, read directly): since the entry
@@ -108,8 +115,8 @@ sources:
 
 ## Description
 
-Introduced to Parliament in **November 2025** and expected to receive Royal
-Assent in 2026, the CSRB is the most significant reform to UK cyber security
+Introduced to Parliament in **November 2025** and passed by both Houses in
+December 2026, the CSRB is the most significant reform to UK cyber security
 regulation since [[GB-NIS-REGULATIONS]]. Confirmed on globalpolicywatch.com
 (2026-08-22): the Bill "will amend the existing Network and Information
 Systems Regulations 2018 ... to cover, among other things, data centers and

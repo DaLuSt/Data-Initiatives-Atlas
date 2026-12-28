@@ -41,7 +41,7 @@ Anchor entity: [[IE]]
   Information Commissioner reviews decisions; added 2026-12-14)_
 - [[IE-SI-133-2007]] — access to information on the environment _(implements
   [[EU-ENVIRONMENTAL-INFORMATION-DIRECTIVE]]; added 2026-10-09)_
-- [[IE-NCS-BILL]] — National Cyber Security Bill _(`proposed`; the NIS2
+- [[IE-NCS-BILL]] — National Cyber Security Bill 2026 _(`proposed`, introduced 11 December 2026; the NIS2
   transposition is **overdue**, deadline 17 October 2024 missed)_
 - [[IE-PSI-REGULATIONS-2021]] — European Union (Open Data and Re-use of Public Sector Information) Regulations 2021
 - [[IE-AI-ACT-2026]] — Regulation of Artificial Intelligence Act 2026 _(`implements-requirement-from` [[EU-AI-ACT]]; in

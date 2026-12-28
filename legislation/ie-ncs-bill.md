@@ -1,31 +1,29 @@
 ---
 id: IE-NCS-BILL
 type: act
-name: National Cyber Security Bill
-alternative_names: []
+name: National Cyber Security Bill 2026
+alternative_names:
+  - "An Bille um Chibearshlándáil Náisiúnta, 2026"
 description: >
-  Irish bill intended to transpose the NIS2 Directive into Irish law. The
-  National Cyber Security Centre and CSIRT-IE are Ireland's current
-  designated competent authority and single point of contact for NIS2,
-  respectively. Ireland did not meet the Directive's transposition deadline
-  of 17 October 2024; the Commission sent a reasoned opinion for failure to
-  notify full transposition on 7 May 2025, and in July 2026 referred
-  Ireland and three other member states to the Court of Justice of the EU
-  over the failure, exposing Ireland to an initial penalty of €2.8 million
-  plus daily fines. The Bill had not been enacted as at the date of this
-  record.
+  Irish bill to give full effect to the NIS2 Directive, introduced in the
+  Dáil on 11 December 2026 (No. 120 of 2026). It would set up An Lárionad
+  Náisiúnta Cibearshlándála (ALNC) on a statutory basis in place of today's
+  National Cyber Security Centre, name the competent authorities per
+  sector, and revoke the 2018 regulations that transposed the first NIS
+  directive. Ireland missed the deadline of 17 October 2024 and was
+  referred to the Court of Justice of the EU in July 2026.
 
 level: national
 country: IE
 region: EU
 
 status: proposed
-confidence: low
+confidence: high
 coverage: medium
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-11-29"
+last_verified: "2026-12-28"
 previous_version: null
 successor: null
 
@@ -41,15 +39,15 @@ relationships:
   - type: applies-to
     target: IE-NCSC
     source: fact
-    evidence: "Confirmed by reading globalpolicywatch.com directly (2026-08-22): 'the proposed bill to transpose NIS2 in Ireland (the National Cyber Security Bill) has still not been enacted.' The European Commission's own NIS2-transposition tracker for Ireland (digital-strategy.ec.europa.eu, read directly) names 'National Cyber Security Centre' as the 'National competent authority for DSPs' and 'CSIRT-IE' as the 'National CSIRT' and 'Single point of contact.' NOT independently re-confirmed this pass: which body the Bill itself designates for these roles, since the Bill's own text was not located; the roles above are the Commission's account of Ireland's current designations, not a quotation of the Bill."
-    confidence: low
+    evidence: "The Bill as initiated (Bill 120 of 2026, 11 December 2026), read directly 2026-12-28: section 10(1), There shall be an office within the Department of Justice, Home Affairs and Migration which shall be known as An Lárionad Náisiúnta Cibearshlándála (in this Act referred to as “ALNC”), and section 12 describes the unit that immediately before the appointed day, was known as the national cyber security centre. So the Bill turns today's National Cyber Security Centre into ALNC. It is a bill: none of this applies yet."
+    confidence: medium
     valid_from: null
     valid_until: null
   - type: implements-requirement-from
     target: EU-NIS2
     source: fact
-    evidence: "Confirmed by reading williamfry.com directly (2026-08-22): 'the Network and Information Security Directive (EU) 2022/2555 (NIS2) took effect on 17 October 2024 across the EU,' and 'the General Scheme for the National Cybersecurity Bill is the proposed draft legislation to transpose NIS2 into Irish law.' The Commission's own tracker (digital-strategy.ec.europa.eu, read directly) confirms non-transposition: 'On 7 May 2025 the Commission sent a reasoned opinion for failure to notify full transposition.' globalpolicywatch.com, read directly, reports a further escalation not previously recorded: 'the European Commission referred Ireland and three other Member States to the CJEU for their failure to transpose NIS2' (July 2026)."
-    confidence: low
+    evidence: "The Bill's long title (Bill 120 of 2026 as initiated, read directly 2026-12-28): An Act to give full effect to Directive (EU) 2022/2555 of the European Parliament and of the Council of 14 December 2022 on measures for a high common level of cybersecurity across the Union'. A statement about what the Bill is for; it is not law yet."
+    confidence: high
     valid_from: null
     valid_until: null
   - type: referred-to-court-over
@@ -61,6 +59,14 @@ relationships:
     valid_until: null
 
 sources:
+  - title: "National Cyber Security Bill 2026, as initiated (Bill 120 of 2026)"
+    url: "https://data.oireachtas.ie/ie/oireachtas/bill/2026/120/eng/initiated/b12026d.pdf"
+    publisher: "Houses of the Oireachtas"
+    accessed: "2026-12-28"
+  - title: "Legislation API (bills of 2026)"
+    url: "https://api.oireachtas.ie/v1/legislation"
+    publisher: "Houses of the Oireachtas"
+    accessed: "2026-12-28"
   - title: "Government Legislation Programme Autumn 2026"
     url: "https://assets.gov.ie/static/documents/5d6bc854/Government_Legislation_Programme_Autumn_2026.pdf"
     publisher: "Government of Ireland"
@@ -95,7 +101,23 @@ sources:
     accessed: "2026-09-05"
 ---
 
-# National Cyber Security Bill (Ireland)
+# National Cyber Security Bill 2026 (Ireland)
+
+> **Introduced (2026-12-28).** The Oireachtas's own data lists the National Cyber Security Bill 2026, Bill 120 of 2026,
+> initiated in the Dáil on **11 December 2026**, first stage; it has not had its second stage. The Bill as initiated was
+> read in parts: the long title, the list of sections and sections 1, 8 to 13, 35, 49 and 52. `status` stays `proposed`.
+> The re-checks further down describe the months before it was published.
+
+## What the Bill says
+
+- **A new body on a legal footing.** An Lárionad Náisiúnta Cibearshlándála (ALNC), an office within the Department of
+  Justice, Home Affairs and Migration (section 10), on a day the Minister appoints (section 9). It takes over from the
+  unit known today as the national cyber security centre, [[IE-NCSC]].
+- **Several authorities.** Section 35 names competent authorities per sector, beginning with the Commission for
+  Regulation of Utilities for energy. ALNC is the single point of contact (section 52) and the authority for
+  large-scale incidents and crises (section 49).
+- **The old rules go.** Section 8 revokes S.I. No. 360 of 2018, which transposed the first NIS directive.
+- **Start.** Most of the Act would begin on days the Minister sets by order (section 1(6)).
 
 > **Verified 2026-08-22.** globalpolicywatch.com, williamfry.com and the
 > European Commission's own NIS2-transposition tracker for Ireland were
@@ -197,22 +219,9 @@ The Government Legislation Programme for the Autumn 2026 session (assets.gov.ie)
 
 The Oireachtas's own legislation API (`api.oireachtas.ie/v1/legislation`, read directly), asked for every current or enacted bill since 1 January 2025, returns 343 bills; none has "cyber" or "network and information" in its short title. So the National Cyber Security Bill has still not been initiated in either House, consistent with the Government programme's "Work is ongoing" (re-check of 2026-11-09). `status: proposed` stays.
 
-## ⚠ Why `confidence: low`
+## What is still open
 
-Three things are unsettled and all are load-bearing:
-
-1. **Whether it has been enacted.** Confirmed still not enacted as of 24
-   August 2026 (see re-check above), with the Oireachtas expected to
-   resume work on it in September 2026. `status: proposed` remains the
-   honest reading.
-2. **Its final content.** One source states plainly that the content will be
-   finalised only once NIS2 is transposed.
-3. **Its title.** "National Cyber Security Bill" is what the sources call
-   it; the enacted short title may differ.
-
-An `implements-requirement-from` edge from an unenacted bill is a claim
-about intent, not about law, and it is carried at `confidence: low` for that
-reason.
+Whether and when it is enacted, and what changes on the way. The text above is the Bill as introduced.
 
 ## The scope change the sources record
 
@@ -223,9 +232,8 @@ Atlas, because no other entity's sources give the figures.
 
 ## Not modelled
 
-- **CSIRT-IE** as a separate entity. Whether the *Bill itself* designates
-  it (as opposed to CSIRT-IE already holding that role under the current,
-  NIS1-based regime) was not confirmed this pass — see the caveat above.
+- **CSIRT-IE** as a separate entity. The Bill as initiated does not use that
+  name; it gives the tasks to ALNC.
 - Ireland's **NIS1 transposition**, the instrument the 450 operators sit
   under today.
 - ~~The **Cyber Fundamentals Framework (CyFun)**~~ — **closed 2026-09-26**:
