@@ -5,7 +5,7 @@ name: World Health Organization
 alternative_names:
   - WHO
 description: >
-  United Nations agency dedicated to advancing global health, founded in
+  United Nations agency dedicated to advancing health for all, founded in
   1948 under its Constitution. Governed by the World Health Assembly, on
   which all 194 member states sit. Runs the Global Health Observatory,
   its main international health-data platform.
@@ -52,6 +52,8 @@ sources:
 
 > **Re-checked 2026-12-25** (roadmap #1096, `tools/reverify_quotes.py`): the cited source opened again; every passage this entity quotes in single quotes was found there. Earlier paraphrases that stood in quote marks were replaced by the page's own words.
 
+> **Corrected 2026-12-28:** the description below quoted WHO as "dedicated to advancing global health". The page says "dedicated to advancing health for all".
+
 > **Added 2026-09-05, `verification: primary-source` from creation.**
 > `discovery/candidates.md` had named "UN DESA, UNDP, WHO" together as
 > "refused for want of sources" in Batch 13. This pass read `who.int`'s
@@ -62,7 +64,7 @@ sources:
 ## Description
 
 WHO is, in its own words, "the United Nations agency dedicated to
-advancing global health" — it "connects nations, partners and people to
+advancing health for all" — it "connects nations, partners and people to
 promote health, keep the world safe and serve the vulnerable." Confirmed
 by reading `who.int`'s own page directly: founded **1948** under its
 Constitution (in force from **7 April 1948**, celebrated annually as
