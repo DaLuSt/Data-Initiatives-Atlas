@@ -1,5 +1,11 @@
 name: Post an idea on LinkedIn
 
+# SWITCHED OFF since 2026-12-29, at the owner's request: the schedule is removed, so nothing goes
+# out by itself. Regular posts now come from the queue in the DaLuSt/DaLuSt repository, which covers
+# all the owner's work. Do not put the schedule back while that one runs: both post to the same
+# profile. What is left is the manual run (a dry run by default). The rest of this comment describes
+# how it worked while it was on.
+#
 # Posts one of the "idea posts" in docs/linkedin-page-posts.md (section 3) to the owner's
 # LinkedIn profile, twice a week: every Saturday, and on one weekday (Monday to Friday) drawn at
 # random for each week, at a random time between 16:00 and 20:00 (Europe/Amsterdam). Unlike the release posts there is no approval step per post: the
@@ -30,13 +36,6 @@ name: Post an idea on LinkedIn
 # approve a post at a random time; it is restricted to the main branch instead.
 # Set up, switching on and what to do when it fails: docs/credentials.md, section 4.
 on:
-  schedule:
-    # UTC, every day: Sunday only posts when a holiday's post has moved there. 14:00-18:45 UTC covers 16:00-19:45 in Amsterdam in both summer
-    # (UTC+2) and winter (UTC+1) time; the local day and time are checked by the tool.
-    - cron: "*/15 14-18 * * *"
-    # Evening catch-up wake-ups, UTC: 19:37, 20:37 and 21:37 are still the same day in Amsterdam
-    # in summer (21:37 to 23:37) and in winter (20:37 to 22:37).
-    - cron: "37 19-21 * * *"
   workflow_dispatch:
     inputs:
       dry_run:

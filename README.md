@@ -338,7 +338,7 @@ data-initiatives-atlas/
 │       ├── release-publish.yml  # tags and Release after merge
 │       ├── linkedin-post.yml    # posts a release (at most quarterly) after the owner approves
 │       ├── linkedin-page-post.yml  # the same post on the LinkedIn Page, after approval
-│       ├── linkedin-ideas.yml   # idea posts twice a week, off until enabled
+│       ├── linkedin-ideas.yml   # idea posts, by hand only (schedule off since 2026-12-29)
 │       ├── project-board.yml    # keeps the roadmap board in step
 │       ├── codeql.yml           # code scanning of tools/, validation/ and site/
 │       ├── fetch-pages.yml      # by hand: read pages only a runner can read
