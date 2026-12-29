@@ -630,6 +630,8 @@ a:hover { text-decoration: none; }
   .brand-mark { display: none; }
   .layout { min-height: 20rem; }  /* room for the controls and both notes when the text is enlarged */
   .topbar .icon-btn { font-size: .88rem; padding-inline: .55rem; }
+  .views { gap: .15rem; }
+  .views .view-btn { padding-inline: .1rem; }  /* one row at 320 px, also in a wide font */
 }
 
 /* Fingers are bigger than pointers: 40 px buttons and 40 px rows to tick. */
