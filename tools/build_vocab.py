@@ -242,7 +242,7 @@ def page(doc: dict) -> str:
     def section(title, items):
         rows = "".join(
             f'<dt id="{esc(n["@id"].split("#", 1)[1])}"><code>atlas:{esc(n["@id"].split("#", 1)[1])}</code> '
-            f'<a class="anchor" href="#{esc(n["@id"].split("#", 1)[1])}" aria-label="Link to this term">#</a></dt>'
+            f'<a class="anchor" href="#{esc(n["@id"].split("#", 1)[1])}" aria-label="Link to atlas:{esc(n["@id"].split("#", 1)[1])}">#</a></dt>'
             f'<dd>{esc(n.get("rdfs:comment") or n.get("skos:definition") or "")}{matches(n)}</dd>'
 
             for n in items)
@@ -277,13 +277,16 @@ def page(doc: dict) -> str:
 <link rel="alternate" type="application/ld+json" href="../vocab.jsonld">
 <link rel="alternate" type="text/turtle" href="../vocab.ttl">
 <style>
-  body {{ font: 16px/1.5 system-ui, sans-serif; max-width: 52rem; margin: 0 auto; padding: 1rem; color: #1b1f24; background: #fff; }}
+  body {{ font: 16px/1.5 system-ui, sans-serif; max-width: 52rem; margin: 0 auto; padding: 1rem; color: #1b1f24; background: #fff; overflow-wrap: break-word; }}
   code {{ font-size: .92em; }} dt {{ margin-top: .9rem; font-weight: 600; }} dd {{ margin: .2rem 0 0 0; }}
-  .anchor {{ color: #8a929b; text-decoration: none; font-weight: 400; }} :target {{ background: #fff6cc; }}
-  @media (prefers-color-scheme: dark) {{ body {{ color: #e6e8eb; background: #14171a; }} :target {{ background: #3a3420; }} a {{ color: #7fb0ff; }} }}
+  .anchor {{ color: #5f6770; text-decoration: none; font-weight: 400; }} :target {{ background: #fff6cc; }}
+  @media (prefers-color-scheme: dark) {{ body {{ color: #e6e8eb; background: #14171a; }} :target {{ background: #3a3420; }} a {{ color: #7fb0ff; }} .anchor {{ color: #9aa3ad; }} }}
+  .skip {{ position: absolute; left: -999rem; }} .skip:focus {{ left: 1rem; top: .5rem; padding: .4rem .8rem; background: #fff; color: #0b57d0; border: 2px solid; }}
 </style>
 </head>
 <body>
+<a class="skip" href="#content">Skip to content</a>
+<main id="content" tabindex="-1">
 <h1>Data Initiatives Atlas vocabulary</h1>
 <p>{esc(head["rdfs:comment"])} Version {esc(str(head.get("owl:versionInfo") or ""))}. Namespace
 <code>{esc(NS)}</code>. Machine-readable: <a href="../vocab.jsonld">JSON-LD</a>, <a href="../vocab.ttl">Turtle</a>.
@@ -293,6 +296,7 @@ Back to <a href="../">the Atlas</a>.</p>
 {section("Other properties", props)}
 <h2>Controlled values</h2>
 {"".join(lists)}
+</main>
 </body>
 </html>
 """

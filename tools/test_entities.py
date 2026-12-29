@@ -242,6 +242,68 @@ class TestPages(unittest.TestCase):
         self.assertNotIn("<c>", out)
         self.assertNotIn('href="javascript', out)
 
+    # ── accessibility of the static pages (issue #1290) ──
+
+    def static_pages(self):
+        import build_vocab
+        for p in sorted((self.site / "entity").glob("*.html")):
+            yield p.name, p.read_text(encoding="utf-8")
+        yield "404.html", (self.site / "404.html").read_text(encoding="utf-8")
+        yield "vocab", build_vocab.page(build_vocab.build("test"))
+
+    def test_every_static_page_has_one_main_and_a_skip_link_to_it(self):
+        for name, page in self.static_pages():
+            self.assertEqual((page.count("<main "), page.count("</main>"), page.count('id="content"')), (1, 1, 1), name)
+            body = page.split("<body>", 1)[1].lstrip()
+            self.assertTrue(body.startswith('<a class="skip" href="#content">'), name)
+
+    def test_headings_never_skip_a_level(self):
+        import re
+        for name, page in self.static_pages():
+            levels = [int(x) for x in re.findall(r"<h([1-6])[ >]", page)]
+            self.assertEqual(levels[0], 1, name)
+            self.assertEqual(levels.count(1), 1, name)
+            for a, b in zip(levels, levels[1:]):
+                self.assertLessEqual(b, a + 1, f"{name}: h{a} is followed by h{b}")
+
+    def test_every_evidence_has_its_own_name(self):
+        import re
+        for name, page in self.static_pages():
+            names = re.findall(r"<summary>(.*?)</summary>", page)
+            self.assertEqual(len(names), len(set(names)), name)
+            for n in names:
+                self.assertRegex(n, r'^Evidence<span class="vh"> for: .+</span>$')
+
+    def test_the_colours_have_enough_contrast_in_both_modes(self):
+        import re
+
+        def lum(c):
+            c = c.lstrip("#")
+            c = "".join(x * 2 for x in c) if len(c) == 3 else c
+            v = [int(c[i:i + 2], 16) / 255 for i in (0, 2, 4)]
+            v = [x / 12.92 if x <= .03928 else ((x + .055) / 1.055) ** 2.4 for x in v]
+            return .2126 * v[0] + .7152 * v[1] + .0722 * v[2]
+
+        def contrast(a, b):
+            hi, lo = sorted((lum(a), lum(b)), reverse=True)
+            return (hi + .05) / (lo + .05)
+        light, dark = be._PAGE_CSS.split("@media (prefers-color-scheme:dark)", 1)
+        for mode, css, bg in (("light", light, "#fff"), ("dark", dark, "#14171a")):
+            self.assertIn(f"background:{bg}", css)
+            for sel in ("body", "a", ".meta", ".ev", "details summary"):
+                m = re.search(r"(?:^|[}\s,{])" + re.escape(sel) + r"(?:,[^{]*)?\{[^}]*?(?<![-\w])color:(#[0-9a-f]+)", css)
+                self.assertIsNotNone(m, f"{mode}: {sel} has no colour of its own")
+                self.assertGreaterEqual(contrast(m.group(1), bg), 4.5, f"{mode}: {sel}")
+
+    def test_the_page_not_found_works_at_any_depth(self):
+        import re
+        page = (self.site / "404.html").read_text(encoding="utf-8")
+        self.assertIn('<html lang="en">', page)
+        self.assertIn("noindex", page)
+        for href in re.findall(r'href="([^"]+)"', page):
+            self.assertTrue(href == "#content" or href.startswith("https://"), href)
+        self.assertNotIn("404.html", (self.site / "sitemap.xml").read_text(encoding="utf-8"))
+
 
 class TestRetired(unittest.TestCase):
     def test_the_register_is_valid_and_no_retired_id_is_reused(self):
