@@ -1,5 +1,10 @@
 # Posts for the LinkedIn Page
 
+> **Nothing is posted from this repository any more, since 2026-12-29.** All LinkedIn posts go out through
+> [DaLuSt/DaLuSt](https://github.com/DaLuSt/DaLuSt) (dalust.me). This file stays as source material, and that repository
+> reads it and its history, so keep the post numbers and the shape of each post. The workflows and tools named below, and
+> section 4 of `docs/credentials.md`, have been removed; those passages describe how it worked until then.
+
 Texts for LinkedIn: two for the **Data Initiatives Atlas** Page (sections 1 and 2) and the bank of **idea posts**
 that go to the owner's profile (section 3). Sections 1 and 2 were written on 2026-10-09 and contain the Atlas's
 figures of that day; they are kept as they were. They are plain text, because LinkedIn does not render Markdown, and

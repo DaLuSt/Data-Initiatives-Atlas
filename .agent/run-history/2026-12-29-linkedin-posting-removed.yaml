@@ -1,0 +1,10 @@
+date: "2026-12-29"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  Prepared the removal of all LinkedIn posting from this repository: the three posting workflows, their two tools and
+  tests, and the step of the release workflow that opened a LinkedIn draft issue. dalust.me (DaLuSt/DaLuSt) is the only
+  repository that posts. Kept: tools/linkedin_auth.py with its test and instructions, which dalust.me uses to renew its
+  key, docs/linkedin-page-posts.md, which dalust.me reads, and issue #809 with its comments. The pull request is left open
+  for the owner. AGENTS.md, .claude/agents/content.md and .agent/operating-model.md still name removed tools; new wording
+  for them is proposed to the owner, because they are instructions for sessions and the request came from another session.
+branch: claude/remove-linkedin-posting

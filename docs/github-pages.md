@@ -38,7 +38,7 @@ on `main`:
 - **`validate`** runs `tools/check_all.py`: the five repository checks
   (`validation/run_all.py`), every test suite that needs no network (the
   validators, the graph generator, the release tooling, the board sync, the
-  LinkedIn tools, the page reader and the rest), the headline-numbers check and
+  LinkedIn authorisation script, the page reader and the rest), the headline-numbers check and
   `tools/build_graph.py --check`. On a pull request it also checks that a change to
   `metadata/schema.json` carries a `schema_version` bump. Run
   `python tools/check_all.py` to do the same locally; it takes about a minute.
@@ -80,8 +80,7 @@ These do not touch the deployed site.
 | Workflow | What it does |
 |---|---|
 | `release-pr.yml` | Opens the monthly release pull request (the 1st of the month, or by hand) |
-| `release-publish.yml` | After a release pull request merges: the tag, the GitHub Release and the LinkedIn draft issue |
-| `linkedin-post.yml` | Posts a release on LinkedIn after the owner approves it in the `linkedin` environment |
+| `release-publish.yml` | After a release pull request merges: the tag and the GitHub Release |
 | `project-board.yml` | Keeps the roadmap board in step with the issues |
 | `fetch-pages.yml` | By hand: reads pages that only a GitHub runner can read |
 | `probe-blocked-hosts.yml` | By hand: tests which blocked hosts a runner can read |

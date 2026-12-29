@@ -58,18 +58,9 @@ since the previous release**.
    (`.github/workflows/release-publish.yml`): the tag `data-2026.10.1` and a
    GitHub Release whose notes are the CHANGELOG entry, plus the tag
    `schema-1.0.0` the first time that schema version is released.
-4. **At most once every three months, the same workflow opens an issue with a LinkedIn post draft** (label
-   `linkedin`, title "Post data release X on LinkedIn"): plain text built from the
-   CHANGELOG entry by `python tools/release.py linkedin-draft X`, with the counts,
-   up to four changes (completed roadmap items first) and links to the site and the
-   release notes. The reviewer of the release pull request can add a
-   `### Highlights` section (plain-language bullets) under the counts line of the
-   CHANGELOG entry; the draft then uses exactly those. Without one it lists the
-   Site and features, Data and Schema changes, never Tooling, Documentation or
-   Housekeeping, and uses completed roadmap items only to fill a short list. A
-   person reads the draft, edits it, posts it by hand and closes the
-   issue. Nothing is sent to LinkedIn by the repository; re-running the workflow
-   does not open a second issue.
+
+Since 2026-12-29 a release is not announced on LinkedIn from this repository. It can be a topic for a post on
+[dalust.me](https://github.com/DaLuSt/DaLuSt), the only repository that posts.
 
 A release counts the pull requests merged **since the commit the previous release was
 prepared from**, which `prepare` records as `prepared_from` (and `prepared_at`) in
