@@ -18,8 +18,6 @@ schema-version change. It never talks to GitHub: the workflows
     python tools/release.py notes 2026.10.1      # the CHANGELOG entry, for the GitHub Release
     python tools/release.py tags                 # tags the current version.yaml needs
     python tools/release.py since                # when the next release's changes begin (a timestamp)
-    python tools/release.py linkedin-draft 2026.10.1  # a plain-text post draft for a release
-    python tools/release.py linkedin-due --last 2026-12-02  # may a release post be drafted yet?
     python tools/release.py check-schema         # CI: schema changed => schema_version changed
 
 Exit codes: 0 = ok, 1 = a check failed or there is nothing to release.
@@ -28,7 +26,6 @@ Exit codes: 0 = ok, 1 = a check failed or there is nothing to release.
 from __future__ import annotations
 
 import argparse
-import calendar
 import json
 import re
 import subprocess
@@ -69,20 +66,12 @@ SCHEMA_FILES = (
 # Documentation of the data itself, not of the data model: a change to it is a
 # data change. (metadata/rank-basis.md records, country by country, how each `rank`
 # value was read; it was filed under Schema until 2026-10-08, which misled the
-# changelog and the LinkedIn draft.)
+# changelog.)
 DATA_FILES = ("metadata/rank-basis.md",)
 TOOLING_DIRS = ("tools/", "validation/", ".github/")
 DOC_FILES = ("README.md", "CONTRIBUTING.md", "SECURITY.md", "CODE_OF_CONDUCT.md",
              "AGENTS.md", "CHANGELOG.md")
 HOUSEKEEPING_DIRS = (".agent/", "discovery/", "progress/")
-
-SITE_URL = "https://dalust.github.io/Data-Initiatives-Atlas/"
-RELEASES_URL = "https://github.com/DaLuSt/Data-Initiatives-Atlas/releases/tag/"
-LINKEDIN_LIMIT = 3000  # characters LinkedIn accepts in a post
-LINKEDIN_ITEM_LIMIT = 150
-LINKEDIN_ITEMS = 4
-LINKEDIN_HIGHLIGHTS = 6
-LINKEDIN_EVERY_MONTHS = 3  # a post with the latest figures at most this often (the owner, 2026-12-25)
 
 # Highest first: a pull request is filed under the first category it touches.
 CATEGORIES = (
@@ -230,85 +219,6 @@ def render_entry(*, version: str, schema: str, prev_schema: str | None, released
             lines.append(f"- {i['title']} (#{i['number']})")
         lines.append("")
     return "\n".join(lines).rstrip("\n") + "\n"
-
-
-# What a LinkedIn post may draw on when the entry has no "Highlights" section:
-# these sections, in this order. Tooling, Documentation and Housekeeping are
-# about how the repository is run, not about the Atlas, so they are left out.
-LINKEDIN_SECTIONS = ("Site and features", "Data", "Schema")
-HIGHLIGHTS = "Highlights"
-ROADMAP_DONE = "Roadmap items completed"
-
-
-def entry_sections(entry: str) -> dict[str, list[str]]:
-    """The bullet items of a CHANGELOG entry by `###` section, pull request
-    numbers removed and long items shortened for a post."""
-    sections: dict[str, list[str]] = {}
-    section = ""
-    for line in entry.splitlines():
-        if line.startswith("### "):
-            section = line[4:].strip()
-        elif line.startswith("- ") and section:
-            text = PR_RE.sub("", line[2:]).strip()
-            if len(text) > LINKEDIN_ITEM_LIMIT:
-                text = text[:LINKEDIN_ITEM_LIMIT - 1].rstrip() + "…"
-            sections.setdefault(section, []).append(text)
-    return sections
-
-
-def linkedin_items(entry: str) -> tuple[list[str], bool]:
-    """The items for a post, and whether the list is cut short.
-
-    A "### Highlights" section in the entry (written by the person reviewing the
-    release pull request, in plain language) is used as it is. Without one, items
-    come from Site and features, then Data, then Schema, and only if fewer than
-    LINKEDIN_ITEMS are found, from the completed roadmap items. Tooling,
-    Documentation and Housekeeping are never listed.
-    """
-    sections = entry_sections(entry)
-    if sections.get(HIGHLIGHTS):
-        items = sections[HIGHLIGHTS]
-        return items[:LINKEDIN_HIGHLIGHTS], len(items) > LINKEDIN_HIGHLIGHTS
-    items: list[str] = []
-    for name in LINKEDIN_SECTIONS:
-        items += [t for t in sections.get(name, []) if t not in items]
-    if len(items) < LINKEDIN_ITEMS:
-        items += [t for t in sections.get(ROADMAP_DONE, []) if t not in items]
-    return items[:LINKEDIN_ITEMS], len(items) > LINKEDIN_ITEMS
-
-
-def linkedin_draft(entry: str, version: str) -> str:
-    """A plain-text LinkedIn post for one release, built from its CHANGELOG entry.
-
-    LinkedIn does not render Markdown, so the text has none. See linkedin_items
-    for which changes are listed. The draft is for a person to read and post:
-    nothing here talks to LinkedIn.
-    """
-    counts = ""
-    m = re.search(r"^In the Atlas at this release: (.*)\.\s*$", entry, re.M)
-    if m:
-        counts = m.group(1)
-    shown, cut = linkedin_items(entry)
-
-    out = [f"Data Initiatives Atlas: data release {version}", ""]
-    if counts:
-        out += [f"In the Atlas now: {counts}.", ""]
-    if "This is the first tagged release" in entry:
-        out += ["This is the first tagged release of the Atlas.", ""]
-    if shown:
-        out.append("What changed:")
-        out += [f"• {t}" for t in shown]
-        if cut:
-            out.append("…and more in the release notes.")
-        out.append("")
-    out += [f"Explore the Atlas: {SITE_URL}",
-            f"Release notes: {RELEASES_URL}{DATA_TAG_PREFIX}{version}",
-            "",
-            "#opendata #datagovernance #digitalgovernment"]
-    text = "\n".join(out) + "\n"
-    if len(text) > LINKEDIN_LIMIT:  # cannot happen with the limits above; fail loudly if it does
-        raise ValueError(f"draft is {len(text)} characters, over LinkedIn's {LINKEDIN_LIMIT}")
-    return text
 
 
 def insert_entry(changelog: str, entry: str) -> str:
@@ -528,35 +438,6 @@ def cmd_notes(a) -> int:
     return 0
 
 
-def linkedin_next(last: date) -> date:
-    """The first day a new release post may be drafted: LINKEDIN_EVERY_MONTHS after the last one,
-    or the month's last day when that month is shorter (30 November + 3 months = 28 February)."""
-    month = last.month - 1 + LINKEDIN_EVERY_MONTHS
-    year, month = last.year + month // 12, month % 12 + 1
-    return date(year, month, min(last.day, calendar.monthrange(year, month)[1]))
-
-
-def cmd_linkedin_due(a) -> int:
-    """Print due=true or due=false and, when there was an earlier draft, next=<date>, in the form
-    $GITHUB_OUTPUT takes. A date that cannot be read is an error, never a silent "due"."""
-    today = date.fromisoformat(a.date) if a.date else datetime.now(timezone.utc).date()
-    if not a.last:
-        print("due=true")
-        return 0
-    due_from = linkedin_next(date.fromisoformat(a.last[:10]))
-    print(f"due={'true' if today >= due_from else 'false'}\nnext={due_from}")
-    return 0
-
-
-def cmd_linkedin_draft(a) -> int:
-    body = entry_for(CHANGELOG_PATH.read_text(encoding="utf-8"), a.version)
-    if body is None:
-        print(f"no CHANGELOG entry for {a.version}", file=sys.stderr)
-        return 1
-    print(linkedin_draft(body, a.version), end="")
-    return 0
-
-
 def cmd_tags(_a) -> int:
     v = read_yaml(VERSION_PATH)
     if not v:
@@ -603,16 +484,11 @@ def main() -> int:
     sp.add_argument("version")
     sub.add_parser("tags")
     sub.add_parser("since")
-    sp = sub.add_parser("linkedin-draft")
-    sp.add_argument("version")
-    sp = sub.add_parser("linkedin-due")
-    sp.add_argument("--last", default="", help="date of the last release draft, YYYY-MM-DD; empty when there was none")
-    sp.add_argument("--date", help="today, YYYY-MM-DD (default: today, UTC)")
     sp = sub.add_parser("check-schema")
     sp.add_argument("--base-ref", help="git ref to compare schema.json against, e.g. origin/main")
     a = ap.parse_args()
     return {"plan": cmd_plan, "prepare": cmd_prepare, "notes": cmd_notes,
-            "linkedin-draft": cmd_linkedin_draft, "linkedin-due": cmd_linkedin_due, "tags": cmd_tags, "since": cmd_since, "check-schema": cmd_check_schema}[a.cmd](a)
+            "tags": cmd_tags, "since": cmd_since, "check-schema": cmd_check_schema}[a.cmd](a)
 
 
 if __name__ == "__main__":

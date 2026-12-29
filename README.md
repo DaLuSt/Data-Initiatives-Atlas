@@ -336,9 +336,6 @@ data-initiatives-atlas/
 │       ├── pages.yml            # deploy, main only
 │       ├── release-pr.yml       # monthly release pull request
 │       ├── release-publish.yml  # tags and Release after merge
-│       ├── linkedin-post.yml    # posts a release (at most quarterly) after the owner approves
-│       ├── linkedin-page-post.yml  # the same post on the LinkedIn Page, after approval
-│       ├── linkedin-ideas.yml   # idea posts, by hand only (schedule off since 2026-12-29)
 │       ├── project-board.yml    # keeps the roadmap board in step
 │       ├── codeql.yml           # code scanning of tools/, validation/ and site/
 │       ├── fetch-pages.yml      # by hand: read pages only a runner can read
@@ -390,9 +387,7 @@ data-initiatives-atlas/
 │   ├── update_counts.py     # prints the live numbers; writes them at a release
 │   ├── project_board.py     # roadmap board sync (run by a workflow)
 │   ├── board_health.py      # the board token's expiry watch
-│   ├── linkedin_auth.py     # one-time LinkedIn authorisation
-│   ├── linkedin_post.py     # posts a release on LinkedIn
-│   ├── linkedin_ideas.py    # picks the next idea post for linkedin-ideas.yml
+│   ├── linkedin_auth.py     # renews the LinkedIn key that dalust.me posts with
 │   ├── reverify.py          # re-verification pass
 │   ├── verification_age.py  # entities by the age of last_verified
 │   ├── runner_fetch.py      # reads pages on a GitHub runner
@@ -422,7 +417,7 @@ data-initiatives-atlas/
     ├── roadmap.md                   # the board, milestones and the plan
     ├── re-verification.md           # reading the sources again
     ├── credentials.md               # the tokens the workflows need, and renewing them
-    ├── linkedin-page-posts.md       # drafts for the LinkedIn Page
+    ├── linkedin-page-posts.md       # LinkedIn posts written until 2026-12; nothing is posted from here
     ├── performance.md               # load time and its budget
     ├── scale-check.md               # the site at about 200 countries
     ├── ux-analysis.md               # the usability review of 2026-10

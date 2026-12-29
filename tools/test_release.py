@@ -171,152 +171,6 @@ class TestEntry(unittest.TestCase):
         self.assertIn(release.END_MARK, text)
 
 
-class TestLinkedinDue(unittest.TestCase):
-    """A release post with the latest figures at most once every three months (the owner, 2026-12-25)."""
-
-    def due(self, last, today):
-        out = subprocess.run([sys.executable, str(REPO_ROOT / "tools" / "release.py"), "linkedin-due",
-                              "--last", last, "--date", today], capture_output=True, text=True)
-        return out.returncode, out.stdout.split()
-
-    def test_not_before_three_months_and_then_yes(self):
-        self.assertEqual(self.due("2026-12-02", "2027-01-05"), (0, ["due=false", "next=2027-03-02"]))
-        self.assertEqual(self.due("2026-12-02", "2027-03-01"), (0, ["due=false", "next=2027-03-02"]))
-        self.assertEqual(self.due("2026-12-02", "2027-03-02"), (0, ["due=true", "next=2027-03-02"]))
-
-    def test_a_short_month_ends_on_its_last_day(self):
-        self.assertEqual(release.linkedin_next(date(2026, 11, 30)), date(2027, 2, 28))
-        self.assertEqual(release.linkedin_next(date(2026, 10, 31)), date(2027, 1, 31))
-
-    def test_no_earlier_post_means_due(self):
-        self.assertEqual(self.due("", "2027-01-05"), (0, ["due=true"]))
-
-    def test_an_unreadable_date_is_an_error_and_not_a_yes(self):
-        code, out = self.due("yesterday", "2027-01-05")
-        self.assertNotEqual(code, 0)
-        self.assertNotIn("due=true", out)
-
-
-class TestLinkedinDraft(unittest.TestCase):
-    ENTRY = (
-        "**Schema 1.1.0** (changed from 1.0.0)\n\n"
-        "In the Atlas at this release: 745 entities (+5), 1,576 typed relationships (+5), 58 countries (+0).\n\n"
-        "### Schema\n\n- Add the rank field (#400)\n\n"
-        "### Site and features\n\n- List view: download the rows as CSV (#456)\n\n"
-        "### Data\n\n- Add three UK competent authorities (#491)\n- France and the Open Data Directive (#490)\n\n"
-        "### Tooling\n\n- Board sync (#488)\n\n"
-        "### Documentation\n\n- Roadmap docs (#464)\n\n"
-        "### Housekeeping\n\n- Housekeeping: record #1 in state.yaml (#516)\n\n"
-        "### Roadmap items completed\n\n- English names for the records still without one (#446)\n"
-    )
-
-    def draft(self, entry=None):
-        return release.linkedin_draft(entry or self.ENTRY, "2026.11.1")
-
-    def bullets(self, entry=None):
-        return [l[2:] for l in self.draft(entry).splitlines() if l.startswith("• ")]
-
-    def test_it_names_the_release_and_links_the_site_and_the_notes(self):
-        d = self.draft()
-        self.assertIn("data release 2026.11.1", d)
-        self.assertIn("https://dalust.github.io/Data-Initiatives-Atlas/", d)
-        self.assertIn("/releases/tag/data-2026.11.1", d)
-
-    def test_it_carries_the_counts_from_the_entry(self):
-        self.assertIn("745 entities (+5), 1,576 typed relationships (+5), 58 countries (+0)", self.draft())
-
-    def test_pull_request_numbers_are_dropped(self):
-        self.assertNotRegex(self.draft(), r"\(#\d+\)")
-
-    def test_site_then_data_then_schema_in_that_order(self):
-        self.assertEqual(self.bullets(), [
-            "List view: download the rows as CSV",
-            "Add three UK competent authorities",
-            "France and the Open Data Directive",
-            "Add the rank field"])
-
-    def test_housekeeping_is_one_line_with_a_count(self):
-        changes = [{"number": n, "title": f"Housekeeping: record #{n}", "date": "2026-10-12",
-                    "category": "housekeeping"} for n in (10, 11, 12)]
-        entry = release.render_entry(version="2026.10.4", schema="1.0.0", prev_schema="1.0.0",
-                                     released="2026-10-19", counts={"entities": 1, "relationships": 1, "countries": 1}, prev_counts=None,
-                                     changes=changes, issues=[], baseline=False)
-        self.assertIn("- 3 pull requests that only record progress in the repository's own files (#10, #11, #12)", entry)
-        self.assertNotIn("Housekeeping: record #10", entry)
-
-    def test_tooling_documentation_and_housekeeping_are_never_listed(self):
-        d = self.draft()
-        for internal in ("Board sync", "Roadmap docs", "Housekeeping"):
-            self.assertNotIn(internal, d)
-
-    def test_completed_roadmap_items_only_fill_a_short_list(self):
-        self.assertNotIn("English names", self.draft())  # four items already
-        entry = ("### Data\n\n- One data change (#1)\n\n### Roadmap items completed\n\n"
-                 "- English names for the records still without one (#446)\n")
-        self.assertEqual(self.bullets(entry), ["One data change", "English names for the records still without one"])
-
-    def test_roadmap_items_do_not_count_towards_more_when_the_list_is_full(self):
-        entry = ("### Data\n\n" + "".join(f"- Change {n} (#{n})\n" for n in range(1, 5)) +
-                 "\n### Roadmap items completed\n\n- A roadmap item (#9)\n")
-        self.assertNotIn("and more", self.draft(entry))
-
-    def test_the_same_text_in_two_listed_sections_is_listed_once(self):
-        entry = "### Site and features\n\n- Same (#1)\n\n### Data\n\n- Same (#2)\n"
-        self.assertEqual(self.bullets(entry), ["Same"])
-
-    def test_an_item_that_is_in_two_sections_is_listed_once(self):
-        entry = ("### Data\n\n- Same thing (#1)\n\n### Roadmap items completed\n\n- Same thing (#2)\n")
-        self.assertEqual(self.bullets(entry), ["Same thing"])
-
-    def test_a_highlights_section_is_used_as_written(self):
-        entry = self.ENTRY.replace("### Schema\n", "### Highlights\n\n- 26 more English names for bodies and laws\n"
-                                   "- The Information Commission replaces the ICO\n\n### Schema\n", 1)
-        self.assertEqual(self.bullets(entry), ["26 more English names for bodies and laws",
-                                               "The Information Commission replaces the ICO"])
-        self.assertNotIn("and more", self.draft(entry))
-
-    def test_a_short_list_does_not_say_there_is_more(self):
-        self.assertNotIn("and more in the release notes", self.draft("### Data\n\n- Only one (#1)\n"))
-
-    def test_a_long_list_is_cut_and_says_so(self):
-        entry = "### Data\n\n" + "".join(f"- Item number {n} (#{n})\n" for n in range(1, 10))
-        self.assertEqual(len(self.bullets(entry)), release.LINKEDIN_ITEMS)
-        self.assertIn("…and more in the release notes.", self.draft(entry))
-
-    def test_there_is_no_markdown(self):
-        d = self.draft()
-        for mark in ("**", "###", "`", "]("):
-            self.assertNotIn(mark, d)
-
-    def test_a_long_item_is_shortened(self):
-        line = self.bullets("### Data\n\n- " + "x" * 400 + " (#1)\n")[0]
-        self.assertLessEqual(len(line), release.LINKEDIN_ITEM_LIMIT)
-        self.assertTrue(line.endswith("…"))
-
-    def test_the_baseline_release_is_called_the_first(self):
-        entry = ("In the Atlas at this release: 740 entities.\n\nThis is the first tagged release. The changes "
-                 "before it are not listed here: they are in the git history.\n")
-        d = self.draft(entry)
-        self.assertIn("first tagged release of the Atlas", d)
-        self.assertNotIn("• ", d)
-
-    def test_a_release_with_nothing_listed_still_makes_a_post(self):
-        d = self.draft("**Schema 1.0.0**\n")
-        self.assertIn("data release 2026.11.1", d)
-        self.assertNotIn("What changed", d)
-
-    def test_it_stays_inside_linkedins_limit(self):
-        entry = "### Highlights\n\n" + "".join(f"- {'y' * 200} (#{n})\n" for n in range(500))
-        self.assertLessEqual(len(self.draft(entry)), release.LINKEDIN_LIMIT)
-
-    def test_the_real_changelog_entry_makes_a_draft(self):
-        text = (REPO_ROOT / "CHANGELOG.md").read_text(encoding="utf-8")
-        entry = release.entry_for(text, "2026.10.1")
-        d = release.linkedin_draft(entry, "2026.10.1")
-        self.assertIn("740 entities", d)
-        self.assertIn("first tagged release", d)
-
-
 class TestSchemaRule(unittest.TestCase):
     def doc(self, version, types=("act",)):
         return json.dumps({"schema_version": version, "types": list(types)})
@@ -462,7 +316,7 @@ class TestWorkflows(unittest.TestCase):
             text = (self.WF / name).read_text(encoding="utf-8")
             yaml.safe_load(text)
             for sub in re.findall(r"tools/release\.py ([\w-]+)", text):
-                self.assertIn(sub, {"plan", "prepare", "notes", "tags", "since", "check-schema", "linkedin-draft", "linkedin-due"}, f"{name}: {sub}")
+                self.assertIn(sub, {"plan", "prepare", "notes", "tags", "since", "check-schema"}, f"{name}: {sub}")
 
     def test_the_release_workflow_never_publishes(self):
         text = (self.WF / "release-pr.yml").read_text(encoding="utf-8")
@@ -495,28 +349,18 @@ class TestWorkflows(unittest.TestCase):
             self.assertIn(ref, (REPO_ROOT / ".agent" / "operating-model.md").read_text(encoding="utf-8") +
                           (REPO_ROOT / "CONTRIBUTING.md").read_text(encoding="utf-8"))
 
-    def test_the_linkedin_step_only_opens_an_issue_and_never_posts(self):
-        text = (self.WF / "release-publish.yml").read_text(encoding="utf-8")
-        self.assertIn("tools/release.py linkedin-draft", text)
-        self.assertIn("gh issue create", text)
-        self.assertNotIn("api.linkedin.com", text)
-        self.assertNotRegex(text, r"secrets\.\w*LINKEDIN")
-        self.assertRegex(text, r"issues:\s*write")
+    def test_nothing_in_this_repository_posts_on_linkedin(self):
+        """dalust.me (DaLuSt/DaLuSt) is the only repository that posts, since 2026-12-29."""
+        for path in sorted(self.WF.glob("*.yml")):
+            self.assertNotIn("linkedin", path.read_text(encoding="utf-8").lower(), path.name)
+        callers = [p.name for p in (REPO_ROOT / "tools").glob("*.py")
+                   if p.name != Path(__file__).name and "api.linkedin.com/rest/posts" in p.read_text(encoding="utf-8")]
+        self.assertEqual(callers, [])
 
-    def test_the_release_pull_request_tells_the_reviewer_about_highlights(self):
-        text = (self.WF / "release-pr.yml").read_text(encoding="utf-8")
-        self.assertIn("### Highlights", text)
-
-    def test_a_linkedin_draft_is_opened_only_when_three_months_have_passed(self):
-        text = (self.WF / "release-publish.yml").read_text(encoding="utf-8")
-        due, draft = text.index("release.py linkedin-due"), text.index("release.py linkedin-draft")
-        self.assertLess(due, draft)
-        self.assertIn('grep -qx "due=true"', text[due:draft])
-        self.assertIn("exit 0", text[due:draft])
-
-    def test_the_linkedin_step_is_idempotent(self):
-        text = (self.WF / "release-publish.yml").read_text(encoding="utf-8")
-        self.assertIn('grep -Fxq "$title"', text)
+    def test_the_publish_workflow_has_no_more_rights_than_it_needs(self):
+        import yaml
+        wf = yaml.safe_load((self.WF / "release-publish.yml").read_text(encoding="utf-8"))
+        self.assertEqual(wf["permissions"], {"contents": "write"})
 
     def test_the_data_correction_form_asks_for_what_a_fix_needs_and_is_linked(self):
         import yaml
