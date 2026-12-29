@@ -90,8 +90,8 @@ do not push directly to `main`:
    branch protection still requires a PR and a green `validate`.
    Ask first, and wait for the owner's word, for a PR that (a) touches
    workflows, secrets, permissions, rulesets or repository settings, (b)
-   changes what is posted publicly (the LinkedIn tools and workflows, the
-   release workflows), or (c) is a release pull request: **do not turn
+   changes what is posted publicly (the LinkedIn key script, the release
+   workflows; LinkedIn posts go out only through DaLuSt/DaLuSt), or (c) is a release pull request: **do not turn
    auto-merge on for those**, because it would merge them without the word.
    The owner can revoke or widen this at any time; a session that is unsure
    treats the PR as one to ask about. (A PR opened by a workflow's own `GITHUB_TOKEN`, such as the monthly
