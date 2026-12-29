@@ -17,3 +17,4 @@ Anchor entity: [[CR]]
 - [[CR-LEY-8968]]
 - [[CR-LEY-10554]] — Framework Law No. 10554 on Access to Public Information, Costa Rica
 - [[CR-LEY-9694-2019]] — Law No. 9694 on the National Statistics System, Costa Rica
+- [[CR-DECRETO-40199-2017]] — Executive Decree No. 40199-MP on opening public data _(added 2026-12-29)_

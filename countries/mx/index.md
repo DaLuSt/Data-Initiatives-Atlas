@@ -20,3 +20,4 @@ Anchor entity: [[MX]]
 - [[MX-LGPDPPSO-2025]] — General Law on the Protection of Personal Data Held by Obligated Subjects (2025) _(added 2026-12-10)_
 - [[MX-LFPDPPP-2025]] — Federal Law on the Protection of Personal Data Held by Private Parties (2025) _(added 2026-12-10)_
 - [[MX-LSNIEG]]
+- [[MX-LNETB-2025]] — National Law to Eliminate Bureaucratic Procedures (2025) _(added 2026-12-29)_

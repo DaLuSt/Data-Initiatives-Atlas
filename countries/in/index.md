@@ -22,3 +22,7 @@ Anchor entity: [[IN]]
 - [[IN-AADHAAR-ACT-2016]] — Aadhaar Act, 2016 _(added 2026-12-10)_
 - [[IN-DPDP-ACT-2023]]
 - [[IN-DPDP-RULES-2025]]
+
+## Frameworks and standards
+
+- [[IN-DATA-SHARING-FRAMEWORK-2026]] — National Framework for Data Sharing (2026) _(added 2026-12-29)_
