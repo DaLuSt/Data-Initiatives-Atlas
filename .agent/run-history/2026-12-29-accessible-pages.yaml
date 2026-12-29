@@ -1,0 +1,9 @@
+date: "2026-12-29"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  Issue #1290, accessibility of the generated pages. The entity pages, the retired-ID pages and vocab/ got a main element and
+  a skip link, headings without a gap, a readable "Evidence" colour in dark mode, wrapping of long words and addresses, and an
+  accessible name of its own for every "Evidence". Before, 246 of 2,150 pages scrolled sideways at 320 px; now none do. The site
+  has its own 404.html. Tests cover all of it. Not done: the larger text in the filters and around the graph, which the issue
+  lists as a suggestion; it needs its own look at the phone layout. No facts, sources or addresses changed.
+branch: claude/a11y-entity-pages

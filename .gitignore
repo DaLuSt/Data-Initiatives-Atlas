@@ -17,6 +17,7 @@ site/dcat-ap.jsonld
 site/dcat-ap.ttl
 site/entities/
 site/entity/
+site/404.html
 site/sitemap.xml
 site/feed.xml
 site/atlas-entities.csv

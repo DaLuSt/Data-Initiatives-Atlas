@@ -1559,6 +1559,24 @@ if (runs('rest')) {
       }
       await ctx.close();
     }
+    // The generated pages (issue #1290), best practices included, on a desktop and on a small phone.
+    // DE-GDNG has a very long word in its title, EU-CENELEC a long web address, IT dozens of "Evidence".
+    const generated = ['entity/IT.html', 'entity/EU-CENELEC.html', 'entity/DE-GDNG.html', 'entity/EU-GDPR.html', 'vocab/', '404.html'];
+    for (const [scheme, width] of axeSource ? [['light', 320], ['dark', 1280]] : []) {
+      const ctx = await browser.newContext({ viewport: { width, height: 800 }, colorScheme: scheme, bypassCSP: true });
+      const page = await ctx.newPage();
+      for (const path of generated) {
+        await page.goto(BASE + '/' + path);
+        await page.addScriptTag({ content: axeSource });
+        const found = await page.evaluate(async () => (await axe.run(document, { runOnly: { type: 'tag',
+          values: ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa', 'best-practice'] } })).violations
+          .map(v => v.id + ' (' + v.nodes.length + '): ' + v.nodes.slice(0, 2).map(n => n.target.join(' ')).join(', ')));
+        check(`axe, ${scheme}, ${width} px, ${path}: no violations`, found.length === 0, found.join(' | '));
+        const wide = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+        check(`${path} does not scroll sideways at ${width} px`, wide <= 0, wide + ' px too wide');
+      }
+      await ctx.close();
+    }
   } catch (e) { crash('axe-core accessibility rules', e); }
 }
 

@@ -219,15 +219,21 @@ SITE_URL = "https://dalust.github.io/Data-Initiatives-Atlas/"
 # The static pages run no scripts; the JSON-LD block is data, which browsers do not execute.
 PAGE_CSP = "default-src 'none'; style-src 'unsafe-inline'; img-src 'self'; base-uri 'none'; form-action 'none'"
 _PAGE_CSS = """
-body{font:16px/1.5 system-ui,sans-serif;max-width:50rem;margin:0 auto;padding:1rem;color:#1b1f24;background:#fff}
-a{color:#0b57d0} .meta{color:#555} .chips span{display:inline-block;border:1px solid #ccd;border-radius:1rem;
-padding:0 .55rem;margin:0 .25rem .25rem 0;font-size:.85rem} h2{font-size:1.1rem;margin-top:1.6rem}
-li{margin:.25rem 0} details summary{cursor:pointer;color:#0b57d0} .ev{font-size:.9rem;color:#333}
+body{font:16px/1.5 system-ui,sans-serif;max-width:50rem;margin:0 auto;padding:1rem;color:#1b1f24;background:#fff;
+overflow-wrap:break-word}
+a{color:#0b57d0} .meta{color:#555} .chips span{display:inline-block;max-width:100%;box-sizing:border-box;border:1px solid #ccd;border-radius:1rem;
+padding:0 .55rem;margin:0 .25rem .25rem 0;font-size:.85rem} h2{font-size:1.1rem;margin-top:1.6rem} h3{font-size:1rem}
+li{margin:.25rem 0} details summary{cursor:pointer;color:#0b57d0;padding:.15rem 0} .ev{font-size:.9rem;color:#333}
 table{border-collapse:collapse;font-size:.9rem} th,td{border:1px solid #ccd;padding:.2rem .4rem;text-align:left;vertical-align:top}
 .table-wrap{overflow-x:auto} .open{display:inline-block;margin:.6rem 0;padding:.4rem .8rem;border:1px solid #0b57d0;border-radius:6px}
 @media (prefers-color-scheme:dark){body{color:#e6e8eb;background:#14171a}a{color:#7fb0ff}.meta,.ev{color:#b9c0c8}
-.chips span,th,td{border-color:#3a4048}.open{border-color:#7fb0ff}}
+details summary{color:#7fb0ff}.chips span,th,td{border-color:#3a4048}.open{border-color:#7fb0ff}}
+.skip{position:absolute;left:-999rem} .skip:focus{left:1rem;top:.5rem;padding:.4rem .8rem;background:#fff;color:#0b57d0;border:2px solid}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 """
+# The first thing a keyboard reaches on every static page, and what it jumps to (issue #1290).
+SKIP_LINK = '<a class="skip" href="#content">Skip to content</a>'
+MAIN_OPEN = '<main id="content" tabindex="-1">'
 
 
 def _label(node: dict) -> str:
@@ -249,6 +255,8 @@ def page_html(node: dict, detail: dict, doc: dict, nodes: dict[str, dict], rel_o
 
     def rels(items, arrow):
         out = []
+        others = {r["target"] if arrow == "→" else r["source"] for r in items}
+        labels = [_label(nodes[o]) for o in others if o in nodes]
         for r in items:
             other = r["target"] if arrow == "→" else r["source"]
             key = f'{r["source"]}|{r["target"]}|{r.get("type", "")}'
@@ -256,8 +264,12 @@ def page_html(node: dict, detail: dict, doc: dict, nodes: dict[str, dict], rel_o
             name = e(_label(o)) if o else e(other)
             link = f'<a href="{e(other)}.html">{name}</a>' if o else name
             text = ev.get(key)
+            # Each "Evidence" gets its own accessible name: a page can have dozens (issue #1290).
+            rel = e(r.get("type", ""))
+            said = f"{name} ({e(other)})" if o and labels.count(_label(o)) > 1 else name
+            what = f"this entity {rel} {said}" if arrow == "→" else f"{said} {rel} this entity"
             out.append(f'<li>{arrow} <code>{e(r.get("type", ""))}</code> {link}'
-                       + (f'<details class="ev"><summary>Evidence</summary>{e(text)}</details>' if text else "")
+                       + (f'<details class="ev"><summary>Evidence<span class="vh"> for: {what}</span></summary>{e(text)}</details>' if text else "")
                        + "</li>")
         return "<ul>" + "".join(out) + "</ul>"
 
@@ -292,6 +304,8 @@ def page_html(node: dict, detail: dict, doc: dict, nodes: dict[str, dict], rel_o
     # Buttons in the notes open entities inside the interactive site; on a static page they become links.
     notes = re.sub(r'<button class="rel-target" data-goto="([A-Za-z0-9_-]+)">(.*?)</button>',
                    r'<a href="\1.html">\2</a>', notes)
+    # The interactive panel nests the notes one level deeper; here they sit directly under an h2.
+    notes = notes.replace("<h4>", "<h3>").replace("</h4>", "</h3>")
     ld_json = json.dumps(ld, ensure_ascii=False).replace("<", "\\u003c")
     chip_html = "".join(f"<span>{e(c)}</span>" for c in chips)
     official_html = f'<p class="meta">Official name: {e(official)}</p>' if official else ""
@@ -318,7 +332,9 @@ def page_html(node: dict, detail: dict, doc: dict, nodes: dict[str, dict], rel_o
 <style>{_PAGE_CSS}</style>
 </head>
 <body>
-<p class="meta"><a href="../">Data Initiatives Atlas</a> · <code>{e(i)}</code></p>
+{SKIP_LINK}
+<header><p class="meta"><a href="../">Data Initiatives Atlas</a> · <code>{e(i)}</code></p></header>
+{MAIN_OPEN}
 <h1>{e(title)}</h1>
 {official_html}
 <p class="chips">{chip_html}</p>
@@ -329,15 +345,48 @@ def page_html(node: dict, detail: dict, doc: dict, nodes: dict[str, dict], rel_o
 {in_html}
 {src_html}
 {notes_block}
-<p class="meta">Last checked {checked}. Open data under CC0 1.0.
-<a href="https://github.com/DaLuSt/Data-Initiatives-Atlas/blob/main/{gh}">The entity file on GitHub</a>.</p>
+</main>
+<footer><p class="meta">Last checked {checked}. Open data under CC0 1.0.
+<a href="https://github.com/DaLuSt/Data-Initiatives-Atlas/blob/main/{gh}">The entity file on GitHub</a>.</p></footer>
+</body>
+</html>
+"""
+
+
+def not_found_html() -> str:
+    """site/404.html, which GitHub Pages shows for every address that does not exist (issue #1290).
+
+    It is served at any depth, so its links are full addresses."""
+    return f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="{PAGE_CSP}">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Page not found | Data Initiatives Atlas</title>
+<style>{_PAGE_CSS}</style>
+</head>
+<body>
+{SKIP_LINK}
+<header><p class="meta"><a href="{SITE_URL}">Data Initiatives Atlas</a></p></header>
+{MAIN_OPEN}
+<h1>Page not found</h1>
+<p>There is no page at this address. It may have been mistyped, or the page may have moved.</p>
+<ul>
+<li><a href="{SITE_URL}#view=list">Search the list of laws, standards and organisations</a></li>
+<li><a href="{SITE_URL}">Go to the start of the Atlas</a></li>
+<li><a href="{SITE_URL}vocab/">Read the vocabulary</a></li>
+</ul>
+<p>Did a link bring you here? <a href="https://github.com/DaLuSt/Data-Initiatives-Atlas/issues">Report it on GitHub</a>.</p>
+</main>
 </body>
 </html>
 """
 
 
 def write_pages(graph: dict, details_full: dict, docs: dict[str, dict], site: Path) -> int:
-    """site/entity/<ID>.html for every entity, plus site/sitemap.xml and site/robots.txt."""
+    """site/entity/<ID>.html for every entity, plus site/404.html, site/sitemap.xml and site/robots.txt."""
     nodes = {n["id"]: n for n in graph["nodes"]}
     countries = {c["code"]: c["label"] for c in (graph.get("facets") or {}).get("countries", [])}
     out_rel: dict[str, list] = {}
@@ -364,6 +413,7 @@ def write_pages(graph: dict, details_full: dict, docs: dict[str, dict], site: Pa
         sm.append("  <url><loc>" + html.escape(u) + "</loc>"
                   + (f"<lastmod>{html.escape(str(lastmod))}</lastmod>" if lastmod else "") + "</url>")
     sm.append("</urlset>")
+    (site / "404.html").write_text(not_found_html(), encoding="utf-8")
     (site / "sitemap.xml").write_text("\n".join(sm) + "\n", encoding="utf-8")
     (site / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}sitemap.xml\n", encoding="utf-8")
     return len(nodes)
@@ -419,10 +469,10 @@ def write_retired(retired: list[dict], nodes: dict[str, dict], site: Path) -> in
                 f'<meta name="viewport" content="width=device-width, initial-scale=1">'
                 f'<meta name="robots" content="noindex"><title>{e(i)} (retired) | Data Initiatives Atlas</title>'
                 f'<style>{_PAGE_CSS}</style></head><body>'
-                f'<p class="meta"><a href="../">Data Initiatives Atlas</a> · <code>{e(i)}</code></p>'
+                f'{SKIP_LINK}<header><p class="meta"><a href="../">Data Initiatives Atlas</a> · <code>{e(i)}</code></p></header>{MAIN_OPEN}'
                 f'<h1>{e(i)} is no longer an entity</h1>'
                 f'<p>It was {e(str(r.get("reason") or "retired"))} on {e(str(r.get("retired") or "an unrecorded date"))}.'
-                f' {e(str(r.get("note") or ""))}</p>{go}</body></html>\n')
+                f' {e(str(r.get("note") or ""))}</p>{go}</main></body></html>\n')
         (site / "entity").mkdir(parents=True, exist_ok=True)
         (site / "entity" / f"{i}.html").write_text(page, encoding="utf-8")
     return len(retired)
