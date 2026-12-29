@@ -3,15 +3,15 @@
 > **Generated file — do not hand-edit.** Regenerate with
 > `python tools/source_hosts.py --markdown -o discovery/reverification-allowlist.md`
 
-Generated: 2026-12-26
+Generated: 2026-12-29
 
 ## Why this exists
 
-**0 of the Atlas's 2138 entities have never had a cited source read.** Their `sources:` URLs were confirmed to exist by a search index and nothing more, which is what `verification: search-only` records.
+**0 of the Atlas's 2149 entities have never had a cited source read.** Their `sources:` URLs were confirmed to exist by a search index and nothing more, which is what `verification: search-only` records.
 
 Closing that debt — the re-verification pass — needs outbound HTTPS to the hosts those URLs point at. In an environment with a restricted egress policy, this is the allowlist to request. A denial shows up as `403 to CONNECT` from the proxy, which is an environment-level network policy and cannot be changed from inside a session. See `discovery/unresolved.md` for the standing record of the sourcing debt.
 
-The Atlas currently cites **5605 source URLs** across **1318 hosts**, collapsing to **899 registrable domains**.
+The Atlas currently cites **5630 source URLs** across **1320 hosts**, collapsing to **898 registrable domains**.
 
 ## Highest value first
 
@@ -21,7 +21,7 @@ A domain here is an **allowlist pattern**, not a URL. Most of them also happen t
 
 | Domain | URLs | Entities | Example host | Opened | Content confirmed |
 |---|---|---|---|---|---|
-| `europa.eu` | 625 | 313 | `certification.enisa.europa.eu` | ✅ opens | ✅ 2026-08-21 |
+| `europa.eu` | 628 | 313 | `certification.enisa.europa.eu` | ✅ opens | ✅ 2026-08-21 |
 | `un.org` | 339 | 242 | `digitallibrary.un.org` | ✅ opens |  |
 | `wikipedia.org` | 232 | 204 | `ca.wikipedia.org` | ✅ opens |  |
 | `coe.int` | 127 | 43 | `edoc.coe.int` | ✅ opens | ✅ 2026-08-21 |
@@ -29,10 +29,10 @@ A domain here is an **allowlist pattern**, not a URL. Most of them also happen t
 | `gov.pl` | 97 | 33 | `api.dane.gov.pl` | ✅ opens |  |
 | `gouv.fr` | 71 | 27 | `aide.monespacenis2.cyber.gouv.fr` | ✅ opens |  |
 | `overheid.nl` | 67 | 49 | `data.overheid.nl` | ✅ opens |  |
+| `bund.de` | 66 | 31 | `bmds.bund.de` | ✅ opens | ✅ 2026-08-21 |
 | `afristat.org` | 65 | 39 | `www.afristat.org` |  |  |
-| `bund.de` | 61 | 30 | `bmds.bund.de` | ✅ opens | ✅ 2026-08-21 |
 | `boe.es` | 60 | 45 | `www.boe.es` | ✅ opens |  |
-| `fao.org` | 57 | 57 | `faolex.fao.org` |  |  |
+| `fao.org` | 58 | 58 | `faolex.fao.org` |  |  |
 | `admin.ch` | 51 | 16 | `fedlex.data.admin.ch` |  |  |
 | `digitaleoverheid.nl` | 48 | 33 | `www.digitaleoverheid.nl` | ✅ opens |  |
 | `gob.es` | 42 | 22 | `administracion.gob.es` | ⚠ namespace only — no site at the apex |  |
@@ -211,6 +211,7 @@ government.nl
 governo.it
 govinfo.gov
 govmu.org
+govt.nz
 igad.int
 internationaldataspaces.org
 intnet.eu
@@ -323,7 +324,6 @@ atlassian.net
 attorneygeneralchambers.com
 automotiveit.eu
 autoriteitpersoonsgegevens.nl
-aventris.fr
 axesor.es
 azlp.me
 azlp.mk
@@ -582,6 +582,7 @@ gob.pa
 gob.pe
 gob.sv
 gob.ve
+gosuslugi.ru
 gouv.bj
 gouv.fr
 gouv.ht
@@ -686,7 +687,6 @@ legiscope.com
 legislation.mt
 lejdd.fr
 lemauricien.com
-leto.legal
 lex.uz
 lexgo.be
 lexisnexis.co.uk
@@ -814,7 +814,6 @@ pretsedatel.mk
 pristupinfo.hr
 privacy-web.nl
 privacyworld.blog
-prodwaregroup.com
 prometheus-x.org
 prorail.nl
 prosoz.de

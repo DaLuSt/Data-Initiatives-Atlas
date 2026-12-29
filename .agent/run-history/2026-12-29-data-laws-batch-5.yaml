@@ -1,0 +1,9 @@
+date: "2026-12-29"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  Roadmap #1263, fifth batch: eleven national laws, decrees and frameworks on governing or sharing data, from Algeria, Bhutan,
+  Costa Rica, Georgia, India, Mexico, Monaco, Morocco, New Zealand, the Russian Federation and Venezuela. Each was read at an
+  official source and every quote was checked against the fetched text by a script. India's framework and New Zealand's act rest
+  on official pages, not on their own text. Seven entries that were already in the Atlas were added to the table in row 305,
+  which also lists what could not be read. The pull request is left open for the owner.
+branch: claude/data-laws-batch-5

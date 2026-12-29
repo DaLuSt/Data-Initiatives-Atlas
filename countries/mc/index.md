@@ -16,6 +16,7 @@ Anchor entity: [[MC]]
 ## Legislation
 
 - [[MC-LOI-1565]]
+- [[MC-LOI-1383-2011]] — Law No. 1.383 for a Digital Principality _(added 2026-12-29)_
 
 ## Frameworks and standards
 

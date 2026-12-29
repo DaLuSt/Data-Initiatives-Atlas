@@ -7,10 +7,7 @@ to belong on the country's front page (`CONTRIBUTING.md`).
 
 Anchor entity: [[RU]]
 
-> **This country has no entities yet.** The anchor exists so that Russia
-> entities have somewhere to attach; the sections below are the standard
-> skeleton, kept empty rather than removed so that the first contributor has
-> somewhere to put things.
+> The first national entities, two federal laws, were added in 2026. See `countries/README.md` on the participation model.
 
 ## Organisations
 
@@ -20,6 +17,7 @@ _None yet._
 
 - [[RU-FZ-152-2006]] — Federal Law No. 152-FZ on Personal Data, Russian Federation
 - [[RU-FZ-8-2009]] — Federal Law No. 8-FZ on Ensuring Access to Information on the Activities of State Bodies and Local Government Bodies, Russia
+- [[RU-ORDER-533-2025]] — Order No. 533 on managing the quality of state data (2025) _(added 2026-12-29)_
 
 ## Frameworks and standards
 

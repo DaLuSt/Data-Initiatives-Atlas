@@ -17,3 +17,4 @@ Anchor entity: [[MA]]
 
 - [[MA-LOI-09-08]]
 - [[MA-LOI-31-13]] — Law No. 31-13 on the right of access to information, Morocco
+- [[MA-LOI-55-19]] — Law No. 55-19 on the simplification of administrative procedures _(added 2026-12-29)_

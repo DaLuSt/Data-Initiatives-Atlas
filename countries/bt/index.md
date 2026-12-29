@@ -20,7 +20,7 @@ Anchor entity: [[BT]]
 
 ## Frameworks and standards
 
-_None yet._
+- [[BT-NDGF-2025]] — National Data Governance Framework 2025 _(added 2026-12-29)_
 
 ## Platforms and portals
 
