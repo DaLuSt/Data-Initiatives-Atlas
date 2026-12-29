@@ -1580,6 +1580,47 @@ if (runs('rest')) {
   } catch (e) { crash('axe-core accessibility rules', e); }
 }
 
+// ──────────────── text size (issue #1290) ────────────────
+// No text under 13 px outside the graph, and the layout still fits: nothing scrolls the page sideways, the view
+// buttons share one row on a phone, and the notes over the graph do not cover its buttons or each other.
+if (runs('rest')) {
+  try {
+    for (const [width, height, touch] of [[320, 640, true], [390, 844, true], [640, 400, false], [1280, 800, false]]) {
+      const ctx = await browser.newContext({ viewport: { width, height }, hasTouch: touch, isMobile: touch, reducedMotion: 'reduce' });
+      const page = await ctx.newPage();
+      for (const [name, hash] of [['overview', ''], ['explorer', '#view=explorer&focus=NL-NORA'], ['list', '#view=list'], ['compare', '#view=compare'], ['countries', '#view=profiles&countries=NL,DE']]) {
+        await page.goto('about:blank');
+        await page.goto(BASE + '/index.html' + hash, { waitUntil: 'networkidle' });
+        await page.waitForFunction(() => document.getElementById('loading').hidden, null, { timeout: 20000 });
+        await closeStart(page);
+        const r = await page.evaluate(() => {
+          document.querySelectorAll('.sidebar details').forEach(d => { d.open = true; });
+          const small = new Set(), walk = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+          while (walk.nextNode()) {
+            const el = walk.currentNode.parentElement;
+            if (!walk.currentNode.data.trim() || el.closest('script,style,svg,option,[hidden]')) continue;
+            const px = parseFloat(getComputedStyle(el).fontSize);
+            if (px < 13) small.add((el.id || el.className || el.tagName) + ' ' + px.toFixed(1));
+          }
+          const box = s => { const el = document.querySelector(s); return el && el.checkVisibility() ? el.getBoundingClientRect() : null; };
+          const over = [['.overview-note', '.stage-controls'], ['.overview-note', '.stage-status'], ['.stage-status', '.stage-controls']].filter(([a, b]) => {
+            const p = box(a), q = box(b);
+            return p && q && Math.min(p.right, q.right) - Math.max(p.left, q.left) > 1 && Math.min(p.bottom, q.bottom) - Math.max(p.top, q.top) > 1;
+          }).map(x => x.join(' and '));
+          const tops = new Set([...document.querySelectorAll('.views .view-btn')].map(b => Math.round(b.getBoundingClientRect().top)));
+          const d = document.documentElement;
+          return { small: [...small], over, rows: tops.size, wide: d.scrollWidth - d.clientWidth };
+        });
+        const where = `${width} px, ${name}`;
+        check(`text size, ${where}: nothing under 13 px`, r.small.length === 0, r.small.slice(0, 5).join(' | '));
+        check(`text size, ${where}: the layout fits`, r.wide <= 0 && r.rows === 1 && r.over.length === 0,
+          `${r.wide} px too wide, ${r.rows} rows of view buttons; overlapping: ${r.over.join(', ') || 'none'}`);
+      }
+      await ctx.close();
+    }
+  } catch (e) { crash('text size', e); }
+}
+
 // ──────────────── faint connection lines (roadmap #497) ────────────────
 // "Shared context" and "Mentions" lines are faint beside the typed relationships, but shown on
 // their own they must reach 3:1 against the page (WCAG 1.4.11; owner decision 2026-12-04).

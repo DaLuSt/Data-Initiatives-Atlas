@@ -1,0 +1,8 @@
+date: "2026-12-29"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  Issue #1290, last point: the small text of the interactive Atlas is larger. Everything outside the graph is now at least 13 px,
+  labels about 14 px; it was 10 to 13 px. The layout was compared before and after in ten layouts and six views: 320 and 390 px,
+  desktop, light and dark, browser zoom at 200% and text alone at 200%. On phones the overview note no longer covers the graph
+  buttons. Left as it was: with only the text at 200% on a phone, the notes over the graph still cover the "Re-layout" button.
+branch: claude/larger-text
