@@ -1,0 +1,8 @@
+date: "2026-12-29"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  At the owner's request: removed docs/linkedin-page-posts.md after its 55 unused post ideas were moved, texts unchanged, to
+  the owner's private notes, where they can become drafts. The other twelve were posted or are in the queue of dalust.me.
+  The file stays in the Git history, which the dalust.me script for published posts reads. Updated AGENTS.md, the content
+  agent's brief (it now checks facts and suggests ideas, and writes no files here) and step 7 of the operating model.
+branch: claude/linkedin-ideas-moved

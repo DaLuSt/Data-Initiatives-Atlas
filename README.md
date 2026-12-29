@@ -417,7 +417,6 @@ data-initiatives-atlas/
     ├── roadmap.md                   # the board, milestones and the plan
     ├── re-verification.md           # reading the sources again
     ├── credentials.md               # the tokens the workflows need, and renewing them
-    ├── linkedin-page-posts.md       # LinkedIn posts written until 2026-12; nothing is posted from here
     ├── performance.md               # load time and its budget
     ├── scale-check.md               # the site at about 200 countries
     ├── ux-analysis.md               # the usability review of 2026-10
