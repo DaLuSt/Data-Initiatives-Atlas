@@ -16,6 +16,7 @@ Anchor entity: [[BO]]
 
 - [[BO-DS-5340]]
 - [[BO-LEY-1405-2021]] — Law No. 1405 on Official Statistics, Bolivia
+- [[BO-DS-28168]] — Supreme Decree No. 28168 on Access to Information and Transparency of the Executive (Bolivia)
 
 ## Strategies
 

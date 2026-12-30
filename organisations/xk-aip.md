@@ -21,7 +21,7 @@ coverage: low
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-12-19"
+last_verified: "2026-12-30"
 previous_version: null
 successor: null
 
@@ -42,17 +42,28 @@ relationships:
     confidence: high
     valid_from: null
     valid_until: null
+  - type: governed-by
+    target: XK-LAW-06-L-081
+    source: fact
+    evidence: "Read 2026-12-30. Law No. 06/L-081 on access to public documents, article 20: a person who was refused can complain to the Agency, which decides within thirty days; article 27: 'Agjencia është kompetente për mbikëqyrjen dhe sigurimin e zbatimit të këtij Ligji'."
+    confidence: high
+    valid_from: "2019-07-19"
+    valid_until: null
 
 sources:
   - title: "Ligji Nr. 06/L-082 për Mbrojtjen e të Dhënave Personale (Gazeta Zyrtare e Republikës së Kosovës, Nr. 6/2019)"
     url: "https://gzk.rks-gov.net/ActDocumentDetail.aspx?ActID=18616"
     publisher: "Zyra e Kryeministrit, Gazeta Zyrtare e Republikës së Kosovës"
     accessed: "2026-12-19"
+  - title: "Ligji Nr. 06/L-081 për Qasje në Dokumente Publike (Gazeta Zyrtare e Republikës së Kosovës, Nr. 13/2019)"
+    url: "https://gzk.rks-gov.net/ActDocumentDetail.aspx?ActID=20505"
+    publisher: "Zyra e Kryeministrit, Gazeta Zyrtare e Republikës së Kosovës"
+    accessed: "2026-12-30"
 ---
 
 # Agjencia për Informim dhe Privatësi (AIP)
 
-> **Read 2026-12-19** in the Official Gazette: Article 57 and the transitional provisions of Law No. 06/L-082. The Agency's own website and the law on access to public documents were not read, so the start date is empty and no official English name is recorded.
+> **Read 2026-12-19** in the Official Gazette: Article 57 and the transitional provisions of Law No. 06/L-082. The law on access to public documents, [[XK-LAW-06-L-081]], was read on 2026-12-30. The Agency's own website was not read, so the start date is empty and no official English name is recorded.
 
 ## Notes
 

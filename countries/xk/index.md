@@ -18,6 +18,7 @@ Anchor entity: [[XK]]
 
 - [[XK-LAW-06-L-082]] — Law No. 06/L-082 on Protection of Personal Data (Official Gazette No. 6/2019), aligned with the GDPR _(added 2026-12-19)_
 - [[XK-LAW-04-L-036]]
+- [[XK-LAW-06-L-081]] — Law No. 06/L-081 on Access to Public Documents (Kosovo)
 
 ## Frameworks and standards
 

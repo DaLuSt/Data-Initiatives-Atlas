@@ -38,6 +38,7 @@ Anchor entity: [[FR]]
 - [[FR-DNRED]] — Direction nationale du renseignement et des enquêtes douanières (National Directorate of Customs Intelligence and Investigations)
 - [[FR-FRANCE-TITRES]] — Agence nationale des titres sécurisés
 - [[FR-TRACFIN]] — Traitement du renseignement et action contre les circuits financiers clandestins (Financial Intelligence Unit (France))
+- [[FR-CADA]] — Commission for Access to Administrative Documents, France
 
 ## Legislation
 
@@ -55,6 +56,7 @@ Anchor entity: [[FR]]
   [[FR-RGS]] _(added 2026-09-04)_
 - [[FR-ORDONNANCE-2010-1232]] — France's [[EU-INSPIRE]] transposition
   _(one article of an environmental-law omnibus; added 2026-09-04)_
+- [[FR-CRPA-ACCES]] — Code of relations between the public and the administration, Book III: access to administrative documents (France)
 
 ## Frameworks and standards
 

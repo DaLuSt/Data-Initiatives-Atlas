@@ -3,15 +3,15 @@
 > **Generated file — do not hand-edit.** Regenerate with
 > `python tools/source_hosts.py --markdown -o discovery/reverification-allowlist.md`
 
-Generated: 2026-12-29
+Generated: 2026-12-30
 
 ## Why this exists
 
-**0 of the Atlas's 2149 entities have never had a cited source read.** Their `sources:` URLs were confirmed to exist by a search index and nothing more, which is what `verification: search-only` records.
+**0 of the Atlas's 2168 entities have never had a cited source read.** Their `sources:` URLs were confirmed to exist by a search index and nothing more, which is what `verification: search-only` records.
 
 Closing that debt — the re-verification pass — needs outbound HTTPS to the hosts those URLs point at. In an environment with a restricted egress policy, this is the allowlist to request. A denial shows up as `403 to CONNECT` from the proxy, which is an environment-level network policy and cannot be changed from inside a session. See `discovery/unresolved.md` for the standing record of the sourcing debt.
 
-The Atlas currently cites **5630 source URLs** across **1320 hosts**, collapsing to **898 registrable domains**.
+The Atlas currently cites **5663 source URLs** across **1329 hosts**, collapsing to **902 registrable domains**.
 
 ## Highest value first
 
@@ -27,12 +27,12 @@ A domain here is an **allowlist pattern**, not a URL. Most of them also happen t
 | `coe.int` | 127 | 43 | `edoc.coe.int` | ✅ opens | ✅ 2026-08-21 |
 | `legislation.gov.uk` | 107 | 53 | `www.legislation.gov.uk` | ✅ opens |  |
 | `gov.pl` | 97 | 33 | `api.dane.gov.pl` | ✅ opens |  |
-| `gouv.fr` | 71 | 27 | `aide.monespacenis2.cyber.gouv.fr` | ✅ opens |  |
+| `gouv.fr` | 75 | 29 | `aide.monespacenis2.cyber.gouv.fr` | ✅ opens |  |
 | `overheid.nl` | 67 | 49 | `data.overheid.nl` | ✅ opens |  |
 | `bund.de` | 66 | 31 | `bmds.bund.de` | ✅ opens | ✅ 2026-08-21 |
+| `fao.org` | 65 | 63 | `faolex.fao.org` |  |  |
 | `afristat.org` | 65 | 39 | `www.afristat.org` |  |  |
 | `boe.es` | 60 | 45 | `www.boe.es` | ✅ opens |  |
-| `fao.org` | 58 | 58 | `faolex.fao.org` |  |  |
 | `admin.ch` | 51 | 16 | `fedlex.data.admin.ch` |  |  |
 | `digitaleoverheid.nl` | 48 | 33 | `www.digitaleoverheid.nl` | ✅ opens |  |
 | `gob.es` | 42 | 22 | `administracion.gob.es` | ⚠ namespace only — no site at the apex |  |
@@ -212,6 +212,7 @@ governo.it
 govinfo.gov
 govmu.org
 govt.nz
+idea.int
 igad.int
 internationaldataspaces.org
 intnet.eu
@@ -237,6 +238,7 @@ overheid.nl
 palaugov.pw
 rijksoverheid.nl
 rks-gov.net
+rrn.fgov.be
 sadc.int
 service.gov.uk
 sieca.int
@@ -595,6 +597,7 @@ gsmonline.pl
 gub.uy
 guineaecuatorialpress.com
 gv.at
+haac.bj
 haufe.de
 hcp.ma
 hdruk.ac.uk
@@ -889,6 +892,7 @@ statistica.sm
 statistics.gr
 statistik.at
 stcpservicos.pt
+stjornarradid.is
 stm.fi
 sud.rs
 sundhedsdatastyrelsen.dk

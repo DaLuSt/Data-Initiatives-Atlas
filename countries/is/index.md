@@ -18,6 +18,7 @@ Anchor entity: [[IS]]
 - [[IS-PERSONUVERND]] — data protection authority _(participates in the
   [[EU-EDPB]] under [[INTL-EEA-JCD-154-2018]], without a vote under Article
   68(3))_
+- [[IS-UNU]] — Information Appeals Committee, Iceland
 
 ## Legislation
 
@@ -27,6 +28,7 @@ Anchor entity: [[IS]]
 
 Applicable through the EEA route rather than scoped to Iceland:
 [[INTL-EEA-AGREEMENT]], [[INTL-EEA-JCD-154-2018]], [[EU-GDPR]].
+- [[IS-UPPLYSINGALOG]] — Information Act No. 140/2012 (Iceland)
 
 ## Frameworks and standards
 

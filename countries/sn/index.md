@@ -13,6 +13,7 @@ Anchor entity: [[SN]]
 
 - [[SN-CDP]] — Personal Data Commission, Senegal
 - [[SN-ANSD]] — National Agency of Statistics and Demography, Senegal
+- [[SN-CONAI]] — National Commission for Access to Information, Senegal
 
 ## Legislation
 
@@ -20,3 +21,4 @@ Anchor entity: [[SN]]
 - [[SN-LOI-2008-12]] — Law No. 2008-12 on the Protection of Personal Data, Senegal
 - [[SN-LOI-2004-21]] — Law No. 2004-21 on the Organisation of Statistical Activities, Senegal
 - [[SN-LOI-2026-20]] — Law No. 2026-20 on the Protection of Critical Information Infrastructure and Digital Security, Senegal
+- [[SN-LOI-2025-15]] — Law No. 2025-15 on Access to Information (Senegal)

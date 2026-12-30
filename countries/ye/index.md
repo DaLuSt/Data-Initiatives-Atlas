@@ -13,10 +13,12 @@ Anchor entity: [[YE]]
 ## Organisations
 
 - [[YE-CBY]]
+- [[YE-OCGI]] — Office of the Commissioner-General of Information
 
 ## Legislation
 
 - [[YE-LAW-14-2000]]
+- [[YE-LAW-13-2012]] — Law No. 13 of 2012 on the Right of Access to Information (Yemen)
 
 ## Frameworks and standards
 

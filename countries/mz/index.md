@@ -15,3 +15,4 @@ Anchor entity: [[MZ]]
 
 - [[MZ-TELECOM-LAW-4-2016]]
 - [[MZ-CYBERSECURITY-LAW-13-2026]]
+- [[MZ-LEI-34-2014]] — Law No. 34/2014 on the Right to Information (Mozambique)
