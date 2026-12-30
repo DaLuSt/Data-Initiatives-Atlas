@@ -16,3 +16,4 @@ Anchor entity: [[NA]]
 
 - [[NA-COMMUNICATIONS-ACT-2009]]
 - [[NA-COMMUNICATIONS-AMENDMENT-ACT-2020]]
+- [[NA-ACCESS-TO-INFORMATION-ACT]] — Access to Information Act (Namibia)

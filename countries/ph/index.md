@@ -14,3 +14,4 @@ Anchor entity: [[PH]]
 ## Legislation
 
 - [[PH-DPA]]
+- [[PH-EO-2-2016]] — Executive Order No. 2 of 2016 on Freedom of Information (Philippines)
