@@ -11,6 +11,7 @@ Anchor entity: [[QA]]
 
 - [[QA-CRA]]
 - [[QA-NCSA]] — National Cyber Security Agency, Qatar
+- [[QA-ACTA]] — Administrative Control and Transparency Authority (Qatar)
 
 ## Legislation
 
