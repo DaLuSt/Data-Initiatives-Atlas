@@ -18,6 +18,7 @@ Anchor entity: [[TJ]]
 
 - [[TJ-LAW-588-2010]]
 - [[TJ-LAW-1537-2018]] — Law No. 1537 of 3 August 2018 on the Protection of Personal Data (Tajikistan)
+- [[TJ-LAW-411-2008]] — Law No. 411 on the Right of Access to Information (Tajikistan)
 
 ## Frameworks and standards
 

@@ -143,6 +143,13 @@ class ProfilesTest(unittest.TestCase):
     def test_a_transparent_administration_law_counts(self):
         self.assertEqual(self.p["countries"]["YY"]["foi_law"], ["YY-IT", "YY-LU"])
 
+    def test_access_laws_with_a_name_of_their_own(self):
+        """Iceland's act and Benin's code do not carry "access to information" in their titles."""
+        import build_profiles
+        for name in ("upplysingalog nr. 140/2012", "loi portant code de l'information et de la communication"):
+            self.assertTrue(build_profiles.FOI_NAME.search(name), name)
+        self.assertFalse(build_profiles.FOI_NAME.search("communications act"))
+
     def test_every_listed_id_is_a_node(self):
         ids = {n["id"] for n in GRAPH["nodes"]}
         for cats in self.p["countries"].values():

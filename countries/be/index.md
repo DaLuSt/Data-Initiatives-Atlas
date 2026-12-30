@@ -75,6 +75,7 @@ Anchor entity: [[BE]]
 - [[BE-BUREAU-FEDERAL-DU-PLAN]] — Bureau fédéral du Plan (Federal Planning Bureau)
 - [[BE-IIS]] — Institut interfédéral de Statistique
 - [[BE-SCIENSANO]] — Sciensano
+- [[BE-CADA]] — Commission for access to and re-use of administrative documents, Belgium (federal)
 
 ## Legislation
 
@@ -109,6 +110,7 @@ Anchor entity: [[BE]]
 ### Further entries
 
 - [[BE-STATISTIEKWET-1962]] — Wet van 4 juli 1962 betreffende de openbare statistiek (Belgian Public Statistics Act)
+- [[BE-OPENBAARHEIDSWET-1994]] — Act of 11 April 1994 on the openness of administration (Belgium, federal)
 
 ## Frameworks and standards
 

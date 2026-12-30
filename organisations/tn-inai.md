@@ -8,20 +8,20 @@ alternative_names:
   - "INAI"
   - "هيئة النفاذ إلى المعلومة"
 description: >
-  Tunisia's independent authority for access to information, created by the organic law of 24 March 2016. It rules on appeals with binding decisions and follows how public bodies publish information.
+  Tunisia's independent authority for access to information, created by the organic law of 24 March 2016. It rules on appeals with binding decisions and follows how public bodies publish information. It was reported dissolved in August 2025.
 
 level: national
 country: TN
 region: null
 
-status: active
+status: unknown
 organisation_role: regulatory
-confidence: high
+confidence: medium
 coverage: low
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-12-23"
+last_verified: "2026-12-30"
 previous_version: null
 successor: null
 
@@ -48,11 +48,21 @@ sources:
     url: "https://inai.tn/en/presentation/"
     publisher: "Instance nationale d'accès à l'information (INAI), Tunisia"
     accessed: "2026-12-23"
+  - title: "Tunisia, August 2025: Government dissolves National Authority for Access to Information (INAI)"
+    url: "https://www.idea.int/democracytracker/report/tunisia/august-2025"
+    publisher: "International IDEA (Democracy Tracker)"
+    accessed: "2026-12-30"
 ---
 
 # National Authority for Access to Information, Tunisia
 
 > **Read 2026-12-23** (roadmap #1093).
+
+## Reported closed in August 2025
+
+International IDEA, an intergovernmental organisation, reports (read 2026-12-30): "In August, the government dissolved the
+National Authority for Access to Information (INAI)". Its report rests on press articles, and no official Tunisian text on
+the closure was found, so `status` is `unknown` rather than ended.
 
 ## What the source says
 

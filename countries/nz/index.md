@@ -16,3 +16,4 @@ Anchor entity: [[NZ]]
 - [[NZ-PRIVACY-ACT-2020]]
 - [[NZ-PRIVACY-AMENDMENT-ACT-2025]]
 - [[NZ-CUSTOMER-PRODUCT-DATA-ACT-2025]] — Customer and Product Data Act 2025 _(added 2026-12-29)_
+- [[NZ-OIA-1982]] — Official Information Act 1982 (New Zealand)
