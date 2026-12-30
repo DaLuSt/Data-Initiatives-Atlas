@@ -6,7 +6,7 @@ name_en: "Office of the Information Commissioner, Vanuatu"
 alternative_names:
   - "Office of the Information Commissioner, Vanuatu"
 description: >
-  The office of Vanuatu's Information Commissioner under the Right to Information Act of 2016. It hears appeals, issues guidelines and reports to Parliament each year. Only the act was read.
+  The office of Vanuatu's Information Commissioner under the Right to Information Act of 2016. It hears appeals, issues guidelines and reports to Parliament each year.
 
 level: national
 country: VU
@@ -19,7 +19,7 @@ coverage: low
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-12-23"
+last_verified: "2026-12-30"
 previous_version: null
 successor: null
 
@@ -46,6 +46,10 @@ sources:
     url: "https://faolex.fao.org/docs/pdf/van172667.pdf"
     publisher: "FAOLEX, Food and Agriculture Organization of the United Nations"
     accessed: "2026-12-23"
+  - title: "Vanuatu's answers to UNESCO's survey on access to information (SDG indicator 16.10.2), 2024, PDF"
+    url: "https://www.unesco.org/sites/default/files/medias/fichiers/2024/11/Vanuatu_SDG16102_2024.pdf"
+    publisher: "UNESCO (answers given by the government)"
+    accessed: "2026-12-30"
 ---
 
 # Office of the Information Commissioner, Vanuatu
@@ -57,4 +61,4 @@ sources:
 - **Appeals (section 64)** from applicants under the act.
 - **Yearly report to Parliament (section 61).**
 
-Whether a commissioner has been appointed was not read, so its status is `unknown`.
+**In practice:** by Vanuatu's answers to UNESCO, published in 2024, the oversight body published a yearly report, trained officials and kept statistics in 2022. They don't say whether a commissioner was in post, so its status stays `unknown`.

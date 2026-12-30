@@ -7,7 +7,7 @@ alternative_names:
   - "Institute for Access to Public Information, El Salvador"
   - "IAIP"
 description: >
-  El Salvador's institute for access to public information, created by the law of 2010 with its own legal personality and administrative and financial autonomy. It hears appeals against refusals. Only the law was read.
+  El Salvador's institute for access to public information, created by the law of 2010 with its own legal personality and administrative and financial autonomy. It hears appeals against refusals.
 
 level: national
 country: SV
@@ -20,7 +20,7 @@ coverage: low
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-12-23"
+last_verified: "2026-12-30"
 previous_version: null
 successor: null
 
@@ -47,6 +47,10 @@ sources:
     url: "https://www.jurisprudencia.gob.sv/DocumentosBoveda/D/2/2010-2019/2011/04/8EB2C.PDF"
     publisher: "Centro de Documentación Judicial, Corte Suprema de Justicia, El Salvador"
     accessed: "2026-12-23"
+  - title: "El Salvador's answers to UNESCO's survey on access to information (SDG indicator 16.10.2), 2024, PDF"
+    url: "https://www.unesco.org/sites/default/files/medias/fichiers/2024/11/ElSalvador_SDG16102_2024.pdf"
+    publisher: "UNESCO (answers given by the government)"
+    accessed: "2026-12-30"
 ---
 
 # Institute for Access to Public Information, El Salvador
@@ -58,4 +62,4 @@ sources:
 - **Tasks (Article 58):** "Velar por la correcta interpretación y aplicación de esta ley."
 - **Appeals (Article 82):** from applicants who were refused information.
 
-Whether it is working today was not read, so its status is `unknown`.
+**In practice:** by El Salvador's answers to UNESCO, published in 2024, the institute published a yearly report, trained officials and kept statistics in 2023. Whether it works today was not read, so its status stays `unknown`.

@@ -7,11 +7,11 @@ Generated: 2026-12-30
 
 ## Why this exists
 
-**0 of the Atlas's 2185 entities have never had a cited source read.** Their `sources:` URLs were confirmed to exist by a search index and nothing more, which is what `verification: search-only` records.
+**0 of the Atlas's 2187 entities have never had a cited source read.** Their `sources:` URLs were confirmed to exist by a search index and nothing more, which is what `verification: search-only` records.
 
 Closing that debt — the re-verification pass — needs outbound HTTPS to the hosts those URLs point at. In an environment with a restricted egress policy, this is the allowlist to request. A denial shows up as `403 to CONNECT` from the proxy, which is an environment-level network policy and cannot be changed from inside a session. See `discovery/unresolved.md` for the standing record of the sourcing debt.
 
-The Atlas currently cites **5687 source URLs** across **1333 hosts**, collapsing to **905 registrable domains**.
+The Atlas currently cites **5700 source URLs** across **1335 hosts**, collapsing to **907 registrable domains**.
 
 ## Highest value first
 
@@ -136,6 +136,7 @@ gov.fj
 gov.ge
 gov.gh
 gov.gn
+gov.gr
 gov.gy
 gov.hr
 gov.hu
@@ -506,6 +507,7 @@ epc.ac.uk
 epic.org
 errin.eu
 esdn.eu
+et.gr
 etsi.org
 eubelius.com
 eucrim.eu

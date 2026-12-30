@@ -13,13 +13,13 @@ level: national
 country: MW
 region: null
 
-status: adopted
+status: active
 confidence: high
 coverage: medium
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-12-23"
+last_verified: "2026-12-30"
 previous_version: null
 successor: null
 
@@ -46,6 +46,10 @@ sources:
     url: "https://faolex.fao.org/docs/pdf/mlw219892.pdf"
     publisher: "FAOLEX, Food and Agriculture Organization of the United Nations"
     accessed: "2026-12-23"
+  - title: "Malawi's answers to UNESCO's survey on access to information (SDG indicator 16.10.2), 2024, PDF"
+    url: "https://www.unesco.org/sites/default/files/medias/fichiers/2024/11/Malawi_SDG16102_2024.pdf"
+    publisher: "UNESCO (answers given by the government)"
+    accessed: "2026-12-30"
 ---
 
 # Access to Information Act, 2016 (Malawi)
@@ -58,6 +62,6 @@ sources:
 - **Time limit:** a notice within fifteen working days of the request.
 - **Oversight:** the Human Rights Commission ([[MW-HRC]]).
 
-The act starts on a day the Minister appoints, and no such order was read, so `start_date` is empty and the status is `adopted`, which here means: not shown to be in force.
+The act starts on a day the Minister appoints. That order was not read, so `start_date` is empty. It is applied: Malawi's answers to UNESCO, published in 2024, report 5,134 formal requests in 2023, seven of them refused, and a Human Rights Commission that publishes a yearly report and trains officials.
 
 Read in FAOLEX, the law database of the UN's Food and Agriculture Organization, which holds the edition of the Laws.Africa project.

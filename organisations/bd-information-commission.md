@@ -6,7 +6,7 @@ name_en: "Information Commission, Bangladesh"
 alternative_names:
   - "Information Commission, Bangladesh"
 description: >
-  Bangladesh's Information Commission, the statutory independent body that the Right to Information Act of 2009 establishes to carry out its purposes. Only the act was read.
+  Bangladesh's Information Commission, the statutory independent body that the Right to Information Act of 2009 establishes to carry out its purposes.
 
 level: national
 country: BD
@@ -19,7 +19,7 @@ coverage: low
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-12-23"
+last_verified: "2026-12-30"
 previous_version: null
 successor: null
 
@@ -46,6 +46,10 @@ sources:
     url: "https://bdlaws.minlaw.gov.bd/act-print-1011.html"
     publisher: "Laws of Bangladesh, Ministry of Law"
     accessed: "2026-12-23"
+  - title: "Bangladesh's answers to UNESCO's survey on access to information (SDG indicator 16.10.2), 2024, PDF"
+    url: "https://www.unesco.org/sites/default/files/medias/fichiers/2024/11/Bangladesh_SDG16102_2024.pdf"
+    publisher: "UNESCO (answers given by the government)"
+    accessed: "2026-12-30"
 ---
 
 # Information Commission, Bangladesh
@@ -56,4 +60,4 @@ sources:
 
 - **Establishment (section 11):** within 90 days of the act taking effect, as a statutory independent body with its own seal.
 
-The Commission's own site did not answer, so whether it is working today was not read and its status is `unknown`.
+**In practice:** by Bangladesh's answers to UNESCO, published in 2024, the Commission published a yearly report, trained officials and kept statistics in 2023. Its own site did not answer. Whether it works today was not read, so its status stays `unknown`.
