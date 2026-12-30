@@ -11,7 +11,7 @@ Generated: 2026-12-30
 
 Closing that debt — the re-verification pass — needs outbound HTTPS to the hosts those URLs point at. In an environment with a restricted egress policy, this is the allowlist to request. A denial shows up as `403 to CONNECT` from the proxy, which is an environment-level network policy and cannot be changed from inside a session. See `discovery/unresolved.md` for the standing record of the sourcing debt.
 
-The Atlas currently cites **5700 source URLs** across **1335 hosts**, collapsing to **907 registrable domains**.
+The Atlas currently cites **5709 source URLs** across **1339 hosts**, collapsing to **910 registrable domains**.
 
 ## Highest value first
 
@@ -370,6 +370,7 @@ bundestag.de
 bundeswirtschaftsministerium.de
 buzer.de
 caa.co.uk
+cada.fr
 caidp.ci
 canada.ca
 capgemini.com
@@ -704,9 +705,11 @@ linklaters.com
 localret.cat
 logir.fo
 lovdata.no
+lrs.lt
 lsm.lv
 lydian.be
 macra.mw
+majlis.ir
 manufacturingdataspace-csa.eu
 mbkaya.com
 medialaws.eu

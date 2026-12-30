@@ -5,6 +5,7 @@ name: "Law on the Right to Receive Information and Reuse Data (Lithuania)"
 alternative_names:
   - "Law on the Right to Receive Information and Reuse of Data"
   - "Law on the Right to Obtain Information and the Reuse of Data"
+  - "Lietuvos Respublikos teisės gauti informaciją ir duomenų pakartotinio naudojimo įstatymas"
 description: >
   Lithuania's law on access to public sector information and its re-use. People get an answer within twenty days. Amendments in force since 17 July 2021 transposed the EU Open Data Directive and oblige institutions to list their data and open them on request.
 
@@ -16,7 +17,7 @@ status: active
 confidence: medium
 coverage: medium
 verification: primary-source
-start_date: null
+start_date: 2000-06-01
 end_date: null
 last_verified: "2026-12-30"
 previous_version: null
@@ -28,7 +29,7 @@ relationships:
   - type: applies-in
     target: LT
     source: fact
-    evidence: "Read 2026-12-24. The Commission's factsheet: 'The amended Law on the Right to Receive Information and Reuse of Data entered into force on 17 July 2021.' A law of Lithuania. Scope anchor under metadata/relationship-types.md §2.3."
+    evidence: "Read 2026-12-24. The Commission's factsheet: 'The amended Law on the Right to Receive Information and Reuse of Data entered into force on 17 July 2021.' A law of Lithuania. Register entry of Law No. VIII-1524: 'Įsigalioja 2000-06-01'. Scope anchor under metadata/relationship-types.md §2.3."
     confidence: high
     valid_from: null
     valid_until: null
@@ -49,6 +50,14 @@ sources:
     url: "https://track.unodc.org/uploads/documents/UNCAC/WorkingGroups/ImplementationReviewGroup/16-20June2025/CAC-COSP-IRG-II-2-1-Add.38/2504185E.pdf"
     publisher: "United Nations Office on Drugs and Crime (UNODC)"
     accessed: "2026-12-30"
+  - title: "Lietuvos Respublikos teisės gauti informaciją ir duomenų pakartotinio naudojimo įstatymas, No. VIII-1524 (version valid 1 January to 31 December 2026)"
+    url: "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.94745/asr"
+    publisher: "Seimas of the Republic of Lithuania, register of legal acts"
+    accessed: "2026-12-30"
+  - title: "Lietuvos Respublikos viešojo administravimo įstatymas, No. VIII-1234 (version valid 1 October to 31 December 2026)"
+    url: "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.83679/asr"
+    publisher: "Seimas of the Republic of Lithuania, register of legal acts"
+    accessed: "2026-12-30"
 ---
 
 # Law on the Right to Receive Information and Reuse Data (Lithuania)
@@ -59,7 +68,7 @@ sources:
 
 - **Inventory:** institutions must list their data, so that it is known what the state holds, and open data when users ask for them.
 - **Central opening:** datasets are anonymised and opened through a system managed by the State Data Agency ([[LT-STATE-DATA-AGENCY]]).
-- **Start:** the amended text applies from 17 July 2021. The start of the first version was not read, so `start_date` is empty.
+- **Start:** the amended text applies from 17 July 2021. The first version, Law No. VIII-1524 of 11 January 2000, started on 1 June 2000 by its register entry; `start_date` gives that date.
 
 ## Access to information
 
@@ -71,4 +80,10 @@ sources:
 - **Refusal:** complaints go to the Administrative Disputes Commission or the Seimas Ombudsperson, or straight to the courts.
 - **Oversight:** "There is no centralized coordinating body for access to information."
 
-The law's own text was not read: this rests on the European Commission's 2024 factsheet and the United Nations review.
+## The law
+
+- **Who may ask (article 3(15)):** people, companies and other bodies from Lithuania, the EU and the European Economic Area.
+- **Time:** this law sends requests to the Law on Public Administration (article 13(1)), which gives twenty working days ("per 20 darbo dienų", article 10(4)), with at most ten more. That is the limit for an administrative decision on a request. No separate limit for information requests was found in the parts read, so the review's "20 days" are probably these working days.
+- **Complaints (article 18):** under the same law: within one month to the same or a higher body, a dispute body or the administrative court.
+
+Read in a browser in a desktop session of this project on 2026-12-30; the site does not serve automated requests from the cloud, so the quotes were not re-checked there. The version read is valid until 31 December 2026 and has to be looked at again after that. The latest amendment listed is No. XV-564 of 20 November 2025.
