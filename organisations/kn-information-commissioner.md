@@ -6,7 +6,7 @@ alternative_names:
   - "Office of the Information Commissioner"
 description: >
   The statutory office appointed under section 35 of the Freedom of Information Act, to which Part V of the Data Protection Act, 2018 gives the monitoring and enforcement functions under that Act.
-  No appointment or body page was found, and whether the office exists in practice was not established.
+  In 2024 the government told UNESCO that no commissioner had been appointed.
 
 level: national
 country: KN
@@ -19,7 +19,7 @@ coverage: low
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-11-01"
+last_verified: "2026-12-30"
 previous_version: null
 successor: null
 
@@ -63,11 +63,19 @@ sources:
     url: "https://www.sknis.gov.kn/?p=84208"
     publisher: "St. Kitts and Nevis Information Service"
     accessed: "2026-12-26"
+  - title: "Saint Kitts and Nevis's answers to UNESCO's survey on access to information (SDG indicator 16.10.2), 2024, PDF"
+    url: "https://www.unesco.org/sites/default/files/medias/fichiers/2024/11/SaintKittsandNevis_SDG16102_2024.pdf"
+    publisher: "UNESCO (answers given by the government)"
+    accessed: "2026-12-30"
 ---
 
 # Information Commissioner (Saint Kitts and Nevis)
 
 > **Created 2026-11-01** (roadmap #478). `status: unknown`: the Act provides for the office; no appointment was found. The Freedom of Information Act that creates it, [[KN-FOIA-2018]], was read on 2026-12-26.
+
+## In practice
+
+The government's answers to UNESCO, published in 2024: "There is no Information Commissioner appointed pursuant to Section 35 of the Freedom of Information Act (#6 of 2018)." Whether that has changed since the amendment of 2024 was not read.
 
 ## Relationships
 

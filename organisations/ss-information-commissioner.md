@@ -6,7 +6,7 @@ name_en: "Information Commissioner, South Sudan"
 alternative_names:
   - "Information Commissioner, South Sudan"
 description: >
-  The Information Commissioner that South Sudan's Right of Access to Information Act of 2013 provides for. It hears complaints and reports on how bodies comply. Only the act was read.
+  The Information Commissioner that South Sudan's Right of Access to Information Act of 2013 provides for. It hears complaints and reports on how bodies comply.
 
 level: national
 country: SS
@@ -19,7 +19,7 @@ coverage: low
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-12-23"
+last_verified: "2026-12-30"
 previous_version: null
 successor: null
 
@@ -46,6 +46,10 @@ sources:
     url: "https://faolex.fao.org/docs/pdf/ssd182371.pdf"
     publisher: "FAOLEX, Food and Agriculture Organization of the United Nations"
     accessed: "2026-12-23"
+  - title: "South Sudan's answers to UNESCO's survey on access to information (SDG indicator 16.10.2), 2024, PDF"
+    url: "https://www.unesco.org/sites/default/files/medias/fichiers/2024/11/SouthSudan_SDG16102_2024.pdf"
+    publisher: "UNESCO (answers given by the government)"
+    accessed: "2026-12-30"
 ---
 
 # Information Commissioner, South Sudan
@@ -57,4 +61,4 @@ sources:
 - **Appointment (section 35):** the President nominates from a list of four, and the National Legislative Assembly approves.
 - **Functions (section 40):** "monitor and report on the compliance by public or private bodies with their obligations under this Act".
 
-Whether a commissioner has been appointed was not read, so its status is `unknown`.
+**In practice:** South Sudan's answers to UNESCO, published in 2024, say: "The Information Commission is under establishment." Whether it exists today was not read, so its status is `unknown`.

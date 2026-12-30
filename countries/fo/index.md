@@ -16,6 +16,7 @@ Anchor entity: [[FO]]
 ## Legislation
 
 - [[FO-LOGTINGSLOG-80-2020]] — Act No. 80 of 7 June 2020 on the Protection of Personal Data, Faroe Islands
+- [[FO-LOGTINGSLOG-133-1993]] — Act No. 133 of 1993 on access to documents of the administration (Faroe Islands)
 
 ## Frameworks and standards
 

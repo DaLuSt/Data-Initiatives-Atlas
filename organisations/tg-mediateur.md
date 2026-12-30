@@ -6,20 +6,20 @@ name_en: "Mediator of the Republic, Togo"
 alternative_names:
   - "Mediator of the Republic, Togo"
 description: >
-  Togo's Mediator of the Republic. The law of 2016 on access to information has the Mediator watch over the right of access and give an opinion when a body refuses. Only that law was read.
+  Togo's Mediator of the Republic. The law of 2016 on access to information has the Mediator watch over the right of access and give an opinion when a body refuses.
 
 level: national
 country: TG
 region: null
 
-status: unknown
+status: active
 organisation_role: regulatory
 confidence: high
 coverage: low
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-12-23"
+last_verified: "2026-12-30"
 previous_version: null
 successor: null
 
@@ -46,6 +46,10 @@ sources:
     url: "https://faolex.fao.org/docs/pdf/tog234795.pdf"
     publisher: "FAOLEX, Food and Agriculture Organization of the United Nations"
     accessed: "2026-12-23"
+  - title: "Togo's answers to UNESCO's survey on access to information (SDG indicator 16.10.2), 2024, PDF"
+    url: "https://www.unesco.org/sites/default/files/medias/fichiers/2024/11/Togo_SDG16102_2024.pdf"
+    publisher: "UNESCO (answers given by the government)"
+    accessed: "2026-12-30"
 ---
 
 # Mediator of the Republic, Togo
@@ -56,4 +60,4 @@ sources:
 
 - **Opinions:** within fifteen days of registering a request.
 
-Whether it is working today was not read, so its status is `unknown`.
+**In practice:** Togo's answers to UNESCO, published in 2024, give the ombudsman as the oversight body for the law of 2016, and say that it gave guidance to officials and informed the public in 2023. They report 93 formal requests between July 2022 and June 2023, sixteen of them refused.

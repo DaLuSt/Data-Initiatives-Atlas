@@ -20,6 +20,7 @@ Anchor entity: [[GR]]
 - [[GR-LAW-3832-2010]] — Law 3832/2010, the Greek Statistical Law _(established ELSTAT; added 2026-12-19)_
 - [[GR-LAW-4624-2019]]
 - [[GR-LAW-4727-2020]] — Law No. 4727/2020 on Digital Governance (Greece)
+- [[GR-LAW-2690-1999]] — Administrative Procedure Code, article 5 on access to public documents (Law 2690/1999, Greece)
 
 ## Frameworks and standards
 

@@ -98,7 +98,9 @@ fit to add at all.
   - **Armenia:** `arlis.am/hy/acts/<id>/latest` serves the version in force and lists the amendments. **Azerbaijan:**
     `e-qanun.az/framework/<id>` needs a browser; `api.e-qanun.az/framework/<id>` gives the record. **Jersey:**
     `jerseylaw.je/laws/current/l_<n>_<yyyy>`, with commencement dates at the end. **Faroe Islands:**
-    `logir.fo/Logtingslog/<n>-fra-<dd-mm-yyyy>-<title>`. **Ghana:** the Data Protection Commission hosts acts 843, 989
+    `logir.fo/Logtingslog/<n>-fra-<dd-mm-yyyy>-<title>`; when the title is unknown, use the search form (number and
+    year) in the headless browser. **Greece:** the Government Gazette is at `api.et.gr/apiFEK/<series>/<year>/<issue>/pdf`
+    (series 1 is A, 2 is B; the 1999 issue tried is a scan), and `mitos.gov.gr` lists the law articles behind each procedure. **Ghana:** the Data Protection Commission hosts acts 843, 989
     and 1038 at `dpc.gov.gh/regulation/?type=act`. **Vatican City:** `vaticanstate.va/en/norm-general.html`.
   - **French-speaking Africa, official gazettes as PDFs with a text layer:** Mali, `sgg-mali.ml/JO/<yyyy>/mali-jo-<yyyy>-<nn>.pdf`;
     Mauritania, `msgg.gov.mr/JO/<yyyy>/mauritanie-jo-<yyyy>-<nnnn>.pdf`. **Cabo Verde:** `boe.incv.cv/Bulletins/Download/<id>`.

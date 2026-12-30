@@ -19,7 +19,7 @@ coverage: medium
 verification: primary-source
 start_date: null
 end_date: null
-last_verified: "2026-12-26"
+last_verified: "2026-12-30"
 previous_version: null
 successor: null
 
@@ -50,6 +50,10 @@ sources:
     url: "https://faolex.fao.org/docs/pdf/stk238922.pdf"
     publisher: "FAOLEX (Food and Agriculture Organization of the United Nations)"
     accessed: "2026-12-26"
+  - title: "Saint Kitts and Nevis's answers to UNESCO's survey on access to information (SDG indicator 16.10.2), 2024, PDF"
+    url: "https://www.unesco.org/sites/default/files/medias/fichiers/2024/11/SaintKittsandNevis_SDG16102_2024.pdf"
+    publisher: "UNESCO (answers given by the government)"
+    accessed: "2026-12-30"
 ---
 
 # Freedom of Information Act, 2018 (Saint Kitts and Nevis)
@@ -62,5 +66,7 @@ sources:
 - **Time:** thirty working days; seven days where someone's life or liberty is at stake.
 - **Commissioner (section 35):** appointed by the Governor-General on the Prime Minister's recommendation ([[KN-INFORMATION-COMMISSIONER]]).
 - **Amended in 2024:** Act No. 18 of 2024 lets the Ombudsman or the Special Prosecutor hold the post, and sets a term of up to five years.
+
+**Not applied yet in 2024.** The government's answers to UNESCO say: "The Act is not currently enforced." That is why its status is `adopted`.
 
 An amendment act of 2023 (No. 4 of 2023) appears in search results and was not read.
