@@ -46,6 +46,10 @@ sources:
     url: "https://laws.bahamas.gov.bs/cms/images/LEGISLATION/PRINCIPAL/2017/2017-0001/2017-0001_1.pdf"
     publisher: "Laws of The Bahamas Online (Government of The Bahamas)"
     accessed: "2026-12-30"
+  - title: "Freedom of Information Act, 2017 (Appointed Day) Notice, 2017 (S.I. No. 33 of 2017, PDF)"
+    url: "https://laws.bahamas.gov.bs/cms/images/LEGISLATION/SUBORDINATE/2017/2017-0033/2017-0033_1.pdf"
+    publisher: "Laws of The Bahamas Online (Government of The Bahamas)"
+    accessed: "2026-12-30"
 ---
 
 # Information Commissioner, The Bahamas
@@ -57,6 +61,6 @@ sources:
 - **Appointment (section 30):** by the Governor-General on the Prime Minister's recommendation, after consulting the Leader of the Opposition, for five years.
 - **Independence (section 33):** the Commissioner "shall enjoy independence and autonomy in operating and administering the Freedom of Information Unit" and answers to Parliament.
 - **Appeals (sections 39 and 40):** decided within thirty days, which can be extended once by thirty days.
-- **Created by** [[BS-FOIA-2017]].
+- **Created by** [[BS-FOIA-2017]]; the sections on the office started on 21 April 2017 (S.I. No. 33 of 2017). No notice was found that starts the part on appeals.
 
 `status` is `unknown`: press reports of 2021 say a commissioner was appointed, but no official page was read.
