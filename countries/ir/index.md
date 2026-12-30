@@ -15,7 +15,7 @@ Anchor entity: [[IR]]
 
 ## Legislation
 
-_None yet._
+- [[IR-FREE-ACCESS-INFORMATION-ACT]] — Publication and Free Access to Information Act (Iran)
 
 ## Frameworks and standards
 

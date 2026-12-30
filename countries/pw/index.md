@@ -16,7 +16,7 @@ Anchor entity: [[PW]]
 
 ## Legislation
 
-_None yet._
+- [[PW-OPEN-GOVERNMENT-ACT]] — Open Government Act (Palau)
 
 ## Frameworks and standards
 

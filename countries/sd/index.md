@@ -14,3 +14,4 @@ Anchor entity: [[SD]]
 ## Legislation
 
 - [[SD-TELECOM-POST-ACT-2018]]
+- [[SD-RIGHT-TO-INFORMATION-ACT-2015]] — Right to Information Act 2015 (Sudan)
