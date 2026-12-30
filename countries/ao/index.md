@@ -18,3 +18,4 @@ Anchor entity: [[AO]]
 - [[AO-LEI-23-11]]
 - [[AO-LEI-22-11]] — Law No. 22/11 on the Protection of Personal Data, Angola
 - [[AO-LEI-3-11]] — Law No. 3/11 on the National Statistical System (Angola)
+- [[AO-LEI-11-02]] — Law 11/02 on Access to Administrative Documents (Angola)

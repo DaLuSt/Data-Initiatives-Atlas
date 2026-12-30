@@ -7,11 +7,11 @@ Generated: 2026-12-30
 
 ## Why this exists
 
-**0 of the Atlas's 2168 entities have never had a cited source read.** Their `sources:` URLs were confirmed to exist by a search index and nothing more, which is what `verification: search-only` records.
+**0 of the Atlas's 2182 entities have never had a cited source read.** Their `sources:` URLs were confirmed to exist by a search index and nothing more, which is what `verification: search-only` records.
 
 Closing that debt — the re-verification pass — needs outbound HTTPS to the hosts those URLs point at. In an environment with a restricted egress policy, this is the allowlist to request. A denial shows up as `403 to CONNECT` from the proxy, which is an environment-level network policy and cannot be changed from inside a session. See `discovery/unresolved.md` for the standing record of the sourcing debt.
 
-The Atlas currently cites **5663 source URLs** across **1329 hosts**, collapsing to **902 registrable domains**.
+The Atlas currently cites **5680 source URLs** across **1333 hosts**, collapsing to **905 registrable domains**.
 
 ## Highest value first
 
@@ -22,7 +22,7 @@ A domain here is an **allowlist pattern**, not a URL. Most of them also happen t
 | Domain | URLs | Entities | Example host | Opened | Content confirmed |
 |---|---|---|---|---|---|
 | `europa.eu` | 628 | 313 | `certification.enisa.europa.eu` | ✅ opens | ✅ 2026-08-21 |
-| `un.org` | 339 | 242 | `digitallibrary.un.org` | ✅ opens |  |
+| `un.org` | 341 | 244 | `digitallibrary.un.org` | ✅ opens |  |
 | `wikipedia.org` | 232 | 204 | `ca.wikipedia.org` | ✅ opens |  |
 | `coe.int` | 127 | 43 | `edoc.coe.int` | ✅ opens | ✅ 2026-08-21 |
 | `legislation.gov.uk` | 107 | 53 | `www.legislation.gov.uk` | ✅ opens |  |
@@ -650,6 +650,7 @@ ipq.pt
 irishstatutebook.ie
 irishtimes.com
 ishare.eu
+isleofmangsc.com
 issuu.com
 istat.it
 isvs.cz
@@ -777,6 +778,7 @@ or.ke
 or.th
 ordnancesurvey.co.uk
 org.bw
+org.im
 org.ls
 org.mt
 org.mx
@@ -944,6 +946,7 @@ ungeneva.org
 unievanwaterschappen.nl
 unizar.es
 unmz.cz
+unodc.org
 unsceb.org
 urbact.eu
 urcabahamas.bs

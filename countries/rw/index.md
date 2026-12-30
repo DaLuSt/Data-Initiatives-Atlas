@@ -18,3 +18,4 @@ Anchor entity: [[RW]]
 - [[RW-LAW-058-2021]]
 - [[RW-NATIONAL-DATA-SHARING-POLICY-2025]] — The National Data Sharing Policy (Rwanda)
 - [[RW-DATA-GOVERNANCE-FRAMEWORK]] — National Data Governance Framework
+- [[RW-LAW-04-2013]] — Law No. 04/2013 of 8 February 2013 relating to access to information (Rwanda)

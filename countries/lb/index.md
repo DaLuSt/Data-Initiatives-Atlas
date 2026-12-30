@@ -15,3 +15,4 @@ Anchor entity: [[LB]]
 
 - [[LB-LAW-431-2002]]
 - [[LB-LAW-81-2018]] — Law No. 81/2018 (Electronic Transactions and Personal Data)
+- [[LB-RIGHT-ACCESS-INFORMATION-ACT]] — Act on the Right of Access to Information (Lebanon)

@@ -17,6 +17,7 @@ Anchor entity: [[MC]]
 
 - [[MC-LOI-1565]]
 - [[MC-LOI-1383-2011]] — Law No. 1.383 for a Digital Principality _(added 2026-12-29)_
+- [[MC-OS-3413-2011]] — Sovereign Ordinance No. 3.413 of 29 August 2011 on relations between the administration and the public, including access to administrative documents (Monaco)
 
 ## Frameworks and standards
 

@@ -16,3 +16,4 @@ Anchor entity: [[QA]]
 
 - [[QA-CSP-REGULATION]]
 - [[QA-LAW-13-2016]] — Law No. (13) of 2016 on Protecting Personal Data Privacy
+- [[QA-LAW-9-2022]] — Act No. 9 of 2022 on the right of access to information (Qatar)

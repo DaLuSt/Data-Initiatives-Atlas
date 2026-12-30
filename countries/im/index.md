@@ -16,6 +16,7 @@ Anchor entity: [[IM]]
 ## Legislation
 
 - [[IM-DPA-2018]] — Data Protection Act 2018 (Isle of Man)
+- [[IM-FOIA-2015]] — Freedom of Information Act 2015 (Isle of Man)
 
 ## Frameworks and standards
 

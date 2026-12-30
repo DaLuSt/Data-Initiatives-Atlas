@@ -144,9 +144,10 @@ class ProfilesTest(unittest.TestCase):
         self.assertEqual(self.p["countries"]["YY"]["foi_law"], ["YY-IT", "YY-LU"])
 
     def test_access_laws_with_a_name_of_their_own(self):
-        """Iceland's act and Benin's code do not carry "access to information" in their titles."""
+        """Iceland's act, Benin's code and Lithuania's law do not carry "access to information" in their titles."""
         import build_profiles
-        for name in ("upplysingalog nr. 140/2012", "loi portant code de l'information et de la communication"):
+        for name in ("upplysingalog nr. 140/2012", "loi portant code de l'information et de la communication",
+                     "law on the right to receive information and reuse data (lithuania)"):
             self.assertTrue(build_profiles.FOI_NAME.search(name), name)
         self.assertFalse(build_profiles.FOI_NAME.search("communications act"))
 
