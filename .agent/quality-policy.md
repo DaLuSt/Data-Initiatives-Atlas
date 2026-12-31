@@ -24,7 +24,7 @@ It rebuilds nothing you need to commit and includes, in order:
    graph generator (including a check that the build is deterministic — two
    builds of the same data agree apart from `generated_at`, which is what
    makes not committing the generated files safe), the release tooling, the
-   board sync, the LinkedIn tools, the page reader and the rest.
+   LinkedIn tools, the page reader and the rest.
 3. `python3 tools/update_counts.py --check` (the next release can still
    write the numbers in the README and `state.yaml`; ordinary pull requests leave them alone) and
    `python3 tools/build_graph.py --check`.

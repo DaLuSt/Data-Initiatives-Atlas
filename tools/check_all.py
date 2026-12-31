@@ -54,16 +54,12 @@ CHECKS: list[tuple[str, list[str], str]] = [
     # The release tooling: version arithmetic, change classification, the CHANGELOG entry, the
     # schema-version rule, and how the workflows are wired.
     ("Test the release tooling", ["python", "tools/test_release.py"], "."),
-    # The roadmap board sync (tools/project_board.py), against an in-memory fake of GitHub's API.
-    ("Test the board sync", ["python", "tools/test_project_board.py"], "."),
     # The LinkedIn authorisation script, with LinkedIn replaced by fakes.
     ("Test the LinkedIn authorisation script", ["python", "tools/test_linkedin_auth.py"], "."),
     # The blocked-host probe (tools/host_probe.py) and probe-blocked-hosts.yml.
     ("Test the blocked-host probe", ["python", "tools/test_host_probe.py"], "."),
     # Reading pages on a runner (tools/runner_fetch.py) and fetch-pages.yml.
     ("Test the page reader", ["python", "tools/test_runner_fetch.py"], "."),
-    # The board's token watch (tools/board_health.py) and the issue steps in project-board.yml.
-    ("Test the board's token watch", ["python", "tools/test_board_health.py"], "."),
     # The age report for `last_verified` (tools/verification_age.py, roadmap #510).
     ("Test the verification age report", ["python", "tools/test_verification_age.py"], "."),
     # The quote check for re-verification (tools/reverify_quotes.py, roadmap #1096). Offline.

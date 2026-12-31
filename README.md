@@ -336,7 +336,6 @@ data-initiatives-atlas/
 │       ├── pages.yml            # deploy, main only
 │       ├── release-pr.yml       # monthly release pull request
 │       ├── release-publish.yml  # tags and Release after merge
-│       ├── project-board.yml    # keeps the roadmap board in step
 │       ├── codeql.yml           # code scanning of tools/, validation/ and site/
 │       ├── fetch-pages.yml      # by hand: read pages only a runner can read
 │       └── probe-blocked-hosts.yml  # by hand: which blocked hosts a runner can read
@@ -378,15 +377,13 @@ data-initiatives-atlas/
 ├── discovery/
 ├── validation/
 ├── progress/
-├── tools/              # generator, release, board, LinkedIn, tests
+├── tools/              # generator, release, LinkedIn, tests
 │   ├── build_graph.py       # entity files -> graph.json and details.json
 │   ├── build_layout.mjs     # the force layout, computed once at build time
 │   ├── build_og_image.mjs   # the picture a shared link shows (site/og-image.png)
 │   ├── check_all.py         # every network-free check, as CI runs them
 │   ├── release.py           # versions, changelog, release PR
 │   ├── update_counts.py     # prints the live numbers; writes them at a release
-│   ├── project_board.py     # roadmap board sync (run by a workflow)
-│   ├── board_health.py      # the board token's expiry watch
 │   ├── linkedin_auth.py     # renews the LinkedIn key that dalust.me posts with
 │   ├── reverify.py          # re-verification pass
 │   ├── verification_age.py  # entities by the age of last_verified
@@ -414,9 +411,9 @@ data-initiatives-atlas/
     ├── graph-architecture.md        # how entity files become nodes and edges
     ├── graph-development.md         # building and testing the site
     ├── github-pages.md              # the workflows and the deploy
-    ├── roadmap.md                   # the board, milestones and the plan
+    ├── roadmap.md                   # the issues, milestones and the plan
     ├── re-verification.md           # reading the sources again
-    ├── credentials.md               # the tokens the workflows need, and renewing them
+    ├── credentials.md               # the LinkedIn key of dalust.me: making and renewing it
     ├── performance.md               # load time and its budget
     ├── scale-check.md               # the site at about 200 countries
     ├── ux-analysis.md               # the usability review of 2026-10
@@ -519,9 +516,8 @@ vocabulary and the per-entity files), plus `atlas-entities.csv`, `atlas-relation
 their own. [`CITATION.cff`](CITATION.cff) gives the citation (GitHub shows it as "Cite this repository"); cite the
 release tag you used. A DOI per release follows if the repository is connected to Zenodo (roadmap #1102).
 
-What is planned next is on the public
-[Atlas roadmap board](https://github.com/users/DaLuSt/projects/1), fed by the repository's issues labelled
-`roadmap`; [`docs/roadmap.md`](docs/roadmap.md) explains how it works.
+What is planned next is in the [issues labelled `roadmap`](https://github.com/DaLuSt/Data-Initiatives-Atlas/issues?q=is%3Aissue+is%3Aopen+label%3Aroadmap), grouped by
+data release in the [milestones](https://github.com/DaLuSt/Data-Initiatives-Atlas/milestones); [`docs/roadmap.md`](docs/roadmap.md) explains how it works.
 
 ## 🤝 An open participation model
 
