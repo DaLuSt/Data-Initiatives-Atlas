@@ -1,9 +1,7 @@
 # Roadmap
 
-The roadmap is a set of **GitHub issues labelled `roadmap`**, shown on the
-public **[Atlas roadmap board](https://github.com/users/DaLuSt/projects/1)**, with each item aimed at a **data
-release**. It sits beside,
-not instead of, the repository's research notes:
+The roadmap is a set of **GitHub issues labelled `roadmap`** ([open items](https://github.com/DaLuSt/Data-Initiatives-Atlas/issues?q=is%3Aissue+is%3Aopen+label%3Aroadmap)),
+each aimed at a **data release** ([milestones](https://github.com/DaLuSt/Data-Initiatives-Atlas/milestones)). It sits beside, not instead of, the repository's research notes:
 
 | Where | What it holds |
 |---|---|
@@ -33,73 +31,15 @@ release uses (`2026.11`). The release that month closes the milestone. An item
 with no milestone is not scheduled. Moving an item between milestones is how the
 plan changes; there is no other schedule.
 
-## The board
+## No project board
 
-The [Project board](https://github.com/users/DaLuSt/projects/1) has four columns, the values of its **Status** field:
-**Backlog** (not scheduled), **Next** (aimed at the coming release),
-**In Progress** and **Done**, plus a second view, a table grouped by milestone,
-named *By release*. The board's built-in workflows move an issue to *Done*
-when it closes and add new `roadmap` issues to *Backlog*.
-
-A workflow keeps it in step with the issues (next section). It was set up by
-the owner on 2026-10-07 and made public. Setting one up is a few
-minutes in the GitHub UI: Projects v2 can only be created through GitHub's
-GraphQL API or the web UI, and the agent's environment blocks GraphQL and every
-path outside this repository. The steps, for rebuilding it:
-
-1. <https://github.com/DaLuSt?tab=projects> → *New project* → *Board* → *Atlas roadmap*.
-2. *Settings → Status*: rename *Todo* to *Backlog*, add *Next* after it, keep
-   *In Progress* and *Done*.
-3. *Workflows*: *Item added to project* → Status *Backlog*; *Item closed* → Status
-   *Done*; *Auto-add to project* → this repository, filter
-   `is:issue label:roadmap`.
-4. Add the issues that already exist (auto-add only catches new ones): *+ Add item*,
-   paste `repo:DaLuSt/Data-Initiatives-Atlas label:roadmap is:open`, select all.
-5. *New view → Table*, group by *Milestone*, name it *By release*.
-6. Optionally make the board public and link it to the repository.
-
-### Automatic sync
-
-`.github/workflows/project-board.yml` runs `tools/project_board.py` whenever a
-`roadmap` issue is opened, closed, reopened, labelled, unlabelled or moved to
-another milestone, and every Monday as a safety net. One run:
-
-- adds every `roadmap` issue that is not on the board yet;
-- sets **Status** to *Done* for a closed issue, and to *Backlog* for an open one
-  that has no status; *Next* and *In Progress* are the owner's choices and are
-  never overwritten;
-- sets **Start date** (first day of the milestone's month) and **Target date**
-  (the milestone's due date), which is what the Roadmap (timeline) layout draws
-  bars from; an issue with no milestone keeps the dates it has;
-- creates the two date fields if the board lacks them.
-
-It never removes an item and never edits an issue. The agent cannot do this
-itself, because its environment blocks GraphQL; the workflow runs on GitHub's
-side.
-
-**One-time setup (owner).**
-
-1. Create a *classic* personal access token with the `project` scope only
-   (<https://github.com/settings/tokens>; a user-owned project cannot be edited
-   with the built-in `GITHUB_TOKEN` or a fine-grained token). Give it an expiry
-   and note the date: when it expires the workflow fails and the board stops
-   updating.
-2. Store it as a **repository secret** named `PROJECT_TOKEN` (repository
-   *Settings → Secrets and variables → Actions → New repository secret*), not in
-   the Claude environment.
-3. *Actions → Roadmap board → Run workflow* with *dry_run* ticked and read the
-   log. It lists what it would change and changes nothing.
-4. Run it again with *dry_run* unticked. After that, events keep it current.
-
-The token expires: the plan for renewing it and for noticing a failure is in
-[`credentials.md`](credentials.md) (issue #496). Until the secret exists the workflow succeeds and does nothing. Then, in the
-board, add a view with the *Roadmap* layout and set its start and end to
-**Start date** and **Target date**. Views are not available through the
-workflow's token.
+Until 31 December 2026 the issues were also shown on a GitHub Project board, kept in
+step by a workflow with its own token. The owner dropped it: the issues and milestones
+hold the same plan, and the token had to be renewed every few months.
 
 ## The plan at a glance (28 December 2026)
 
-The live version is the milestones and the board; this table ages. Each month is one data release.
+The live version is the milestones; this table ages. Each month is one data release.
 
 | Release | Open items |
 |---|---|
@@ -110,7 +50,7 @@ The live version is the milestones and the board; this table ages. Each month is
 | **2027.05** | #1094 statistics: 112 of 204 have an office and 104 a law |
 | **2027.06** | #1095 data protection laws: 164 of 204 have one |
 | **2027.08** | #1096 the re-verification wave of August and September 2027 |
-| no release | #1196 the MCP server plan; #1264 the board token, which expires on 7 January 2027 (owner); #809 the log of LinkedIn posts |
+| no release | #1196 the MCP server plan; #809 the log of LinkedIn posts |
 
 The counts are those of `tools/build_profiles.py` on 28 December 2026.
 
@@ -120,7 +60,7 @@ Everything named in this section is closed, except the items that are also in th
 
 
 This is a reading of the milestones on one day, to show roughly what is aimed at
-which release. The live version is the milestones and the board; this table ages.
+which release. The live version is the milestones; this table ages.
 Each month is one data release. The country groups (the `Next countries` items under
 #451) are a placeholder pace of one group per month: they are the part of the plan
 most likely to move. From 2027.01 the plan also adds the regional layer (#539, the 22 UN

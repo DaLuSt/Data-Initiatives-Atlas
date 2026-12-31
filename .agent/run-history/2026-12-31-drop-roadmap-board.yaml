@@ -1,0 +1,5 @@
+date: "2026-12-31"
+session: "session_01Qe7qNwdUnJrG4j57hHgS4Q"
+summary: >
+  The owner decided to drop the GitHub Project board instead of renewing its token (#1264). Removed: project-board.yml, tools/project_board.py, tools/board_health.py and their tests. The documents now point to the roadmap issues and the milestones. Outside the repository, for the owner: delete the token, the secret PROJECT_TOKEN and the variables PROJECT_TOKEN_EXPIRES and BOARD_SYNC_ENABLED, and close the board.
+branch: "claude/drop-roadmap-board"

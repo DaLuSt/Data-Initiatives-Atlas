@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Get a LinkedIn access token for posting release notes (run on your own computer).
 
-This is the one-off authorisation step of docs/credentials.md, section 2. You run
+This is the one-off authorisation step of docs/credentials.md, section 1. You run
 it, approve the consent screen in your browser, and it prints three values to paste
 into the GitHub environment named `linkedin`:
 
@@ -40,7 +40,7 @@ It asks for the permission `w_organization_social` only, needs no OpenID product
 Page's number is given, not looked up) and prints the values for the environment
 `linkedin-page`: LINKEDIN_PAGE_ACCESS_TOKEN, LINKEDIN_PAGE_URN (urn:li:organization:<id>)
 and LINKEDIN_PAGE_TOKEN_EXPIRES. The person who approves the consent screen must be an
-administrator of the Page. See docs/credentials.md, section 3.
+administrator of the Page. See docs/credentials.md, section 2.
 
 Standard library only.
 """

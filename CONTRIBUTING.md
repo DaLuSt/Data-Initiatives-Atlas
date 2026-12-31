@@ -139,8 +139,8 @@ releases** (`YYYY.MM.N`), described in `metadata/versioning.md` and listed in
 
 ## Planned work
 
-What is planned next is tracked as GitHub issues labelled `roadmap`, shown on
-the public [Atlas roadmap board](https://github.com/users/DaLuSt/projects/1);
+What is planned next is tracked as [GitHub issues labelled `roadmap`](https://github.com/DaLuSt/Data-Initiatives-Atlas/issues?q=is%3Aissue+is%3Aopen+label%3Aroadmap),
+grouped by data release in the [milestones](https://github.com/DaLuSt/Data-Initiatives-Atlas/milestones);
 [`docs/roadmap.md`](docs/roadmap.md) explains how it works. To take an item,
 comment on its issue; to propose one, use the "Roadmap item" issue template.
 Reference the issue in your pull request (`Closes #N`).

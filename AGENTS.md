@@ -54,7 +54,7 @@ not just in your final chat message.
 | Which source domains are reachable/blocked, re-verification targets | `discovery/reverification-allowlist.md` (generated — regenerate with `python tools/source_hosts.py --markdown -o discovery/reverification-allowlist.md`, never hand-edit) |
 | UN M49 region and sub-region of each country (groups the site's Country filter and Compare columns) | `metadata/m49-regions.json` (generated — regenerate with `python tools/m49_regions.py`, never hand-edit) |
 | Versions (schema SemVer, dated data releases), the changelog, how releases are made | `metadata/versioning.md`, `CHANGELOG.md`, `tools/release.py` — releases are prepared by an automatic pull request that the owner merges; never edit `CHANGELOG.md` or `metadata/version.yaml` by hand |
-| Roadmap (GitHub issues labelled `roadmap`, a Project board, milestones named after data releases) | `docs/roadmap.md` |
+| Roadmap (GitHub issues labelled `roadmap`, milestones named after data releases) | `docs/roadmap.md` |
 | Public content (LinkedIn posts) | Not here. Posts go out only through [DaLuSt/DaLuSt](https://github.com/DaLuSt/DaLuSt) (dalust.me), and ideas and drafts are in the owner's private notes; never add posts to this repository. **`.claude/agents/content.md`** checks the facts of a post against the Atlas and suggests ideas: facts and insights about what is in the Atlas, never how much is in it |
 | Validation | **`tools/check_all.py`** (everything CI runs, one command), `validation/run_all.py` (5 checks), `tools/test_build_graph.py` (unit tests), `tools/build_graph.py --check` |
 | Graph generation | `tools/build_graph.py` → `site/graph.json` / `site/details.json` |

@@ -11,6 +11,5 @@ notes: >
   Idle. What each session did is in .agent/run-history/, one file per run; the older notes that stood here are in
   2026-12-28-session-notes-archive.yaml there. Which official databases can be read is in .agent/research-policy.md.
   Due first: the statuses that change around 1 January 2027, listed in row 304 of discovery/unresolved/other.md.
-  Waiting on the owner: Zenodo (a DOI), an optional w3id.org redirect (#1110), and the board token, which expires on
-  7 January 2027 (#1264). Waiting on others: data.europa.eu's reply (#1118).
+  Waiting on the owner: Zenodo (a DOI), and an optional w3id.org redirect (#1110). Waiting on others: data.europa.eu's reply (#1118).
   Keep site/googleb2473347d86fd8ba.html: it proves to Google Search Console that the owner controls the site.
